@@ -8,6 +8,7 @@ import {
   liveKey,
   parseArgs,
   loadRelease,
+  loadSentenceRelease,
   loadStageRelease,
   missingTexts,
   planRun,
@@ -22,13 +23,19 @@ import {
 const root = join(import.meta.dirname, '..', '..');
 const { dryRun, lang: langArg, release: releaseArg, stage, ids, cap } = parseArgs(process.argv.slice(2));
 
-const release = stage ? loadStageRelease(root, stage) : loadRelease(root, releaseArg);
+const sentences = stage === 'sentences';
+const release = sentences
+  ? loadSentenceRelease(root)
+  : stage
+    ? loadStageRelease(root, stage)
+    : loadRelease(root, releaseArg);
 const label = stage ? `Stage ${stage}` : `Release ${release.version}`;
+const only = ids.length ? ids : undefined; // sentences: no --ids means every row
 const langs: MtLang[] = langArg ? [langArg] : MT_LANGS;
 const rows: Partial<Record<MtLang, MtRow[]>> = {};
 for (const lang of langs) {
-  rows[lang] = buildRows(release, lang, ids);
-  const miss = missingTexts(release, lang, ids);
+  rows[lang] = buildRows(release, lang, only);
+  const miss = missingTexts(release, lang, only ?? release.words.map((w) => w.id));
   if (miss.length) console.warn(`No ${lang} text for: ${miss.join(', ')} (skipped)`);
 }
 
@@ -49,10 +56,10 @@ if (dryRun) {
   const now = new Date();
   const pad = (n: number) => String(n).padStart(2, '0');
   const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
-  const path = reportPath(date, true);
+  const path = reportPath(date, true, sentences ? 'sentences' : undefined);
   mkdirSync(join(root, 'review', 'mt-check'), { recursive: true });
-  writeFileSync(join(root, path), renderReport({ date, version: release.version, chars, ids, label }, results));
+  writeFileSync(join(root, path), renderReport({ date, version: release.version, chars, ids: only, label }, results));
   console.log(`Wrote ${path}: ${new Set(results.map((r) => r.id)).size} rows`);
-  writeFileSync(join(root, csvPath(date)), renderCsv(results));
-  console.log(`Wrote ${csvPath(date)}: ${results.length} readings`);
+  writeFileSync(join(root, csvPath(date, sentences ? 'sentences' : undefined)), renderCsv(results));
+  console.log(`Wrote ${csvPath(date, sentences ? 'sentences' : undefined)}: ${results.length} readings`);
 }

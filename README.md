@@ -71,7 +71,7 @@ The A1/A2 core words that replace the NT2Lex launch words (US-023, ADR-022) are 
 sends only the Dutch text of those rows (the lemma, with de/het for nouns), NL→TR and NL→EN, and writes
 `review/mt-check/<date>-rows.md` with our text and DeepL's reading side by side, and `review/mt-check/<date>-rows.csv`
 (`id,lang,dutch,mt`) for `three-readers`. The reports stay on your machine:
-`review/mt-check/` is git-ignored. For staged B1 rows add `--stage b1`. The reading is advisory context for the
+`review/mt-check/` is git-ignored. For staged B1 rows add `--stage b1`. `--stage sentences` (no `--ids` needed) sends only the Dutch sentence of each A1/A2 sentence row (about 41.7k characters per language on release 4) and writes `<date>-sentences-rows.md` and `.csv`. The reading is advisory context for the
 question to the owner and, on an eligible row, the third reader of `three-readers` (ADR-019); it is never written into `data/`
 or a release. There is no
 full-release run.
