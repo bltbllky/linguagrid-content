@@ -6,7 +6,7 @@ import { describe, it } from 'node:test';
 
 import { CARDINALS } from './b1-pool.ts';
 import { partialEnglish, validContent } from './fixtures/valid.ts';
-import { NT2LEX_RETIRED, fileSourceIssues, loadContent, translationReport, validateContent, withLegacyTurkish, wordId } from './validate.ts';
+import { NT2LEX_RETIRED, fileSourceIssues, loadContent, sentenceSourceIssues, translationReport, validateContent, withLegacyTurkish, wordId } from './validate.ts';
 
 describe('validateContent', () => {
   it('accepts valid content', () => {
@@ -358,6 +358,43 @@ describe('data/words-own.json (T-153)', () => {
   it('fileSourceIssues rejects an nt2lex row in words-own.json', () => {
     const root = tempRoot([{ ...ownWord, source: 'nt2lex' }]);
     assert.deepEqual(fileSourceIssues(root, false), ['data/words-own.json: noun-dinsdag has source nt2lex']);
+  });
+});
+
+describe('sentenceSourceIssues (T-382)', () => {
+  const row = (word_id: string, extra: object = {}) => ({ word_id, reviewed: true, review_source: 'roundtrip', ...extra });
+  function root(sentences: unknown[], tr: unknown[] = [], en: unknown[] = []): string {
+    const dir = mkdtempSync(join(tmpdir(), 'lg-sent-'));
+    mkdirSync(join(dir, 'data', 'sentence-translations'), { recursive: true });
+    writeFileSync(join(dir, 'data', 'sentences.json'), JSON.stringify(sentences));
+    writeFileSync(join(dir, 'data', 'sentence-translations', 'tr.json'), JSON.stringify(tr));
+    writeFileSync(join(dir, 'data', 'sentence-translations', 'en.json'), JSON.stringify(en));
+    return dir;
+  }
+
+  it('is empty when every reviewed row has a source, and ignores unreviewed rows', () => {
+    assert.deepEqual(sentenceSourceIssues(root([row('a'), row('b', { reviewed: false, review_source: undefined })], [row('a')], [row('a')])), []);
+  });
+
+  it('names each reviewed row with a missing or blank review_source, in all three files', () => {
+    const bad = { review_source: undefined };
+    assert.deepEqual(
+      sentenceSourceIssues(root([row('a', bad), row('b', { review_source: ' ' })], [row('c', bad)], [row('d', bad)])),
+      [
+        'data/sentences.json: a is reviewed without review_source',
+        'data/sentences.json: b is reviewed without review_source',
+        'data/sentence-translations/en.json: d is reviewed without review_source',
+        'data/sentence-translations/tr.json: c is reviewed without review_source',
+      ],
+    );
+  });
+
+  it('is empty when the sentence files are absent', () => {
+    assert.deepEqual(sentenceSourceIssues(mkdtempSync(join(tmpdir(), 'lg-sent-'))), []);
+  });
+
+  it('holds for the repository data', () => {
+    assert.deepEqual(sentenceSourceIssues(), []);
   });
 });
 
