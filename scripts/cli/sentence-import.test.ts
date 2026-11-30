@@ -38,3 +38,36 @@ describe('sentence import CLIs persist the Dutch rows', () => {
     assert.deepEqual(rows().map((r) => [r.reviewed, r.review_source]), [[true, 'roundtrip'], [true, 'owner']]);
   });
 });
+
+describe('import-review --live writes the live sentence files', () => {
+  let root = '';
+  const live = (f: string) => JSON.parse(readFileSync(join(root, 'data', f), 'utf8'));
+  const run = (...args: string[]) =>
+    execFileSync('node', ['--import', 'tsx', join(CLI, 'import-review.ts'), '--stage', 'sentences', '--live', ...args], { env: { ...process.env, CONTENT_ROOT: root }, stdio: 'pipe' });
+  const sheet = (body: string) => (writeFileSync(join(root, 's.csv'), `id,lang,dutch,turkish,english,decision\n${body}`), join(root, 's.csv'));
+
+  before(() => {
+    root = mkdtempSync(join(tmpdir(), 'sentence-live-'));
+    mkdirSync(join(root, 'data', 'sentence-translations'), { recursive: true });
+    const put = (f: string, v: unknown) => writeFileSync(join(root, 'data', f), JSON.stringify(v, null, 2) + '\n');
+    put('sentences.json', [row('a'), row('b'), row('c')]);
+    put('sentence-translations/tr.json', [text('a'), text('b'), text('c')]);
+  });
+  after(() => rmSync(root, { recursive: true, force: true }));
+
+  it('an owner text sets reviewed and owner, OK keeps the text, an empty cell changes nothing', () => {
+    run('--lang', 'tr', sheet('a,tr,d,t,e,yeni metin\nb,tr,d,t,e,OK\nc,tr,d,t,e,\n'));
+    assert.deepEqual(live('sentence-translations/tr.json').map((t: { text: string; reviewed: boolean; review_source?: string }) => [t.text, t.reviewed, t.review_source]), [
+      ['yeni metin', true, 'owner'],
+      ['t', true, 'owner'],
+      ['t', false, undefined],
+    ]);
+    assert.deepEqual(live('sentences.json').map((r: { reviewed: boolean }) => r.reviewed), [true, true, false]);
+  });
+
+  it('an unknown id throws and leaves the files as they were', () => {
+    const before = readFileSync(join(root, 'data', 'sentence-translations', 'tr.json'), 'utf8');
+    assert.throws(() => run('--lang', 'tr', sheet('zzz,tr,d,t,e,OK\n')));
+    assert.equal(readFileSync(join(root, 'data', 'sentence-translations', 'tr.json'), 'utf8'), before);
+  });
+});

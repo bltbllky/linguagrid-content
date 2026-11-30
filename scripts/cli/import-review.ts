@@ -3,7 +3,7 @@ import { basename, dirname, join } from 'node:path';
 
 import { applyReview, applySentenceReview, changedFiles } from '../import-review.ts';
 import { loadSentenceStage, saveSentenceStage } from '../sentence-stage.ts';
-import { mergeStage, stageFiles, takeStage } from '../stage.ts';
+import { loadLiveSentences, mergeStage, stageFiles, takeStage } from '../stage.ts';
 import { loadContent } from '../validate.ts';
 
 // CONTENT_ROOT lets the CLI tests run against a temporary copy of the data.
@@ -15,9 +15,18 @@ const reviewerAt = args.indexOf('--reviewer');
 const source = reviewerAt >= 0 ? (args.splice(reviewerAt, 1), 'reviewer' as const) : 'owner';
 if (args[args.indexOf('--stage') + 1] === 'sentences') {
   args.splice(args.indexOf('--stage'), 2);
-  if (!flag || !args[0]) throw new Error('Usage: npm run import-review -- --stage sentences --lang tr review/sentences-a1-owner.csv');
-  const { stage, summary } = applySentenceReview(loadSentenceStage(root), readFileSync(args[0], 'utf8'), flag);
-  saveSentenceStage(stage, flag, root);
+  // --live applies the sheet to the promoted files (data/sentences.json, data/sentence-translations/<lang>.json) instead of the stage.
+  const liveAt = args.indexOf('--live');
+  const live = liveAt >= 0 ? (args.splice(liveAt, 1), true) : false;
+  if (!flag || !args[0]) throw new Error('Usage: npm run import-review -- --stage sentences [--live] --lang tr review/sentences-a1-owner.csv');
+  const current = live ? loadLiveSentences(root) : loadSentenceStage(root);
+  if (!current) throw new Error('No live sentence file: data/sentences.json');
+  const { stage, summary } = applySentenceReview(current, readFileSync(args[0], 'utf8'), flag);
+  if (live) {
+    const write = (path: string, value: unknown) => writeFileSync(join(root, path), JSON.stringify(value, null, 2) + '\n');
+    write('data/sentences.json', stage.rows);
+    write(`data/sentence-translations/${flag}.json`, stage.translations[flag]);
+  } else saveSentenceStage(stage, flag, root);
   console.log(flag, summary);
   process.exit(0);
 }
