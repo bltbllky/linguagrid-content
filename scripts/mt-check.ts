@@ -79,6 +79,24 @@ export function loadStageRelease(root: string, name = 'b1'): Release {
   };
 }
 
+/** The A1/A2 sentences as a release (version 0, T-446): the Dutch sentence is the "lemma", so buildRows adds no article. */
+export function loadSentenceRelease(root: string): Release {
+  const rows = readJson(join(root, 'data', 'sentences.json')) as { word_id: string; nl: string }[];
+  const translations: Release['translations'] = {};
+  for (const lang of MT_LANGS) {
+    const file = join(root, 'data', 'sentence-translations', `${lang}.json`);
+    if (existsSync(file)) {
+      translations[lang] = (readJson(file) as Texts).map((t) => ({ word_id: t.word_id, text: t.text }));
+    }
+  }
+  return {
+    version: 0,
+    words: rows.map((r) => ({ id: r.word_id, lemma_nl: r.nl, pos: 'sentence' })),
+    annotations: [],
+    translations,
+  };
+}
+
 /** The trimmed ids that are words of `release` but have no text in `lang`, in the order given; unknown ids stay buildRows' error. */
 export function missingTexts(release: Release, lang: MtLang, ids: string[]): string[] {
   const words = new Set(release.words.map((w) => w.id));
@@ -213,12 +231,12 @@ export async function runCheck(
   return { results, chars: budget.used };
 }
 
-export function reportPath(date: string, rowsOnly: boolean): string {
-  return `review/mt-check/${date}${rowsOnly ? '-rows' : ''}.md`;
+export function reportPath(date: string, rowsOnly: boolean, label?: string): string {
+  return `review/mt-check/${date}${label ? `-${label}` : ''}${rowsOnly ? '-rows' : ''}.md`;
 }
 
-export function csvPath(date: string): string {
-  return `review/mt-check/${date}-rows.csv`;
+export function csvPath(date: string, label?: string): string {
+  return `review/mt-check/${date}${label ? `-${label}` : ''}-rows.csv`;
 }
 
 const csvCell = (s: string) => (/[",\r\n]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s);
@@ -286,8 +304,9 @@ export function parseArgs(argv: string[]): MtArgs {
   const max = flag('--max-chars');
   if (args.length > 0) throw new Error(USAGE);
   if (stage !== undefined && release !== undefined) throw new Error('use either --stage or --release');
-  if (stage !== undefined && !Object.hasOwn(STAGES, stage)) throw new Error('--stage must be b1, a1a2 or b2');
-  if (ids === undefined) {
+  const sentences = stage === 'sentences';
+  if (stage !== undefined && !sentences && !Object.hasOwn(STAGES, stage)) throw new Error('--stage must be b1, a1a2 or b2');
+  if (ids === undefined && !sentences) {
     throw new Error('--ids is required: mt-check reads only the rows the content editor marks for the owner');
   }
   if (lang !== undefined && lang !== 'tr' && lang !== 'en') throw new Error('--lang must be tr or en');
@@ -298,7 +317,7 @@ export function parseArgs(argv: string[]): MtArgs {
     lang: lang as MtLang | undefined,
     release: release ? Number(release) : undefined,
     ...(stage === undefined ? {} : { stage }),
-    ids: ids.split(',').map((i) => i.trim()),
+    ids: ids === undefined ? [] : ids.split(',').map((i) => i.trim()),
     cap: max ? Number(max) : DEFAULT_MAX_CHARS,
   };
 }

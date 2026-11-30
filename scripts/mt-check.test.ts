@@ -12,6 +12,7 @@ import {
   endpointFor,
   liveKey,
   loadRelease,
+  loadSentenceRelease,
   loadStageRelease,
   missingTexts,
   parseArgs,
@@ -467,5 +468,111 @@ describe('rows CSV (T-194)', () => {
       { id: 'noun-b', dutch: 'het "b"', ours: 'o', mt: 'm', lang: 'en' },
     ]);
     assert.equal(text, 'id,lang,dutch,mt\nnoun-a,tr,de a,"x, y"\nnoun-b,en,"het ""b""",m\n');
+  });
+});
+
+describe('sentences (T-446)', () => {
+  const NL1 = 'Hij zegt: "Ja, graag."';
+  const NL2 = 'Wij gaan naar de stad.';
+  const NL3 = 'Ze eet een appel én een peer.';
+  function sentenceRoot(): string {
+    const root = mkdtempSync(join(tmpdir(), 'lgc-mt-sent-'));
+    mkdirSync(join(root, 'data', 'sentence-translations'), { recursive: true });
+    const row = (id: string, nl: string) => ({ word_id: id, nl, form: 'x', distractors: ['a', 'b'], reviewed: true });
+    writeFileSync(
+      join(root, 'data', 'sentences.json'),
+      JSON.stringify([row('noun-a', NL1), row('noun-b', NL2), row('noun-c', NL3)]),
+    );
+    const t = (id: string, text: string) => ({ word_id: id, text, reviewed: true });
+    writeFileSync(
+      join(root, 'data', 'sentence-translations', 'tr.json'),
+      JSON.stringify([t('noun-a', 'ours-tr a'), t('noun-b', 'ours-tr b'), t('noun-c', '')]),
+    );
+    writeFileSync(
+      join(root, 'data', 'sentence-translations', 'en.json'),
+      JSON.stringify([t('noun-a', 'ours-en a'), t('noun-b', 'ours-en b'), t('noun-c', 'ours-en c')]),
+    );
+    return root;
+  }
+
+  it('loads the sentences as a version 0 release without articles', () => {
+    const r = loadSentenceRelease(sentenceRoot());
+    assert.equal(r.version, 0);
+    assert.equal(r.words.length, 3);
+    assert.ok(r.words.every((w) => w.pos === 'sentence'));
+    assert.deepEqual(r.annotations, []);
+    assert.equal(r.translations.tr?.length, 3);
+    assert.equal(r.translations.en?.length, 3);
+  });
+
+  it('skips a language whose file is missing', () => {
+    const root = sentenceRoot();
+    rmSync(join(root, 'data', 'sentence-translations', 'en.json'));
+    assert.equal(loadSentenceRelease(root).translations.en, undefined);
+  });
+
+  it('builds rows from the Dutch sentence only, dropping empty texts', () => {
+    const r = loadSentenceRelease(sentenceRoot());
+    const tr = buildRows(r, 'tr');
+    assert.deepEqual(tr.map((x) => x.dutch), [NL1, NL2]);
+    assert.equal(buildRows(r, 'en').length, 3);
+    assert.deepEqual(buildRows(r, 'en', ['noun-b']).map((x) => x.id), ['noun-b']);
+    assert.throws(() => buildRows(r, 'en', ['nope']), /Unknown word id: nope/);
+    assert.deepEqual(missingTexts(r, 'tr', ['noun-c']), ['noun-c']);
+  });
+
+  it('counts code points and enforces the cap', () => {
+    const r = loadSentenceRelease(sentenceRoot());
+    const rows = { tr: buildRows(r, 'tr'), en: buildRows(r, 'en') };
+    const plan = planRun(rows, 1000);
+    assert.equal(plan[0].chars, [...NL1].length + [...NL2].length);
+    assert.equal(plan[1].chars, [...NL1].length + [...NL2].length + [...NL3].length);
+    const total = plan[0].chars + plan[1].chars;
+    assert.throws(() => planRun(rows, total - 1), /more than the cap/);
+    assert.doesNotThrow(() => planRun(rows, total));
+  });
+
+  it('sends only the Dutch sentences, key only in the header', async () => {
+    const r = loadSentenceRelease(sentenceRoot());
+    const calls: Call[] = [];
+    await runCheck(
+      { tr: buildRows(r, 'tr'), en: buildRows(r, 'en') },
+      { key: 'secret-key:fx', fetch: mockFetch({}, calls), cap: 1000 },
+    );
+    assert.equal(calls.length, 2);
+    for (const c of calls) {
+      const body = c.init.body as string;
+      for (const forbidden of ['ours-tr', 'ours-en', 'noun-a', 'secret-key', 'distractors']) {
+        assert.ok(!body.includes(forbidden), forbidden);
+      }
+      assert.deepEqual(Object.keys(JSON.parse(body) as object).sort(), ['source_lang', 'target_lang', 'text']);
+      assert.equal((c.init.headers as Record<string, string>).authorization, 'DeepL-Auth-Key secret-key:fx');
+    }
+    assert.deepEqual((JSON.parse(calls[0].init.body as string) as { text: string[] }).text, [NL1, NL2]);
+  });
+
+  it('names the files with a label and leaves the word names alone', () => {
+    assert.equal(reportPath('2026-12-03', true, 'sentences'), 'review/mt-check/2026-12-03-sentences-rows.md');
+    assert.equal(csvPath('2026-12-03', 'sentences'), 'review/mt-check/2026-12-03-sentences-rows.csv');
+    assert.equal(reportPath('2026-12-03', true), 'review/mt-check/2026-12-03-rows.md');
+    assert.equal(csvPath('2026-12-03'), 'review/mt-check/2026-12-03-rows.csv');
+  });
+
+  it('quotes a sentence with a comma and a quote in the CSV', () => {
+    const text = renderCsv([{ id: 'noun-a', dutch: NL1, ours: 'o', mt: 'm', lang: 'tr' }]);
+    assert.equal(text, 'id,lang,dutch,mt\nnoun-a,tr,"Hij zegt: ""Ja, graag.""",m\n');
+  });
+
+  it('accepts --stage sentences without --ids, but not with --release', () => {
+    const a = parseArgs(['--stage', 'sentences', '--dry-run']);
+    assert.equal(a.stage, 'sentences');
+    assert.deepEqual(a.ids, []);
+    assert.equal(a.dryRun, true);
+    assert.deepEqual(parseArgs(['--stage', 'sentences', '--ids', 'noun-a, noun-b', '--lang', 'en']).ids, [
+      'noun-a',
+      'noun-b',
+    ]);
+    assert.throws(() => parseArgs(['--stage', 'sentences', '--release', '4']), /either --stage or --release/);
+    assert.throws(() => parseArgs(['--dry-run']), /--ids is required/);
   });
 });
