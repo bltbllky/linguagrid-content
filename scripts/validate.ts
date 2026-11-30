@@ -282,3 +282,17 @@ export function fileSourceIssues(root = ROOT, retired = NT2LEX_RETIRED): string[
     ...read('data/words-own.json').filter((w) => w.source !== 'own').map((w) => `data/words-own.json: ${w.id} has source nt2lex`),
   ];
 }
+
+/** T-382: every sentence row (and sentence translation) with `reviewed: true` names who reviewed it. Reads the live files; absent files add nothing. */
+export function sentenceSourceIssues(root = ROOT): string[] {
+  const dir = join(root, 'data', 'sentence-translations');
+  const files = [
+    'data/sentences.json',
+    ...(existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')).sort().map((f) => `data/sentence-translations/${f}`) : []),
+  ];
+  return files.flatMap((file) => {
+    if (!existsSync(join(root, file))) return [];
+    const rows: { word_id: string; reviewed?: boolean; review_source?: string }[] = JSON.parse(readFileSync(join(root, file), 'utf8'));
+    return rows.filter((r) => r.reviewed && !r.review_source?.trim()).map((r) => `${file}: ${r.word_id} is reviewed without review_source`);
+  });
+}
