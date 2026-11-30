@@ -6,6 +6,7 @@ Kararlar `review/sentences-deepl-owner.csv` dosyasının `decision` sütununa ya
 - DeepL yalnızca ikinci okuyucu: tek başına hiçbir satırı değiştirmez, hiçbir satır otomatik onaylanmaz (ADR-019, ADR-026 adım 3).
 - İşaretlenenler yalnızca **anlam** farkları. Kelime sırası/üslup farkları (yaklaşık 1.600 satır) ve DeepL'in kendi hataları (ör. `half drie` = 2:30'u "üç buçuk" yapması, `pond` = "pound", `omdraaien` = "turn the tables") işaretlenmedi.
 - Süre: 7 satır, yaklaşık 10 dakika.
+- **Karar kaydı (2026-11-30, PM oturumu):** sahip "Öneriler onay" dedi. 1, 2, 3, 4 ve 7. satırlarda öneri metni CSV'deki `decision` hücresine tam metin olarak yazıldı (araç "Ö" kodunu tanımaz; `import-review -- --stage sentences --live`). 5 ve 6. satırlar (noun-neef) boş bırakıldı: metin ve `review_source: roundtrip` değişmez.
 
 | # | Id | Dil | Felemenkçe | Mevcut | DeepL | Sorun | Öneri | Karar |
 |---|---|---|---|---|---|---|---|---|
