@@ -10826,6 +10826,861 @@
       "word_id": "noun-boekhouding",
       "text": "бухгалтерія",
       "reviewed": false
+    },
+    {
+      "word_id": "noun-helling",
+      "text": "схил",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitstoot",
+      "text": "викиди",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oever",
+      "text": "берег (річки)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rots",
+      "text": "скеля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beek",
+      "text": "струмок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-container",
+      "text": "сміттєвий контейнер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-streek",
+      "text": "місцевість",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-natuurgebied",
+      "text": "заповідник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-roos",
+      "text": "троянда",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-warmte",
+      "text": "тепло",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-platteland",
+      "text": "сільська місцевість",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beer",
+      "text": "ведмідь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-windmolen",
+      "text": "вітряк",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bloeien",
+      "text": "цвісти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vijver",
+      "text": "ставок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vorst",
+      "text": "мороз",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kikker",
+      "text": "жаба",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zonnepaneel",
+      "text": "сонячна панель",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-teek",
+      "text": "кліщ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-overstroming",
+      "text": "повінь",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zaaien",
+      "text": "сіяти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-neerslag",
+      "text": "опади",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stikstof",
+      "text": "азот",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oogsten",
+      "text": "збирати врожай",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-struik",
+      "text": "кущ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbruiken",
+      "text": "споживати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aardbeving",
+      "text": "землетрус",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woestijn",
+      "text": "пустеля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weiland",
+      "text": "пасовище",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bevriezen",
+      "text": "покриватися кригою",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-smelten",
+      "text": "танути",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlinder",
+      "text": "метелик",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-droogte",
+      "text": "посуха",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schildpad",
+      "text": "черепаха",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vulkaan",
+      "text": "вулкан",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeespiegel",
+      "text": "рівень моря",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vervuilen",
+      "text": "забруднювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-orkaan",
+      "text": "ураган",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duurzaamheid",
+      "text": "сталість",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opwarming",
+      "text": "потепління",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duif",
+      "text": "голуб",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hergebruiken",
+      "text": "повторно використовувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorspelling",
+      "text": "прогноз",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drinkwater",
+      "text": "питна вода",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-modder",
+      "text": "багнюка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kerncentrale",
+      "text": "атомна електростанція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geur",
+      "text": "запах",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hittegolf",
+      "text": "хвиля спеки",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vervuiling",
+      "text": "забруднення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-waterval",
+      "text": "водоспад",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mier",
+      "text": "мураха",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijger",
+      "text": "тигр",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inzamelen",
+      "text": "збирати (кошти, відходи)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geit",
+      "text": "коза",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afkoelen",
+      "text": "охолоджуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verspillen",
+      "text": "марнувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bewolking",
+      "text": "хмарність",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wesp",
+      "text": "оса",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regenbui",
+      "text": "короткий дощ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-recyclen",
+      "text": "переробляти (відходи)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bewolkt",
+      "text": "хмарний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zadel",
+      "text": "сідло",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wiel",
+      "text": "колесо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spoorweg",
+      "text": "залізниця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kruising",
+      "text": "перетин доріг",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tanken",
+      "text": "заправлятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-helikopter",
+      "text": "гелікоптер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-botsing",
+      "text": "зіткнення",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-botsen",
+      "text": "зіштовхуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-motorfiets",
+      "text": "мотоцикл",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zitplaats",
+      "text": "сидяче місце",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorrang",
+      "text": "право проїзду",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-remmen",
+      "text": "гальмувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-landing",
+      "text": "посадка (літака)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-diesel",
+      "text": "дизель",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verblijf",
+      "text": "перебування",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drukte",
+      "text": "натовп",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-helm",
+      "text": "шолом",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inhalen",
+      "text": "обганяти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fietspad",
+      "text": "велодоріжка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijstrook",
+      "text": "смуга руху",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-luchtvaart",
+      "text": "авіація",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mobiliteit",
+      "text": "мобільність",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-truck",
+      "text": "фура",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voetganger",
+      "text": "пішохід",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oversteken",
+      "text": "переходити (дорогу)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kenteken",
+      "text": "номерний знак",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stadscentrum",
+      "text": "центр міста",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-scooter",
+      "text": "скутер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-metrostation",
+      "text": "станція метро",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rotonde",
+      "text": "кільцева розвʼязка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afrit",
+      "text": "зʼїзд",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plattegrond",
+      "text": "план міста",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-accommodatie",
+      "text": "помешкання",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-caravan",
+      "text": "житловий причіп",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afslaan",
+      "text": "звертати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overnachten",
+      "text": "ночувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laadpaal",
+      "text": "зарядна станція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-camper",
+      "text": "автобудинок",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opstijgen",
+      "text": "злітати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-terugweg",
+      "text": "дорога назад",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-visum",
+      "text": "віза",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gordel",
+      "text": "ремінь безпеки",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdwalen",
+      "text": "заблукати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tankstation",
+      "text": "автозаправка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veerboot",
+      "text": "пором",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rugzak",
+      "text": "рюкзак",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-omweg",
+      "text": "обʼїзд",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bumper",
+      "text": "бампер",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-leasen",
+      "text": "брати в лізинг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-navigatie",
+      "text": "навігація",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verkeersbord",
+      "text": "дорожній знак",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brommer",
+      "text": "мопед",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-instappen",
+      "text": "сідати (в транспорт)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-terugreis",
+      "text": "зворотна поїздка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-apparatuur",
+      "text": "обладнання",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-account",
+      "text": "обліковий запис",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opstarten",
+      "text": "запускати (компʼютер)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-downloaden",
+      "text": "завантажувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-laden",
+      "text": "вантажити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontwikkelaar",
+      "text": "розробник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kabel",
+      "text": "кабель",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-volger",
+      "text": "підписник",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gamen",
+      "text": "грати у відеоігри",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klikken",
+      "text": "клацати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-chip",
+      "text": "мікрочип",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-accu",
+      "text": "акумулятор",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-activeren",
+      "text": "активувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beveiliging",
+      "text": "захист",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beveiligen",
+      "text": "убезпечувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-crashen",
+      "text": "вилітати (про програму)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitvinding",
+      "text": "винахід",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opladen",
+      "text": "заряджати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tablet",
+      "text": "планшет",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kopiëren",
+      "text": "копіювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-storing",
+      "text": "несправність",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-microfoon",
+      "text": "мікрофон",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitvinden",
+      "text": "винаходити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-database",
+      "text": "база даних",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toetsenbord",
+      "text": "клавіатура",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wachtwoord",
+      "text": "пароль",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanmaken",
+      "text": "створювати (обліковий запис)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-draadloos",
+      "text": "бездротовий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hacker",
+      "text": "хакер",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-virtueel",
+      "text": "віртуальний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-browser",
+      "text": "браузер",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herstarten",
+      "text": "перезапускати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-filter",
+      "text": "фільтр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stekker",
+      "text": "штепсель",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afdrukken",
+      "text": "роздруковувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-programmeren",
+      "text": "програмувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beeldscherm",
+      "text": "монітор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-elektronica",
+      "text": "електроніка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-provider",
+      "text": "інтернет-провайдер",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doorsturen",
+      "text": "пересилати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inloggen",
+      "text": "входити (в систему)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wifi",
+      "text": "вайфай",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handleiding",
+      "text": "посібник користувача",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-scannen",
+      "text": "сканувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-computerspel",
+      "text": "компʼютерна гра",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cookie",
+      "text": "файл кукі",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zoekmachine",
+      "text": "пошукова система",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uploaden",
+      "text": "вивантажувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koptelefoon",
+      "text": "навушники",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-liken",
+      "text": "лайкати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-router",
+      "text": "роутер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oplader",
+      "text": "зарядний пристрій",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-printer",
+      "text": "принтер",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vastlopen",
+      "text": "зависати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-googelen",
+      "text": "гуглити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-streamen",
+      "text": "транслювати",
+      "reviewed": false
     }
   ],
   "categories": [
