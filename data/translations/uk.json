@@ -2570,6 +2570,11 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-logeren",
+      "text": "ночувати в гостях",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-verwarming",
       "text": "опалення",
       "reviewed": false
@@ -2955,6 +2960,11 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-voorbeeld",
+      "text": "приклад",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-project",
       "text": "проєкт",
       "reviewed": false
@@ -2987,6 +2997,11 @@
     {
       "word_id": "noun-studie",
       "text": "навчання",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdienen",
+      "text": "заробляти",
       "reviewed": false
     },
     {
@@ -3065,6 +3080,11 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-oplossen",
+      "text": "розвʼязувати",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-collega",
       "text": "колега",
       "reviewed": false
@@ -3097,6 +3117,11 @@
     {
       "word_id": "noun-inkomen",
       "text": "дохід",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herhalen",
+      "text": "повторювати",
       "reviewed": false
     },
     {
@@ -3392,6 +3417,11 @@
     {
       "word_id": "noun-brug",
       "text": "міст",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-reizen",
+      "text": "подорожувати",
       "reviewed": false
     },
     {
@@ -3815,6 +3845,11 @@
       "reviewed": false
     },
     {
+      "word_id": "adj-beleefd",
+      "text": "ввічливий",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-geliefde",
       "text": "кохана людина",
       "reviewed": false
@@ -3860,6 +3895,11 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-zingen",
+      "text": "співати",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-kunst",
       "text": "мистецтво",
       "reviewed": false
@@ -3867,6 +3907,11 @@
     {
       "word_id": "noun-radio",
       "text": "радіо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bezoek",
+      "text": "візит",
       "reviewed": false
     },
     {
@@ -4240,8 +4285,18 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-voelen",
+      "text": "відчувати",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-hopen",
       "text": "сподіватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-missen",
+      "text": "сумувати (за кимось)",
       "reviewed": false
     },
     {
@@ -4625,8 +4680,73 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-probleem",
+      "text": "проблема",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vertellen",
+      "text": "розповідати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beschrijven",
+      "text": "описувати",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-betekenen",
       "text": "означати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-idee",
+      "text": "ідея",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontvangen",
+      "text": "одержувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sturen",
+      "text": "надсилати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-informatie",
+      "text": "інформація",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verhaal",
+      "text": "розповідь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reden",
+      "text": "причина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reactie",
+      "text": "реакція",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-reageren",
+      "text": "реагувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stem",
+      "text": "голос",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gesprek",
+      "text": "розмова",
       "reviewed": false
     },
     {
@@ -4635,8 +4755,38 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-website",
+      "text": "вебсайт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-advies",
+      "text": "порада",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-discussie",
+      "text": "дискусія",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-zin",
       "text": "речення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brief",
+      "text": "лист",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitspreken",
+      "text": "вимовляти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beloven",
+      "text": "обіцяти",
       "reviewed": false
     },
     {
@@ -4650,8 +4800,93 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-waarheid",
+      "text": "правда",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-voorstellen",
+      "text": "знайомити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bespreken",
+      "text": "обговорювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afspreken",
+      "text": "домовлятися (про зустріч)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afspraak",
+      "text": "домовлена зустріч",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afscheid",
+      "text": "прощання",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klagen",
+      "text": "скаржитися",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-welkom",
+      "text": "бажаний (гість)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-internet",
+      "text": "інтернет",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bedanken",
+      "text": "дякувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitnodigen",
+      "text": "запрошувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-liegen",
+      "text": "брехати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-informeren",
+      "text": "інформувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leugen",
+      "text": "брехня",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-uitleggen",
       "text": "пояснювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ruzie",
+      "text": "сварка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schreeuwen",
+      "text": "кричати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitnodiging",
+      "text": "запрошення",
       "reviewed": false
     },
     {
@@ -4660,8 +4895,23 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-feliciteren",
+      "text": "поздоровляти",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-envelop",
       "text": "конверт",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-groeten",
+      "text": "вітатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-chatten",
+      "text": "спілкуватися в чаті",
       "reviewed": false
     },
     {
@@ -4670,8 +4920,243 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-worden",
+      "text": "ставати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-blijven",
+      "text": "залишатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-houden",
+      "text": "тримати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-laten",
+      "text": "дозволяти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tellen",
+      "text": "лічити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gebruiken",
+      "text": "використовувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vallen",
+      "text": "падати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-volgen",
+      "text": "слідувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-delen",
+      "text": "ділитися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lijken",
+      "text": "бути схожим",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-halen",
+      "text": "забирати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zorgen",
+      "text": "піклуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gebeuren",
+      "text": "відбуватися",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-verliezen",
       "text": "програвати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-proberen",
+      "text": "пробувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zetten",
+      "text": "ставити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verschijnen",
+      "text": "зʼявлятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kiezen",
+      "text": "вибирати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-besluiten",
+      "text": "вирішувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-veranderen",
+      "text": "змінюватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-trekken",
+      "text": "тягнути",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-slaan",
+      "text": "бити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdwijnen",
+      "text": "зникати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-stoppen",
+      "text": "зупинятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bezoeken",
+      "text": "відвідувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gooien",
+      "text": "кидати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herstellen",
+      "text": "лагодити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-pakken",
+      "text": "брати в руки",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lukken",
+      "text": "вдаватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vergeten",
+      "text": "забувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-regelen",
+      "text": "улаштовувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-controleren",
+      "text": "перевіряти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herinneren",
+      "text": "памʼятати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-meenemen",
+      "text": "брати з собою",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbergen",
+      "text": "ховати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-storen",
+      "text": "заважати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wennen",
+      "text": "звикати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-rennen",
+      "text": "бігти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-terugkomen",
+      "text": "повертатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-likken",
+      "text": "лизати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opstaan",
+      "text": "вставати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wegleggen",
+      "text": "класти на місце",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-omdraaien",
+      "text": "обертатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-teruggeven",
+      "text": "віддавати назад",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-knijpen",
+      "text": "щипати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wrijven",
+      "text": "терти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-teruggaan",
+      "text": "іти назад",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-thuiskomen",
+      "text": "приходити додому",
       "reviewed": false
     },
     {
@@ -6365,8 +6850,363 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-noemen",
+      "text": "називати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opnemen",
+      "text": "брати слухавку",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tonen",
+      "text": "показувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-contact",
+      "text": "контакт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mening",
+      "text": "думка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wijzen",
+      "text": "вказувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weigeren",
+      "text": "відмовлятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klinken",
+      "text": "звучати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-link",
+      "text": "посилання",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-app",
+      "text": "застосунок",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spellen",
+      "text": "казати по літерах",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nieuws",
+      "text": "новини",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-waarschuwen",
+      "text": "попереджати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitspraak",
+      "text": "вимова",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geheim",
+      "text": "таємниця",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbieden",
+      "text": "забороняти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wensen",
+      "text": "бажати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-appen",
+      "text": "писати в месенджері",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-accepteren",
+      "text": "приймати (пропозицію)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-letter",
+      "text": "літера",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onzin",
+      "text": "нісенітниця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-excuus",
+      "text": "вибачення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-scherm",
+      "text": "екран",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tip",
+      "text": "підказка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grap",
+      "text": "жарт",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-internetten",
+      "text": "сидіти в інтернеті",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opmerking",
+      "text": "зауваження",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-negeren",
+      "text": "ігнорувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wens",
+      "text": "побажання",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-belofte",
+      "text": "обіцянка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-posten",
+      "text": "публікувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verzinnen",
+      "text": "вигадувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-updaten",
+      "text": "оновлювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-eindigen",
+      "text": "закінчуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verwachten",
+      "text": "очікувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vervangen",
+      "text": "замінювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontdekken",
+      "text": "відкривати (нове)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-redden",
+      "text": "рятувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beschermen",
+      "text": "захищати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-merken",
+      "text": "помічати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bekijken",
+      "text": "розглядати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdelen",
+      "text": "розподіляти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vergelijken",
+      "text": "порівнювати",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-stap",
       "text": "крок",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bedenken",
+      "text": "придумувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kloppen",
+      "text": "стукати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-stelen",
+      "text": "красти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vechten",
+      "text": "битися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verplaatsen",
+      "text": "пересувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontsnappen",
+      "text": "втікати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herkennen",
+      "text": "впізнавати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-grijpen",
+      "text": "хапати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doorgaan",
+      "text": "продовжувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vullen",
+      "text": "наповнювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-toevoegen",
+      "text": "додавати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oppakken",
+      "text": "піднімати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-trappen",
+      "text": "бити ногою",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vangen",
+      "text": "ловити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schuiven",
+      "text": "посувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opgeven",
+      "text": "здаватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-meemaken",
+      "text": "переживати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-nadenken",
+      "text": "розмірковувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afzetten",
+      "text": "висаджувати (когось)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-mislukken",
+      "text": "не вдаватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-duwen",
+      "text": "штовхати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-letten",
+      "text": "звертати увагу",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ruiken",
+      "text": "нюхати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kruipen",
+      "text": "повзати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-stoten",
+      "text": "ударятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gieten",
+      "text": "лити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afgeven",
+      "text": "передавати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opblazen",
+      "text": "надувати",
       "reviewed": false
     },
     {
@@ -6522,6 +7362,21 @@
     {
       "word_id": "noun-eend",
       "text": "качка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-binnenkomen",
+      "text": "заходити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-thuisblijven",
+      "text": "залишатися вдома",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weggooien",
+      "text": "викидати",
       "reviewed": false
     },
     {
