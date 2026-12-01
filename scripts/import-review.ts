@@ -33,7 +33,7 @@ export function parseCsv(text: string): string[][] {
 
 /**
  * Applies the owner's review sheet. Decision values: `OK`, `REMOVE`, or corrections separated by
- * ";" — `de` / `het` fixes the article, any other text replaces the Turkish translation. OK and
+ * ";" — `de` / `het` fixes the article, `category:<id>` moves the word to a category of its level, any other text replaces the Turkish translation. OK and
  * corrections mark both the annotation and the Turkish translation as reviewed and record who decided
  * (`review_source`, ADR-012); other languages are only touched to drop removed words. A sheet of another language (`lang`) goes to `applyLanguageReview`.
  */
@@ -67,7 +67,14 @@ export function applyReview(
     else if (decision.toUpperCase() === 'REMOVE') removed.add(id), summary.removed++;
     else {
       for (const part of decision.split(';').map((p) => p.trim())) {
-        if (part === 'de' || part === 'het') note.article = part;
+        if (part.startsWith('category:')) {
+          const catId = part.slice(9).trim();
+          const cat = content.categories.find((c) => c.id === catId);
+          const level = content.words.find((w) => w.id === id)?.cefr;
+          if (!cat) throw new Error(`${id}: unknown category ${catId}`);
+          if (cat.cefr !== level) throw new Error(`${id}: category ${cat.id} is ${cat.cefr}, the word is ${level}`);
+          note.category_id = cat.id;
+        } else if (part === 'de' || part === 'het') note.article = part;
         else if (part) text.text = part;
       }
       note.reviewed = text.reviewed = true;
@@ -133,7 +140,8 @@ function applyLanguageReview(
 export function changedFiles(content: Content, lang: string): Record<string, unknown> {
   if (lang !== 'tr') return { [`data/translations/${lang}.json`]: content.translations[lang] };
   const files: Record<string, unknown> = {
-    'data/words.json': content.words,
+    'data/words.json': content.words.filter((w) => w.source !== 'own'),
+    'data/words-own.json': content.words.filter((w) => w.source === 'own'),
     // The deprecated text_tr / title_tr copies stay until the app reads data/translations (T-034).
     'data/annotations.json': withLegacyTurkish(content).annotations,
   };
