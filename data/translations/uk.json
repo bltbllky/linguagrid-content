@@ -2600,6 +2600,11 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-ijs",
+      "text": "лід",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-pasta",
       "text": "макарони",
       "reviewed": false
@@ -3815,8 +3820,93 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-winnen",
+      "text": "вигравати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wedstrijd",
+      "text": "матч",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-club",
+      "text": "клуб",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spel",
+      "text": "гра",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-museum",
+      "text": "музей",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tekenen",
+      "text": "малювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kunst",
+      "text": "мистецтво",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-radio",
+      "text": "радіо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-café",
+      "text": "кафе",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-feest",
+      "text": "вечірка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sporten",
+      "text": "займатися спортом",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-toerist",
       "text": "турист",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vissen",
+      "text": "ловити рибу",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-strand",
+      "text": "пляж",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zwembad",
+      "text": "басейн",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-dansen",
+      "text": "танцювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitgaan",
+      "text": "ходити розважатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dans",
+      "text": "танець",
       "reviewed": false
     },
     {
@@ -3827,6 +3917,296 @@
     {
       "word_id": "verb-reserveren",
       "text": "бронювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wandeling",
+      "text": "прогулянка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hobby",
+      "text": "хобі",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sportschool",
+      "text": "спортзал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-speelgoed",
+      "text": "іграшки",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schaatsen",
+      "text": "кататися на ковзанах",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tennis",
+      "text": "теніс",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schaken",
+      "text": "грати в шахи",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hardlopen",
+      "text": "займатися бігом",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tekenfilm",
+      "text": "мультфільм",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-knutselen",
+      "text": "майструвати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eiland",
+      "text": "острів",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bos",
+      "text": "ліс",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rivier",
+      "text": "річка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-noorden",
+      "text": "північ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vogel",
+      "text": "птах",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-natuur",
+      "text": "природа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-paard",
+      "text": "кінь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lucht",
+      "text": "небо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bloem",
+      "text": "квітка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-berg",
+      "text": "гора",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-planten",
+      "text": "садити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dijk",
+      "text": "дамба",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plant",
+      "text": "рослина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wind",
+      "text": "вітер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zand",
+      "text": "пісок",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nat",
+      "text": "мокрий",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vriezen",
+      "text": "замерзати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-storm",
+      "text": "буря",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gras",
+      "text": "трава",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koe",
+      "text": "корова",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-poes",
+      "text": "кішка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kou",
+      "text": "холод",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maan",
+      "text": "місяць (на небі)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muis",
+      "text": "миша",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duin",
+      "text": "дюна",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-waaien",
+      "text": "дути (про вітер)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wolk",
+      "text": "хмара",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sneeuwen",
+      "text": "іти (про сніг)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zonnig",
+      "text": "сонячний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sneeuw",
+      "text": "сніг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mist",
+      "text": "туман",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regen",
+      "text": "дощ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huisdier",
+      "text": "домашня тварина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vos",
+      "text": "лисиця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haas",
+      "text": "заєць",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-konijn",
+      "text": "кролик",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zwaan",
+      "text": "лебідь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haai",
+      "text": "акула",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gans",
+      "text": "гуска",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dolfijn",
+      "text": "дельфін",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ezel",
+      "text": "віслюк",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mug",
+      "text": "комар",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-paddenstoel",
+      "text": "гриб",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slak",
+      "text": "равлик",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-walvis",
+      "text": "кит",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rook",
+      "text": "дим",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uil",
+      "text": "сова",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regenboog",
+      "text": "веселка",
       "reviewed": false
     },
     {
@@ -3845,8 +4225,23 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-ontspannen",
+      "text": "розслаблятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-droog",
+      "text": "сухий",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-betekenen",
       "text": "означати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-krant",
+      "text": "газета",
       "reviewed": false
     },
     {
@@ -3882,6 +4277,11 @@
     {
       "word_id": "noun-moedertaal",
       "text": "рідна мова",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verliezen",
+      "text": "програвати",
       "reviewed": false
     },
     {
@@ -4680,6 +5080,541 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-vieren",
+      "text": "святкувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-team",
+      "text": "команда",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-speler",
+      "text": "гравець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-serie",
+      "text": "серіал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-programma",
+      "text": "програма",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kasteel",
+      "text": "замок (фортеця)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-scoren",
+      "text": "забивати (гол)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kampioen",
+      "text": "чемпіон",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-medaille",
+      "text": "медаль",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-finale",
+      "text": "фінал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lied",
+      "text": "пісня",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verzamelen",
+      "text": "колекціонувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-raden",
+      "text": "вгадувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-winnaar",
+      "text": "переможець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fan",
+      "text": "вболівальник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-video",
+      "text": "відео",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schilderij",
+      "text": "картина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stadion",
+      "text": "стадіон",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-festival",
+      "text": "фестиваль",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kunstenaar",
+      "text": "митець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doelpunt",
+      "text": "гол",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlag",
+      "text": "прапор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-acteur",
+      "text": "актор",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schilderen",
+      "text": "малювати фарбами",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-concert",
+      "text": "концерт",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-klassiek",
+      "text": "класичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schrijver",
+      "text": "письменник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijdschrift",
+      "text": "журнал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-theater",
+      "text": "театр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-roman",
+      "text": "роман",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beurt",
+      "text": "хід (у грі)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-voetballen",
+      "text": "грати у футбол",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zanger",
+      "text": "співак",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trainer",
+      "text": "тренер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-training",
+      "text": "тренування",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-camera",
+      "text": "камера",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-duiken",
+      "text": "пірнати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-instrument",
+      "text": "музичний інструмент",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tekening",
+      "text": "малюнок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gedicht",
+      "text": "вірш",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vuurwerk",
+      "text": "феєрверк",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-meedoen",
+      "text": "брати участь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bal",
+      "text": "мʼяч",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-feesten",
+      "text": "гуляти (на вечірці)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klappen",
+      "text": "плескати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-documentaire",
+      "text": "документальний фільм",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muzikant",
+      "text": "музикант",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-piano",
+      "text": "піаніно",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gitaar",
+      "text": "гітара",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kunstwerk",
+      "text": "твір мистецтва",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zaal",
+      "text": "зал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bar",
+      "text": "бар",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voetballer",
+      "text": "футболіст",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-avontuur",
+      "text": "пригода",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bioscoop",
+      "text": "кінотеатр",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klimmen",
+      "text": "лазити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-interesse",
+      "text": "інтерес",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tocht",
+      "text": "похід",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-versieren",
+      "text": "прикрашати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-attractie",
+      "text": "атракціон",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-circus",
+      "text": "цирк",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pop",
+      "text": "лялька",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drum",
+      "text": "барабан",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-clown",
+      "text": "клоун",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ballet",
+      "text": "балет",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-roeien",
+      "text": "веслувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wereld",
+      "text": "світ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vuur",
+      "text": "вогонь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grond",
+      "text": "ґрунт",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wild",
+      "text": "дикий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-steen",
+      "text": "камінь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veld",
+      "text": "поле",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ster",
+      "text": "зірка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-molen",
+      "text": "млин",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-blad",
+      "text": "листок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tak",
+      "text": "гілка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aarde",
+      "text": "земля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boerderij",
+      "text": "ферма",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boer",
+      "text": "фермер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hout",
+      "text": "деревина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-landschap",
+      "text": "краєвид",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hert",
+      "text": "олень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pad",
+      "text": "стежка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schaduw",
+      "text": "тінь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sloot",
+      "text": "канава",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-temperatuur",
+      "text": "температура",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-heuvel",
+      "text": "пагорб",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leeuw",
+      "text": "лев",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-staart",
+      "text": "хвіст",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlieg",
+      "text": "муха",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nest",
+      "text": "гніздо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wolf",
+      "text": "вовк",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kust",
+      "text": "узбережжя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-golf",
+      "text": "хвиля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dal",
+      "text": "долина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oceaan",
+      "text": "океан",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slang",
+      "text": "змія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rat",
+      "text": "щур",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grot",
+      "text": "печера",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-insect",
+      "text": "комаха",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-poot",
+      "text": "лапа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-polder",
+      "text": "польдер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aap",
+      "text": "мавпа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bui",
+      "text": "злива",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ijzer",
+      "text": "залізо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hitte",
+      "text": "спека",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schelp",
+      "text": "мушля",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-stap",
       "text": "крок",
       "reviewed": false
@@ -4765,6 +5700,11 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-dierentuin",
+      "text": "зоопарк",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-achternaam",
       "text": "прізвище",
       "reviewed": false
@@ -4812,6 +5752,26 @@
     {
       "word_id": "noun-hoed",
       "text": "капелюх",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schaap",
+      "text": "вівця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-varken",
+      "text": "свиня",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-olifant",
+      "text": "слон",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eend",
+      "text": "качка",
       "reviewed": false
     }
   ],
