@@ -1,0 +1,2255 @@
+{
+  "lang": "uk",
+  "words": [
+    {
+      "word_id": "noun-mens",
+      "text": "людина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-naam",
+      "text": "імʼя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inwoner",
+      "text": "мешканець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-man",
+      "text": "чоловік",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leven",
+      "text": "життя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrouw",
+      "text": "жінка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kind",
+      "text": "дитина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-familie",
+      "text": "родина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zoon",
+      "text": "син",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vader",
+      "text": "батько",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-persoon",
+      "text": "особа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jongen",
+      "text": "хлопчик",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lid",
+      "text": "член",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leeftijd",
+      "text": "вік",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-moeder",
+      "text": "матір",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vriend",
+      "text": "друг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dochter",
+      "text": "дочка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-broer",
+      "text": "брат",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-trouwen",
+      "text": "одружуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ouder",
+      "text": "один із батьків",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-relatie",
+      "text": "стосунки",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-persoonlijk",
+      "text": "особистий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huwelijk",
+      "text": "шлюб",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meisje",
+      "text": "дівчинка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dame",
+      "text": "дама",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zus",
+      "text": "сестра",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontmoeten",
+      "text": "зустрічати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jeugd",
+      "text": "юність",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vriendin",
+      "text": "подруга",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-scheiden",
+      "text": "розлучатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meneer",
+      "text": "пан",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mevrouw",
+      "text": "пані",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gast",
+      "text": "гість",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oom",
+      "text": "дядько",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-baby",
+      "text": "немовля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buur",
+      "text": "сусід",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geboorte",
+      "text": "народження",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-neef",
+      "text": "двоюрідний брат",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontmoeting",
+      "text": "зустріч",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-volwassene",
+      "text": "дорослий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tante",
+      "text": "тітка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oma",
+      "text": "бабуся",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opa",
+      "text": "дідусь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mama",
+      "text": "мама",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wonen",
+      "text": "жити (десь)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huis",
+      "text": "будинок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kamer",
+      "text": "кімната",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woning",
+      "text": "житло",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deur",
+      "text": "двері",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buurt",
+      "text": "район",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muur",
+      "text": "стіна",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verhuizen",
+      "text": "переїжджати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tuin",
+      "text": "сад",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bed",
+      "text": "ліжко",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dak",
+      "text": "дах",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-apparaat",
+      "text": "прилад",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verdieping",
+      "text": "поверх",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-huren",
+      "text": "орендувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kussen",
+      "text": "подушка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tafel",
+      "text": "стіл",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bord",
+      "text": "тарілка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-appartement",
+      "text": "квартира",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mes",
+      "text": "ніж",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huishouden",
+      "text": "домашнє господарство",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-keuken",
+      "text": "кухня",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-raam",
+      "text": "вікно",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trap",
+      "text": "сходи",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afval",
+      "text": "сміття",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kast",
+      "text": "шафа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spiegel",
+      "text": "дзеркало",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doos",
+      "text": "коробка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lamp",
+      "text": "лампа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stoel",
+      "text": "стілець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laken",
+      "text": "простирадло",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pan",
+      "text": "каструля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-flat",
+      "text": "багатоквартирний будинок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sleutel",
+      "text": "ключ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toilet",
+      "text": "туалет",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-balkon",
+      "text": "балкон",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-eten",
+      "text": "їсти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-water",
+      "text": "вода",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lekker",
+      "text": "смачний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-restaurant",
+      "text": "ресторан",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-drinken",
+      "text": "пити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bier",
+      "text": "пиво",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bereiden",
+      "text": "готувати (страву)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-glas",
+      "text": "склянка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gerecht",
+      "text": "страва",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wijn",
+      "text": "вино",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlees",
+      "text": "мʼясо",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bakken",
+      "text": "пекти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vis",
+      "text": "риба",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brood",
+      "text": "хліб",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vers",
+      "text": "свіжий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drank",
+      "text": "напій",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-snijden",
+      "text": "різати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fles",
+      "text": "пляшка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-koken",
+      "text": "варити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koffie",
+      "text": "кава",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-olie",
+      "text": "олія",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zuur",
+      "text": "кислий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kaas",
+      "text": "сир",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-smaak",
+      "text": "смак",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kip",
+      "text": "курка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-appel",
+      "text": "яблуко",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-groente",
+      "text": "овоч",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wortel",
+      "text": "морква",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-recept",
+      "text": "рецепт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jaar",
+      "text": "рік",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-laat",
+      "text": "пізній",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijd",
+      "text": "час",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dag",
+      "text": "день",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-seizoen",
+      "text": "пора року",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uur",
+      "text": "година",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-keer",
+      "text": "раз",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-moment",
+      "text": "мить",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maand",
+      "text": "місяць",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vorig",
+      "text": "попередній",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-periode",
+      "text": "період",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-week",
+      "text": "тиждень",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vroeg",
+      "text": "ранній",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-duren",
+      "text": "тривати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-minuut",
+      "text": "хвилина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nacht",
+      "text": "ніч",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toekomst",
+      "text": "майбутнє",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dagelijks",
+      "text": "щоденний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-datum",
+      "text": "дата",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-avond",
+      "text": "вечір",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weekend",
+      "text": "вихідні",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zomer",
+      "text": "літо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-winter",
+      "text": "зима",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ochtend",
+      "text": "ранок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorjaar",
+      "text": "весна",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verjaardag",
+      "text": "день народження",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kwart",
+      "text": "чверть",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-agenda",
+      "text": "щоденник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-middag",
+      "text": "післяобіддя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kerst",
+      "text": "Різдво",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-feestdag",
+      "text": "святковий день",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herfst",
+      "text": "осінь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kalender",
+      "text": "календар",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-werken",
+      "text": "працювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werk",
+      "text": "робота",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schrijven",
+      "text": "писати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lezen",
+      "text": "читати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-leren",
+      "text": "вчити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-school",
+      "text": "школа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-les",
+      "text": "урок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leraar",
+      "text": "учитель",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klas",
+      "text": "клас",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-computer",
+      "text": "компʼютер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stad",
+      "text": "місто",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weg",
+      "text": "дорога",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-land",
+      "text": "країна",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-auto",
+      "text": "автомобіль",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-rijden",
+      "text": "водити (авто)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-straat",
+      "text": "вулиця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-station",
+      "text": "станція",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rechts",
+      "text": "правий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-park",
+      "text": "парк",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-links",
+      "text": "лівий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trein",
+      "text": "потяг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bus",
+      "text": "автобус",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fiets",
+      "text": "велосипед",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haar",
+      "text": "волосся",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hand",
+      "text": "кисть",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overlijden",
+      "text": "померти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ziekenhuis",
+      "text": "лікарня",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofd",
+      "text": "голова",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-patiënt",
+      "text": "пацієнт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lichaam",
+      "text": "тіло",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oog",
+      "text": "око",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ziekte",
+      "text": "хвороба",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-arm",
+      "text": "рука",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voet",
+      "text": "стопа",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ziek",
+      "text": "хворий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-arts",
+      "text": "лікар",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gezicht",
+      "text": "обличчя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gezondheid",
+      "text": "здоровʼя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klacht",
+      "text": "скарга",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ongeluk",
+      "text": "нещасний випадок",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bewegen",
+      "text": "рухатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tand",
+      "text": "зуб",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-griep",
+      "text": "грип",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mond",
+      "text": "рот",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gezond",
+      "text": "здоровий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-neus",
+      "text": "ніс",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oor",
+      "text": "вухо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pijn",
+      "text": "біль",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-medicijn",
+      "text": "ліки",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huid",
+      "text": "шкіра",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rust",
+      "text": "спокій",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-been",
+      "text": "нога",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vinger",
+      "text": "палець",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bloeden",
+      "text": "кровоточити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-teen",
+      "text": "палець ноги",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buik",
+      "text": "живіт",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-genezen",
+      "text": "одужувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bloed",
+      "text": "кров",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schouder",
+      "text": "плече",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zwanger",
+      "text": "вагітна",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nek",
+      "text": "шия",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-keel",
+      "text": "горло",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-roken",
+      "text": "курити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tong",
+      "text": "язик",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spelen",
+      "text": "грати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-film",
+      "text": "фільм",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muziek",
+      "text": "музика",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-foto",
+      "text": "фото",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-televisie",
+      "text": "телебачення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vakantie",
+      "text": "відпустка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sport",
+      "text": "спорт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voetbal",
+      "text": "футбол",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zwemmen",
+      "text": "плавати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weer",
+      "text": "погода",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dier",
+      "text": "тварина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zee",
+      "text": "море",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hond",
+      "text": "собака",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boom",
+      "text": "дерево",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zon",
+      "text": "сонце",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-regenen",
+      "text": "іти (про дощ)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zijn",
+      "text": "бути",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hebben",
+      "text": "мати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kunnen",
+      "text": "могти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gaan",
+      "text": "йти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-komen",
+      "text": "приходити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-moeten",
+      "text": "мусити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-maken",
+      "text": "робити (виготовляти)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zien",
+      "text": "бачити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doen",
+      "text": "робити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-krijgen",
+      "text": "отримувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wassen",
+      "text": "мити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-staan",
+      "text": "стояти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vinden",
+      "text": "знаходити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-nemen",
+      "text": "брати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-geven",
+      "text": "давати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-willen",
+      "text": "хотіти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-liggen",
+      "text": "лежати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beginnen",
+      "text": "починати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-mogen",
+      "text": "мати дозвіл",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-denken",
+      "text": "думати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zitten",
+      "text": "сидіти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-brengen",
+      "text": "приносити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lopen",
+      "text": "ходити пішки",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weten",
+      "text": "знати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kijken",
+      "text": "дивитися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-openen",
+      "text": "відчиняти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-horen",
+      "text": "чути",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-helpen",
+      "text": "допомагати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sluiten",
+      "text": "зачиняти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zoeken",
+      "text": "шукати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wachten",
+      "text": "чекати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-slapen",
+      "text": "спати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-moe",
+      "text": "втомлений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gelukkig",
+      "text": "щасливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bang",
+      "text": "наляканий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-boos",
+      "text": "сердитий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ander",
+      "text": "інший",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-groot",
+      "text": "великий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nieuw",
+      "text": "новий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lang",
+      "text": "довгий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-goed",
+      "text": "хороший",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ver",
+      "text": "далекий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-klein",
+      "text": "маленький",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-hoog",
+      "text": "високий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-oud",
+      "text": "старий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-snel",
+      "text": "швидкий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-mooi",
+      "text": "гарний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-jong",
+      "text": "молодий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rood",
+      "text": "червоний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-moeilijk",
+      "text": "складний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-kort",
+      "text": "короткий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-laag",
+      "text": "низький",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zwart",
+      "text": "чорний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-leuk",
+      "text": "приємний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-slecht",
+      "text": "поганий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-groen",
+      "text": "зелений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-makkelijk",
+      "text": "легкий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wit",
+      "text": "білий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kleur",
+      "text": "колір",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dik",
+      "text": "товстий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geel",
+      "text": "жовтий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-oranje",
+      "text": "помаранчевий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-langzaam",
+      "text": "повільний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-warm",
+      "text": "теплий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-blauw",
+      "text": "синій",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bruin",
+      "text": "коричневий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-heet",
+      "text": "гарячий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-grijs",
+      "text": "сірий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-schoon",
+      "text": "чистий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-koud",
+      "text": "холодний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zeggen",
+      "text": "казати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vragen",
+      "text": "питати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spreken",
+      "text": "говорити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nummer",
+      "text": "номер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woord",
+      "text": "слово",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vraag",
+      "text": "питання",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-begrijpen",
+      "text": "розуміти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-heten",
+      "text": "називатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taal",
+      "text": "мова",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-praten",
+      "text": "розмовляти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-telefoon",
+      "text": "телефон",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-luisteren",
+      "text": "слухати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-antwoorden",
+      "text": "відповідати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bellen",
+      "text": "телефонувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-antwoord",
+      "text": "відповідь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-adres",
+      "text": "адреса",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-euro",
+      "text": "євро",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-betalen",
+      "text": "платити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geld",
+      "text": "гроші",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kopen",
+      "text": "купувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-markt",
+      "text": "ринок",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-duur",
+      "text": "дорогий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-winkel",
+      "text": "крамниця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-prijs",
+      "text": "ціна",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-supermarkt",
+      "text": "супермаркет",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-goedkoop",
+      "text": "дешевий",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-dragen",
+      "text": "нести",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-passen",
+      "text": "підходити (за розміром)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maat",
+      "text": "розмір",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ring",
+      "text": "каблучка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kleding",
+      "text": "одяг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-broek",
+      "text": "штани",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bril",
+      "text": "окуляри",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geboren",
+      "text": "народжений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-getrouwd",
+      "text": "одружений",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-echtgenoot",
+      "text": "чоловік (подружжя)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-echtgenote",
+      "text": "дружина",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wakker",
+      "text": "який не спить",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-twee",
+      "text": "два",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drie",
+      "text": "три",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-miljoen",
+      "text": "мільйон",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-januari",
+      "text": "січень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vijf",
+      "text": "пʼять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mei",
+      "text": "травень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-juni",
+      "text": "червень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-september",
+      "text": "вересень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-april",
+      "text": "квітень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oktober",
+      "text": "жовтень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-december",
+      "text": "грудень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-juli",
+      "text": "липень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zes",
+      "text": "шість",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-november",
+      "text": "листопад",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-augustus",
+      "text": "серпень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tien",
+      "text": "десять",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-half",
+      "text": "половинний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-februari",
+      "text": "лютий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-miljard",
+      "text": "мільярд",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vier",
+      "text": "чотири",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maart",
+      "text": "березень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrijdag",
+      "text": "пʼятниця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zondag",
+      "text": "неділя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maandag",
+      "text": "понеділок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zaterdag",
+      "text": "субота",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-honderd",
+      "text": "сто",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-donderdag",
+      "text": "четвер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woensdag",
+      "text": "середа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dinsdag",
+      "text": "вівторок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duizend",
+      "text": "тисяча",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-twintig",
+      "text": "двадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-seconde",
+      "text": "секунда",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeven",
+      "text": "сім",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-acht",
+      "text": "вісім",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-twaalf",
+      "text": "дванадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dertig",
+      "text": "тридцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-elf",
+      "text": "одинадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vijftien",
+      "text": "пʼятнадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vijftig",
+      "text": "пʼятдесят",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-negen",
+      "text": "девʼять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zestig",
+      "text": "шістдесят",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veertien",
+      "text": "чотирнадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zestien",
+      "text": "шістнадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tachtig",
+      "text": "вісімдесят",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dertien",
+      "text": "тринадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeventig",
+      "text": "сімдесят",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veertig",
+      "text": "сорок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nul",
+      "text": "нуль",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-negentig",
+      "text": "девʼяносто",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-achttien",
+      "text": "вісімнадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vliegen",
+      "text": "літати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hart",
+      "text": "серце",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-rusten",
+      "text": "відпочивати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-borst",
+      "text": "груди",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duim",
+      "text": "великий палець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-knie",
+      "text": "коліно",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zuiden",
+      "text": "південь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-westen",
+      "text": "захід",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oosten",
+      "text": "схід",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bouwen",
+      "text": "будувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-groeien",
+      "text": "рости",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-drukken",
+      "text": "натискати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-draaien",
+      "text": "обертати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hoeven",
+      "text": "потребувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-roepen",
+      "text": "кликати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hangen",
+      "text": "висіти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-breken",
+      "text": "ламати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-springen",
+      "text": "стрибати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rond",
+      "text": "круглий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bezig",
+      "text": "зайнятий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rijk",
+      "text": "багатий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-diep",
+      "text": "глибокий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-prima",
+      "text": "чудовий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gek",
+      "text": "божевільний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-paars",
+      "text": "фіолетовий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-roze",
+      "text": "рожевий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schoen",
+      "text": "черевик",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeventien",
+      "text": "сімнадцять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-negentien",
+      "text": "девʼятнадцять",
+      "reviewed": false
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "a1-people",
+      "title": "Люди та родина"
+    },
+    {
+      "category_id": "a1-home",
+      "title": "Дім"
+    },
+    {
+      "category_id": "a1-food",
+      "title": "Їжа та напої"
+    },
+    {
+      "category_id": "a1-time",
+      "title": "Час"
+    },
+    {
+      "category_id": "a1-school-work",
+      "title": "Школа та робота"
+    },
+    {
+      "category_id": "a1-city-travel",
+      "title": "Місто та транспорт"
+    },
+    {
+      "category_id": "a1-body-health",
+      "title": "Тіло та здоровʼя"
+    },
+    {
+      "category_id": "a1-free-time",
+      "title": "Дозвілля"
+    },
+    {
+      "category_id": "a1-nature",
+      "title": "Природа та погода"
+    },
+    {
+      "category_id": "a1-daily-verbs",
+      "title": "Щоденні дієслова"
+    },
+    {
+      "category_id": "a1-feelings",
+      "title": "Почуття"
+    },
+    {
+      "category_id": "a1-describing",
+      "title": "Опис"
+    },
+    {
+      "category_id": "a1-communication",
+      "title": "Спілкування"
+    },
+    {
+      "category_id": "a1-shopping",
+      "title": "Покупки та гроші"
+    },
+    {
+      "category_id": "a1-clothes",
+      "title": "Одяг"
+    },
+    {
+      "category_id": "a2-home",
+      "title": "Дім і побут"
+    },
+    {
+      "category_id": "a2-food",
+      "title": "Їжа та кулінарія"
+    },
+    {
+      "category_id": "a2-health",
+      "title": "Здоровʼя та тіло"
+    },
+    {
+      "category_id": "a2-work-study",
+      "title": "Робота та освіта"
+    },
+    {
+      "category_id": "a2-services",
+      "title": "Офіційні справи та послуги"
+    },
+    {
+      "category_id": "a2-city-transport",
+      "title": "Місто та транспорт"
+    },
+    {
+      "category_id": "a2-shopping",
+      "title": "Покупки та гроші"
+    },
+    {
+      "category_id": "a2-clothes",
+      "title": "Одяг та аксесуари"
+    },
+    {
+      "category_id": "a2-people",
+      "title": "Люди та стосунки"
+    },
+    {
+      "category_id": "a2-free-time",
+      "title": "Дозвілля та культура"
+    },
+    {
+      "category_id": "a2-nature-weather",
+      "title": "Природа та погода"
+    },
+    {
+      "category_id": "a2-feelings",
+      "title": "Почуття та характер"
+    },
+    {
+      "category_id": "a2-describing",
+      "title": "Опис"
+    },
+    {
+      "category_id": "a2-communication",
+      "title": "Спілкування"
+    },
+    {
+      "category_id": "a2-daily-verbs",
+      "title": "Щоденні дієслова"
+    },
+    {
+      "category_id": "a2-time",
+      "title": "Час"
+    },
+    {
+      "category_id": "b1-work-career",
+      "title": "Робота та карʼєра"
+    },
+    {
+      "category_id": "b1-money-banking",
+      "title": "Гроші та банки"
+    },
+    {
+      "category_id": "b1-housing-contracts",
+      "title": "Житло"
+    },
+    {
+      "category_id": "b1-health-care",
+      "title": "Здоровʼя та догляд"
+    },
+    {
+      "category_id": "b1-government-law",
+      "title": "Держава та право"
+    },
+    {
+      "category_id": "b1-education-courses",
+      "title": "Освіта та курси"
+    },
+    {
+      "category_id": "b1-media-news",
+      "title": "Медіа та новини"
+    },
+    {
+      "category_id": "b1-society-politics",
+      "title": "Суспільство та політика"
+    },
+    {
+      "category_id": "b1-economy-business",
+      "title": "Економіка та бізнес"
+    },
+    {
+      "category_id": "b1-environment-nature",
+      "title": "Довкілля та природа"
+    },
+    {
+      "category_id": "b1-traffic-travel",
+      "title": "Рух та подорожі"
+    },
+    {
+      "category_id": "b1-technology-internet",
+      "title": "Технології та інтернет"
+    },
+    {
+      "category_id": "b1-consumer-shopping",
+      "title": "Покупки та послуги"
+    },
+    {
+      "category_id": "b1-food-cooking",
+      "title": "Їжа та кулінарія"
+    },
+    {
+      "category_id": "b1-relationships-family",
+      "title": "Стосунки та родина"
+    },
+    {
+      "category_id": "b1-feelings-character",
+      "title": "Почуття та характер"
+    },
+    {
+      "category_id": "b1-opinion-communication",
+      "title": "Думки та спілкування"
+    },
+    {
+      "category_id": "b1-time-planning",
+      "title": "Час та планування"
+    },
+    {
+      "category_id": "b1-culture-sport",
+      "title": "Культура та спорт"
+    },
+    {
+      "category_id": "b1-describing",
+      "title": "Опис"
+    },
+    {
+      "category_id": "b1-everyday-verbs",
+      "title": "Щоденні дієслова"
+    }
+  ]
+}

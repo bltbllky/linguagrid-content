@@ -1,0 +1,409 @@
+id,dutch,pos,uk,en_back
+noun-mens,mens,noun,людина,person
+noun-naam,naam,noun,імʼя,first name
+noun-inwoner,inwoner,noun,мешканець,resident
+noun-man,man,noun,чоловік,man | also husband
+noun-leven,leven,noun,життя,life
+noun-vrouw,vrouw,noun,жінка,woman
+noun-kind,kind,noun,дитина,child
+noun-familie,familie,noun,родина,family
+noun-zoon,zoon,noun,син,son
+noun-vader,vader,noun,батько,father
+noun-persoon,persoon,noun,особа,person | formal/official sense
+noun-jongen,jongen,noun,хлопчик,boy
+noun-lid,lid,noun,член,member | ambiguous: also body part (penis) in Ukrainian
+noun-leeftijd,leeftijd,noun,вік,age
+noun-moeder,moeder,noun,матір,"mother | ""матір"" is formal/literary; ""мама"" is everyday"
+noun-vriend,vriend,noun,друг,friend
+noun-dochter,dochter,noun,дочка,daughter
+noun-broer,broer,noun,брат,brother
+verb-trouwen,trouwen,verb,одружуватися,"to get married | reflexive, used mostly of the person marrying (said of a woman or as ""to get married"")"
+noun-ouder,ouder,noun,один із батьків,"parent | phrase ""one of the parents"", not a single word"
+noun-relatie,relatie,noun,стосунки,relationship
+adj-persoonlijk,persoonlijk,adj,особистий,personal
+noun-huwelijk,huwelijk,noun,шлюб,marriage
+noun-meisje,meisje,noun,дівчинка,girl
+noun-dame,dame,noun,дама,lady
+noun-zus,zus,noun,сестра,sister
+verb-ontmoeten,ontmoeten,verb,зустрічати,to meet | also to greet; imperfective
+noun-jeugd,jeugd,noun,юність,youth
+noun-vriendin,vriendin,noun,подруга,girlfriend | female friend
+verb-scheiden,scheiden,verb,розлучатися,to get divorced
+noun-meneer,meneer,noun,пан,"mister | ""пан"" is formal/Polish-flavoured; also ""gentleman"""
+noun-mevrouw,mevrouw,noun,пані,"madam | ""пані"" is formal; also ""Mrs"""
+noun-gast,gast,noun,гість,guest
+noun-oom,oom,noun,дядько,uncle
+noun-baby,baby,noun,немовля,baby
+noun-buur,buur,noun,сусід,neighbour
+noun-geboorte,geboorte,noun,народження,birth
+noun-neef,neef,noun,двоюрідний брат,"cousin | male cousin, literally ""second-cousin brother"""
+noun-ontmoeting,ontmoeting,noun,зустріч,meeting
+noun-volwassene,volwassene,noun,дорослий,adult
+noun-tante,tante,noun,тітка,aunt
+noun-oma,oma,noun,бабуся,grandmother
+noun-opa,opa,noun,дідусь,grandfather
+noun-mama,mama,noun,мама,mum
+verb-wonen,wonen,verb,жити (десь),to live (somewhere)
+noun-huis,huis,noun,будинок,house
+noun-kamer,kamer,noun,кімната,room
+noun-woning,woning,noun,житло,housing | also dwelling
+noun-deur,deur,noun,двері,door
+noun-buurt,buurt,noun,район,district
+noun-muur,muur,noun,стіна,wall
+verb-verhuizen,verhuizen,verb,переїжджати,to move (house)
+noun-tuin,tuin,noun,сад,garden
+noun-bed,bed,noun,ліжко,bed
+noun-dak,dak,noun,дах,roof
+noun-apparaat,apparaat,noun,прилад,device | also appliance
+noun-verdieping,verdieping,noun,поверх,floor | storey of a building
+verb-huren,huren,verb,орендувати,to rent | rent from someone; ambiguous direction
+noun-kussen,kussen,noun,подушка,pillow
+noun-tafel,tafel,noun,стіл,table
+noun-bord,bord,noun,тарілка,plate
+noun-appartement,appartement,noun,квартира,flat
+noun-mes,mes,noun,ніж,knife
+noun-huishouden,huishouden,noun,домашнє господарство,"household | phrase, not a single word; ""domestic economy"""
+noun-keuken,keuken,noun,кухня,kitchen
+noun-raam,raam,noun,вікно,window
+noun-trap,trap,noun,сходи,stairs
+noun-afval,afval,noun,сміття,rubbish
+noun-kast,kast,noun,шафа,cupboard | also wardrobe
+noun-spiegel,spiegel,noun,дзеркало,mirror
+noun-doos,doos,noun,коробка,box
+noun-lamp,lamp,noun,лампа,lamp
+noun-stoel,stoel,noun,стілець,chair
+noun-laken,laken,noun,простирадло,sheet | bed sheet
+noun-pan,pan,noun,каструля,pan | cooking pot
+noun-flat,flat,noun,багатоквартирний будинок,apartment block | multi-word phrase
+noun-sleutel,sleutel,noun,ключ,key
+noun-toilet,toilet,noun,туалет,toilet
+noun-balkon,balkon,noun,балкон,balcony
+verb-eten,eten,verb,їсти,to eat
+noun-water,water,noun,вода,water
+adj-lekker,lekker,adj,смачний,tasty
+noun-restaurant,restaurant,noun,ресторан,restaurant
+verb-drinken,drinken,verb,пити,to drink
+noun-bier,bier,noun,пиво,beer
+verb-bereiden,bereiden,verb,готувати (страву),to cook (a dish)
+noun-glas,glas,noun,склянка,glass
+noun-gerecht,gerecht,noun,страва,dish | also course/meal
+noun-wijn,wijn,noun,вино,wine
+noun-vlees,vlees,noun,мʼясо,meat
+verb-bakken,bakken,verb,пекти,to bake
+noun-vis,vis,noun,риба,fish
+noun-brood,brood,noun,хліб,bread
+adj-vers,vers,adj,свіжий,fresh
+noun-drank,drank,noun,напій,drink
+verb-snijden,snijden,verb,різати,to cut
+noun-fles,fles,noun,пляшка,bottle
+verb-koken,koken,verb,варити,to boil | also to cook
+noun-koffie,koffie,noun,кава,coffee
+noun-olie,olie,noun,олія,"oil | cooking oil; also butter/lube, ambiguous"
+adj-zuur,zuur,adj,кислий,sour
+noun-kaas,kaas,noun,сир,cheese
+noun-smaak,smaak,noun,смак,taste
+noun-kip,kip,noun,курка,chicken
+noun-appel,appel,noun,яблуко,apple
+noun-groente,groente,noun,овоч,vegetable
+noun-wortel,wortel,noun,морква,carrot
+noun-recept,recept,noun,рецепт,recipe
+noun-jaar,jaar,noun,рік,year
+adj-laat,laat,adj,пізній,late
+noun-tijd,tijd,noun,час,time
+noun-dag,dag,noun,день,day
+noun-seizoen,seizoen,noun,пора року,"season | phrase ""time of year"""
+noun-uur,uur,noun,година,hour | also o'clock
+noun-keer,keer,noun,раз,"time | as in ""one time/occasion"""
+noun-moment,moment,noun,мить,moment
+noun-maand,maand,noun,місяць,"month | also moon, ambiguous"
+adj-vorig,vorig,adj,попередній,previous
+noun-periode,periode,noun,період,period
+noun-week,week,noun,тиждень,week
+adj-vroeg,vroeg,adj,ранній,early
+verb-duren,duren,verb,тривати,to last
+noun-minuut,minuut,noun,хвилина,minute
+noun-nacht,nacht,noun,ніч,night
+noun-toekomst,toekomst,noun,майбутнє,future
+adj-dagelijks,dagelijks,adj,щоденний,daily
+noun-datum,datum,noun,дата,date
+noun-avond,avond,noun,вечір,evening
+noun-weekend,weekend,noun,вихідні,weekend | plural form
+noun-zomer,zomer,noun,літо,summer
+noun-winter,winter,noun,зима,winter
+noun-ochtend,ochtend,noun,ранок,morning
+noun-voorjaar,voorjaar,noun,весна,spring
+noun-verjaardag,verjaardag,noun,день народження,"birthday | phrase ""day of birth"""
+noun-kwart,kwart,noun,чверть,quarter
+noun-agenda,agenda,noun,щоденник,"diary | also journal; ""щоденник"" is a daily record"
+noun-middag,middag,noun,післяобіддя,"afternoon | unnatural: ""післяобіддя"" is rare/bookish, usually ""день"" or ""після обіду"""
+noun-kerst,kerst,noun,Різдво,Christmas
+noun-feestdag,feestdag,noun,святковий день,"public holiday | phrase ""festive day"""
+noun-herfst,herfst,noun,осінь,autumn
+noun-kalender,kalender,noun,календар,calendar
+verb-werken,werken,verb,працювати,to work
+noun-werk,werk,noun,робота,work
+verb-schrijven,schrijven,verb,писати,to write
+verb-lezen,lezen,verb,читати,to read
+verb-leren,leren,verb,вчити,"to learn | also to study/teach, ambiguous"
+noun-school,school,noun,школа,school
+noun-les,les,noun,урок,lesson
+noun-leraar,leraar,noun,учитель,teacher | male form
+noun-klas,klas,noun,клас,class | also grade or classroom
+noun-computer,computer,noun,компʼютер,computer
+noun-stad,stad,noun,місто,city | also town
+noun-weg,weg,noun,дорога,road
+noun-land,land,noun,країна,country
+noun-auto,auto,noun,автомобіль,car
+verb-rijden,rijden,verb,водити (авто),to drive (a car)
+noun-straat,straat,noun,вулиця,street
+noun-station,station,noun,станція,station
+adj-rechts,rechts,adj,правий,"right | adjective, direction or side"
+noun-park,park,noun,парк,park
+adj-links,links,adj,лівий,"left | adjective, direction or side"
+noun-trein,trein,noun,потяг,train
+noun-bus,bus,noun,автобус,bus
+noun-fiets,fiets,noun,велосипед,bicycle
+noun-haar,haar,noun,волосся,hair
+noun-hand,hand,noun,кисть,"hand | ""кисть"" also means brush or wrist/cluster; ambiguous"
+verb-overlijden,overlijden,verb,померти,to die | perfective
+noun-ziekenhuis,ziekenhuis,noun,лікарня,hospital
+noun-hoofd,hoofd,noun,голова,head
+noun-patiënt,patiënt,noun,пацієнт,patient
+noun-lichaam,lichaam,noun,тіло,body
+noun-oog,oog,noun,око,eye
+noun-ziekte,ziekte,noun,хвороба,illness
+noun-arm,arm,noun,рука,"hand | also arm; ""рука"" covers whole arm"
+noun-voet,voet,noun,стопа,"foot | ""стопа"" is the sole/footprint; also a measure"
+adj-ziek,ziek,adj,хворий,ill
+noun-arts,arts,noun,лікар,doctor
+noun-gezicht,gezicht,noun,обличчя,face
+noun-gezondheid,gezondheid,noun,здоровʼя,health
+noun-klacht,klacht,noun,скарга,"complaint | also grievance, ambiguous with symptom"
+noun-ongeluk,ongeluk,noun,нещасний випадок,"accident | phrase ""unfortunate case"""
+verb-bewegen,bewegen,verb,рухатися,to move
+noun-tand,tand,noun,зуб,tooth
+noun-griep,griep,noun,грип,flu
+noun-mond,mond,noun,рот,mouth
+adj-gezond,gezond,adj,здоровий,healthy
+noun-neus,neus,noun,ніс,nose
+noun-oor,oor,noun,вухо,ear
+noun-pijn,pijn,noun,біль,pain
+noun-medicijn,medicijn,noun,ліки,"medicine | plural form ""ліки"""
+noun-huid,huid,noun,шкіра,skin
+noun-rust,rust,noun,спокій,"calm | also rest/peace, ambiguous"
+noun-been,been,noun,нога,leg | also foot
+noun-vinger,vinger,noun,палець,finger
+verb-bloeden,bloeden,verb,кровоточити,to bleed
+noun-teen,teen,noun,палець ноги,"toe | phrase ""finger of the foot"""
+noun-buik,buik,noun,живіт,stomach | also belly
+verb-genezen,genezen,verb,одужувати,to recover | to get well
+noun-bloed,bloed,noun,кров,blood
+noun-schouder,schouder,noun,плече,shoulder
+adj-zwanger,zwanger,adj,вагітна,pregnant
+noun-nek,nek,noun,шия,neck
+noun-keel,keel,noun,горло,throat
+verb-roken,roken,verb,курити,to smoke
+noun-tong,tong,noun,язик,tongue | also language
+verb-spelen,spelen,verb,грати,to play
+noun-film,film,noun,фільм,film
+noun-muziek,muziek,noun,музика,music
+noun-foto,foto,noun,фото,photo
+noun-televisie,televisie,noun,телебачення,television
+noun-vakantie,vakantie,noun,відпустка,holiday | also leave from work
+noun-sport,sport,noun,спорт,sport
+noun-voetbal,voetbal,noun,футбол,football
+verb-zwemmen,zwemmen,verb,плавати,to swim
+noun-weer,weer,noun,погода,weather
+noun-dier,dier,noun,тварина,animal
+noun-zee,zee,noun,море,sea
+noun-hond,hond,noun,собака,dog
+noun-boom,boom,noun,дерево,tree
+noun-zon,zon,noun,сонце,sun
+verb-regenen,regenen,verb,іти (про дощ),"to rain | phrase ""to go (of rain)""; not a standalone verb"
+verb-zijn,zijn,verb,бути,to be
+verb-hebben,hebben,verb,мати,to have
+verb-kunnen,kunnen,verb,могти,to be able to
+verb-gaan,gaan,verb,йти,"to go | on foot or by vehicle, ambiguous"
+verb-komen,komen,verb,приходити,to come
+verb-moeten,moeten,verb,мусити,"must | ""to have to"""
+verb-maken,maken,verb,робити (виготовляти),"to make | phrase ""to make (produce)"""
+verb-zien,zien,verb,бачити,to see
+verb-doen,doen,verb,робити,to do | also to make
+verb-krijgen,krijgen,verb,отримувати,to receive | also to get
+verb-wassen,wassen,verb,мити,to wash
+verb-staan,staan,verb,стояти,to stand
+verb-vinden,vinden,verb,знаходити,to find
+verb-nemen,nemen,verb,брати,to take
+verb-geven,geven,verb,давати,to give
+verb-willen,willen,verb,хотіти,to want
+verb-liggen,liggen,verb,лежати,to lie | lie down/be lying
+verb-beginnen,beginnen,verb,починати,to begin
+verb-mogen,mogen,verb,мати дозвіл,"to be allowed | phrase ""to have permission"""
+verb-denken,denken,verb,думати,to think
+verb-zitten,zitten,verb,сидіти,to sit
+verb-brengen,brengen,verb,приносити,to bring
+verb-lopen,lopen,verb,ходити пішки,"to walk | phrase ""to go on foot"""
+verb-weten,weten,verb,знати,to know
+verb-kijken,kijken,verb,дивитися,to watch | also to look
+verb-openen,openen,verb,відчиняти,to open
+verb-horen,horen,verb,чути,to hear
+verb-helpen,helpen,verb,допомагати,to help
+verb-sluiten,sluiten,verb,зачиняти,to close
+verb-zoeken,zoeken,verb,шукати,to look for
+verb-wachten,wachten,verb,чекати,to wait
+verb-slapen,slapen,verb,спати,to sleep
+adj-moe,moe,adj,втомлений,tired
+adj-gelukkig,gelukkig,adj,щасливий,happy
+adj-bang,bang,adj,наляканий,scared
+adj-boos,boos,adj,сердитий,angry
+adj-ander,ander,adj,інший,other
+adj-groot,groot,adj,великий,big
+adj-nieuw,nieuw,adj,новий,new
+adj-lang,lang,adj,довгий,long
+adj-goed,goed,adj,хороший,good
+adj-ver,ver,adj,далекий,far | also distant
+adj-klein,klein,adj,маленький,small
+adj-hoog,hoog,adj,високий,tall | also high
+adj-oud,oud,adj,старий,old
+adj-snel,snel,adj,швидкий,fast
+adj-mooi,mooi,adj,гарний,beautiful | also nice/handsome
+adj-jong,jong,adj,молодий,young
+adj-rood,rood,adj,червоний,red
+adj-moeilijk,moeilijk,adj,складний,difficult | also complex
+adj-kort,kort,adj,короткий,short
+adj-laag,laag,adj,низький,low
+adj-zwart,zwart,adj,чорний,black
+adj-leuk,leuk,adj,приємний,pleasant | also nice
+adj-slecht,slecht,adj,поганий,bad
+adj-groen,groen,adj,зелений,green
+adj-makkelijk,makkelijk,adj,легкий,easy | also light
+adj-wit,wit,adj,білий,white
+noun-kleur,kleur,noun,колір,colour
+adj-dik,dik,adj,товстий,fat | also thick
+adj-geel,geel,adj,жовтий,yellow
+adj-oranje,oranje,adj,помаранчевий,orange
+adj-langzaam,langzaam,adj,повільний,slow
+adj-warm,warm,adj,теплий,warm
+adj-blauw,blauw,adj,синій,"blue | ""синій"" is dark blue; light blue is ""блакитний"""
+adj-bruin,bruin,adj,коричневий,brown
+adj-heet,heet,adj,гарячий,hot
+adj-grijs,grijs,adj,сірий,grey
+adj-schoon,schoon,adj,чистий,clean
+adj-koud,koud,adj,холодний,cold
+verb-zeggen,zeggen,verb,казати,to say
+verb-vragen,vragen,verb,питати,to ask
+verb-spreken,spreken,verb,говорити,to speak | also to talk
+noun-nummer,nummer,noun,номер,number
+noun-woord,woord,noun,слово,word
+noun-vraag,vraag,noun,питання,question
+verb-begrijpen,begrijpen,verb,розуміти,to understand
+verb-heten,heten,verb,називатися,to be called | to be named; reflexive
+noun-taal,taal,noun,мова,language | also speech
+verb-praten,praten,verb,розмовляти,to talk | also to converse
+noun-telefoon,telefoon,noun,телефон,telephone
+verb-luisteren,luisteren,verb,слухати,to listen
+verb-antwoorden,antwoorden,verb,відповідати,to answer
+verb-bellen,bellen,verb,телефонувати,to phone | to call by phone
+noun-antwoord,antwoord,noun,відповідь,answer
+noun-adres,adres,noun,адреса,address
+noun-euro,euro,noun,євро,euro
+verb-betalen,betalen,verb,платити,to pay
+noun-geld,geld,noun,гроші,money
+verb-kopen,kopen,verb,купувати,to buy
+noun-markt,markt,noun,ринок,market
+adj-duur,duur,adj,дорогий,expensive | also dear
+noun-winkel,winkel,noun,крамниця,shop
+noun-prijs,prijs,noun,ціна,price
+noun-supermarkt,supermarkt,noun,супермаркет,supermarket
+adj-goedkoop,goedkoop,adj,дешевий,cheap
+verb-dragen,dragen,verb,нести,to carry | also to bear
+verb-passen,passen,verb,підходити (за розміром),"to fit | phrase ""to suit (in size)"""
+noun-maat,maat,noun,розмір,size
+noun-ring,ring,noun,каблучка,ring
+noun-kleding,kleding,noun,одяг,clothes
+noun-broek,broek,noun,штани,trousers
+noun-bril,bril,noun,окуляри,glasses
+adj-geboren,geboren,adj,народжений,"born | participle, ""born"""
+adj-getrouwd,getrouwd,adj,одружений,"married | for a man; woman would be ""заміжня"""
+noun-echtgenoot,echtgenoot,noun,чоловік (подружжя),"husband | phrase ""man (spouse)"""
+noun-echtgenote,echtgenote,noun,дружина,wife
+adj-wakker,wakker,adj,який не спить,"awake | phrase ""who does not sleep""; unnatural, not a single adjective"
+noun-twee,twee,noun,два,two
+noun-drie,drie,noun,три,three
+noun-miljoen,miljoen,noun,мільйон,million
+noun-januari,januari,noun,січень,January
+noun-vijf,vijf,noun,пʼять,five
+noun-mei,mei,noun,травень,May
+noun-juni,juni,noun,червень,June
+noun-september,september,noun,вересень,September
+noun-april,april,noun,квітень,April
+noun-oktober,oktober,noun,жовтень,October
+noun-december,december,noun,грудень,December
+noun-juli,juli,noun,липень,July
+noun-zes,zes,noun,шість,six
+noun-november,november,noun,листопад,November
+noun-augustus,augustus,noun,серпень,August
+noun-tien,tien,noun,десять,ten
+adj-half,half,adj,половинний,"half | adjective ""half""; unnatural, normally ""половина"" noun"
+noun-februari,februari,noun,лютий,"February | also ""fierce"" (adjective)"
+noun-miljard,miljard,noun,мільярд,billion
+noun-vier,vier,noun,чотири,four
+noun-maart,maart,noun,березень,March
+noun-vrijdag,vrijdag,noun,пʼятниця,Friday
+noun-zondag,zondag,noun,неділя,"Sunday | ""неділя"" also means week in some contexts"
+noun-maandag,maandag,noun,понеділок,Monday
+noun-zaterdag,zaterdag,noun,субота,Saturday
+noun-honderd,honderd,noun,сто,hundred
+noun-donderdag,donderdag,noun,четвер,Thursday
+noun-woensdag,woensdag,noun,середа,Wednesday | also middle
+noun-dinsdag,dinsdag,noun,вівторок,Tuesday
+noun-duizend,duizend,noun,тисяча,thousand
+noun-twintig,twintig,noun,двадцять,twenty
+noun-seconde,seconde,noun,секунда,second | unit of time
+noun-zeven,zeven,noun,сім,seven
+noun-acht,acht,noun,вісім,eight
+noun-twaalf,twaalf,noun,дванадцять,twelve
+noun-dertig,dertig,noun,тридцять,thirty
+noun-elf,elf,noun,одинадцять,eleven
+noun-vijftien,vijftien,noun,пʼятнадцять,fifteen
+noun-vijftig,vijftig,noun,пʼятдесят,fifty
+noun-negen,negen,noun,девʼять,nine
+noun-zestig,zestig,noun,шістдесят,sixty
+noun-veertien,veertien,noun,чотирнадцять,fourteen
+noun-zestien,zestien,noun,шістнадцять,sixteen
+noun-tachtig,tachtig,noun,вісімдесят,eighty
+noun-dertien,dertien,noun,тринадцять,thirteen
+noun-zeventig,zeventig,noun,сімдесят,seventy
+noun-veertig,veertig,noun,сорок,forty | also a magpie (сорока) as homonym
+noun-nul,nul,noun,нуль,zero
+noun-negentig,negentig,noun,девʼяносто,ninety
+noun-achttien,achttien,noun,вісімнадцять,eighteen
+verb-vliegen,vliegen,verb,літати,to fly
+noun-hart,hart,noun,серце,heart
+verb-rusten,rusten,verb,відпочивати,to rest
+noun-borst,borst,noun,груди,chest | plural form; also breasts
+noun-duim,duim,noun,великий палець,"thumb | phrase ""big finger"""
+noun-knie,knie,noun,коліно,knee
+noun-zuiden,zuiden,noun,південь,south
+noun-westen,westen,noun,захід,west | also sunset
+noun-oosten,oosten,noun,схід,east
+verb-bouwen,bouwen,verb,будувати,to build
+verb-groeien,groeien,verb,рости,to grow
+verb-drukken,drukken,verb,натискати,to press | also to push
+verb-draaien,draaien,verb,обертати,to turn | also to rotate
+verb-hoeven,hoeven,verb,потребувати,to need
+verb-roepen,roepen,verb,кликати,to call | also to summon
+verb-hangen,hangen,verb,висіти,to hang
+verb-breken,breken,verb,ламати,to break
+verb-springen,springen,verb,стрибати,to jump
+adj-rond,rond,adj,круглий,round
+adj-bezig,bezig,adj,зайнятий,busy | also occupied
+adj-rijk,rijk,adj,багатий,rich
+adj-diep,diep,adj,глибокий,deep
+adj-prima,prima,adj,чудовий,wonderful | also great
+adj-gek,gek,adj,божевільний,crazy
+adj-paars,paars,adj,фіолетовий,purple | also violet
+adj-roze,roze,adj,рожевий,pink
+noun-schoen,schoen,noun,черевик,shoe
+noun-zeventien,zeventien,noun,сімнадцять,seventeen
+noun-negentien,negentien,noun,девʼятнадцять,nineteen
