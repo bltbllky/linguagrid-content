@@ -1,0 +1,11 @@
+id,dutch,field,current,suggestion,reason,severity
+noun-duurzaamheid,duurzaamheid,ukrainian,сталість,сталий розвиток,"applied: pivot read сталість as ""stability, constancy""; сталий розвиток is the standard term for sustainability (en/tr: sustainability, sürdürülebilirlik)",style
+verb-uploaden,uploaden,ukrainian,вивантажувати,завантажувати в мережу,"applied: pivot read вивантажувати as ""to unload/export""; Ukrainian uses завантажувати for upload; the gloss keeps it apart from downloaden (завантажувати)",style
+verb-streamen,streamen,ukrainian,транслювати,транслювати онлайн,"applied: pivot read транслювати as ""to broadcast""; онлайн gives the internet sense of en/tr",style
+noun-namiddag,namiddag,ukrainian,надвечірʼя,пізнє пообіддя,"applied: pivot read надвечірʼя as ""eve, approaching evening""; en/tr say late afternoon (ikindi vakti)",style
+noun-heup,heup,ukrainian,стегно,стегно,"pivot read стегно as thigh (dij), en/tr say hip (kalça); стегно is used for both in Ukrainian and the blind Dutch pass and DeepL both wrote стегно; a narrower text (кульшовий суглоб, hip joint) would lose the everyday sense",unsure
+noun-toeslag,toeslag,ukrainian,надбавка,доплата,"pivot read надбавка as surcharge; en/tr say allowance (ek ödenek, as in huurtoeslag); the blind Dutch pass and DeepL both wrote доплата (extra payment, benefit)",unsure
+noun-matras,matras,article,het,het,blind guess de; both het and de matras are in use,unsure
+noun-vitamine,vitamine,article,de,de,blind guess het; de vitamine is the standard form,unsure
+noun-filter,filter,article,de,de,blind guess het; both de and het filter are in use,unsure
+noun-parfum,parfum,article,het,het,blind guess de; both het and de parfum are in use,unsure
