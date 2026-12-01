@@ -15,6 +15,11 @@ export const USAGE =
   `Usage: npm run mt-check -- --ids id1,id2 [--dry-run] [--lang ${REVIEW_LANGUAGES.join('|')}] [--release <n>] [--max-chars 100000]`;
 export const TARGETS: Record<MtLang, string> = { tr: 'TR', en: 'EN-GB', uk: 'UK' };
 
+/** The languages a run covers by default: tr and en always (a missing file warns), any other only when the release has texts for it. */
+export function defaultLangs(translations: Partial<Record<MtLang, unknown>>): MtLang[] {
+  return MT_LANGS.filter((l) => l === 'tr' || l === 'en' || translations[l]);
+}
+
 export function endpointFor(key: string): string {
   return key.endsWith(':fx') ? 'https://api-free.deepl.com/v2/translate' : 'https://api.deepl.com/v2/translate';
 }

@@ -3,6 +3,7 @@ import { join } from 'node:path';
 
 import {
   MT_LANGS,
+  defaultLangs,
   buildRows,
   csvPath,
   liveKey,
@@ -31,7 +32,7 @@ const release = sentences
     : loadRelease(root, releaseArg);
 const label = stage ? `Stage ${stage}` : `Release ${release.version}`;
 const only = ids.length ? ids : undefined; // sentences: no --ids means every row
-const langs: MtLang[] = langArg ? [langArg] : MT_LANGS.filter((l) => release.translations[l]);
+const langs: MtLang[] = langArg ? [langArg] : defaultLangs(release.translations);
 const rows: Partial<Record<MtLang, MtRow[]>> = {};
 for (const lang of langs) {
   rows[lang] = buildRows(release, lang, only);

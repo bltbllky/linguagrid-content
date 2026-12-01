@@ -6,6 +6,7 @@ import { describe, it } from 'node:test';
 
 import {
   BATCH_SIZE,
+  defaultLangs,
   RETRY_WAITS_MS,
   TARGETS,
   USAGE,
@@ -595,5 +596,13 @@ describe('mt-check with Ukrainian (T-425)', () => {
     ]);
     assert.ok(md.includes('| id | Dutch sent | our TR | DeepL TR | our EN | DeepL EN | our UK | DeepL UK |\n|---|---|---|---|---|---|---|---|\n'));
     assert.ok(md.includes('| noun-spoor | het spoor | iz | ray | - | - | слід | колія |'));
+  });
+});
+
+describe('defaultLangs (T-425)', () => {
+  it('keeps tr and en always and adds uk only when the release has uk texts', () => {
+    assert.deepEqual(defaultLangs({}), ['tr', 'en']);
+    assert.deepEqual(defaultLangs({ tr: [] }), ['tr', 'en']);
+    assert.deepEqual(defaultLangs({ tr: [], uk: [] }), ['tr', 'en', 'uk']);
   });
 });
