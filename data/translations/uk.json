@@ -2448,6 +2448,606 @@
       "text": "девʼятнадцять",
       "reviewed": true,
       "review_source": "roundtrip"
+    },
+    {
+      "word_id": "noun-vloer",
+      "text": "підлога",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kelder",
+      "text": "підвал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plafond",
+      "text": "стеля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bad",
+      "text": "ванна",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lift",
+      "text": "ліфт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slaapkamer",
+      "text": "спальня",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zolder",
+      "text": "горище",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opruimen",
+      "text": "наводити порядок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huur",
+      "text": "орендна плата",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oven",
+      "text": "духовка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verwarmen",
+      "text": "нагрівати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kist",
+      "text": "скриня",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meubel",
+      "text": "меблі",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bak",
+      "text": "контейнер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woonkamer",
+      "text": "вітальня",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-makelaar",
+      "text": "ріелтор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kam",
+      "text": "гребінець",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-poetsen",
+      "text": "чистити (зуби)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deken",
+      "text": "ковдра",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-douchen",
+      "text": "приймати душ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haard",
+      "text": "камін",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-badkamer",
+      "text": "ванна кімната",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gordijn",
+      "text": "штора",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verwarming",
+      "text": "опалення",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schoonmaken",
+      "text": "прибирати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handdoek",
+      "text": "рушник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kachel",
+      "text": "піч",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-thee",
+      "text": "чай",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-suiker",
+      "text": "цукор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pasta",
+      "text": "макарони",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aardappel",
+      "text": "картопля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zout",
+      "text": "сіль",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-druif",
+      "text": "виноград",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ingrediënt",
+      "text": "інгредієнт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ham",
+      "text": "шинка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kool",
+      "text": "капуста",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boon",
+      "text": "квасоля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maaltijd",
+      "text": "прийом їжі",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-soep",
+      "text": "суп",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fruit",
+      "text": "фрукти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-melk",
+      "text": "молоко",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-worst",
+      "text": "ковбаса",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koek",
+      "text": "коржик",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taart",
+      "text": "торт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pizza",
+      "text": "піца",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boter",
+      "text": "вершкове масло",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kopje",
+      "text": "чашка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-champagne",
+      "text": "шампанське",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-honing",
+      "text": "мед",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijst",
+      "text": "рис",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-biet",
+      "text": "буряк",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-room",
+      "text": "вершки",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-witlof",
+      "text": "цикорій",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sla",
+      "text": "листовий салат",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hamburger",
+      "text": "гамбургер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lunch",
+      "text": "обід",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sap",
+      "text": "сік",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boterham",
+      "text": "бутерброд",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vork",
+      "text": "виделка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haring",
+      "text": "оселедець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mossel",
+      "text": "мідія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schotel",
+      "text": "блюдце",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lepel",
+      "text": "ложка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontbijten",
+      "text": "снідати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-peper",
+      "text": "перець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-garnaal",
+      "text": "креветка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kok",
+      "text": "кухар",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woonplaats",
+      "text": "місце проживання",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bestellen",
+      "text": "замовляти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bakker",
+      "text": "пекар",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bestelling",
+      "text": "замовлення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-licht",
+      "text": "світло",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-elektrisch",
+      "text": "електричний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bewaren",
+      "text": "зберігати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eigenaar",
+      "text": "власник",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-branden",
+      "text": "горіти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gang",
+      "text": "коридор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gat",
+      "text": "дірка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-energie",
+      "text": "енергія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slot",
+      "text": "замок (дверний)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-houten",
+      "text": "деревʼяний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-waslijn",
+      "text": "мотузка для білизни",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geluid",
+      "text": "звук",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-legen",
+      "text": "спорожнювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorwerp",
+      "text": "предмет",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inrichten",
+      "text": "облаштовувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbouwen",
+      "text": "робити ремонт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spul",
+      "text": "речі",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-drogen",
+      "text": "сушити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plastic",
+      "text": "пластик",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-knop",
+      "text": "кнопка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bel",
+      "text": "дзвінок (дверний)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stroom",
+      "text": "струм",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hal",
+      "text": "передпокій",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doek",
+      "text": "ганчірка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klok",
+      "text": "годинник (настінний)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-metaal",
+      "text": "метал",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verhuren",
+      "text": "здавати в оренду",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-batterij",
+      "text": "батарейка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gas",
+      "text": "газ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tegel",
+      "text": "плитка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-draad",
+      "text": "дріт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zaag",
+      "text": "пилка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hek",
+      "text": "паркан",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beker",
+      "text": "кухоль",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoes",
+      "text": "чохол",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeef",
+      "text": "сито",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bedienen",
+      "text": "обслуговувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-alcohol",
+      "text": "алкоголь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vet",
+      "text": "жир",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pot",
+      "text": "банка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-koelen",
+      "text": "охолоджувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koelkast",
+      "text": "холодильник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-douche",
+      "text": "душ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wekker",
+      "text": "будильник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-banaan",
+      "text": "банан",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-peer",
+      "text": "груша",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-broodje",
+      "text": "булочка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tomaat",
+      "text": "помідор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koekje",
+      "text": "печиво",
+      "reviewed": false
     }
   ],
   "categories": [
