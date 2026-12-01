@@ -82,7 +82,45 @@ describe('applyReview', () => {
 
   it('writes every data file for a Turkish review', () => {
     const files = Object.keys(changedFiles(applyReview(validContent(), `${header}\n`).content, 'tr'));
-    assert.deepEqual(files, ['data/words.json', 'data/annotations.json', 'data/translations/tr.json']);
+    assert.deepEqual(files, ['data/words.json', 'data/words-own.json', 'data/annotations.json', 'data/translations/tr.json']);
+  });
+
+  it('writes own words to data/words-own.json and the others to data/words.json', () => {
+    const content = validContent();
+    content.words[1] = { ...content.words[1], source: 'own' };
+    const files = changedFiles(content, 'tr') as Record<string, { id: string }[]>;
+    assert.deepEqual(files['data/words.json'].map((w) => w.id), ['noun-tandarts']);
+    assert.deepEqual(files['data/words-own.json'].map((w) => w.id), ['verb-lopen']);
+  });
+});
+
+describe('applyReview category decisions', () => {
+  const twoCategories = () => {
+    const content = validContent();
+    content.categories.push({ id: 'home', cefr: 'A1', order: 2 }, { id: 'work', cefr: 'B1', order: 3 });
+    return content;
+  };
+
+  it('moves the word to a category of its level and marks it reviewed', () => {
+    const result = applyReview(twoCategories(), `${header}\nnoun-tandarts,,,,,category:home\n`);
+    const note = result.content.annotations[0];
+    assert.deepEqual([note.category_id, note.reviewed, note.review_source, note.article], ['home', true, 'owner', 'de']);
+    assert.equal(result.content.translations.tr.words[0].text, 'diş hekimi');
+    assert.equal(result.summary.corrected, 1);
+  });
+
+  it('throws on an unknown category', () => {
+    assert.throws(() => applyReview(twoCategories(), `${header}\nnoun-tandarts,,,,,category:ghost\n`), /unknown category/);
+  });
+
+  it('throws on a category of another level', () => {
+    assert.throws(() => applyReview(twoCategories(), `${header}\nnoun-tandarts,,,,,category:work\n`), /work is B1, the word is A1/);
+  });
+
+  it('combines the category with an article and a text', () => {
+    const result = applyReview(twoCategories(), `${header}\nnoun-tandarts,,,,,category:home;het;yeni\n`);
+    const note = result.content.annotations[0];
+    assert.deepEqual([note.category_id, note.article, result.content.translations.tr.words[0].text], ['home', 'het', 'yeni']);
   });
 });
 
