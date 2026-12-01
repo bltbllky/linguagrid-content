@@ -8989,12 +8989,12 @@
     },
     {
       "word_id": "noun-wand",
-      "text": "стіна (внутрішня)",
+      "text": "внутрішня стіна",
       "reviewed": false
     },
     {
       "word_id": "noun-onderdak",
-      "text": "притулок",
+      "text": "дах над головою",
       "reviewed": false
     },
     {
@@ -9614,7 +9614,7 @@
     },
     {
       "word_id": "noun-trauma",
-      "text": "травма (психічна)",
+      "text": "психічна травма",
       "reviewed": false
     },
     {
@@ -9975,6 +9975,856 @@
     {
       "word_id": "noun-wijkagent",
       "text": "дільничний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tabel",
+      "text": "таблиця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-diploma",
+      "text": "диплом",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-begeleiding",
+      "text": "наставництво",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hogeschool",
+      "text": "прикладний університет",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vaardigheid",
+      "text": "навичка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-concentratie",
+      "text": "концентрація",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opleiden",
+      "text": "навчати (професії)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beheersen",
+      "text": "опановувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inleveren",
+      "text": "здавати (роботу)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oefening",
+      "text": "вправа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leerkracht",
+      "text": "педагог",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-campus",
+      "text": "кампус",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-academisch",
+      "text": "академічний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geslaagd",
+      "text": "успішний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-examen",
+      "text": "іспит",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-faculteit",
+      "text": "факультет",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grafiek",
+      "text": "графік",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-corrigeren",
+      "text": "виправляти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herhaling",
+      "text": "повторення",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afstuderen",
+      "text": "закінчувати навчання",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-schriftelijk",
+      "text": "письмовий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afkorting",
+      "text": "скорочення",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-toetsen",
+      "text": "перевіряти знання",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-markeren",
+      "text": "виділяти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-master",
+      "text": "ступінь магістра",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schooljaar",
+      "text": "навчальний рік",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onregelmatig",
+      "text": "нерегулярний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-driehoek",
+      "text": "трикутник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spelling",
+      "text": "правопис",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-essay",
+      "text": "есе",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-proefschrift",
+      "text": "дисертація",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opletten",
+      "text": "бути уважним",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-optellen",
+      "text": "додавати (числа)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weglaten",
+      "text": "пропускати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-psychologie",
+      "text": "психологія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-correctie",
+      "text": "виправлення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-biologie",
+      "text": "біологія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-certificaat",
+      "text": "сертифікат",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aantekening",
+      "text": "нотатка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werkwoord",
+      "text": "дієслово",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-samenvatting",
+      "text": "короткий зміст",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdletter",
+      "text": "велика літера",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lesgeven",
+      "text": "викладати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inleiding",
+      "text": "вступ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opschrijven",
+      "text": "записувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-mondeling",
+      "text": "усний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-voorlezen",
+      "text": "читати вголос",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-alfabet",
+      "text": "алфавіт",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-nakijken",
+      "text": "перевіряти роботи",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geografie",
+      "text": "географія",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aftrekken",
+      "text": "віднімати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aanmelding",
+      "text": "запис на курс",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eindexamen",
+      "text": "випускний іспит",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klasgenoot",
+      "text": "однокласник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meervoud",
+      "text": "множина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-komma",
+      "text": "кома",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-tweetalig",
+      "text": "двомовний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vragenlijst",
+      "text": "анкета",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klaslokaal",
+      "text": "класна кімната",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-alinea",
+      "text": "абзац",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-scheikunde",
+      "text": "хімія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grammatica",
+      "text": "граматика",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doorbraak",
+      "text": "прорив",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-omkomen",
+      "text": "гинути",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-actueel",
+      "text": "актуальний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-magazine",
+      "text": "ілюстрований журнал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dreiging",
+      "text": "загроза",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-column",
+      "text": "авторська колонка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-redacteur",
+      "text": "редактор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aankondiging",
+      "text": "оголошення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-terrorist",
+      "text": "терорист",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontploffen",
+      "text": "вибухати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdrinken",
+      "text": "тонути",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-binnenland",
+      "text": "внутрішні справи",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-enquête",
+      "text": "опитування",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-instorten",
+      "text": "обвалюватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-podcast",
+      "text": "подкаст",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verslaggever",
+      "text": "репортер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schandaal",
+      "text": "скандал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontploffing",
+      "text": "вибух",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-citeren",
+      "text": "цитувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-evacueren",
+      "text": "евакуювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schietpartij",
+      "text": "стрілянина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-blog",
+      "text": "блог",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rubriek",
+      "text": "рубрика",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-episode",
+      "text": "епізод",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-terrorisme",
+      "text": "тероризм",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-citaat",
+      "text": "цитата",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-censuur",
+      "text": "цензура",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontvoering",
+      "text": "викрадення (людини)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vermist",
+      "text": "зниклий безвісти",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gewelddadig",
+      "text": "насильницький",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nepnieuws",
+      "text": "фейкові новини",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-soap",
+      "text": "мильна опера",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-schokkend",
+      "text": "шокуючий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ondertitel",
+      "text": "субтитр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nieuwsbrief",
+      "text": "розсилка",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-racistisch",
+      "text": "расистський",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onrust",
+      "text": "заворушення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-referendum",
+      "text": "референдум",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opvang",
+      "text": "прийом (біженців)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slavernij",
+      "text": "рабство",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herkomst",
+      "text": "походження",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-raadslid",
+      "text": "депутат ради",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-integreren",
+      "text": "інтегруватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-corruptie",
+      "text": "корупція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bevrijding",
+      "text": "визволення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-immigratie",
+      "text": "імміграція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vooruitgang",
+      "text": "прогрес",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-minderheid",
+      "text": "меншина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-activist",
+      "text": "активіст",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-solidariteit",
+      "text": "солідарність",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onrecht",
+      "text": "несправедливість",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herdenken",
+      "text": "вшановувати памʼять",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-integratie",
+      "text": "інтеграція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-godsdienst",
+      "text": "релігія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buitenlander",
+      "text": "іноземець",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aftreden",
+      "text": "іти у відставку",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-migratie",
+      "text": "міграція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buurland",
+      "text": "сусідня країна",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herdenking",
+      "text": "вшанування памʼяті",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lijsttrekker",
+      "text": "лідер списку",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nieuwkomer",
+      "text": "новоприбулий",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-protesteren",
+      "text": "протестувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voedselbank",
+      "text": "продовольчий банк",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-partijleider",
+      "text": "лідер партії",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-emigreren",
+      "text": "емігрувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-asiel",
+      "text": "політичний притулок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stemrecht",
+      "text": "право голосу",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vooroordeel",
+      "text": "упередження",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-agressie",
+      "text": "агресія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gelijkheid",
+      "text": "рівність",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dakloze",
+      "text": "бездомний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-corrupt",
+      "text": "корумпований",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-progressief",
+      "text": "прогресивний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stembiljet",
+      "text": "виборчий бюлетень",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stembureau",
+      "text": "виборча дільниця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-statushouder",
+      "text": "визнаний біженець",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inburgeren",
+      "text": "проходити інтеграційний курс",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buurthuis",
+      "text": "громадський центр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leverancier",
+      "text": "постачальник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-investeerder",
+      "text": "інвестор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-marketing",
+      "text": "маркетинг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grondstof",
+      "text": "сировина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-innovatie",
+      "text": "інновація",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-export",
+      "text": "експорт",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-importeren",
+      "text": "імпортувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-welvaart",
+      "text": "добробут",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-econoom",
+      "text": "економіст",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-promoten",
+      "text": "просувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zakenman",
+      "text": "бізнесмен",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inflatie",
+      "text": "інфляція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-import",
+      "text": "імпорт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-consumptie",
+      "text": "споживання",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-exporteren",
+      "text": "експортувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-filiaal",
+      "text": "філія",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-innovatief",
+      "text": "інноваційний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-recessie",
+      "text": "рецесія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-marktaandeel",
+      "text": "частка ринку",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-staatsschuld",
+      "text": "державний борг",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-concurreren",
+      "text": "конкурувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-adverteren",
+      "text": "рекламувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-accountant",
+      "text": "бухгалтер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-detailhandel",
+      "text": "роздрібна торгівля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kostprijs",
+      "text": "собівартість",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aanbieder",
+      "text": "надавач послуг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bedrijfstak",
+      "text": "галузь",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koopkracht",
+      "text": "купівельна спроможність",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-winstgevend",
+      "text": "прибутковий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boekhouding",
+      "text": "бухгалтерія",
       "reviewed": false
     }
   ],
