@@ -1,0 +1,17 @@
+id,dutch,field,current,suggestion,reason,severity
+noun-makelaar,makelaar,ukrainian,ріелтор,рієлтор,"applied: standard spelling is ""рієлтор"" (as in клієнт, дієта); the blind Dutch pass wrote it so",style
+noun-punt,punt,ukrainian,бал,бал (очко),"applied: ""бал"" alone also reads as ""ball (dance)""; gloss added for the score sense of en point / tr puan",style
+verb-oefenen,oefenen,ukrainian,вправлятися,тренуватися,"applied: ""вправлятися"" was flagged as an unusual verb form; the blind Dutch pass and DeepL both wrote ""тренуватися""",style
+noun-bank,bank,category,a2-services,диван,"category a2-services fits the money bank, but en/tr say couch; the blind Dutch pass and DeepL read the money bank",unsure
+noun-boodschap,boodschap,ukrainian,звістка,послання,"applied: boodschap and bericht are both ""message"" in en/tr; ""звістка"" read back as ""news"" (clash with nieuws); ""послання"" is a message to pass on and stays apart from повідомлення (bericht)",style
+noun-schort,schort,article,het,het,"blind guess de, stored het; both de and het schort are in use",unsure
+noun-duin,duin,article,het,het,"blind guess de, stored het; both het and de duin are in use",unsure
+adj-erg,erg,ukrainian,дуже поганий,кепський,"applied: ""дуже поганий"" is a phrase and the pivot flagged it as unnatural; ""кепський"" is the everyday one-word adjective for bad/awful (поганий is taken by slecht, жахливий by vreselijk)",style
+verb-tellen,tellen,ukrainian,лічити,рахувати,"applied: ""лічити"" was flagged as dated; ""рахувати"" is the everyday verb for counting, so it moves here from rekenen",style
+verb-herstellen,herstellen,english,to recover,лагодити,"en says to recover, tr says onarmak (repair); uk follows tr",unsure
+noun-rib,rib,article,de,de,"blind guess het, stored de; de rib is the standard form",unsure
+verb-rekenen,rekenen,ukrainian,рахувати,обчислювати,"applied: ""рахувати"" moves to tellen; the blind Dutch pass wrote ""обчислювати"" (to calculate), which matches en/tr",style
+noun-kilogram,kilogram,article,de,de,"blind guess het, stored de; both de and het kilogram are in use",unsure
+noun-gram,gram,article,de,de,"blind guess het, stored de; both de and het gram are in use",unsure
+noun-beurt,beurt,ukrainian,хід (у грі),черга (у грі),"applied: ""jij bent aan de beurt"" is ""твоя черга""; the blind Dutch pass and DeepL both wrote ""черга""; gloss keeps it apart from a queue",style
+verb-schelen,schelen,ukrainian,мати значення,бути небайдужим,"applied: ""мати значення"" read back as ""to matter"" and was flagged as unnatural; the en/tr sense is ""to care"" (umurunda olmak): ""бути небайдужим""",style
