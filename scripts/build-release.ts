@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 
 import { NT2LEX_RETIRED, withLegacyTurkish } from './validate.ts';
-import type { Content, Manifest } from './validate.ts';
+import type { Content, LanguageEntry, Manifest } from './validate.ts';
 import { SENTENCE_LEVELS } from './sentence-stage.ts';
 import type { SentenceStage } from './sentence-stage.ts';
 
@@ -12,6 +12,8 @@ export interface ReleaseOptions {
   nt2lexRetired?: boolean;
   /** The live sentence files (ADR-026); absent or empty means no sentences in this release. */
   sentences?: SentenceStage;
+  /** Languages other than tr and en enter a release only when listed in the current manifest or here (T-449). */
+  addLanguages?: string[];
 }
 
 export interface Release {
@@ -24,6 +26,11 @@ export interface Release {
 }
 
 /** Levels the app can show (US-022 adds B1, US-033 adds B2). */
+/** Languages that every release carries; any other language is written as `{ code, reader_checked }`. */
+export const BASE_LANGUAGES: readonly string[] = ['tr', 'en'];
+
+const codeOf = (l: string | LanguageEntry) => (typeof l === 'string' ? l : l.code);
+
 export const RELEASED_LEVELS: readonly string[] = ['A1', 'A2', 'B1', 'B2'];
 
 /** Reviewed words per level that `npm run release` requires (B2: 1000 is an owner rule, US-033). */
@@ -50,9 +57,11 @@ function shortfalls(words: Content['words'], minimums: ReleaseOptions['minimums'
  * language (ADR-011). Turkish is required; another language ships only when its reviewed
  * translations of released words meet the same minimums. `allowPartial` relaxes the minimums for
  * Turkish and the other languages alike, but a language with no reviewed translation never ships.
+ * A language other than tr and en is left out unless the current manifest lists it or `addLanguages` names it
+ * (T-449); it is written as `{ code, reader_checked }`, with `reader_checked` copied from the current manifest.
  * The app downloads these files when the manifest's content_version is newer than its own.
  */
-export function buildRelease(content: Content, { minimums, allowPartial, nt2lexRetired = NT2LEX_RETIRED, sentences }: ReleaseOptions): Release {
+export function buildRelease(content: Content, { minimums, allowPartial, nt2lexRetired = NT2LEX_RETIRED, sentences, addLanguages }: ReleaseOptions): Release {
   const nt2lex = content.words.filter((w) => w.source === 'nt2lex');
   if (nt2lexRetired && nt2lex.length) throw new Error(`Release blocked — ${nt2lex.length} NT2Lex-derived words (US-023)`);
   const unreleased = content.words.filter((w) => !RELEASED_LEVELS.includes(w.cefr));
@@ -77,12 +86,18 @@ export function buildRelease(content: Content, { minimums, allowPartial, nt2lexR
     'annotations.json': json(legacy.annotations.filter((a) => reviewed.has(a.word_id)).map(({ review_source: _, ...a }) => a)),
     'categories.json': json(legacy.categories),
   };
-  const languages: string[] = [];
+  const codes: string[] = [];
+  const languages: (string | LanguageEntry)[] = [];
   const excluded: string[] = [];
   const others = Object.keys(content.translations).filter((lang) => lang !== 'tr').sort();
   for (const lang of ['tr', ...others]) {
     const file = content.translations[lang];
     if (!file) continue;
+    const previous = content.manifest.languages?.find((l) => codeOf(l) === lang);
+    if (!BASE_LANGUAGES.includes(lang) && !previous && !addLanguages?.includes(lang)) {
+      excluded.push(`${lang}: not live yet (add with --add-language ${lang} after the owner's go)`);
+      continue;
+    }
     const texts = new Map(file.words.filter((t) => t.reviewed && t.text.trim()).map((t) => [t.word_id, t.text]));
     const covered = words.filter((w) => texts.has(w.id));
     const short = shortfalls(covered, minimums, 'translations');
@@ -90,7 +105,8 @@ export function buildRelease(content: Content, { minimums, allowPartial, nt2lexR
       excluded.push(`${lang}: ${short.join(', ') || 'no reviewed translations of released words'}`);
       continue;
     }
-    languages.push(lang);
+    codes.push(lang);
+    languages.push(BASE_LANGUAGES.includes(lang) ? lang : { code: lang, reader_checked: typeof previous === 'object' && previous.reader_checked === true });
     files[`translations-${lang}.json`] = json({
       lang,
       words: covered.map((w) => ({ word_id: w.id, text: texts.get(w.id) })),
@@ -99,7 +115,7 @@ export function buildRelease(content: Content, { minimums, allowPartial, nt2lexR
   }
 
   const sentenceNotes: string[] = [];
-  if (sentences?.rows.length) Object.assign(files, sentenceFiles(sentences, words, languages, sentenceNotes));
+  if (sentences?.rows.length) Object.assign(files, sentenceFiles(sentences, words, codes.filter((l) => sentences.translations[l]), sentenceNotes));
 
   const manifest: Manifest = {
     content_version: version,

@@ -65,11 +65,17 @@ export interface TranslationFile {
   words: { word_id: string; text: string; reviewed: boolean; review_source?: ReviewSource }[];
   categories: { category_id: string; title: string }[];
 }
+/** A language after tr and en in the manifest; `reader_checked: true` removes the app's beta label (US-041). */
+export interface LanguageEntry {
+  code: string;
+  reader_checked: boolean;
+}
+
 export interface Manifest {
   content_version: number;
   min_app_version: { ios: string; android: string };
   /** Prompt languages in this release, Turkish first; absent in manifests from before T-031 (Turkish only). */
-  languages?: string[];
+  languages?: (string | LanguageEntry)[];
   files: { path: string; sha256: string }[];
 }
 export interface Content {

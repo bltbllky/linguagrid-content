@@ -373,15 +373,71 @@ describe('buildRelease with a Ukrainian file (T-425)', () => {
   };
 
   it('leaves uk out under the per-language minimums, even for a partial file', () => {
-    const release = build(withUk(['noun-tandarts']), { minimums: { A1: 2 }, allowPartial: false });
+    const release = build(withUk(['noun-tandarts']), { minimums: { A1: 2 }, allowPartial: false, addLanguages: ['uk'] });
     assert.deepEqual(release.manifest.languages, ['tr', 'en']);
     assert.equal(release.files['translations-uk.json'], undefined);
     assert.deepEqual(release.excluded, ['uk: A1: 1 reviewed translations (minimum 2)']);
   });
 
-  it('includes uk once it meets the minimums', () => {
-    const release = build(withUk(both), { minimums: { A1: 2 }, allowPartial: false });
-    assert.deepEqual(release.manifest.languages, ['tr', 'en', 'uk']);
+  it('leaves uk out of a release unless the manifest lists it or the flag is given (T-449)', () => {
+    for (const allowPartial of [false, true]) {
+      const release = build(withUk(both), { minimums: { A1: 2 }, allowPartial });
+      assert.deepEqual(release.manifest.languages, ['tr', 'en']);
+      assert.equal(release.files['translations-uk.json'], undefined);
+      assert.deepEqual(release.excluded, ['uk: not live yet (add with --add-language uk after the owner\'s go)']);
+    }
+  });
+
+  it('includes uk with the flag, as an object with reader_checked false', () => {
+    const release = build(withUk(both), { minimums: { A1: 2 }, allowPartial: false, addLanguages: ['uk'] });
+    assert.deepEqual(release.manifest.languages, ['tr', 'en', { code: 'uk', reader_checked: false }]);
     assert.equal(JSON.parse(release.files['translations-uk.json']).lang, 'uk');
+    assert.deepEqual(release.excluded, []);
+  });
+
+  it('keeps a listed uk with its reader_checked value, no flag needed', () => {
+    const content = withUk(both);
+    content.manifest.languages = ['tr', 'en', { code: 'uk', reader_checked: true }];
+    const release = build(content, { minimums: { A1: 2 }, allowPartial: false });
+    assert.deepEqual(release.manifest.languages, ['tr', 'en', { code: 'uk', reader_checked: true }]);
+  });
+
+  it('turns a plain "uk" in the manifest into reader_checked false', () => {
+    const content = withUk(both);
+    content.manifest.languages = ['tr', 'en', 'uk'];
+    const release = build(content, { minimums: { A1: 2 }, allowPartial: false });
+    assert.deepEqual(release.manifest.languages, ['tr', 'en', { code: 'uk', reader_checked: false }]);
+  });
+
+  it('the flag never bypasses the minimums', () => {
+    const release = build(withUk(['noun-tandarts']), { minimums: { A1: 2 }, allowPartial: false, addLanguages: ['uk'] });
+    assert.deepEqual(release.manifest.languages, ['tr', 'en']);
+    assert.deepEqual(release.excluded, ['uk: A1: 1 reviewed translations (minimum 2)']);
+  });
+
+  it('--add-language en changes nothing, and an old manifest without languages is fine', () => {
+    const content = withUk(both);
+    delete content.manifest.languages;
+    const release = build(content, { minimums: { A1: 2 }, allowPartial: false, addLanguages: ['en'] });
+    assert.deepEqual(release.manifest.languages, ['tr', 'en']);
+  });
+
+  it('a language with no sentence file does not cost tr and en their sentences', () => {
+    const content = withUk(both);
+    const ids = both;
+    const input: SentenceStage = {
+      rows: ids.map((word_id) => ({ word_id, nl: `Zin ${word_id}.`, form: 'x', distractors: ['a', 'b', 'c'], reviewed: true, review_source: 'owner' as const })),
+      translations: Object.fromEntries(
+        ['tr', 'en'].map((lang) => [lang, ids.map((word_id) => ({ word_id, text: `${lang} ${word_id}`, reviewed: true, review_source: 'roundtrip' as const }))]),
+      ),
+    };
+    const base = build(bilingual(both), { minimums: {}, allowPartial: true, sentences: input });
+    const release = build(content, { minimums: {}, allowPartial: true, sentences: input, addLanguages: ['uk'] });
+    assert.ok(release.files['sentences.json']);
+    assert.equal(release.files['sentence-translations-uk.json'], undefined);
+    assert.deepEqual(release.sentenceNotes, []);
+    for (const name of ['sentences.json', 'sentence-translations-tr.json', 'sentence-translations-en.json']) {
+      assert.equal(release.files[name], base.files[name]);
+    }
   });
 });

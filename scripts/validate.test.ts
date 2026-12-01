@@ -189,6 +189,25 @@ describe('validateContent', () => {
   });
 });
 
+describe('validateContent — manifest languages (T-449)', () => {
+  const withLanguages = (languages: unknown) => {
+    const content = validContent();
+    (content.manifest as { languages: unknown }).languages = languages;
+    return validateContent(content);
+  };
+
+  it('accepts strings and { code, reader_checked } objects', () => {
+    assert.deepEqual(withLanguages(['tr', 'en', { code: 'uk', reader_checked: false }]), []);
+  });
+
+  it('rejects an object without reader_checked, a non-boolean one and an extra key', () => {
+    for (const bad of [{ code: 'uk' }, { code: 'uk', reader_checked: 'no' }, { code: 'uk', reader_checked: true, extra: 1 }]) {
+      const errors = withLanguages(['tr', 'en', bad]);
+      assert.ok(errors.length > 0 && errors.every((e) => e.startsWith('manifest: /languages/2')), errors.join('\n'));
+    }
+  });
+});
+
 describe('validateContent — translation files', () => {
   it('accepts an incomplete English file and requires a Turkish one', () => {
     const content = validContent();

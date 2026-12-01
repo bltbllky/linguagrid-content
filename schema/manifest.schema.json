@@ -15,10 +15,23 @@
       }
     },
     "languages": {
-      "description": "Prompt languages in this release, Turkish first; each has a release/<version>/translations-<lang>.json in files (ADR-011)",
+      "description": "Prompt languages in this release, Turkish first; each has a release/<version>/translations-<lang>.json in files (ADR-011); a language after tr and en is an object, and reader_checked: true removes the app's beta label (US-041)",
       "type": "array",
       "uniqueItems": true,
-      "items": { "type": "string", "pattern": "^[a-z]{2}$" }
+      "items": {
+        "oneOf": [
+          { "type": "string", "pattern": "^[a-z]{2}$" },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["code", "reader_checked"],
+            "properties": {
+              "code": { "type": "string", "pattern": "^[a-z]{2}$" },
+              "reader_checked": { "type": "boolean" }
+            }
+          }
+        ]
+      }
     },
     "files": {
       "type": "array",

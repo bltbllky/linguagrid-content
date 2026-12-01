@@ -98,8 +98,17 @@ error, never a bill). Only public Dutch words are sent; never send anything else
 Every file is listed in the manifest's `files` with its sha256 checksum, and `languages` lists the prompt languages of the
 release, Turkish first (for example `["tr", "en"]`). A manifest without `languages` predates per-language releases and is Turkish only.
 
-- Turkish is required: the release fails below 400 A1 or 600 A2 released words.
-- Another language is included only if at least 400 A1 and 600 A2 released words have a reviewed translation in it;
+- Turkish is required: the release fails below 400 A1, 600 A2, 600 B1 and 1,000 B2 reviewed words (`RELEASE_MINIMUMS`).
+  While B2 is staged every release needs `--allow-partial` (releases 4 and 5 were built so).
+- Another language is included only if its reviewed translations of released words meet the same minimums;
   otherwise it is left out of the files and of `languages`, and the script prints why.
 - `npm run release -- --allow-partial` relaxes these minimums for test builds, for Turkish and every other language alike;
   a language with no reviewed translation of a released word is still left out.
+- A language other than `tr` and `en` enters a release only with `--add-language <code>` (repeatable), which the PM passes
+  only after the owner's go; without it the script prints `Left out <code>: not live yet ...`. The flag never bypasses the
+  minimums. Once listed, the language stays in every later release.
+- `languages` holds `tr` and `en` as plain strings and any other language as `{ "code": "uk", "reader_checked": false }`.
+  `reader_checked` is copied from the current `manifest.json`; a reader's 50-word check (ADR-029 rule 3) lands as a PR that
+  sets it to `true`, and the app then drops its beta label (US-041).
+- A language with no file in `data/sentence-translations/` gets no sentence file and does not count towards sentence
+  coverage, so it never costs tr and en their sentences.
