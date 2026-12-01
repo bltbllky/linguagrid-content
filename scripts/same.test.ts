@@ -49,3 +49,11 @@ describe('agree', () => {
   it('false without readings', () => assert.equal(agree('tazminat', [], 'tr'), false));
   it('false with a blank reading', () => assert.equal(agree('tazminat', ['tazminat', ''], 'tr'), false));
 });
+
+describe('same for Ukrainian', () => {
+  it('compares uk alternatives case-insensitively without the English article rule', () => {
+    assert.deepEqual(headWords('Ходити, ідти (дуже)', 'uk'), ['ходити', 'ідти']);
+    assert.deepEqual(headWords('the cat', 'uk'), ['the cat']);
+    assert.equal(same('Мʼята', 'мʼята', 'uk'), true);
+  });
+});

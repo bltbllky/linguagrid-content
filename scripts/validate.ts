@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { Ajv } from 'ajv';
 
 import { CARDINALS } from './b1-pool.ts';
+import { languageTextIssue } from './languages.ts';
 
 export const MAX_WORD_LENGTH = 12;
 
@@ -181,6 +182,8 @@ function validateTranslationFile(
     } else {
       const issue = normalisationIssue(text);
       if (issue) errors.push(`${at}: ${id}: ${field} is not normalised (${issue})`);
+      const languageIssue = languageTextIssue(lang, text);
+      if (languageIssue) errors.push(`${at}: ${id}: ${field}: ${languageIssue}`);
     }
     seen.add(key);
   }

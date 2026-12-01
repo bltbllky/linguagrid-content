@@ -7,6 +7,8 @@ import { describe, it } from 'node:test';
 import {
   BATCH_SIZE,
   RETRY_WAITS_MS,
+  TARGETS,
+  USAGE,
   buildRows,
   csvPath,
   endpointFor,
@@ -574,5 +576,24 @@ describe('sentences (T-446)', () => {
     ]);
     assert.throws(() => parseArgs(['--stage', 'sentences', '--release', '4']), /either --stage or --release/);
     assert.throws(() => parseArgs(['--dry-run']), /--ids is required/);
+  });
+});
+
+describe('mt-check with Ukrainian (T-425)', () => {
+  it('accepts --lang uk, targets DeepL UK, and still rejects other languages', () => {
+    assert.equal(parseArgs(['--ids', 'a', '--lang', 'uk']).lang, 'uk');
+    assert.equal(TARGETS.uk, 'UK');
+    assert.throws(() => parseArgs(['--ids', 'a', '--lang', 'ar']), /--lang must be tr or en or uk/);
+    assert.ok(USAGE.includes('--lang tr|en|uk'));
+  });
+
+  it('adds uk columns to the report only when uk has results', () => {
+    const row = { id: 'noun-spoor', dutch: 'het spoor' };
+    const md = renderReport({ date: 'd', version: 1, chars: 1 }, [
+      { ...row, lang: 'tr', ours: 'iz', mt: 'ray' },
+      { ...row, lang: 'uk', ours: 'слід', mt: 'колія' },
+    ]);
+    assert.ok(md.includes('| id | Dutch sent | our TR | DeepL TR | our EN | DeepL EN | our UK | DeepL UK |\n|---|---|---|---|---|---|---|---|\n'));
+    assert.ok(md.includes('| noun-spoor | het spoor | iz | ray | - | - | слід | колія |'));
   });
 });

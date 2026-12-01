@@ -1,18 +1,19 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+import { REVIEW_LANGUAGES, isReviewLanguage, type ReviewLanguage } from './languages.ts';
 import { STAGES, loadStage, mergeStage } from './stage.ts';
 import { loadContent } from './validate.ts';
 
-export type MtLang = 'tr' | 'en';
-export const MT_LANGS: MtLang[] = ['tr', 'en'];
+export type MtLang = ReviewLanguage;
+export const MT_LANGS: readonly MtLang[] = REVIEW_LANGUAGES;
 export const DEFAULT_MAX_CHARS = 100_000;
 export const BATCH_SIZE = 50;
 export const RETRY_WAITS_MS = [1000, 2000, 4000];
 export const TIMEOUT_MS = 30_000;
 export const USAGE =
-  'Usage: npm run mt-check -- --ids id1,id2 [--dry-run] [--lang tr|en] [--release <n>] [--max-chars 100000]';
-export const TARGETS: Record<MtLang, string> = { tr: 'TR', en: 'EN-GB' };
+  `Usage: npm run mt-check -- --ids id1,id2 [--dry-run] [--lang ${REVIEW_LANGUAGES.join('|')}] [--release <n>] [--max-chars 100000]`;
+export const TARGETS: Record<MtLang, string> = { tr: 'TR', en: 'EN-GB', uk: 'UK' };
 
 export function endpointFor(key: string): string {
   return key.endsWith(':fx') ? 'https://api-free.deepl.com/v2/translate' : 'https://api.deepl.com/v2/translate';
@@ -254,6 +255,8 @@ export function renderReport(
   results: MtResult[],
 ): string {
   const ids = [...new Set(results.map((r) => r.id))];
+  // tr and en always get columns (as before); another language only when it has results.
+  const langs = MT_LANGS.filter((l) => l === 'tr' || l === 'en' || results.some((r) => r.lang === l));
   const find = (id: string, lang: MtLang) => results.find((r) => r.id === id && r.lang === lang);
   const lines = [
     `# DeepL second opinion ${meta.date}`,
@@ -262,16 +265,13 @@ export function renderReport(
     '',
     `${meta.label ?? `Release ${meta.version}`} · ${meta.chars} characters sent${meta.ids ? ` · rows: ${meta.ids.join(', ')}` : ''}`,
     '',
-    '| id | Dutch sent | our TR | DeepL TR | our EN | DeepL EN |',
-    '|---|---|---|---|---|---|',
+    `| id | Dutch sent | ${langs.flatMap((l) => [`our ${l.toUpperCase()}`, `DeepL ${l.toUpperCase()}`]).join(' | ')} |`,
+    `|---|---|${langs.map(() => '---|---|').join('')}`,
   ];
   for (const id of ids) {
-    const tr = find(id, 'tr');
-    const en = find(id, 'en');
-    const dutch = (tr ?? en)?.dutch ?? '';
-    lines.push(
-      `| ${[id, dutch, tr?.ours ?? '-', tr?.mt ?? '-', en?.ours ?? '-', en?.mt ?? '-'].map(cell).join(' | ')} |`,
-    );
+    const found = langs.map((l) => find(id, l));
+    const dutch = found.find((r) => r)?.dutch ?? '';
+    lines.push(`| ${[id, dutch, ...found.flatMap((r) => [r?.ours ?? '-', r?.mt ?? '-'])].map(cell).join(' | ')} |`);
   }
   return lines.join('\n') + '\n';
 }
@@ -309,7 +309,7 @@ export function parseArgs(argv: string[]): MtArgs {
   if (ids === undefined && !sentences) {
     throw new Error('--ids is required: mt-check reads only the rows the content editor marks for the owner');
   }
-  if (lang !== undefined && lang !== 'tr' && lang !== 'en') throw new Error('--lang must be tr or en');
+  if (lang !== undefined && !isReviewLanguage(lang)) throw new Error(`--lang must be ${REVIEW_LANGUAGES.join(' or ')}`);
   if (release !== undefined && !/^[1-9]\d*$/.test(release)) throw new Error('--release must be a positive integer');
   if (max !== undefined && !/^[1-9]\d*$/.test(max)) throw new Error('--max-chars must be a positive integer');
   return {

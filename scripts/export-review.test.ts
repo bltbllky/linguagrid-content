@@ -102,3 +102,18 @@ describe('sentence sheets', () => {
     );
   });
 });
+
+describe('exportReview for Ukrainian (T-425)', () => {
+  it('names the column ukrainian and shows the uk category title', () => {
+    const content = validContent();
+    content.translations.uk = {
+      lang: 'uk',
+      words: [{ word_id: 'noun-tandarts', text: 'зубний лікар', reviewed: true, review_source: 'roundtrip' }],
+      categories: [{ category_id: 'health', title: 'Здоровʼя' }],
+    };
+    assert.equal(
+      exportReview(content, 'A1', 'uk').split('\n').slice(0, 2).join('\n'),
+      'id,dutch,article,turkish,ukrainian,category,decision\nnoun-tandarts,tandarts,de,diş hekimi,зубний лікар,Здоровʼя,OK',
+    );
+  });
+});

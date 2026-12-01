@@ -360,3 +360,28 @@ describe('sentences (T-377)', () => {
     assert.equal(parse(r, 'sentences.json').length, 50);
   });
 });
+
+describe('buildRelease with a Ukrainian file (T-425)', () => {
+  const withUk = (reviewed: string[]) => {
+    const content = bilingual(both);
+    content.translations.uk = {
+      lang: 'uk',
+      words: both.map((id) => ({ word_id: id, text: id === 'noun-tandarts' ? 'зубний лікар' : 'ходити', reviewed: reviewed.includes(id) })),
+      categories: [{ category_id: 'health', title: 'Здоровʼя' }],
+    };
+    return content;
+  };
+
+  it('leaves uk out under the per-language minimums, even for a partial file', () => {
+    const release = build(withUk(['noun-tandarts']), { minimums: { A1: 2 }, allowPartial: false });
+    assert.deepEqual(release.manifest.languages, ['tr', 'en']);
+    assert.equal(release.files['translations-uk.json'], undefined);
+    assert.deepEqual(release.excluded, ['uk: A1: 1 reviewed translations (minimum 2)']);
+  });
+
+  it('includes uk once it meets the minimums', () => {
+    const release = build(withUk(both), { minimums: { A1: 2 }, allowPartial: false });
+    assert.deepEqual(release.manifest.languages, ['tr', 'en', 'uk']);
+    assert.equal(JSON.parse(release.files['translations-uk.json']).lang, 'uk');
+  });
+});

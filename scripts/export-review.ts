@@ -3,7 +3,7 @@ import type { SentenceStage } from './sentence-stage.ts';
 
 export const REVIEW_COLUMNS = ['id', 'dutch', 'article', 'turkish', 'category', 'decision'] as const;
 
-const LANGUAGE_NAMES: Record<string, string> = { en: 'english', ar: 'arabic' };
+const LANGUAGE_NAMES: Record<string, string> = { en: 'english', uk: 'ukrainian', ar: 'arabic' };
 
 /** Columns of a review sheet; another language adds its own column after the Turkish context. */
 export function reviewColumns(lang: string): string[] {
