@@ -1,9 +1,10 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
+import { REVIEW_LANGUAGES, isReviewLanguage } from '../languages.ts';
 import { releaseRows } from '../three-readers.ts';
 
 const USAGE =
-  'Usage: npm run three-readers -- --lang tr|en --result <result.csv> --findings <findings.csv> --deepl <rows.csv> [--other-findings <findings.csv>] [--hold id,id] [--dry-run]';
+  `Usage: npm run three-readers -- --lang ${REVIEW_LANGUAGES.join('|')} --result <result.csv> --findings <findings.csv> --deepl <rows.csv> [--other-findings <findings.csv>] [--hold id,id] [--dry-run]`;
 const args = process.argv.slice(2);
 const dryAt = args.indexOf('--dry-run');
 if (dryAt >= 0) args.splice(dryAt, 1);
@@ -21,7 +22,7 @@ const findingsFile = flag('--findings');
 const deeplFile = flag('--deepl');
 const otherFile = flag('--other-findings');
 const hold = flag('--hold');
-if (args.length > 0 || (lang !== 'tr' && lang !== 'en') || !resultFile || !findingsFile || !deeplFile) throw new Error(USAGE);
+if (args.length > 0 || !isReviewLanguage(lang) || !resultFile || !findingsFile || !deeplFile) throw new Error(USAGE);
 
 const read = (f: string) => readFileSync(f, 'utf8');
 const out = releaseRows({
