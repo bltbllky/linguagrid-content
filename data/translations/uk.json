@@ -10144,7 +10144,7 @@
     },
     {
       "word_id": "verb-weglaten",
-      "text": "пропускати",
+      "text": "опускати (слово)",
       "reviewed": false
     },
     {
@@ -11089,7 +11089,7 @@
     },
     {
       "word_id": "verb-inzamelen",
-      "text": "збирати (кошти, відходи)",
+      "text": "збирати (кошти чи відходи)",
       "reviewed": false
     },
     {
@@ -13135,6 +13135,1066 @@
     {
       "word_id": "verb-inplannen",
       "text": "вносити в розклад",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-strip",
+      "text": "комікс",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-filmen",
+      "text": "знімати на відео",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rock",
+      "text": "рок-музика",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-genre",
+      "text": "жанр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tent",
+      "text": "намет",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-marathon",
+      "text": "марафон",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-breien",
+      "text": "вʼязати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toneel",
+      "text": "драматичний театр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-amateur",
+      "text": "аматор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-carnaval",
+      "text": "карнавал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inspiratie",
+      "text": "натхнення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kroeg",
+      "text": "паб",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zang",
+      "text": "спів",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sporter",
+      "text": "спортсмен",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-biografie",
+      "text": "біографія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-musical",
+      "text": "мюзикл",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-poëzie",
+      "text": "поезія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-expositie",
+      "text": "виставка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-viool",
+      "text": "скрипка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gids",
+      "text": "гід",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wielrenner",
+      "text": "велогонщик",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gelijkspel",
+      "text": "нічия",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-recensie",
+      "text": "рецензія",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-juichen",
+      "text": "радісно вигукувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdpersoon",
+      "text": "головний герой",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-fotograferen",
+      "text": "фотографувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beoefenen",
+      "text": "займатися (спортом чи мистецтвом)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-melodie",
+      "text": "мелодія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-viering",
+      "text": "святкування",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zeilen",
+      "text": "ходити під вітрилом",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sprookje",
+      "text": "казка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dagboek",
+      "text": "особистий щоденник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-creativiteit",
+      "text": "креативність",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ritme",
+      "text": "ритм",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bijwonen",
+      "text": "бути присутнім",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beklimmen",
+      "text": "підійматися (на гору)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-komedie",
+      "text": "комедія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trofee",
+      "text": "трофей",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gokken",
+      "text": "грати в азартні ігри",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-danser",
+      "text": "танцюрист",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-poster",
+      "text": "плакат",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-entree",
+      "text": "вхідна плата",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-speeltuin",
+      "text": "дитячий майданчик",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-skiën",
+      "text": "кататися на лижах",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fotografie",
+      "text": "фотографія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sporthal",
+      "text": "спортивна зала",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-atletiek",
+      "text": "легка атлетика",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-applaus",
+      "text": "оплески",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-speelfilm",
+      "text": "художній фільм",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sponsor",
+      "text": "спонсор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rondleiding",
+      "text": "екскурсія",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-basketbal",
+      "text": "баскетбол",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pretpark",
+      "text": "парк розваг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-puzzel",
+      "text": "головоломка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fictie",
+      "text": "художня література",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schouwburg",
+      "text": "будівля театру",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hockey",
+      "text": "хокей",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-popmuziek",
+      "text": "поп-музика",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kamperen",
+      "text": "жити в наметі",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stabiel",
+      "text": "стабільний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bereikbaar",
+      "text": "досяжний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-buitengewoon",
+      "text": "надзвичайний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-permanent",
+      "text": "постійний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-realistisch",
+      "text": "реалістичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-neutraal",
+      "text": "нейтральний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nauwkeurig",
+      "text": "точний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-mild",
+      "text": "лагідний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-kunstmatig",
+      "text": "штучний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-volkomen",
+      "text": "цілковитий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-grof",
+      "text": "грубий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-waardevol",
+      "text": "цінний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onnodig",
+      "text": "непотрібний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dramatisch",
+      "text": "драматичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongelooflijk",
+      "text": "неймовірний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-fris",
+      "text": "свіжий (про повітря)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-identiek",
+      "text": "ідентичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-drastisch",
+      "text": "радикальний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-glad",
+      "text": "слизький",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vochtig",
+      "text": "вологий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-strikt",
+      "text": "строгий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-kaal",
+      "text": "лисий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verrassend",
+      "text": "несподіваний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-netjes",
+      "text": "акуратний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-steil",
+      "text": "стрімкий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-cruciaal",
+      "text": "вирішальний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-comfortabel",
+      "text": "комфортний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-passend",
+      "text": "відповідний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-slap",
+      "text": "млявий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verborgen",
+      "text": "прихований",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-spectaculair",
+      "text": "видовищний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-knap",
+      "text": "вродливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-privé",
+      "text": "приватний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onzichtbaar",
+      "text": "невидимий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ondiep",
+      "text": "мілкий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ouderwets",
+      "text": "старомодний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nuttig",
+      "text": "корисний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-intens",
+      "text": "інтенсивний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gaaf",
+      "text": "класний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eindeloos",
+      "text": "нескінченний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-soepel",
+      "text": "еластичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vlot",
+      "text": "плавний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-compact",
+      "text": "компактний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-heftig",
+      "text": "бурхливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongewoon",
+      "text": "незвичайний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-transparant",
+      "text": "прозорий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-abstract",
+      "text": "абстрактний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-levendig",
+      "text": "жвавий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-afgelegen",
+      "text": "віддалений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-tragisch",
+      "text": "трагічний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-krap",
+      "text": "тісний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-kleurrijk",
+      "text": "барвистий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-waardeloos",
+      "text": "нікчемний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verzorgd",
+      "text": "доглянутий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-consequent",
+      "text": "послідовний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vaag",
+      "text": "нечіткий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongeschikt",
+      "text": "непридатний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-begrijpelijk",
+      "text": "зрозумілий (кожному)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-matig",
+      "text": "помірний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-schaars",
+      "text": "дефіцитний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-alledaags",
+      "text": "повсякденний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-overdreven",
+      "text": "перебільшений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zinvol",
+      "text": "змістовний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onveilig",
+      "text": "ризикований",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-schuin",
+      "text": "похилий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-koel",
+      "text": "прохолодний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-elegant",
+      "text": "елегантний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-boeiend",
+      "text": "захоплюючий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verwarrend",
+      "text": "незрозумілий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-voorspelbaar",
+      "text": "передбачуваний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-informeel",
+      "text": "неформальний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onbelangrijk",
+      "text": "неважливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongevaarlijk",
+      "text": "нешкідливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-schattig",
+      "text": "милесенький",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vernielen",
+      "text": "нищити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-falen",
+      "text": "зазнавати невдачі",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-betrappen",
+      "text": "ловити на гарячому",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-splitsen",
+      "text": "розділяти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-voortzetten",
+      "text": "продовжувати (справу)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitzetten",
+      "text": "вимикати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitdelen",
+      "text": "роздавати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verraden",
+      "text": "зраджувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-slepen",
+      "text": "волочити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doorgeven",
+      "text": "передавати далі",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vasthouden",
+      "text": "міцно тримати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verschuiven",
+      "text": "зсувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-profiteren",
+      "text": "отримувати вигоду",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bewaken",
+      "text": "охороняти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tikken",
+      "text": "постукувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schudden",
+      "text": "трясти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vertragen",
+      "text": "сповільнювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verwarren",
+      "text": "плутати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tegenhouden",
+      "text": "стримувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-onderbreken",
+      "text": "переривати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-achtervolgen",
+      "text": "переслідувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-knippen",
+      "text": "різати ножицями",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-checken",
+      "text": "швидко перевіряти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schoppen",
+      "text": "копати (ногою)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opzoeken",
+      "text": "шукати інформацію",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-terechtkomen",
+      "text": "опинятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-neerleggen",
+      "text": "класти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bijten",
+      "text": "кусати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verkleinen",
+      "text": "зменшувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-loslaten",
+      "text": "відпускати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanzetten",
+      "text": "вмикати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-plakken",
+      "text": "клеїти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zwaaien",
+      "text": "махати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-volhouden",
+      "text": "витримувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bijhouden",
+      "text": "вести облік",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afmaken",
+      "text": "завершувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overwinnen",
+      "text": "долати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weghalen",
+      "text": "забирати геть",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitzoeken",
+      "text": "зʼясовувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-scheuren",
+      "text": "рвати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitvallen",
+      "text": "скасовуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitzien",
+      "text": "виглядати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-riskeren",
+      "text": "ризикувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-rondlopen",
+      "text": "походжати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-blussen",
+      "text": "гасити (вогонь)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-stapelen",
+      "text": "складати в стос",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tegenkomen",
+      "text": "випадково зустрічати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-omkeren",
+      "text": "перевертати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tillen",
+      "text": "підіймати (вантаж)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gillen",
+      "text": "верещати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overslaan",
+      "text": "пропускати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-glijden",
+      "text": "ковзати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitkiezen",
+      "text": "підбирати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-omvallen",
+      "text": "перекидатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitpakken",
+      "text": "розпаковувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-fluiten",
+      "text": "свистіти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spoelen",
+      "text": "полоскати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-stinken",
+      "text": "смердіти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanraken",
+      "text": "торкатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-scheren",
+      "text": "голити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aansteken",
+      "text": "запалювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weglopen",
+      "text": "іти геть",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitkijken",
+      "text": "остерігатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sorteren",
+      "text": "сортувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afpakken",
+      "text": "відбирати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-leunen",
+      "text": "спиратися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weggeven",
+      "text": "віддавати задарма",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aarzelen",
+      "text": "вагатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitlenen",
+      "text": "давати в позику",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vastzitten",
+      "text": "застрягати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vouwen",
+      "text": "згортати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-knikken",
+      "text": "кивати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inpakken",
+      "text": "пакувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-meevallen",
+      "text": "виявлятися кращим",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-losmaken",
+      "text": "послаблювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-struikelen",
+      "text": "спотикатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitproberen",
+      "text": "випробовувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vastmaken",
+      "text": "закріплювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tegenvallen",
+      "text": "розчаровувати",
       "reviewed": false
     }
   ],
