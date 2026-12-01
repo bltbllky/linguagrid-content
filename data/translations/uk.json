@@ -2920,6 +2920,11 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-regel",
+      "text": "правило",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-geschiedenis",
       "text": "історія",
       "reviewed": false
@@ -3210,6 +3215,86 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-gemeente",
+      "text": "муніципалітет",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-politie",
+      "text": "поліція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dienst",
+      "text": "послуга",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bank",
+      "text": "диван",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hulp",
+      "text": "допомога",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-agent",
+      "text": "поліцейський",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-advocaat",
+      "text": "адвокат",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-belasting",
+      "text": "податок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ambtenaar",
+      "text": "чиновник",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bibliotheek",
+      "text": "бібліотека",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boete",
+      "text": "штраф",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pakket",
+      "text": "посилка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitkering",
+      "text": "соціальна виплата",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-post",
+      "text": "пошта",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-paspoort",
+      "text": "паспорт",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-invullen",
+      "text": "заповнювати",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-woonplaats",
       "text": "місце проживання",
       "reviewed": false
@@ -3220,8 +3305,358 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-handtekening",
+      "text": "підпис",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kinderopvang",
+      "text": "дитячий садок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-formulier",
+      "text": "бланк",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-loket",
+      "text": "віконце обслуговування",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-postkantoor",
+      "text": "поштове відділення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-postbode",
+      "text": "листоноша",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kerk",
+      "text": "церква",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gebouw",
+      "text": "будівля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dorp",
+      "text": "село",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bereiken",
+      "text": "досягати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verlaten",
+      "text": "залишати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kilometer",
+      "text": "кілометр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-richting",
+      "text": "напрямок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-centrum",
+      "text": "центр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brug",
+      "text": "міст",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vliegtuig",
+      "text": "літак",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hotel",
+      "text": "готель",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buitenland",
+      "text": "закордон",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grens",
+      "text": "кордон",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kaart",
+      "text": "карта",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-route",
+      "text": "маршрут",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reis",
+      "text": "подорож",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdstad",
+      "text": "столиця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wijk",
+      "text": "квартал",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-passagier",
+      "text": "пасажир",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ingang",
+      "text": "вхід",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boot",
+      "text": "човен",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vertrek",
+      "text": "відправлення",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-fietsen",
+      "text": "їздити на велосипеді",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plein",
+      "text": "площа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-luchthaven",
+      "text": "аеропорт",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aankomen",
+      "text": "прибувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haven",
+      "text": "порт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tram",
+      "text": "трамвай",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verkeer",
+      "text": "дорожній рух",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aankomst",
+      "text": "прибуття",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-file",
+      "text": "затор",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gracht",
+      "text": "канал (міський)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-metro",
+      "text": "метро",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-parkeren",
+      "text": "паркуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-halte",
+      "text": "зупинка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-benzine",
+      "text": "бензин",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-garage",
+      "text": "гараж",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijbewijs",
+      "text": "водійське посвідчення",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overstappen",
+      "text": "робити пересадку",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitgang",
+      "text": "вихід",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koffer",
+      "text": "валіза",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taxi",
+      "text": "таксі",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-douane",
+      "text": "митниця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stoep",
+      "text": "тротуар",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitstappen",
+      "text": "виходити (з транспорту)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bagage",
+      "text": "багаж",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdstraat",
+      "text": "головна вулиця",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-procent",
+      "text": "відсоток",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verkopen",
+      "text": "продавати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-leveren",
+      "text": "доставляти",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kosten",
+      "text": "коштувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-product",
+      "text": "товар",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klant",
+      "text": "клієнт",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-keuze",
+      "text": "вибір",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rekening",
+      "text": "рахунок",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gratis",
+      "text": "безкоштовний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitgeven",
+      "text": "витрачати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boodschap",
+      "text": "звістка",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-winkelen",
+      "text": "ходити по магазинах",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-bestellen",
       "text": "замовляти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zak",
+      "text": "пакет",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reclame",
+      "text": "реклама",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sparen",
+      "text": "заощаджувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lenen",
+      "text": "позичати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cent",
+      "text": "цент",
       "reviewed": false
     },
     {
@@ -3230,8 +3665,183 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-cadeau",
+      "text": "подарунок",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-bestelling",
       "text": "замовлення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kassa",
+      "text": "каса",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verkoper",
+      "text": "продавець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-portemonnee",
+      "text": "гаманець",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-webwinkel",
+      "text": "інтернет-магазин",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-warenhuis",
+      "text": "універмаг",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uniform",
+      "text": "уніформа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handschoen",
+      "text": "рукавичка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-riem",
+      "text": "пасок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jas",
+      "text": "куртка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-horloge",
+      "text": "годинник (наручний)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jurk",
+      "text": "сукня",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schort",
+      "text": "фартух",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderbroek",
+      "text": "труси",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sok",
+      "text": "шкарпетка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wol",
+      "text": "вовна",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muts",
+      "text": "шапка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hemd",
+      "text": "майка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vest",
+      "text": "кофта",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kraag",
+      "text": "комір",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-armband",
+      "text": "браслет",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sjaal",
+      "text": "шарф",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kous",
+      "text": "панчоха",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bruiloft",
+      "text": "весілля",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-papa",
+      "text": "тато",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nicht",
+      "text": "двоюрідна сестра",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geliefde",
+      "text": "кохана людина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bruid",
+      "text": "наречена",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huisvrouw",
+      "text": "домогосподарка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toerist",
+      "text": "турист",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-camping",
+      "text": "кемпінг",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-reserveren",
+      "text": "бронювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-paraplu",
+      "text": "парасолька",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vriendschap",
+      "text": "дружба",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pech",
+      "text": "невдача",
       "reviewed": false
     },
     {
@@ -3245,6 +3855,11 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-bericht",
+      "text": "повідомлення",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-vertalen",
       "text": "перекладати",
       "reviewed": false
@@ -3252,6 +3867,16 @@
     {
       "word_id": "verb-uitleggen",
       "text": "пояснювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-mailen",
+      "text": "надсилати імейл",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-envelop",
+      "text": "конверт",
       "reviewed": false
     },
     {
@@ -3715,6 +4340,351 @@
       "reviewed": false
     },
     {
+      "word_id": "adj-geldig",
+      "text": "дійсний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brand",
+      "text": "пожежа",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verplicht",
+      "text": "обовʼязковий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-document",
+      "text": "документ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verlengen",
+      "text": "подовжувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-code",
+      "text": "код",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brandweer",
+      "text": "пожежна служба",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanvragen",
+      "text": "подавати заяву",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plaats",
+      "text": "місце",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meter",
+      "text": "метр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afstand",
+      "text": "відстань",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toren",
+      "text": "вежа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schip",
+      "text": "корабель",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-motor",
+      "text": "двигун",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-snelheid",
+      "text": "швидкість",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoek",
+      "text": "кут",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kanaal",
+      "text": "канал (судноплавний)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stuur",
+      "text": "кермо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tunnel",
+      "text": "тунель",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlucht",
+      "text": "рейс",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-snelweg",
+      "text": "автомагістраль",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrachtwagen",
+      "text": "вантажівка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bestemming",
+      "text": "пункт призначення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bocht",
+      "text": "поворот",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dichtbij",
+      "text": "близький",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vertraging",
+      "text": "затримка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-piloot",
+      "text": "пілот",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-perron",
+      "text": "платформа",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ticket",
+      "text": "квиток",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rit",
+      "text": "поїздка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pijl",
+      "text": "стрілка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kruispunt",
+      "text": "перехрестя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laan",
+      "text": "алея",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kade",
+      "text": "набережна",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rem",
+      "text": "гальмо",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-straatnaam",
+      "text": "назва вулиці",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stuk",
+      "text": "шматок",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-helft",
+      "text": "половина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bedrag",
+      "text": "сума",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanbieden",
+      "text": "пропонувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-goud",
+      "text": "золото",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-centimeter",
+      "text": "сантиметр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-merk",
+      "text": "бренд",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kilogram",
+      "text": "кілограм",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rij",
+      "text": "ряд",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lening",
+      "text": "позика",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-millimeter",
+      "text": "міліметр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gram",
+      "text": "грам",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-liter",
+      "text": "літр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-betaling",
+      "text": "оплата",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zilver",
+      "text": "срібло",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aankoop",
+      "text": "покупка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-luxe",
+      "text": "розкіш",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pond",
+      "text": "фунт (500 г)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bon",
+      "text": "чек",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-automaat",
+      "text": "торговий автомат",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pak",
+      "text": "костюм",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlek",
+      "text": "пляма",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-das",
+      "text": "краватка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pet",
+      "text": "кепка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-groep",
+      "text": "група",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lengte",
+      "text": "зріст",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bezoeker",
+      "text": "відвідувач",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-partner",
+      "text": "партнер",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bijnaam",
+      "text": "прізвисько",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-echtpaar",
+      "text": "подружжя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weduwe",
+      "text": "вдова",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tiener",
+      "text": "підліток",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stap",
+      "text": "крок",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-eeuw",
       "text": "століття",
       "reviewed": false
@@ -3765,6 +4735,21 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-huisnummer",
+      "text": "номер будинку",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-postcode",
+      "text": "поштовий індекс",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kapper",
+      "text": "перукар",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-tandarts",
       "text": "стоматолог",
       "reviewed": false
@@ -3777,6 +4762,21 @@
     {
       "word_id": "noun-laptop",
       "text": "ноутбук",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-achternaam",
+      "text": "прізвище",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voornaam",
+      "text": "імʼя (не прізвище)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kleinkind",
+      "text": "онук",
       "reviewed": false
     },
     {
@@ -3802,6 +4802,16 @@
     {
       "word_id": "noun-koekje",
       "text": "печиво",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trui",
+      "text": "светр",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoed",
+      "text": "капелюх",
       "reviewed": false
     }
   ],
