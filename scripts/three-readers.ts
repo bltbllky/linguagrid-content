@@ -19,9 +19,11 @@ export interface ReleaseOutput {
 
 export const RELEASED = 'Released: three readers agree (ADR-019).';
 
-const COLUMNS = {
+// The pivot of a language other than tr and en is an English back-translation (README, "Review flow per language").
+const COLUMNS: Record<SameLang, { field: string; current: string; pivot: string; blind: string }> = {
   tr: { field: 'text', current: 'tr_existing', pivot: 'tr_blind', blind: 'tr_blind_nl' },
   en: { field: 'english', current: 'en_existing', pivot: 'en_blind_tr', blind: 'en_blind_nl' },
+  uk: { field: 'ukrainian', current: 'uk_existing', pivot: 'uk_blind_en', blind: 'uk_blind_nl' },
 };
 
 const quote = (v: string) => (/[",\r\n]/.test(v) ? `"${v.replaceAll('"', '""')}"` : v);

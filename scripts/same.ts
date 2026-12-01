@@ -1,4 +1,6 @@
-export type SameLang = 'tr' | 'en';
+import type { ReviewLanguage } from './languages.ts';
+
+export type SameLang = ReviewLanguage;
 
 /** ADR-019 rule 2: the alternatives of a prompt text, normalised, for the three-reader agreement. */
 export function headWords(text: string, lang: SameLang): string[] {

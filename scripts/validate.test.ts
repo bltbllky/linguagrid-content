@@ -405,3 +405,43 @@ describe('repository data', () => {
     assert.deepEqual(content, withLegacyTurkish(content));
   });
 });
+
+describe('validateContent for Ukrainian (T-425)', () => {
+  const ukContent = (words: string[], title = 'Здоровʼя') => {
+    const content = validContent();
+    content.translations.uk = {
+      lang: 'uk',
+      words: [
+        { word_id: 'noun-tandarts', text: words[0], reviewed: true, review_source: 'roundtrip' },
+        { word_id: 'verb-lopen', text: words[1], reviewed: false },
+      ],
+      categories: [{ category_id: 'health', title }],
+    };
+    return content;
+  };
+
+  it('accepts a uk file of the same shape as en, with the U+02BC apostrophe', () => {
+    assert.deepEqual(validateContent(ukContent(['зубний лікар', 'мʼята'])), []);
+  });
+
+  it('rejects U+0027 and U+2019 in a uk word text and a uk category title', () => {
+    const errors = validateContent(ukContent(["м'ята", 'ходити'], 'Здоров’я'));
+    assert.equal(errors.length, 2);
+    assert.match(errors[0], /^translations\/uk: noun-tandarts: text: apostrophe must be U\+02BC/);
+    assert.match(errors[1], /^translations\/uk: health: title: apostrophe must be U\+02BC/);
+    assert.equal(validateContent(ukContent(['м’ята', 'ходити'])).length, 1);
+  });
+
+  it('keeps one prompt per word and flags case-only pairs per language', () => {
+    const dup = ukContent(['ходити', 'ходити']);
+    dup.translations.uk!.words.push({ word_id: 'noun-tandarts', text: 'x', reviewed: false });
+    assert.ok(validateContent(dup).includes('translations/uk: noun-tandarts: duplicate word id'));
+    assert.ok(validateContent(ukContent(['Ходити', 'ходити'])).some((e) => e.includes('translations/uk: noun-tandarts, verb-lopen: texts differ only in case')));
+  });
+
+  it('does not apply the uk apostrophe rule to en', () => {
+    const content = validContent();
+    content.translations.en = { lang: 'en', words: [{ word_id: 'noun-tandarts', text: "dentist's", reviewed: true, review_source: 'owner' }], categories: [] };
+    assert.deepEqual(validateContent(content), []);
+  });
+});

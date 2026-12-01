@@ -196,3 +196,17 @@ describe('releaseRows', () => {
     assert.equal(after.translations.tr.words[1].reviewed, false);
   });
 });
+
+describe('releaseRows for Ukrainian (T-425)', () => {
+  it('releases uk rows from the uk columns, with an English pivot and no article column', () => {
+    const head = 'id,dutch,en,uk_existing,uk_blind_en,class,reason,uk_blind_nl,class_nl,precheck,verdict';
+    const row = ['noun-munt', 'nl', 'mint', 'мʼята', 'мʼята', 'match', 'why', 'мʼята', 'match', '', 'owner'].map(q).join(',');
+    const o = releaseRows({
+      lang: 'uk',
+      result: csv(head, row),
+      findings: csv(F_HEAD, finding('noun-munt', 'ukrainian')),
+      deepl: deepl(['noun-munt', 'uk', 'мʼята']),
+    });
+    assert.deepEqual(o.released, ['noun-munt']);
+  });
+});
