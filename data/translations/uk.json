@@ -2805,6 +2805,11 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-stress",
+      "text": "стрес",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-hoesten",
       "text": "кашляти",
       "reviewed": false
@@ -2957,6 +2962,11 @@
     {
       "word_id": "noun-plan",
       "text": "план",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fout",
+      "text": "помилка",
       "reviewed": false
     },
     {
@@ -3900,6 +3910,11 @@
       "reviewed": false
     },
     {
+      "word_id": "noun-verrassing",
+      "text": "сюрприз",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-uitgaan",
       "text": "ходити розважатися",
       "reviewed": false
@@ -4215,8 +4230,123 @@
       "reviewed": false
     },
     {
+      "word_id": "adj-alleen",
+      "text": "сам (без інших)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lief",
+      "text": "милий",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hopen",
+      "text": "сподіватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-liefde",
+      "text": "кохання",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-angst",
+      "text": "страх",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lachen",
+      "text": "сміятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-trots",
+      "text": "гордий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geluk",
+      "text": "щастя",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gevoelig",
+      "text": "чутливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plezier",
+      "text": "задоволення",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gezellig",
+      "text": "затишний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vrolijk",
+      "text": "веселий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-droom",
+      "text": "сновидіння",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-vriendschap",
       "text": "дружба",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-huilen",
+      "text": "плакати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-spannend",
+      "text": "захопливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verliefd",
+      "text": "закоханий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eenzaam",
+      "text": "самотній",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vervelen",
+      "text": "нудьгувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verdriet",
+      "text": "смуток",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bezorgd",
+      "text": "стурбований",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongelukkig",
+      "text": "нещасливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dankbaar",
+      "text": "вдячний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-saai",
+      "text": "нудний",
       "reviewed": false
     },
     {
@@ -4225,13 +4355,273 @@
       "reviewed": false
     },
     {
+      "word_id": "adj-jaloers",
+      "text": "ревнивий",
+      "reviewed": false
+    },
+    {
       "word_id": "verb-ontspannen",
       "text": "розслаблятися",
       "reviewed": false
     },
     {
+      "word_id": "adj-verdrietig",
+      "text": "сумний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verbaasd",
+      "text": "здивований",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kus",
+      "text": "поцілунок",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nieuwsgierig",
+      "text": "допитливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lach",
+      "text": "сміх",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nerveus",
+      "text": "нервовий",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zuchten",
+      "text": "зітхати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-echt",
+      "text": "справжній",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-waar",
+      "text": "правдивий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-mogelijk",
+      "text": "можливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verschillend",
+      "text": "різний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nodig",
+      "text": "потрібний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-belangrijk",
+      "text": "важливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zeker",
+      "text": "впевнений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eigen",
+      "text": "власний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-duidelijk",
+      "text": "зрозумілий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-erg",
+      "text": "дуже поганий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-natuurlijk",
+      "text": "природний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bekend",
+      "text": "відомий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-juist",
+      "text": "правильний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zwaar",
+      "text": "важкий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vol",
+      "text": "повний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bijzonder",
+      "text": "особливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vrij",
+      "text": "вільний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-sterk",
+      "text": "сильний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-open",
+      "text": "відкритий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-druk",
+      "text": "напружений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-veilig",
+      "text": "безпечний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-klaar",
+      "text": "готовий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-hard",
+      "text": "твердий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stil",
+      "text": "тихий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-leeg",
+      "text": "порожній",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dicht",
+      "text": "закритий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-donker",
+      "text": "темний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gevaarlijk",
+      "text": "небезпечний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rustig",
+      "text": "спокійний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-fijn",
+      "text": "славний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-interessant",
+      "text": "цікавий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eerlijk",
+      "text": "чесний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vreemd",
+      "text": "дивний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geweldig",
+      "text": "чудесний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-handig",
+      "text": "зручний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-kapot",
+      "text": "зламаний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verkeerd",
+      "text": "неправильний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-aardig",
+      "text": "добрий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zacht",
+      "text": "мʼякий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-grappig",
+      "text": "смішний",
+      "reviewed": false
+    },
+    {
       "word_id": "adj-droog",
       "text": "сухий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dun",
+      "text": "тонкий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vies",
+      "text": "брудний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ingewikkeld",
+      "text": "заплутаний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lelijk",
+      "text": "потворний",
       "reviewed": false
     },
     {
@@ -5615,6 +6005,366 @@
       "reviewed": false
     },
     {
+      "word_id": "verb-geloven",
+      "text": "вірити",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-durven",
+      "text": "наважуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-genieten",
+      "text": "насолоджуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gevoel",
+      "text": "почуття",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-twijfelen",
+      "text": "сумніватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herinnering",
+      "text": "спогад",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verrassen",
+      "text": "дивувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sfeer",
+      "text": "атмосфера",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-dromen",
+      "text": "бачити сни",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-jammer",
+      "text": "шкода",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onzeker",
+      "text": "невпевнений",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schrikken",
+      "text": "лякатися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schelen",
+      "text": "мати значення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-emotie",
+      "text": "емоція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-humor",
+      "text": "гумор",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-haten",
+      "text": "ненавидіти",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vreselijk",
+      "text": "жахливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eng",
+      "text": "страшний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-actief",
+      "text": "активний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-enorm",
+      "text": "величезний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoogte",
+      "text": "висота",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-breed",
+      "text": "широкий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vlak",
+      "text": "плаский",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-midden",
+      "text": "середина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kant",
+      "text": "бік",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gemiddeld",
+      "text": "середній",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gelijk",
+      "text": "рівний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verschil",
+      "text": "різниця",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-serieus",
+      "text": "серйозний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gevaar",
+      "text": "небезпека",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-los",
+      "text": "незакріплений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dubbel",
+      "text": "подвійний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onbekend",
+      "text": "невідомий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-streng",
+      "text": "суворий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-redelijk",
+      "text": "прийнятний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-automatisch",
+      "text": "автоматичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stevig",
+      "text": "міцний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-uniek",
+      "text": "унікальний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-typisch",
+      "text": "типовий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-slim",
+      "text": "розумний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zwak",
+      "text": "слабкий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dom",
+      "text": "дурний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vierkant",
+      "text": "квадратний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-logisch",
+      "text": "логічний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-praktisch",
+      "text": "практичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-helder",
+      "text": "ясний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-smal",
+      "text": "вузький",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-streep",
+      "text": "смужка",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vals",
+      "text": "фальшивий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-apart",
+      "text": "окремий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-beroemd",
+      "text": "знаменитий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-toevallig",
+      "text": "випадковий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-voorzichtig",
+      "text": "обережний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-kwijt",
+      "text": "загублений",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-betrouwbaar",
+      "text": "надійний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-uitstekend",
+      "text": "відмінний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-creatief",
+      "text": "творчий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-scherp",
+      "text": "гострий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-achterkant",
+      "text": "задня частина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-breedte",
+      "text": "ширина",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verstandig",
+      "text": "розсудливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-agressief",
+      "text": "агресивний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderkant",
+      "text": "низ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stiekem",
+      "text": "потайки",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-belachelijk",
+      "text": "безглуздий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorkant",
+      "text": "передня частина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bovenkant",
+      "text": "верх",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lui",
+      "text": "лінивий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buitenkant",
+      "text": "зовнішній бік",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-binnenkant",
+      "text": "внутрішній бік",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cirkel",
+      "text": "коло",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-keurig",
+      "text": "охайний",
+      "reviewed": false
+    },
+    {
       "word_id": "noun-stap",
       "text": "крок",
       "reviewed": false
@@ -5772,6 +6522,16 @@
     {
       "word_id": "noun-eend",
       "text": "качка",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vriendelijk",
+      "text": "привітний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vervelend",
+      "text": "набридливий",
       "reviewed": false
     }
   ],
