@@ -12,7 +12,7 @@ export const BATCH_SIZE = 50;
 export const RETRY_WAITS_MS = [1000, 2000, 4000];
 export const TIMEOUT_MS = 30_000;
 export const USAGE =
-  `Usage: npm run mt-check -- --ids id1,id2 [--dry-run] [--lang ${REVIEW_LANGUAGES.join('|')}] [--release <n>] [--max-chars 100000]`;
+  `Usage: npm run mt-check -- --ids id1,id2 [--dry-run] [--lang ${REVIEW_LANGUAGES.join('|')}] [--release <n> | --stage <name> | --live] [--max-chars 100000]`;
 export const TARGETS: Record<MtLang, string> = { tr: 'TR', en: 'EN-GB', uk: 'UK' };
 
 /** The languages a run covers by default: tr and en always (a missing file warns), any other only when the release has texts for it. */
@@ -83,6 +83,17 @@ export function loadStageRelease(root: string, name = 'b1'): Release {
     annotations: merged.annotations.filter((a) => ids.has(a.word_id)),
     translations,
   };
+}
+
+/** The live working data as a release (T-425): every word and text in data/, released or not, reviewed or not. */
+export function loadLiveRelease(root: string): Release {
+  const c = loadContent(root);
+  const translations: Release['translations'] = {};
+  for (const lang of MT_LANGS) {
+    const file = c.translations[lang];
+    if (file) translations[lang] = file.words;
+  }
+  return { version: c.manifest.content_version, words: c.words, annotations: c.annotations, translations };
 }
 
 /** The A1/A2 sentences as a release (version 0, T-446): the Dutch sentence is the "lemma", so buildRows adds no article. */
@@ -286,6 +297,7 @@ export interface MtArgs {
   lang?: MtLang;
   release?: number;
   stage?: string;
+  live?: boolean;
   ids: string[];
   cap: number;
 }
@@ -294,6 +306,8 @@ export function parseArgs(argv: string[]): MtArgs {
   const args = [...argv];
   const dryAt = args.indexOf('--dry-run');
   if (dryAt >= 0) args.splice(dryAt, 1);
+  const liveAt = args.indexOf('--live');
+  if (liveAt >= 0) args.splice(liveAt, 1);
   const flag = (name: string): string | undefined => {
     const at = args.indexOf(name);
     if (at < 0) return undefined;
@@ -308,6 +322,7 @@ export function parseArgs(argv: string[]): MtArgs {
   const ids = flag('--ids');
   const max = flag('--max-chars');
   if (args.length > 0) throw new Error(USAGE);
+  if (liveAt >= 0 && (stage !== undefined || release !== undefined)) throw new Error('use either --live, --stage or --release');
   if (stage !== undefined && release !== undefined) throw new Error('use either --stage or --release');
   const sentences = stage === 'sentences';
   if (stage !== undefined && !sentences && !Object.hasOwn(STAGES, stage)) throw new Error('--stage must be b1, a1a2 or b2');
@@ -322,6 +337,7 @@ export function parseArgs(argv: string[]): MtArgs {
     lang: lang as MtLang | undefined,
     release: release ? Number(release) : undefined,
     ...(stage === undefined ? {} : { stage }),
+    ...(liveAt >= 0 ? { live: true } : {}),
     ids: ids === undefined ? [] : ids.split(',').map((i) => i.trim()),
     cap: max ? Number(max) : DEFAULT_MAX_CHARS,
   };

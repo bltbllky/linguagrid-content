@@ -8,6 +8,7 @@ import {
   csvPath,
   liveKey,
   parseArgs,
+  loadLiveRelease,
   loadRelease,
   loadSentenceRelease,
   loadStageRelease,
@@ -22,15 +23,17 @@ import {
 } from '../mt-check.ts';
 
 const root = join(import.meta.dirname, '..', '..');
-const { dryRun, lang: langArg, release: releaseArg, stage, ids, cap } = parseArgs(process.argv.slice(2));
+const { dryRun, lang: langArg, release: releaseArg, stage, live, ids, cap } = parseArgs(process.argv.slice(2));
 
 const sentences = stage === 'sentences';
 const release = sentences
   ? loadSentenceRelease(root)
-  : stage
-    ? loadStageRelease(root, stage)
-    : loadRelease(root, releaseArg);
-const label = stage ? `Stage ${stage}` : `Release ${release.version}`;
+  : live
+    ? loadLiveRelease(root)
+    : stage
+      ? loadStageRelease(root, stage)
+      : loadRelease(root, releaseArg);
+const label = live ? 'Live data' : stage ? `Stage ${stage}` : `Release ${release.version}`;
 const only = ids.length ? ids : undefined; // sentences: no --ids means every row
 const langs: MtLang[] = langArg ? [langArg] : defaultLangs(release.translations);
 const rows: Partial<Record<MtLang, MtRow[]>> = {};

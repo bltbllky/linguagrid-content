@@ -14,6 +14,7 @@ import {
   csvPath,
   endpointFor,
   liveKey,
+  loadLiveRelease,
   loadRelease,
   loadSentenceRelease,
   loadStageRelease,
@@ -604,5 +605,42 @@ describe('defaultLangs (T-425)', () => {
     assert.deepEqual(defaultLangs({}), ['tr', 'en']);
     assert.deepEqual(defaultLangs({ tr: [] }), ['tr', 'en']);
     assert.deepEqual(defaultLangs({ tr: [], uk: [] }), ['tr', 'en', 'uk']);
+  });
+});
+
+describe('--live (T-425)', () => {
+  /** stageFixture plus an unreviewed uk file for the live word, as before a release carries it. */
+  function liveFixture(): string {
+    const root = stageFixture();
+    writeFileSync(
+      join(root, 'data/translations/uk.json'),
+      JSON.stringify({ lang: 'uk', words: [{ word_id: 'noun-tandarts', text: 'стоматолог', reviewed: false }], categories: [] }),
+    );
+    return root;
+  }
+
+  it('reads the live words and unreleased, unreviewed texts, not the stage', () => {
+    const r = loadLiveRelease(liveFixture());
+    assert.deepEqual(r.words.map((w) => w.id), ['noun-tandarts']);
+    assert.equal(r.version, 1);
+    assert.deepEqual(buildRows(r, 'uk', ['noun-tandarts']), [{ id: 'noun-tandarts', dutch: 'tandarts', ours: 'стоматолог' }]);
+    assert.deepEqual(defaultLangs(r.translations), ['tr', 'en', 'uk']);
+    assert.throws(() => buildRows(r, 'uk', ['noun-x']), /Unknown word id: noun-x/);
+  });
+
+  it('parses --live, keeps --ids required, and refuses --stage and --release with it', () => {
+    assert.equal(parseArgs(['--live', '--ids', 'a', '--lang', 'uk']).live, true);
+    assert.equal('live' in parseArgs(['--ids', 'a']), false);
+    assert.throws(() => parseArgs(['--live']), /--ids is required/);
+    assert.throws(() => parseArgs(['--live', '--ids', 'a', '--stage', 'b1']), { message: 'use either --live, --stage or --release' });
+    assert.throws(() => parseArgs(['--live', '--ids', 'a', '--release', '3']), { message: 'use either --live, --stage or --release' });
+    assert.throws(() => parseArgs(['--live', '--stage', 'sentences']), { message: 'use either --live, --stage or --release' });
+  });
+
+  it('sends the live Dutch to the fake fetch and reads back the uk reading', async () => {
+    const r = loadLiveRelease(liveFixture());
+    const rows = { uk: buildRows(r, 'uk', ['noun-tandarts']) };
+    const { results } = await runCheck(rows, { key: 'k', fetch: mockFetch({ 'UK:tandarts': 'зубний лікар' }), cap: 100 });
+    assert.deepEqual(results.map((x) => [x.lang, x.ours, x.mt]), [['uk', 'стоматолог', 'зубний лікар']]);
   });
 });
