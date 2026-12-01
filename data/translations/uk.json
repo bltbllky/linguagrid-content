@@ -10059,7 +10059,7 @@
     },
     {
       "word_id": "noun-grafiek",
-      "text": "графік",
+      "text": "діаграма",
       "reviewed": false
     },
     {
@@ -11684,7 +11684,7 @@
     },
     {
       "word_id": "verb-ruilen",
-      "text": "обмінюватися",
+      "text": "мінятися",
       "reviewed": false
     },
     {
@@ -12335,6 +12335,806 @@
     {
       "word_id": "noun-peuter",
       "text": "малюк",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-discipline",
+      "text": "дисципліна",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zielig",
+      "text": "жалюгідний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gewoonte",
+      "text": "звичка",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-benieuwd",
+      "text": "зацікавлений",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verwarring",
+      "text": "плутанина",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-moed",
+      "text": "мужність",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-spontaan",
+      "text": "спонтанний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stilte",
+      "text": "тиша",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hekel",
+      "text": "неприязнь",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-oprecht",
+      "text": "щирий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haat",
+      "text": "ненависть",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stoer",
+      "text": "крутий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gemeen",
+      "text": "підлий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-frustratie",
+      "text": "фрустрація",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-romantisch",
+      "text": "романтичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bescheiden",
+      "text": "скромний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geliefd",
+      "text": "улюблений",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kwetsen",
+      "text": "ранити (почуття)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-passie",
+      "text": "пристрасть",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bewonderen",
+      "text": "захоплюватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stom",
+      "text": "дурнуватий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wantrouwen",
+      "text": "недовіра",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verbazing",
+      "text": "подив",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fantasie",
+      "text": "уява",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geduld",
+      "text": "терпіння",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vijandig",
+      "text": "ворожий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spijt",
+      "text": "жаль",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-enthousiasme",
+      "text": "ентузіазм",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schrik",
+      "text": "переляк",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-somber",
+      "text": "похмурий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eenzaamheid",
+      "text": "самотність",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-naïef",
+      "text": "наївний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-fanatiek",
+      "text": "фанатичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verward",
+      "text": "розгублений",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mentaliteit",
+      "text": "менталітет",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-optimistisch",
+      "text": "оптимістичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dapper",
+      "text": "хоробрий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-medelijden",
+      "text": "співчуття",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ontevreden",
+      "text": "незадоволений",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woede",
+      "text": "гнів",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-alert",
+      "text": "пильний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gerust",
+      "text": "заспокоєний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-traan",
+      "text": "сльоза",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-braaf",
+      "text": "слухняний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-arrogant",
+      "text": "зарозумілий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wanhopig",
+      "text": "зневірений",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nachtmerrie",
+      "text": "кошмар",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ergernis",
+      "text": "роздратування",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leugenaar",
+      "text": "брехун",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-troosten",
+      "text": "втішати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wreed",
+      "text": "жорстокий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schaamte",
+      "text": "сором",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-sympathiek",
+      "text": "симпатичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-loyaal",
+      "text": "відданий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onhandig",
+      "text": "незграбний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-asociaal",
+      "text": "асоціальний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nuchter",
+      "text": "тверезомислячий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onrustig",
+      "text": "неспокійний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-slordig",
+      "text": "неохайний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jaloezie",
+      "text": "ревнощі",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-brutaal",
+      "text": "зухвалий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verlegen",
+      "text": "соромʼязливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-egoïstisch",
+      "text": "егоїстичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-terughoudend",
+      "text": "стриманий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verveling",
+      "text": "нудьга",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opluchting",
+      "text": "полегшення",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-hopeloos",
+      "text": "безнадійний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schuldgevoel",
+      "text": "почуття провини",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-irriteren",
+      "text": "дратувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gespannen",
+      "text": "знервований",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gezelligheid",
+      "text": "затишок",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-tolerant",
+      "text": "толерантний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kalmeren",
+      "text": "заспокоюватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-glimlach",
+      "text": "усмішка",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eerlijkheid",
+      "text": "чесність",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-charmant",
+      "text": "чарівний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toespraak",
+      "text": "промова",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-noodzaak",
+      "text": "необхідність",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-toegeven",
+      "text": "визнавати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dialect",
+      "text": "діалект",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zwijgen",
+      "text": "мовчати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beledigen",
+      "text": "ображати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mededeling",
+      "text": "сповіщення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitdrukking",
+      "text": "вираз",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-objectief",
+      "text": "обʼєктивний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderscheid",
+      "text": "відмінність",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-overtuiging",
+      "text": "переконання",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bekritiseren",
+      "text": "критикувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-relevant",
+      "text": "доречний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onterecht",
+      "text": "безпідставний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dialoog",
+      "text": "діалог",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oordeel",
+      "text": "судження",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spreker",
+      "text": "доповідач",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanraden",
+      "text": "радити",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-accent",
+      "text": "акцент",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bewering",
+      "text": "твердження",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-formuleren",
+      "text": "формулювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-suggestie",
+      "text": "пропозиція",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aanbeveling",
+      "text": "рекомендація",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-compromis",
+      "text": "компроміс",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitdrukken",
+      "text": "висловлювати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overdrijven",
+      "text": "перебільшувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanmoedigen",
+      "text": "заохочувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schelden",
+      "text": "лаятися",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taalgebruik",
+      "text": "вживання мови",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toelichting",
+      "text": "розʼяснення",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-misverstand",
+      "text": "непорозуміння",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opinie",
+      "text": "погляд",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ironisch",
+      "text": "іронічний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-telefonisch",
+      "text": "телефонний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-instemmen",
+      "text": "погоджуватися",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitwisselen",
+      "text": "обмінюватися (думками)",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-betwijfelen",
+      "text": "ставити під сумнів",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-telefoontje",
+      "text": "телефонний дзвінок",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-discussiëren",
+      "text": "дискутувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-compliment",
+      "text": "комплімент",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-omschrijving",
+      "text": "опис",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zeuren",
+      "text": "нити",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-schandalig",
+      "text": "ганебний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-redeneren",
+      "text": "міркувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afraden",
+      "text": "відраджувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-oneens",
+      "text": "незгодний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gebaar",
+      "text": "жест",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dilemma",
+      "text": "дилема",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kletsen",
+      "text": "базікати",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onacceptabel",
+      "text": "неприйнятний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-sceptisch",
+      "text": "скептичний",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-oneerlijk",
+      "text": "несправедливий",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-fluisteren",
+      "text": "шепотіти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-volgorde",
+      "text": "послідовність",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eenmalig",
+      "text": "одноразовий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-planning",
+      "text": "планування",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijdstip",
+      "text": "момент часу",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrijdagavond",
+      "text": "вечір пʼятниці",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijdperk",
+      "text": "епоха",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dringend",
+      "text": "терміновий",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zondagavond",
+      "text": "вечір неділі",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gelijktijdig",
+      "text": "одночасний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doorbrengen",
+      "text": "проводити (час)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haast",
+      "text": "поспіх",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afwisselen",
+      "text": "чергувати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-middernacht",
+      "text": "опівніч",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-tijdig",
+      "text": "своєчасний",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bevestiging",
+      "text": "підтвердження",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jaartal",
+      "text": "рік (цифрами)",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schema",
+      "text": "графік",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zondagmiddag",
+      "text": "неділя по обіді",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voornemen",
+      "text": "намір",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-namiddag",
+      "text": "надвечірʼя",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-etmaal",
+      "text": "доба",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-halfjaar",
+      "text": "півроку",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wachttijd",
+      "text": "час очікування",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afzeggen",
+      "text": "відміняти",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-poos",
+      "text": "деякий час",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-routine",
+      "text": "рутина",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-doordeweeks",
+      "text": "буденний",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opschieten",
+      "text": "поспішати",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rooster",
+      "text": "розклад",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kalenderjaar",
+      "text": "календарний рік",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inplannen",
+      "text": "вносити в розклад",
       "reviewed": false
     }
   ],
