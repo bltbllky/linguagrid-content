@@ -9,8 +9,8 @@ and no release holds NT2Lex data; `data/words.json` is empty.
 ## LinguaGrid annotations and translations — `data/annotations.json`, `data/categories.json`, `data/translations/*.json`, `data/words-own.json`, `data/b2/*`
 
 De/het articles and categories (`data/annotations.json`, `data/categories.json`, ADR-009) and the translations of the prompts and
-category titles, one file per learner language (`data/translations/<lang>.json`, for example `data/translations/tr.json` for
-Turkish, ADR-011), are our own data: written by the LinguaGrid project and reviewed by a human. They are also published under
+category titles, one file per learner language (`data/translations/<lang>.json`: `data/translations/tr.json` for
+Turkish, `data/translations/en.json` for English and `data/translations/uk.json` for Ukrainian; ADR-011, ADR-029), are our own data: written by the LinguaGrid project and reviewed by a human. They are also published under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 This repository is the unrestricted copy of all licensed content distributed in the LinguaGrid app.
