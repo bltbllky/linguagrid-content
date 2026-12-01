@@ -1,14 +1,14 @@
-"id","dutch","field","current","suggestion","reason","severity"
-"noun-naam","naam","article","de","de","keep ""de"" (dictionary: de naam); no text change. blind guess het, our article de (de naam is correct); the Ukrainian text is fine","unsure"
-"noun-lid","lid","ukrainian","член","член (клубу)","""член"" alone can be read as a body part; add a club gloss. ""член"" also means a body part and can be read as vulgar; Dutch lid = member of a club","unsure"
-"noun-moeder","moeder","ukrainian","матір","мати (рідна)","keep ""матір"" (formal) or switch to ""мати"" with a gloss; ""мати"" also means to have. ""матір"" is formal; the blind Dutch pass wrote ""мати"" (clashes with ""мати"" to have, validator warning only)","unsure"
-"noun-neef","neef","ukrainian","двоюрідний брат","двоюрідний брат","keep cousin (Dutch neef can also be nephew; the English prompt says cousin). Dutch neef = male cousin or nephew; blind Dutch pass chose nephew","unsure"
-"noun-flat","flat","ukrainian","багатоквартирний будинок","багатоквартирний будинок","keep: Dutch flat is a building block, not ""квартира"" (that is noun-appartement). blind Dutch pass wrote ""квартира"" (apartment), which is also noun-appartement","unsure"
-"noun-arm","arm","ukrainian","рука","рука (від плеча)","Ukrainian has one everyday word for arm and hand; the reader took it as hand. ""рука"" read back as hand; Ukrainian has one everyday word for arm and hand","unsure"
-"noun-hand","hand","ukrainian","кисть","кисть","keep ""кисть"" (wrist and hand) or use ""долоня"" (palm); ""кисть"" also means brush. ""кисть"" also means brush; blind Dutch pass wrote ""долоня"" (palm); paired with arm","unsure"
-"noun-leraar","leraar","ukrainian","учитель","вчитель","one spelling is the current standard; the blind Dutch pass used ""вчитель"". ""учитель"" vs ""вчитель"": the blind Dutch pass wrote ""вчитель""; which spelling is the current standard","unsure"
-"adj-wakker","wakker","ukrainian","який не спить","прокинутий","""який не спить"" is a phrase; both blind readers were weak. ""який не спить"" is a phrase, not an adjective; the blind Dutch pass wrote ""неспящий"", also weak","unsure"
-"noun-middag","middag","ukrainian","післяобіддя","післяобіддя","pivot reader calls ""післяобіддя"" bookish; the blind Dutch pass wrote ""пообіддя""; both are dictionary words, keep","style"
-"noun-rust","rust","ukrainian","спокій","спокій","reads back as ""calm""; the English prompt is ""rest""; the blind Dutch pass agrees with ""спокій"", keep","style"
-"verb-koken","koken","ukrainian","варити","варити","reads back as ""to boil""; Dutch koken covers boil and cook; keep","style"
-"adj-half","half","ukrainian","половинний","половинний","a rare adjective; both blind readers agree; ""половина"" would be a noun","style"
+id,dutch,field,current,suggestion,reason,severity
+noun-naam,naam,article,de,de,"keep ""de"" (dictionary: de naam); no text change. blind guess het, our article de (de naam is correct); the Ukrainian text is fine",unsure
+noun-lid,lid,ukrainian,член,член (клубу),"""член"" alone can be read as a body part; add a club gloss. ""член"" also means a body part and can be read as vulgar; Dutch lid = member of a club",unsure
+noun-moeder,moeder,ukrainian,матір,мати (рідна),"keep ""матір"" (formal) or switch to ""мати"" with a gloss; ""мати"" also means to have. ""матір"" is formal; the blind Dutch pass wrote ""мати"" (clashes with ""мати"" to have, validator warning only)",unsure
+noun-neef,neef,ukrainian,двоюрідний брат,двоюрідний брат,keep cousin (Dutch neef can also be nephew; the English prompt says cousin). Dutch neef = male cousin or nephew; blind Dutch pass chose nephew,unsure
+noun-flat,flat,ukrainian,багатоквартирний будинок,багатоквартирний будинок,"keep: Dutch flat is a building block, not ""квартира"" (that is noun-appartement). blind Dutch pass wrote ""квартира"" (apartment), which is also noun-appartement",unsure
+noun-arm,arm,ukrainian,рука,рука (від плеча),"Ukrainian has one everyday word for arm and hand; the reader took it as hand. ""рука"" read back as hand; Ukrainian has one everyday word for arm and hand",unsure
+noun-hand,hand,ukrainian,кисть,кисть,"keep ""кисть"" (wrist and hand) or use ""долоня"" (palm); ""кисть"" also means brush. ""кисть"" also means brush; blind Dutch pass wrote ""долоня"" (palm); paired with arm",unsure
+noun-leraar,leraar,ukrainian,учитель,вчитель,"one spelling is the current standard; the blind Dutch pass used ""вчитель"". ""учитель"" vs ""вчитель"": the blind Dutch pass wrote ""вчитель""; which spelling is the current standard",unsure
+adj-wakker,wakker,ukrainian,який не спить,прокинутий,"""який не спить"" is a phrase; both blind readers were weak. ""який не спить"" is a phrase, not an adjective; the blind Dutch pass wrote ""неспящий"", also weak",unsure
+noun-middag,middag,ukrainian,післяобіддя,післяобіддя,"pivot reader calls ""післяобіддя"" bookish; the blind Dutch pass wrote ""пообіддя""; both are dictionary words, keep",style
+noun-rust,rust,ukrainian,спокій,спокій,"reads back as ""calm""; the English prompt is ""rest""; the blind Dutch pass agrees with ""спокій"", keep",style
+verb-koken,koken,ukrainian,варити,варити,"reads back as ""to boil""; Dutch koken covers boil and cook; keep",style
+adj-half,half,ukrainian,половинний,половинний,"a rare adjective; both blind readers agree; ""половина"" would be a noun",style

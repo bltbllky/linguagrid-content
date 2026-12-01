@@ -1,409 +1,409 @@
-id,dutch,pos,en_existing,uk_existing,uk_blind_en,class,reason,uk_blind_nl,class_nl,article_guess,precheck,verdict
-noun-mens,mens,noun,human being,людина,person,close,,людина,match,de,,OK
-noun-naam,naam,noun,name,імʼя,first name,close,,імʼя,match,het,"blind guess het, our article de (de naam is correct); the Ukrainian text is fine",owner
-noun-inwoner,inwoner,noun,inhabitant,мешканець,resident,close,,мешканець,match,de,,OK
-noun-man,man,noun,man,чоловік,man | also husband,match,,чоловік,match,de,,OK
-noun-leven,leven,noun,life,життя,life,match,,життя,match,het,,OK
-noun-vrouw,vrouw,noun,woman,жінка,woman,match,,жінка,match,de,,OK
-noun-kind,kind,noun,child,дитина,child,match,,дитина,match,het,,OK
-noun-familie,familie,noun,family,родина,family,match,,сімʼя,close,de,,OK
-noun-zoon,zoon,noun,son,син,son,match,,син,match,de,,OK
-noun-vader,vader,noun,father,батько,father,match,,батько,match,de,,OK
-noun-persoon,persoon,noun,person,особа,person | formal/official sense,match,,особа,match,de,,OK
-noun-jongen,jongen,noun,boy,хлопчик,boy,match,,хлопець,close,de,,OK
-noun-lid,lid,noun,member,член,member | ambiguous: also body part (penis) in Ukrainian,match,,член,match,het,"""член"" also means a body part and can be read as vulgar; Dutch lid = member of a club",owner
-noun-leeftijd,leeftijd,noun,age,вік,age,match,,вік,match,de,,OK
-noun-moeder,moeder,noun,mother,матір,"mother | ""матір"" is formal/literary; ""мама"" is everyday",match,,мати,close,de,"""матір"" is formal; the blind Dutch pass wrote ""мати"" (clashes with ""мати"" to have, validator warning only)",owner
-noun-vriend,vriend,noun,friend,друг,friend,match,,друг,match,de,,OK
-noun-dochter,dochter,noun,daughter,дочка,daughter,match,,дочка,match,de,,OK
-noun-broer,broer,noun,brother,брат,brother,match,,брат,match,de,,OK
-verb-trouwen,trouwen,verb,to marry,одружуватися,"to get married | reflexive, used mostly of the person marrying (said of a woman or as ""to get married"")",close,,одружуватися,match,,,OK
-noun-ouder,ouder,noun,parent,один із батьків,"parent | phrase ""one of the parents"", not a single word",match,,один із батьків,match,de,,OK
-noun-relatie,relatie,noun,relationship,стосунки,relationship,match,,стосунки,match,de,,OK
-adj-persoonlijk,persoonlijk,adj,personal,особистий,personal,match,,особистий,match,,,OK
-noun-huwelijk,huwelijk,noun,marriage,шлюб,marriage,match,,шлюб,match,het,,OK
-noun-meisje,meisje,noun,girl,дівчинка,girl,match,,дівчинка,match,het,,OK
-noun-dame,dame,noun,lady,дама,lady,match,,пані,close,de,,OK
-noun-zus,zus,noun,sister,сестра,sister,match,,сестра,match,de,,OK
-verb-ontmoeten,ontmoeten,verb,to meet,зустрічати,to meet | also to greet; imperfective,match,,зустрічати,match,,,OK
-noun-jeugd,jeugd,noun,youth,юність,youth,match,,молодість,close,de,,OK
-noun-vriendin,vriendin,noun,friend (female),подруга,girlfriend | female friend,close,,подруга,match,de,,OK
-verb-scheiden,scheiden,verb,to divorce,розлучатися,to get divorced,close,,розлучатися,match,,,OK
-noun-meneer,meneer,noun,sir,пан,"mister | ""пан"" is formal/Polish-flavoured; also ""gentleman""",close,,пан,match,de,,OK
-noun-mevrouw,mevrouw,noun,madam,пані,"madam | ""пані"" is formal; also ""Mrs""",match,,пані,match,de,,OK
-noun-gast,gast,noun,guest,гість,guest,match,,гість,match,de,,OK
-noun-oom,oom,noun,uncle,дядько,uncle,match,,дядько,match,de,,OK
-noun-baby,baby,noun,baby,немовля,baby,match,,немовля,match,de,,OK
-noun-buur,buur,noun,neighbour,сусід,neighbour,match,,сусід,match,de,,OK
-noun-geboorte,geboorte,noun,birth,народження,birth,match,,народження,match,de,,OK
-noun-neef,neef,noun,cousin (male),двоюрідний брат,"cousin | male cousin, literally ""second-cousin brother""",match,,племінник,mismatch,de,Dutch neef = male cousin or nephew; blind Dutch pass chose nephew,owner
-noun-ontmoeting,ontmoeting,noun,meeting (with someone),зустріч,meeting,match,,зустріч,match,de,,OK
-noun-volwassene,volwassene,noun,adult,дорослий,adult,match,,дорослий,match,de,,OK
-noun-tante,tante,noun,aunt,тітка,aunt,match,,тітка,match,de,,OK
-noun-oma,oma,noun,grandma,бабуся,grandmother,match,,бабуся,match,de,,OK
-noun-opa,opa,noun,grandpa,дідусь,grandfather,match,,дідусь,match,de,,OK
-noun-mama,mama,noun,mum,мама,mum,match,,мама,match,de,,OK
-verb-wonen,wonen,verb,to live (somewhere),жити (десь),to live (somewhere),match,,жити,match,,,OK
-noun-huis,huis,noun,house,будинок,house,match,,будинок,match,het,,OK
-noun-kamer,kamer,noun,room,кімната,room,match,,кімната,match,de,,OK
-noun-woning,woning,noun,house,житло,housing | also dwelling,close,,житло,match,de,,OK
-noun-deur,deur,noun,door,двері,door,match,,двері,match,de,,OK
-noun-buurt,buurt,noun,neighbourhood,район,district,close,,район,match,de,,OK
-noun-muur,muur,noun,wall,стіна,wall,match,,стіна,match,de,,OK
-verb-verhuizen,verhuizen,verb,to move house,переїжджати,to move (house),match,,переїжджати,match,,,OK
-noun-tuin,tuin,noun,garden,сад,garden,match,,сад,match,de,,OK
-noun-bed,bed,noun,bed,ліжко,bed,match,,ліжко,match,het,,OK
-noun-dak,dak,noun,roof,дах,roof,match,,дах,match,het,,OK
-noun-apparaat,apparaat,noun,appliance,прилад,device | also appliance,close,,прилад,match,het,,OK
-noun-verdieping,verdieping,noun,storey,поверх,floor | storey of a building,close,,поверх,match,de,,OK
-verb-huren,huren,verb,to rent,орендувати,to rent | rent from someone; ambiguous direction,match,,орендувати,match,,,OK
-noun-kussen,kussen,noun,pillow,подушка,pillow,match,,подушка,match,het,,OK
-noun-tafel,tafel,noun,table,стіл,table,match,,стіл,match,de,,OK
-noun-bord,bord,noun,plate,тарілка,plate,match,,тарілка,match,het,,OK
-noun-appartement,appartement,noun,apartment,квартира,flat,match,,квартира,match,het,,OK
-noun-mes,mes,noun,knife,ніж,knife,match,,ніж,match,het,,OK
-noun-huishouden,huishouden,noun,household,домашнє господарство,"household | phrase, not a single word; ""domestic economy""",match,,домашнє господарство,match,het,,OK
-noun-keuken,keuken,noun,kitchen,кухня,kitchen,match,,кухня,match,de,,OK
-noun-raam,raam,noun,window,вікно,window,match,,вікно,match,het,,OK
-noun-trap,trap,noun,stairs,сходи,stairs,match,,сходи,match,de,,OK
-noun-afval,afval,noun,rubbish,сміття,rubbish,match,,сміття,match,het,,OK
-noun-kast,kast,noun,cupboard,шафа,cupboard | also wardrobe,match,,шафа,match,de,,OK
-noun-spiegel,spiegel,noun,mirror,дзеркало,mirror,match,,дзеркало,match,de,,OK
-noun-doos,doos,noun,box,коробка,box,match,,коробка,match,de,,OK
-noun-lamp,lamp,noun,lamp,лампа,lamp,match,,лампа,match,de,,OK
-noun-stoel,stoel,noun,chair,стілець,chair,match,,стілець,match,de,,OK
-noun-laken,laken,noun,bed sheet,простирадло,sheet | bed sheet,match,,простирадло,match,het,,OK
-noun-pan,pan,noun,pan,каструля,pan | cooking pot,match,,каструля,match,de,,OK
-noun-flat,flat,noun,block of flats,багатоквартирний будинок,apartment block | multi-word phrase,match,,квартира,mismatch,de,"blind Dutch pass wrote ""квартира"" (apartment), which is also noun-appartement",owner
-noun-sleutel,sleutel,noun,key,ключ,key,match,,ключ,match,de,,OK
-noun-toilet,toilet,noun,toilet,туалет,toilet,match,,туалет,match,het,,OK
-noun-balkon,balkon,noun,balcony,балкон,balcony,match,,балкон,match,het,,OK
-verb-eten,eten,verb,to eat,їсти,to eat,match,,їсти,match,,,OK
-noun-water,water,noun,water,вода,water,match,,вода,match,het,,OK
-adj-lekker,lekker,adj,tasty,смачний,tasty,match,,смачний,match,,,OK
-noun-restaurant,restaurant,noun,restaurant,ресторан,restaurant,match,,ресторан,match,het,,OK
-verb-drinken,drinken,verb,to drink,пити,to drink,match,,пити,match,,,OK
-noun-bier,bier,noun,beer,пиво,beer,match,,пиво,match,het,,OK
-verb-bereiden,bereiden,verb,to prepare (food),готувати (страву),to cook (a dish),close,,готувати,match,,,OK
-noun-glas,glas,noun,glass,склянка,glass,match,,склянка,match,het,,OK
-noun-gerecht,gerecht,noun,dish,страва,dish | also course/meal,match,,страва,match,het,,OK
-noun-wijn,wijn,noun,wine,вино,wine,match,,вино,match,de,,OK
-noun-vlees,vlees,noun,meat,мʼясо,meat,match,,мʼясо,match,het,,OK
-verb-bakken,bakken,verb,to bake,пекти,to bake,match,,смажити,close,,,OK
-noun-vis,vis,noun,fish,риба,fish,match,,риба,match,de,,OK
-noun-brood,brood,noun,bread,хліб,bread,match,,хліб,match,het,,OK
-adj-vers,vers,adj,fresh,свіжий,fresh,match,,свіжий,match,,,OK
-noun-drank,drank,noun,drink,напій,drink,match,,напій,match,de,,OK
-verb-snijden,snijden,verb,to cut,різати,to cut,match,,різати,match,,,OK
-noun-fles,fles,noun,bottle,пляшка,bottle,match,,пляшка,match,de,,OK
-verb-koken,koken,verb,to cook,варити,to boil | also to cook,close,,варити,match,,"style: reads back as ""to boil""; Dutch koken covers boil and cook; keep",OK
-noun-koffie,koffie,noun,coffee,кава,coffee,match,,кава,match,de,,OK
-noun-olie,olie,noun,oil,олія,"oil | cooking oil; also butter/lube, ambiguous",match,,олія,match,de,,OK
-adj-zuur,zuur,adj,sour,кислий,sour,match,,кислий,match,,,OK
-noun-kaas,kaas,noun,cheese,сир,cheese,match,,сир,match,de,,OK
-noun-smaak,smaak,noun,taste,смак,taste,match,,смак,match,de,,OK
-noun-kip,kip,noun,chicken,курка,chicken,match,,курка,match,de,,OK
-noun-appel,appel,noun,apple,яблуко,apple,match,,яблуко,match,de,,OK
-noun-groente,groente,noun,vegetable,овоч,vegetable,match,,овоч,match,de,,OK
-noun-wortel,wortel,noun,carrot,морква,carrot,match,,морква,match,de,,OK
-noun-recept,recept,noun,recipe,рецепт,recipe,match,,рецепт,match,het,,OK
-noun-jaar,jaar,noun,year,рік,year,match,,рік,match,het,,OK
-adj-laat,laat,adj,late,пізній,late,match,,пізній,match,,,OK
-noun-tijd,tijd,noun,time,час,time,match,,час,match,de,,OK
-noun-dag,dag,noun,day,день,day,match,,день,match,de,,OK
-noun-seizoen,seizoen,noun,season,пора року,"season | phrase ""time of year""",match,,пора року,match,het,,OK
-noun-uur,uur,noun,hour,година,hour | also o'clock,match,,година,match,het,,OK
-noun-keer,keer,noun,time (occasion),раз,"time | as in ""one time/occasion""",match,,раз,match,de,,OK
-noun-moment,moment,noun,moment,мить,moment,match,,мить,match,het,,OK
-noun-maand,maand,noun,month,місяць,"month | also moon, ambiguous",match,,місяць,match,de,,OK
-adj-vorig,vorig,adj,previous,попередній,previous,match,,минулий,close,,,OK
-noun-periode,periode,noun,period,період,period,match,,період,match,de,,OK
-noun-week,week,noun,week,тиждень,week,match,,тиждень,match,de,,OK
-adj-vroeg,vroeg,adj,early,ранній,early,match,,ранній,match,,,OK
-verb-duren,duren,verb,to last,тривати,to last,match,,тривати,match,,,OK
-noun-minuut,minuut,noun,minute,хвилина,minute,match,,хвилина,match,de,,OK
-noun-nacht,nacht,noun,night,ніч,night,match,,ніч,match,de,,OK
-noun-toekomst,toekomst,noun,future,майбутнє,future,match,,майбутнє,match,de,,OK
-adj-dagelijks,dagelijks,adj,daily,щоденний,daily,match,,щоденний,match,,,OK
-noun-datum,datum,noun,date,дата,date,match,,дата,match,de,,OK
-noun-avond,avond,noun,evening,вечір,evening,match,,вечір,match,de,,OK
-noun-weekend,weekend,noun,weekend,вихідні,weekend | plural form,match,,вихідні,match,het,,OK
-noun-zomer,zomer,noun,summer,літо,summer,match,,літо,match,de,,OK
-noun-winter,winter,noun,winter,зима,winter,match,,зима,match,de,,OK
-noun-ochtend,ochtend,noun,morning,ранок,morning,match,,ранок,match,de,,OK
-noun-voorjaar,voorjaar,noun,spring,весна,spring,match,,весна,match,het,,OK
-noun-verjaardag,verjaardag,noun,birthday,день народження,"birthday | phrase ""day of birth""",match,,день народження,match,de,,OK
-noun-kwart,kwart,noun,quarter,чверть,quarter,match,,чверть,match,het,,OK
-noun-agenda,agenda,noun,diary,щоденник,"diary | also journal; ""щоденник"" is a daily record",match,,щоденник,match,de,,OK
-noun-middag,middag,noun,afternoon,післяобіддя,"afternoon | unnatural: ""післяобіддя"" is rare/bookish, usually ""день"" or ""після обіду""",match,,пообіддя,close,de,"style: pivot reader calls ""післяобіддя"" bookish; the blind Dutch pass wrote ""пообіддя""; both are dictionary words, keep",OK
-noun-kerst,kerst,noun,Christmas,Різдво,Christmas,match,,Різдво,match,de,,OK
-noun-feestdag,feestdag,noun,public holiday,святковий день,"public holiday | phrase ""festive day""",match,,свято,close,de,,OK
-noun-herfst,herfst,noun,autumn,осінь,autumn,match,,осінь,match,de,,OK
-noun-kalender,kalender,noun,calendar,календар,calendar,match,,календар,match,de,,OK
-verb-werken,werken,verb,to work,працювати,to work,match,,працювати,match,,,OK
-noun-werk,werk,noun,work,робота,work,match,,робота,match,het,,OK
-verb-schrijven,schrijven,verb,to write,писати,to write,match,,писати,match,,,OK
-verb-lezen,lezen,verb,to read,читати,to read,match,,читати,match,,,OK
-verb-leren,leren,verb,to learn,вчити,"to learn | also to study/teach, ambiguous",match,,вчити,match,,,OK
-noun-school,school,noun,school,школа,school,match,,школа,match,de,,OK
-noun-les,les,noun,lesson,урок,lesson,match,,урок,match,de,,OK
-noun-leraar,leraar,noun,teacher (male),учитель,teacher | male form,match,,вчитель,close,de,"""учитель"" vs ""вчитель"": the blind Dutch pass wrote ""вчитель""; which spelling is the current standard",owner
-noun-klas,klas,noun,class,клас,class | also grade or classroom,match,,клас,match,de,,OK
-noun-computer,computer,noun,computer,компʼютер,computer,match,,компʼютер,match,de,,OK
-noun-stad,stad,noun,city,місто,city | also town,match,,місто,match,de,,OK
-noun-weg,weg,noun,road,дорога,road,match,,дорога,match,de,,OK
-noun-land,land,noun,country,країна,country,match,,країна,match,het,,OK
-noun-auto,auto,noun,car,автомобіль,car,match,,машина,close,de,,OK
-verb-rijden,rijden,verb,to drive,водити (авто),to drive (a car),match,,їхати,close,,,OK
-noun-straat,straat,noun,street,вулиця,street,match,,вулиця,match,de,,OK
-noun-station,station,noun,station,станція,station,match,,вокзал,close,het,,OK
-adj-rechts,rechts,adj,right,правий,"right | adjective, direction or side",match,,правий,match,,,OK
-noun-park,park,noun,park,парк,park,match,,парк,match,het,,OK
-adj-links,links,adj,left,лівий,"left | adjective, direction or side",match,,лівий,match,,,OK
-noun-trein,trein,noun,train,потяг,train,match,,потяг,match,de,,OK
-noun-bus,bus,noun,bus,автобус,bus,match,,автобус,match,de,,OK
-noun-fiets,fiets,noun,bicycle,велосипед,bicycle,match,,велосипед,match,de,,OK
-noun-haar,haar,noun,hair,волосся,hair,match,,волосся,match,het,,OK
-noun-hand,hand,noun,hand,кисть,"hand | ""кисть"" also means brush or wrist/cluster; ambiguous",match,,долоня,close,de,"""кисть"" also means brush; blind Dutch pass wrote ""долоня"" (palm); paired with arm",owner
-verb-overlijden,overlijden,verb,to pass away,померти,to die | perfective,close,,помирати,close,,,OK
-noun-ziekenhuis,ziekenhuis,noun,hospital,лікарня,hospital,match,,лікарня,match,het,,OK
-noun-hoofd,hoofd,noun,head,голова,head,match,,голова,match,het,,OK
-noun-patiënt,patiënt,noun,patient,пацієнт,patient,match,,пацієнт,match,de,,OK
-noun-lichaam,lichaam,noun,body,тіло,body,match,,тіло,match,het,,OK
-noun-oog,oog,noun,eye,око,eye,match,,око,match,het,,OK
-noun-ziekte,ziekte,noun,illness,хвороба,illness,match,,хвороба,match,de,,OK
-noun-arm,arm,noun,arm,рука,"hand | also arm; ""рука"" covers whole arm",mismatch,,рука,match,de,"""рука"" read back as hand; Ukrainian has one everyday word for arm and hand",owner
-noun-voet,voet,noun,foot,стопа,"foot | ""стопа"" is the sole/footprint; also a measure",match,,ступня,close,de,,OK
-adj-ziek,ziek,adj,ill,хворий,ill,match,,хворий,match,,,OK
-noun-arts,arts,noun,doctor (physician),лікар,doctor,match,,лікар,match,de,,OK
-noun-gezicht,gezicht,noun,face,обличчя,face,match,,обличчя,match,het,,OK
-noun-gezondheid,gezondheid,noun,health,здоровʼя,health,match,,здоровʼя,match,de,,OK
-noun-klacht,klacht,noun,complaint,скарга,"complaint | also grievance, ambiguous with symptom",match,,скарга,match,de,,OK
-noun-ongeluk,ongeluk,noun,accident,нещасний випадок,"accident | phrase ""unfortunate case""",match,,нещасний випадок,match,het,,OK
-verb-bewegen,bewegen,verb,to move,рухатися,to move,match,,рухатися,match,,,OK
-noun-tand,tand,noun,tooth,зуб,tooth,match,,зуб,match,de,,OK
-noun-griep,griep,noun,flu,грип,flu,match,,грип,match,de,,OK
-noun-mond,mond,noun,mouth,рот,mouth,match,,рот,match,de,,OK
-adj-gezond,gezond,adj,healthy,здоровий,healthy,match,,здоровий,match,,,OK
-noun-neus,neus,noun,nose,ніс,nose,match,,ніс,match,de,,OK
-noun-oor,oor,noun,ear,вухо,ear,match,,вухо,match,het,,OK
-noun-pijn,pijn,noun,pain,біль,pain,match,,біль,match,de,,OK
-noun-medicijn,medicijn,noun,medicine,ліки,"medicine | plural form ""ліки""",match,,ліки,match,het,,OK
-noun-huid,huid,noun,skin,шкіра,skin,match,,шкіра,match,de,,OK
-noun-rust,rust,noun,rest,спокій,"calm | also rest/peace, ambiguous",close,,спокій,match,de,"style: reads back as ""calm""; the English prompt is ""rest""; the blind Dutch pass agrees with ""спокій"", keep",OK
-noun-been,been,noun,leg,нога,leg | also foot,match,,нога,match,het,,OK
-noun-vinger,vinger,noun,finger,палець,finger,match,,палець,match,de,,OK
-verb-bloeden,bloeden,verb,to bleed,кровоточити,to bleed,match,,кровоточити,match,,,OK
-noun-teen,teen,noun,toe,палець ноги,"toe | phrase ""finger of the foot""",match,,палець ноги,match,de,,OK
-noun-buik,buik,noun,belly,живіт,stomach | also belly,close,,живіт,match,de,,OK
-verb-genezen,genezen,verb,to heal,одужувати,to recover | to get well,close,,одужувати,match,,,OK
-noun-bloed,bloed,noun,blood,кров,blood,match,,кров,match,het,,OK
-noun-schouder,schouder,noun,shoulder,плече,shoulder,match,,плече,match,de,,OK
-adj-zwanger,zwanger,adj,pregnant,вагітна,pregnant,match,,вагітний,match,,,OK
-noun-nek,nek,noun,neck,шия,neck,match,,шия,match,de,,OK
-noun-keel,keel,noun,throat,горло,throat,match,,горло,match,de,,OK
-verb-roken,roken,verb,to smoke,курити,to smoke,match,,курити,match,,,OK
-noun-tong,tong,noun,tongue,язик,tongue | also language,match,,язик,match,de,,OK
-verb-spelen,spelen,verb,to play,грати,to play,match,,грати,match,,,OK
-noun-film,film,noun,film,фільм,film,match,,фільм,match,de,,OK
-noun-muziek,muziek,noun,music,музика,music,match,,музика,match,de,,OK
-noun-foto,foto,noun,photo,фото,photo,match,,фото,match,de,,OK
-noun-televisie,televisie,noun,television,телебачення,television,match,,телевізор,close,de,,OK
-noun-vakantie,vakantie,noun,holiday,відпустка,holiday | also leave from work,match,,відпустка,match,de,,OK
-noun-sport,sport,noun,sport,спорт,sport,match,,спорт,match,de,,OK
-noun-voetbal,voetbal,noun,football,футбол,football,match,,футбол,match,het,,OK
-verb-zwemmen,zwemmen,verb,to swim,плавати,to swim,match,,плавати,match,,,OK
-noun-weer,weer,noun,weather,погода,weather,match,,погода,match,het,,OK
-noun-dier,dier,noun,animal,тварина,animal,match,,тварина,match,het,,OK
-noun-zee,zee,noun,sea,море,sea,match,,море,match,de,,OK
-noun-hond,hond,noun,dog,собака,dog,match,,собака,match,de,,OK
-noun-boom,boom,noun,tree,дерево,tree,match,,дерево,match,de,,OK
-noun-zon,zon,noun,sun,сонце,sun,match,,сонце,match,de,,OK
-verb-regenen,regenen,verb,to rain,іти (про дощ),"to rain | phrase ""to go (of rain)""; not a standalone verb",match,,іти (про дощ),match,,,OK
-verb-zijn,zijn,verb,to be,бути,to be,match,,бути,match,,,OK
-verb-hebben,hebben,verb,to have,мати,to have,match,,мати,match,,,OK
-verb-kunnen,kunnen,verb,to be able to,могти,to be able to,match,,могти,match,,,OK
-verb-gaan,gaan,verb,to go,йти,"to go | on foot or by vehicle, ambiguous",match,,іти,match,,,OK
-verb-komen,komen,verb,to come,приходити,to come,match,,приходити,match,,,OK
-verb-moeten,moeten,verb,to have to,мусити,"must | ""to have to""",close,,мусити,match,,,OK
-verb-maken,maken,verb,to make,робити (виготовляти),"to make | phrase ""to make (produce)""",match,,робити,match,,,OK
-verb-zien,zien,verb,to see,бачити,to see,match,,бачити,match,,,OK
-verb-doen,doen,verb,to do,робити,to do | also to make,match,,виконувати,close,,,OK
-verb-krijgen,krijgen,verb,to get,отримувати,to receive | also to get,close,,отримувати,match,,,OK
-verb-wassen,wassen,verb,to wash,мити,to wash,match,,мити,match,,,OK
-verb-staan,staan,verb,to stand,стояти,to stand,match,,стояти,match,,,OK
-verb-vinden,vinden,verb,to find,знаходити,to find,match,,знаходити,match,,,OK
-verb-nemen,nemen,verb,to take,брати,to take,match,,брати,match,,,OK
-verb-geven,geven,verb,to give,давати,to give,match,,давати,match,,,OK
-verb-willen,willen,verb,to want,хотіти,to want,match,,хотіти,match,,,OK
-verb-liggen,liggen,verb,to lie (down),лежати,to lie | lie down/be lying,match,,лежати,match,,,OK
-verb-beginnen,beginnen,verb,to begin,починати,to begin,match,,починати,match,,,OK
-verb-mogen,mogen,verb,to be allowed to,мати дозвіл,"to be allowed | phrase ""to have permission""",match,,мати дозвіл,match,,,OK
-verb-denken,denken,verb,to think,думати,to think,match,,думати,match,,,OK
-verb-zitten,zitten,verb,to sit,сидіти,to sit,match,,сидіти,match,,,OK
-verb-brengen,brengen,verb,to bring,приносити,to bring,match,,приносити,match,,,OK
-verb-lopen,lopen,verb,to walk,ходити пішки,"to walk | phrase ""to go on foot""",match,,ходити,match,,,OK
-verb-weten,weten,verb,to know,знати,to know,match,,знати,match,,,OK
-verb-kijken,kijken,verb,to look,дивитися,to watch | also to look,close,,дивитися,match,,,OK
-verb-openen,openen,verb,to open,відчиняти,to open,match,,відкривати,close,,,OK
-verb-horen,horen,verb,to hear,чути,to hear,match,,чути,match,,,OK
-verb-helpen,helpen,verb,to help,допомагати,to help,match,,допомагати,match,,,OK
-verb-sluiten,sluiten,verb,to close,зачиняти,to close,match,,закривати,close,,,OK
-verb-zoeken,zoeken,verb,to look for,шукати,to look for,match,,шукати,match,,,OK
-verb-wachten,wachten,verb,to wait,чекати,to wait,match,,чекати,match,,,OK
-verb-slapen,slapen,verb,to sleep,спати,to sleep,match,,спати,match,,,OK
-adj-moe,moe,adj,tired,втомлений,tired,match,,втомлений,match,,,OK
-adj-gelukkig,gelukkig,adj,happy,щасливий,happy,match,,щасливий,match,,,OK
-adj-bang,bang,adj,afraid,наляканий,scared,close,,наляканий,match,,,OK
-adj-boos,boos,adj,angry,сердитий,angry,match,,злий,close,,,OK
-adj-ander,ander,adj,other,інший,other,match,,інший,match,,,OK
-adj-groot,groot,adj,big,великий,big,match,,великий,match,,,OK
-adj-nieuw,nieuw,adj,new,новий,new,match,,новий,match,,,OK
-adj-lang,lang,adj,long,довгий,long,match,,довгий,match,,,OK
-adj-goed,goed,adj,good,хороший,good,match,,хороший,match,,,OK
-adj-ver,ver,adj,far,далекий,far | also distant,match,,далекий,match,,,OK
-adj-klein,klein,adj,small,маленький,small,match,,маленький,match,,,OK
-adj-hoog,hoog,adj,high,високий,tall | also high,close,,високий,match,,,OK
-adj-oud,oud,adj,old,старий,old,match,,старий,match,,,OK
-adj-snel,snel,adj,fast,швидкий,fast,match,,швидкий,match,,,OK
-adj-mooi,mooi,adj,beautiful,гарний,beautiful | also nice/handsome,match,,гарний,match,,,OK
-adj-jong,jong,adj,young,молодий,young,match,,молодий,match,,,OK
-adj-rood,rood,adj,red,червоний,red,match,,червоний,match,,,OK
-adj-moeilijk,moeilijk,adj,difficult,складний,difficult | also complex,match,,складний,match,,,OK
-adj-kort,kort,adj,short,короткий,short,match,,короткий,match,,,OK
-adj-laag,laag,adj,low,низький,low,match,,низький,match,,,OK
-adj-zwart,zwart,adj,black,чорний,black,match,,чорний,match,,,OK
-adj-leuk,leuk,adj,nice,приємний,pleasant | also nice,close,,приємний,match,,,OK
-adj-slecht,slecht,adj,bad,поганий,bad,match,,поганий,match,,,OK
-adj-groen,groen,adj,green,зелений,green,match,,зелений,match,,,OK
-adj-makkelijk,makkelijk,adj,easy,легкий,easy | also light,match,,легкий,match,,,OK
-adj-wit,wit,adj,white,білий,white,match,,білий,match,,,OK
-noun-kleur,kleur,noun,colour,колір,colour,match,,колір,match,de,,OK
-adj-dik,dik,adj,fat,товстий,fat | also thick,match,,товстий,match,,,OK
-adj-geel,geel,adj,yellow,жовтий,yellow,match,,жовтий,match,,,OK
-adj-oranje,oranje,adj,orange (colour),помаранчевий,orange,match,,помаранчевий,match,,,OK
-adj-langzaam,langzaam,adj,slow,повільний,slow,match,,повільний,match,,,OK
-adj-warm,warm,adj,warm,теплий,warm,match,,теплий,match,,,OK
-adj-blauw,blauw,adj,blue,синій,"blue | ""синій"" is dark blue; light blue is ""блакитний""",match,,синій,match,,,OK
-adj-bruin,bruin,adj,brown,коричневий,brown,match,,коричневий,match,,,OK
-adj-heet,heet,adj,hot,гарячий,hot,match,,гарячий,match,,,OK
-adj-grijs,grijs,adj,grey,сірий,grey,match,,сірий,match,,,OK
-adj-schoon,schoon,adj,clean,чистий,clean,match,,чистий,match,,,OK
-adj-koud,koud,adj,cold,холодний,cold,match,,холодний,match,,,OK
-verb-zeggen,zeggen,verb,to say,казати,to say,match,,казати,match,,,OK
-verb-vragen,vragen,verb,to ask,питати,to ask,match,,питати,match,,,OK
-verb-spreken,spreken,verb,to speak,говорити,to speak | also to talk,match,,говорити,match,,,OK
-noun-nummer,nummer,noun,number,номер,number,match,,номер,match,het,,OK
-noun-woord,woord,noun,word,слово,word,match,,слово,match,het,,OK
-noun-vraag,vraag,noun,question,питання,question,match,,питання,match,de,,OK
-verb-begrijpen,begrijpen,verb,to understand,розуміти,to understand,match,,розуміти,match,,,OK
-verb-heten,heten,verb,to be called,називатися,to be called | to be named; reflexive,match,,називатися,match,,,OK
-noun-taal,taal,noun,language,мова,language | also speech,match,,мова,match,de,,OK
-verb-praten,praten,verb,to talk,розмовляти,to talk | also to converse,match,,розмовляти,match,,,OK
-noun-telefoon,telefoon,noun,telephone,телефон,telephone,match,,телефон,match,de,,OK
-verb-luisteren,luisteren,verb,to listen,слухати,to listen,match,,слухати,match,,,OK
-verb-antwoorden,antwoorden,verb,to answer,відповідати,to answer,match,,відповідати,match,,,OK
-verb-bellen,bellen,verb,to phone,телефонувати,to phone | to call by phone,match,,телефонувати,match,,,OK
-noun-antwoord,antwoord,noun,answer,відповідь,answer,match,,відповідь,match,het,,OK
-noun-adres,adres,noun,address,адреса,address,match,,адреса,match,het,,OK
-noun-euro,euro,noun,euro,євро,euro,match,,євро,match,de,,OK
-verb-betalen,betalen,verb,to pay,платити,to pay,match,,платити,match,,,OK
-noun-geld,geld,noun,money,гроші,money,match,,гроші,match,het,,OK
-verb-kopen,kopen,verb,to buy,купувати,to buy,match,,купувати,match,,,OK
-noun-markt,markt,noun,market,ринок,market,match,,ринок,match,de,,OK
-adj-duur,duur,adj,expensive,дорогий,expensive | also dear,match,,дорогий,match,,,OK
-noun-winkel,winkel,noun,shop,крамниця,shop,match,,магазин,close,de,,OK
-noun-prijs,prijs,noun,price,ціна,price,match,,ціна,match,de,,OK
-noun-supermarkt,supermarkt,noun,supermarket,супермаркет,supermarket,match,,супермаркет,match,de,,OK
-adj-goedkoop,goedkoop,adj,cheap,дешевий,cheap,match,,дешевий,match,,,OK
-verb-dragen,dragen,verb,to carry,нести,to carry | also to bear,match,,носити,close,,,OK
-verb-passen,passen,verb,to fit,підходити (за розміром),"to fit | phrase ""to suit (in size)""",match,,підходити,match,,,OK
-noun-maat,maat,noun,size,розмір,size,match,,розмір,match,de,,OK
-noun-ring,ring,noun,ring,каблучка,ring,match,,каблучка,match,de,,OK
-noun-kleding,kleding,noun,clothing,одяг,clothes,close,,одяг,match,de,,OK
-noun-broek,broek,noun,trousers,штани,trousers,match,,штани,match,de,,OK
-noun-bril,bril,noun,glasses,окуляри,glasses,match,,окуляри,match,de,,OK
-adj-geboren,geboren,adj,born,народжений,"born | participle, ""born""",match,,народжений,match,,,OK
-adj-getrouwd,getrouwd,adj,married (everyday word),одружений,"married | for a man; woman would be ""заміжня""",match,,одружений,match,,,OK
-noun-echtgenoot,echtgenoot,noun,husband,чоловік (подружжя),"husband | phrase ""man (spouse)""",match,,чоловік,match,de,,OK
-noun-echtgenote,echtgenote,noun,wife,дружина,wife,match,,дружина,match,de,,OK
-adj-wakker,wakker,adj,awake,який не спить,"awake | phrase ""who does not sleep""; unnatural, not a single adjective",match,,неспящий,close,,"""який не спить"" is a phrase, not an adjective; the blind Dutch pass wrote ""неспящий"", also weak",owner
-noun-twee,twee,noun,two,два,two,match,,два,match,de,,OK
-noun-drie,drie,noun,three,три,three,match,,три,match,de,,OK
-noun-miljoen,miljoen,noun,million,мільйон,million,match,,мільйон,match,het,,OK
-noun-januari,januari,noun,January,січень,January,match,,січень,match,de,,OK
-noun-vijf,vijf,noun,five,пʼять,five,match,,пʼять,match,de,,OK
-noun-mei,mei,noun,May,травень,May,match,,травень,match,de,,OK
-noun-juni,juni,noun,June,червень,June,match,,червень,match,de,,OK
-noun-september,september,noun,September,вересень,September,match,,вересень,match,de,,OK
-noun-april,april,noun,April,квітень,April,match,,квітень,match,de,,OK
-noun-oktober,oktober,noun,October,жовтень,October,match,,жовтень,match,de,,OK
-noun-december,december,noun,December,грудень,December,match,,грудень,match,de,,OK
-noun-juli,juli,noun,July,липень,July,match,,липень,match,de,,OK
-noun-zes,zes,noun,six,шість,six,match,,шість,match,de,,OK
-noun-november,november,noun,November,листопад,November,match,,листопад,match,de,,OK
-noun-augustus,augustus,noun,August,серпень,August,match,,серпень,match,de,,OK
-noun-tien,tien,noun,ten,десять,ten,match,,десять,match,de,,OK
-adj-half,half,adj,half,половинний,"half | adjective ""half""; unnatural, normally ""половина"" noun",match,,половинний,match,,"style: a rare adjective; both blind readers agree; ""половина"" would be a noun",OK
-noun-februari,februari,noun,February,лютий,"February | also ""fierce"" (adjective)",match,,лютий,match,de,,OK
-noun-miljard,miljard,noun,billion,мільярд,billion,match,,мільярд,match,het,,OK
-noun-vier,vier,noun,four,чотири,four,match,,чотири,match,de,,OK
-noun-maart,maart,noun,March,березень,March,match,,березень,match,de,,OK
-noun-vrijdag,vrijdag,noun,Friday,пʼятниця,Friday,match,,пʼятниця,match,de,,OK
-noun-zondag,zondag,noun,Sunday,неділя,"Sunday | ""неділя"" also means week in some contexts",match,,неділя,match,de,,OK
-noun-maandag,maandag,noun,Monday,понеділок,Monday,match,,понеділок,match,de,,OK
-noun-zaterdag,zaterdag,noun,Saturday,субота,Saturday,match,,субота,match,de,,OK
-noun-honderd,honderd,noun,hundred,сто,hundred,match,,сто,match,het,,OK
-noun-donderdag,donderdag,noun,Thursday,четвер,Thursday,match,,четвер,match,de,,OK
-noun-woensdag,woensdag,noun,Wednesday,середа,Wednesday | also middle,match,,середа,match,de,,OK
-noun-dinsdag,dinsdag,noun,Tuesday,вівторок,Tuesday,match,,вівторок,match,de,,OK
-noun-duizend,duizend,noun,thousand,тисяча,thousand,match,,тисяча,match,het,,OK
-noun-twintig,twintig,noun,twenty,двадцять,twenty,match,,двадцять,match,de,,OK
-noun-seconde,seconde,noun,second (of time),секунда,second | unit of time,match,,секунда,match,de,,OK
-noun-zeven,zeven,noun,seven,сім,seven,match,,сім,match,de,,OK
-noun-acht,acht,noun,eight,вісім,eight,match,,вісім,match,de,,OK
-noun-twaalf,twaalf,noun,twelve,дванадцять,twelve,match,,дванадцять,match,de,,OK
-noun-dertig,dertig,noun,thirty,тридцять,thirty,match,,тридцять,match,de,,OK
-noun-elf,elf,noun,eleven,одинадцять,eleven,match,,одинадцять,match,de,,OK
-noun-vijftien,vijftien,noun,fifteen,пʼятнадцять,fifteen,match,,пʼятнадцять,match,de,,OK
-noun-vijftig,vijftig,noun,fifty,пʼятдесят,fifty,match,,пʼятдесят,match,de,,OK
-noun-negen,negen,noun,nine,девʼять,nine,match,,девʼять,match,de,,OK
-noun-zestig,zestig,noun,sixty,шістдесят,sixty,match,,шістдесят,match,de,,OK
-noun-veertien,veertien,noun,fourteen,чотирнадцять,fourteen,match,,чотирнадцять,match,de,,OK
-noun-zestien,zestien,noun,sixteen,шістнадцять,sixteen,match,,шістнадцять,match,de,,OK
-noun-tachtig,tachtig,noun,eighty,вісімдесят,eighty,match,,вісімдесят,match,de,,OK
-noun-dertien,dertien,noun,thirteen,тринадцять,thirteen,match,,тринадцять,match,de,,OK
-noun-zeventig,zeventig,noun,seventy,сімдесят,seventy,match,,сімдесят,match,de,,OK
-noun-veertig,veertig,noun,forty,сорок,forty | also a magpie (сорока) as homonym,match,,сорок,match,de,,OK
-noun-nul,nul,noun,zero,нуль,zero,match,,нуль,match,de,,OK
-noun-negentig,negentig,noun,ninety,девʼяносто,ninety,match,,девʼяносто,match,de,,OK
-noun-achttien,achttien,noun,eighteen,вісімнадцять,eighteen,match,,вісімнадцять,match,de,,OK
-verb-vliegen,vliegen,verb,to fly,літати,to fly,match,,літати,match,,,OK
-noun-hart,hart,noun,heart,серце,heart,match,,серце,match,het,,OK
-verb-rusten,rusten,verb,to rest,відпочивати,to rest,match,,відпочивати,match,,,OK
-noun-borst,borst,noun,chest,груди,chest | plural form; also breasts,match,,груди,match,de,,OK
-noun-duim,duim,noun,thumb,великий палець,"thumb | phrase ""big finger""",match,,великий палець,match,de,,OK
-noun-knie,knie,noun,knee,коліно,knee,match,,коліно,match,de,,OK
-noun-zuiden,zuiden,noun,south,південь,south,match,,південь,match,het,,OK
-noun-westen,westen,noun,west,захід,west | also sunset,match,,захід,match,het,,OK
-noun-oosten,oosten,noun,east,схід,east,match,,схід,match,het,,OK
-verb-bouwen,bouwen,verb,to build,будувати,to build,match,,будувати,match,,,OK
-verb-groeien,groeien,verb,to grow,рости,to grow,match,,рости,match,,,OK
-verb-drukken,drukken,verb,to press,натискати,to press | also to push,match,,натискати,match,,,OK
-verb-draaien,draaien,verb,to turn (rotate),обертати,to turn | also to rotate,match,,крутити,close,,,OK
-verb-hoeven,hoeven,verb,to need to,потребувати,to need,match,,потребувати,match,,,OK
-verb-roepen,roepen,verb,to call (out),кликати,to call | also to summon,match,,кликати,match,,,OK
-verb-hangen,hangen,verb,to hang,висіти,to hang,match,,висіти,match,,,OK
-verb-breken,breken,verb,to break,ламати,to break,match,,ламати,match,,,OK
-verb-springen,springen,verb,to jump,стрибати,to jump,match,,стрибати,match,,,OK
-adj-rond,rond,adj,round,круглий,round,match,,круглий,match,,,OK
-adj-bezig,bezig,adj,busy (doing something),зайнятий,busy | also occupied,match,,зайнятий,match,,,OK
-adj-rijk,rijk,adj,rich,багатий,rich,match,,багатий,match,,,OK
-adj-diep,diep,adj,deep,глибокий,deep,match,,глибокий,match,,,OK
-adj-prima,prima,adj,fine (all right),чудовий,wonderful | also great,close,,чудовий,match,,,OK
-adj-gek,gek,adj,crazy,божевільний,crazy,match,,божевільний,match,,,OK
-adj-paars,paars,adj,purple,фіолетовий,purple | also violet,match,,фіолетовий,match,,,OK
-adj-roze,roze,adj,pink,рожевий,pink,match,,рожевий,match,,,OK
-noun-schoen,schoen,noun,shoe,черевик,shoe,match,,черевик,match,de,,OK
-noun-zeventien,zeventien,noun,seventeen,сімнадцять,seventeen,match,,сімнадцять,match,de,,OK
-noun-negentien,negentien,noun,nineteen,девʼятнадцять,nineteen,match,,девʼятнадцять,match,de,,OK
+id,dutch,pos,en_existing,uk_existing,uk_blind_en,class,reason,uk_blind_nl,class_nl,article_guess,precheck,verdict,deepl,deepl_same
+noun-mens,mens,noun,human being,людина,person,close,,людина,match,de,,OK,,
+noun-naam,naam,noun,name,імʼя,first name,close,,імʼя,match,het,"blind guess het, our article de (de naam is correct); the Ukrainian text is fine",owner,назва,
+noun-inwoner,inwoner,noun,inhabitant,мешканець,resident,close,,мешканець,match,de,,OK,,
+noun-man,man,noun,man,чоловік,man | also husband,match,,чоловік,match,de,,OK,,
+noun-leven,leven,noun,life,життя,life,match,,життя,match,het,,OK,,
+noun-vrouw,vrouw,noun,woman,жінка,woman,match,,жінка,match,de,,OK,,
+noun-kind,kind,noun,child,дитина,child,match,,дитина,match,het,,OK,,
+noun-familie,familie,noun,family,родина,family,match,,сімʼя,close,de,,OK,,
+noun-zoon,zoon,noun,son,син,son,match,,син,match,de,,OK,,
+noun-vader,vader,noun,father,батько,father,match,,батько,match,de,,OK,,
+noun-persoon,persoon,noun,person,особа,person | formal/official sense,match,,особа,match,de,,OK,,
+noun-jongen,jongen,noun,boy,хлопчик,boy,match,,хлопець,close,de,,OK,,
+noun-lid,lid,noun,member,член,member | ambiguous: also body part (penis) in Ukrainian,match,,член,match,het,"""член"" also means a body part and can be read as vulgar; Dutch lid = member of a club",owner,член,no
+noun-leeftijd,leeftijd,noun,age,вік,age,match,,вік,match,de,,OK,,
+noun-moeder,moeder,noun,mother,матір,"mother | ""матір"" is formal/literary; ""мама"" is everyday",match,,мати,close,de,"""матір"" is formal; the blind Dutch pass wrote ""мати"" (clashes with ""мати"" to have, validator warning only)",owner,мати,
+noun-vriend,vriend,noun,friend,друг,friend,match,,друг,match,de,,OK,,
+noun-dochter,dochter,noun,daughter,дочка,daughter,match,,дочка,match,de,,OK,,
+noun-broer,broer,noun,brother,брат,brother,match,,брат,match,de,,OK,,
+verb-trouwen,trouwen,verb,to marry,одружуватися,"to get married | reflexive, used mostly of the person marrying (said of a woman or as ""to get married"")",close,,одружуватися,match,,,OK,,
+noun-ouder,ouder,noun,parent,один із батьків,"parent | phrase ""one of the parents"", not a single word",match,,один із батьків,match,de,,OK,,
+noun-relatie,relatie,noun,relationship,стосунки,relationship,match,,стосунки,match,de,,OK,,
+adj-persoonlijk,persoonlijk,adj,personal,особистий,personal,match,,особистий,match,,,OK,,
+noun-huwelijk,huwelijk,noun,marriage,шлюб,marriage,match,,шлюб,match,het,,OK,,
+noun-meisje,meisje,noun,girl,дівчинка,girl,match,,дівчинка,match,het,,OK,,
+noun-dame,dame,noun,lady,дама,lady,match,,пані,close,de,,OK,,
+noun-zus,zus,noun,sister,сестра,sister,match,,сестра,match,de,,OK,,
+verb-ontmoeten,ontmoeten,verb,to meet,зустрічати,to meet | also to greet; imperfective,match,,зустрічати,match,,,OK,,
+noun-jeugd,jeugd,noun,youth,юність,youth,match,,молодість,close,de,,OK,,
+noun-vriendin,vriendin,noun,friend (female),подруга,girlfriend | female friend,close,,подруга,match,de,,OK,,
+verb-scheiden,scheiden,verb,to divorce,розлучатися,to get divorced,close,,розлучатися,match,,,OK,,
+noun-meneer,meneer,noun,sir,пан,"mister | ""пан"" is formal/Polish-flavoured; also ""gentleman""",close,,пан,match,de,,OK,,
+noun-mevrouw,mevrouw,noun,madam,пані,"madam | ""пані"" is formal; also ""Mrs""",match,,пані,match,de,,OK,,
+noun-gast,gast,noun,guest,гість,guest,match,,гість,match,de,,OK,,
+noun-oom,oom,noun,uncle,дядько,uncle,match,,дядько,match,de,,OK,,
+noun-baby,baby,noun,baby,немовля,baby,match,,немовля,match,de,,OK,,
+noun-buur,buur,noun,neighbour,сусід,neighbour,match,,сусід,match,de,,OK,,
+noun-geboorte,geboorte,noun,birth,народження,birth,match,,народження,match,de,,OK,,
+noun-neef,neef,noun,cousin (male),двоюрідний брат,"cousin | male cousin, literally ""second-cousin brother""",match,,племінник,mismatch,de,Dutch neef = male cousin or nephew; blind Dutch pass chose nephew,owner,племінник,
+noun-ontmoeting,ontmoeting,noun,meeting (with someone),зустріч,meeting,match,,зустріч,match,de,,OK,,
+noun-volwassene,volwassene,noun,adult,дорослий,adult,match,,дорослий,match,de,,OK,,
+noun-tante,tante,noun,aunt,тітка,aunt,match,,тітка,match,de,,OK,,
+noun-oma,oma,noun,grandma,бабуся,grandmother,match,,бабуся,match,de,,OK,,
+noun-opa,opa,noun,grandpa,дідусь,grandfather,match,,дідусь,match,de,,OK,,
+noun-mama,mama,noun,mum,мама,mum,match,,мама,match,de,,OK,,
+verb-wonen,wonen,verb,to live (somewhere),жити (десь),to live (somewhere),match,,жити,match,,,OK,,
+noun-huis,huis,noun,house,будинок,house,match,,будинок,match,het,,OK,,
+noun-kamer,kamer,noun,room,кімната,room,match,,кімната,match,de,,OK,,
+noun-woning,woning,noun,house,житло,housing | also dwelling,close,,житло,match,de,,OK,,
+noun-deur,deur,noun,door,двері,door,match,,двері,match,de,,OK,,
+noun-buurt,buurt,noun,neighbourhood,район,district,close,,район,match,de,,OK,,
+noun-muur,muur,noun,wall,стіна,wall,match,,стіна,match,de,,OK,,
+verb-verhuizen,verhuizen,verb,to move house,переїжджати,to move (house),match,,переїжджати,match,,,OK,,
+noun-tuin,tuin,noun,garden,сад,garden,match,,сад,match,de,,OK,,
+noun-bed,bed,noun,bed,ліжко,bed,match,,ліжко,match,het,,OK,,
+noun-dak,dak,noun,roof,дах,roof,match,,дах,match,het,,OK,,
+noun-apparaat,apparaat,noun,appliance,прилад,device | also appliance,close,,прилад,match,het,,OK,,
+noun-verdieping,verdieping,noun,storey,поверх,floor | storey of a building,close,,поверх,match,de,,OK,,
+verb-huren,huren,verb,to rent,орендувати,to rent | rent from someone; ambiguous direction,match,,орендувати,match,,,OK,,
+noun-kussen,kussen,noun,pillow,подушка,pillow,match,,подушка,match,het,,OK,,
+noun-tafel,tafel,noun,table,стіл,table,match,,стіл,match,de,,OK,,
+noun-bord,bord,noun,plate,тарілка,plate,match,,тарілка,match,het,,OK,,
+noun-appartement,appartement,noun,apartment,квартира,flat,match,,квартира,match,het,,OK,,
+noun-mes,mes,noun,knife,ніж,knife,match,,ніж,match,het,,OK,,
+noun-huishouden,huishouden,noun,household,домашнє господарство,"household | phrase, not a single word; ""domestic economy""",match,,домашнє господарство,match,het,,OK,,
+noun-keuken,keuken,noun,kitchen,кухня,kitchen,match,,кухня,match,de,,OK,,
+noun-raam,raam,noun,window,вікно,window,match,,вікно,match,het,,OK,,
+noun-trap,trap,noun,stairs,сходи,stairs,match,,сходи,match,de,,OK,,
+noun-afval,afval,noun,rubbish,сміття,rubbish,match,,сміття,match,het,,OK,,
+noun-kast,kast,noun,cupboard,шафа,cupboard | also wardrobe,match,,шафа,match,de,,OK,,
+noun-spiegel,spiegel,noun,mirror,дзеркало,mirror,match,,дзеркало,match,de,,OK,,
+noun-doos,doos,noun,box,коробка,box,match,,коробка,match,de,,OK,,
+noun-lamp,lamp,noun,lamp,лампа,lamp,match,,лампа,match,de,,OK,,
+noun-stoel,stoel,noun,chair,стілець,chair,match,,стілець,match,de,,OK,,
+noun-laken,laken,noun,bed sheet,простирадло,sheet | bed sheet,match,,простирадло,match,het,,OK,,
+noun-pan,pan,noun,pan,каструля,pan | cooking pot,match,,каструля,match,de,,OK,,
+noun-flat,flat,noun,block of flats,багатоквартирний будинок,apartment block | multi-word phrase,match,,квартира,mismatch,de,"blind Dutch pass wrote ""квартира"" (apartment), which is also noun-appartement",owner,квартира,
+noun-sleutel,sleutel,noun,key,ключ,key,match,,ключ,match,de,,OK,,
+noun-toilet,toilet,noun,toilet,туалет,toilet,match,,туалет,match,het,,OK,,
+noun-balkon,balkon,noun,balcony,балкон,balcony,match,,балкон,match,het,,OK,,
+verb-eten,eten,verb,to eat,їсти,to eat,match,,їсти,match,,,OK,,
+noun-water,water,noun,water,вода,water,match,,вода,match,het,,OK,,
+adj-lekker,lekker,adj,tasty,смачний,tasty,match,,смачний,match,,,OK,,
+noun-restaurant,restaurant,noun,restaurant,ресторан,restaurant,match,,ресторан,match,het,,OK,,
+verb-drinken,drinken,verb,to drink,пити,to drink,match,,пити,match,,,OK,,
+noun-bier,bier,noun,beer,пиво,beer,match,,пиво,match,het,,OK,,
+verb-bereiden,bereiden,verb,to prepare (food),готувати (страву),to cook (a dish),close,,готувати,match,,,OK,,
+noun-glas,glas,noun,glass,склянка,glass,match,,склянка,match,het,,OK,,
+noun-gerecht,gerecht,noun,dish,страва,dish | also course/meal,match,,страва,match,het,,OK,,
+noun-wijn,wijn,noun,wine,вино,wine,match,,вино,match,de,,OK,,
+noun-vlees,vlees,noun,meat,мʼясо,meat,match,,мʼясо,match,het,,OK,,
+verb-bakken,bakken,verb,to bake,пекти,to bake,match,,смажити,close,,,OK,,
+noun-vis,vis,noun,fish,риба,fish,match,,риба,match,de,,OK,,
+noun-brood,brood,noun,bread,хліб,bread,match,,хліб,match,het,,OK,,
+adj-vers,vers,adj,fresh,свіжий,fresh,match,,свіжий,match,,,OK,,
+noun-drank,drank,noun,drink,напій,drink,match,,напій,match,de,,OK,,
+verb-snijden,snijden,verb,to cut,різати,to cut,match,,різати,match,,,OK,,
+noun-fles,fles,noun,bottle,пляшка,bottle,match,,пляшка,match,de,,OK,,
+verb-koken,koken,verb,to cook,варити,to boil | also to cook,close,,варити,match,,"style: reads back as ""to boil""; Dutch koken covers boil and cook; keep",OK,,
+noun-koffie,koffie,noun,coffee,кава,coffee,match,,кава,match,de,,OK,,
+noun-olie,olie,noun,oil,олія,"oil | cooking oil; also butter/lube, ambiguous",match,,олія,match,de,,OK,,
+adj-zuur,zuur,adj,sour,кислий,sour,match,,кислий,match,,,OK,,
+noun-kaas,kaas,noun,cheese,сир,cheese,match,,сир,match,de,,OK,,
+noun-smaak,smaak,noun,taste,смак,taste,match,,смак,match,de,,OK,,
+noun-kip,kip,noun,chicken,курка,chicken,match,,курка,match,de,,OK,,
+noun-appel,appel,noun,apple,яблуко,apple,match,,яблуко,match,de,,OK,,
+noun-groente,groente,noun,vegetable,овоч,vegetable,match,,овоч,match,de,,OK,,
+noun-wortel,wortel,noun,carrot,морква,carrot,match,,морква,match,de,,OK,,
+noun-recept,recept,noun,recipe,рецепт,recipe,match,,рецепт,match,het,,OK,,
+noun-jaar,jaar,noun,year,рік,year,match,,рік,match,het,,OK,,
+adj-laat,laat,adj,late,пізній,late,match,,пізній,match,,,OK,,
+noun-tijd,tijd,noun,time,час,time,match,,час,match,de,,OK,,
+noun-dag,dag,noun,day,день,day,match,,день,match,de,,OK,,
+noun-seizoen,seizoen,noun,season,пора року,"season | phrase ""time of year""",match,,пора року,match,het,,OK,,
+noun-uur,uur,noun,hour,година,hour | also o'clock,match,,година,match,het,,OK,,
+noun-keer,keer,noun,time (occasion),раз,"time | as in ""one time/occasion""",match,,раз,match,de,,OK,,
+noun-moment,moment,noun,moment,мить,moment,match,,мить,match,het,,OK,,
+noun-maand,maand,noun,month,місяць,"month | also moon, ambiguous",match,,місяць,match,de,,OK,,
+adj-vorig,vorig,adj,previous,попередній,previous,match,,минулий,close,,,OK,,
+noun-periode,periode,noun,period,період,period,match,,період,match,de,,OK,,
+noun-week,week,noun,week,тиждень,week,match,,тиждень,match,de,,OK,,
+adj-vroeg,vroeg,adj,early,ранній,early,match,,ранній,match,,,OK,,
+verb-duren,duren,verb,to last,тривати,to last,match,,тривати,match,,,OK,,
+noun-minuut,minuut,noun,minute,хвилина,minute,match,,хвилина,match,de,,OK,,
+noun-nacht,nacht,noun,night,ніч,night,match,,ніч,match,de,,OK,,
+noun-toekomst,toekomst,noun,future,майбутнє,future,match,,майбутнє,match,de,,OK,,
+adj-dagelijks,dagelijks,adj,daily,щоденний,daily,match,,щоденний,match,,,OK,,
+noun-datum,datum,noun,date,дата,date,match,,дата,match,de,,OK,,
+noun-avond,avond,noun,evening,вечір,evening,match,,вечір,match,de,,OK,,
+noun-weekend,weekend,noun,weekend,вихідні,weekend | plural form,match,,вихідні,match,het,,OK,,
+noun-zomer,zomer,noun,summer,літо,summer,match,,літо,match,de,,OK,,
+noun-winter,winter,noun,winter,зима,winter,match,,зима,match,de,,OK,,
+noun-ochtend,ochtend,noun,morning,ранок,morning,match,,ранок,match,de,,OK,,
+noun-voorjaar,voorjaar,noun,spring,весна,spring,match,,весна,match,het,,OK,,
+noun-verjaardag,verjaardag,noun,birthday,день народження,"birthday | phrase ""day of birth""",match,,день народження,match,de,,OK,,
+noun-kwart,kwart,noun,quarter,чверть,quarter,match,,чверть,match,het,,OK,,
+noun-agenda,agenda,noun,diary,щоденник,"diary | also journal; ""щоденник"" is a daily record",match,,щоденник,match,de,,OK,,
+noun-middag,middag,noun,afternoon,післяобіддя,"afternoon | unnatural: ""післяобіддя"" is rare/bookish, usually ""день"" or ""після обіду""",match,,пообіддя,close,de,"style: pivot reader calls ""післяобіддя"" bookish; the blind Dutch pass wrote ""пообіддя""; both are dictionary words, keep",OK,,
+noun-kerst,kerst,noun,Christmas,Різдво,Christmas,match,,Різдво,match,de,,OK,,
+noun-feestdag,feestdag,noun,public holiday,святковий день,"public holiday | phrase ""festive day""",match,,свято,close,de,,OK,,
+noun-herfst,herfst,noun,autumn,осінь,autumn,match,,осінь,match,de,,OK,,
+noun-kalender,kalender,noun,calendar,календар,calendar,match,,календар,match,de,,OK,,
+verb-werken,werken,verb,to work,працювати,to work,match,,працювати,match,,,OK,,
+noun-werk,werk,noun,work,робота,work,match,,робота,match,het,,OK,,
+verb-schrijven,schrijven,verb,to write,писати,to write,match,,писати,match,,,OK,,
+verb-lezen,lezen,verb,to read,читати,to read,match,,читати,match,,,OK,,
+verb-leren,leren,verb,to learn,вчити,"to learn | also to study/teach, ambiguous",match,,вчити,match,,,OK,,
+noun-school,school,noun,school,школа,school,match,,школа,match,de,,OK,,
+noun-les,les,noun,lesson,урок,lesson,match,,урок,match,de,,OK,,
+noun-leraar,leraar,noun,teacher (male),учитель,teacher | male form,match,,вчитель,close,de,"""учитель"" vs ""вчитель"": the blind Dutch pass wrote ""вчитель""; which spelling is the current standard",owner,вчитель,
+noun-klas,klas,noun,class,клас,class | also grade or classroom,match,,клас,match,de,,OK,,
+noun-computer,computer,noun,computer,компʼютер,computer,match,,компʼютер,match,de,,OK,,
+noun-stad,stad,noun,city,місто,city | also town,match,,місто,match,de,,OK,,
+noun-weg,weg,noun,road,дорога,road,match,,дорога,match,de,,OK,,
+noun-land,land,noun,country,країна,country,match,,країна,match,het,,OK,,
+noun-auto,auto,noun,car,автомобіль,car,match,,машина,close,de,,OK,,
+verb-rijden,rijden,verb,to drive,водити (авто),to drive (a car),match,,їхати,close,,,OK,,
+noun-straat,straat,noun,street,вулиця,street,match,,вулиця,match,de,,OK,,
+noun-station,station,noun,station,станція,station,match,,вокзал,close,het,,OK,,
+adj-rechts,rechts,adj,right,правий,"right | adjective, direction or side",match,,правий,match,,,OK,,
+noun-park,park,noun,park,парк,park,match,,парк,match,het,,OK,,
+adj-links,links,adj,left,лівий,"left | adjective, direction or side",match,,лівий,match,,,OK,,
+noun-trein,trein,noun,train,потяг,train,match,,потяг,match,de,,OK,,
+noun-bus,bus,noun,bus,автобус,bus,match,,автобус,match,de,,OK,,
+noun-fiets,fiets,noun,bicycle,велосипед,bicycle,match,,велосипед,match,de,,OK,,
+noun-haar,haar,noun,hair,волосся,hair,match,,волосся,match,het,,OK,,
+noun-hand,hand,noun,hand,кисть,"hand | ""кисть"" also means brush or wrist/cluster; ambiguous",match,,долоня,close,de,"""кисть"" also means brush; blind Dutch pass wrote ""долоня"" (palm); paired with arm",owner,рука,
+verb-overlijden,overlijden,verb,to pass away,померти,to die | perfective,close,,помирати,close,,,OK,,
+noun-ziekenhuis,ziekenhuis,noun,hospital,лікарня,hospital,match,,лікарня,match,het,,OK,,
+noun-hoofd,hoofd,noun,head,голова,head,match,,голова,match,het,,OK,,
+noun-patiënt,patiënt,noun,patient,пацієнт,patient,match,,пацієнт,match,de,,OK,,
+noun-lichaam,lichaam,noun,body,тіло,body,match,,тіло,match,het,,OK,,
+noun-oog,oog,noun,eye,око,eye,match,,око,match,het,,OK,,
+noun-ziekte,ziekte,noun,illness,хвороба,illness,match,,хвороба,match,de,,OK,,
+noun-arm,arm,noun,arm,рука,"hand | also arm; ""рука"" covers whole arm",mismatch,,рука,match,de,"""рука"" read back as hand; Ukrainian has one everyday word for arm and hand",owner,рука,
+noun-voet,voet,noun,foot,стопа,"foot | ""стопа"" is the sole/footprint; also a measure",match,,ступня,close,de,,OK,,
+adj-ziek,ziek,adj,ill,хворий,ill,match,,хворий,match,,,OK,,
+noun-arts,arts,noun,doctor (physician),лікар,doctor,match,,лікар,match,de,,OK,,
+noun-gezicht,gezicht,noun,face,обличчя,face,match,,обличчя,match,het,,OK,,
+noun-gezondheid,gezondheid,noun,health,здоровʼя,health,match,,здоровʼя,match,de,,OK,,
+noun-klacht,klacht,noun,complaint,скарга,"complaint | also grievance, ambiguous with symptom",match,,скарга,match,de,,OK,,
+noun-ongeluk,ongeluk,noun,accident,нещасний випадок,"accident | phrase ""unfortunate case""",match,,нещасний випадок,match,het,,OK,,
+verb-bewegen,bewegen,verb,to move,рухатися,to move,match,,рухатися,match,,,OK,,
+noun-tand,tand,noun,tooth,зуб,tooth,match,,зуб,match,de,,OK,,
+noun-griep,griep,noun,flu,грип,flu,match,,грип,match,de,,OK,,
+noun-mond,mond,noun,mouth,рот,mouth,match,,рот,match,de,,OK,,
+adj-gezond,gezond,adj,healthy,здоровий,healthy,match,,здоровий,match,,,OK,,
+noun-neus,neus,noun,nose,ніс,nose,match,,ніс,match,de,,OK,,
+noun-oor,oor,noun,ear,вухо,ear,match,,вухо,match,het,,OK,,
+noun-pijn,pijn,noun,pain,біль,pain,match,,біль,match,de,,OK,,
+noun-medicijn,medicijn,noun,medicine,ліки,"medicine | plural form ""ліки""",match,,ліки,match,het,,OK,,
+noun-huid,huid,noun,skin,шкіра,skin,match,,шкіра,match,de,,OK,,
+noun-rust,rust,noun,rest,спокій,"calm | also rest/peace, ambiguous",close,,спокій,match,de,"style: reads back as ""calm""; the English prompt is ""rest""; the blind Dutch pass agrees with ""спокій"", keep",OK,,
+noun-been,been,noun,leg,нога,leg | also foot,match,,нога,match,het,,OK,,
+noun-vinger,vinger,noun,finger,палець,finger,match,,палець,match,de,,OK,,
+verb-bloeden,bloeden,verb,to bleed,кровоточити,to bleed,match,,кровоточити,match,,,OK,,
+noun-teen,teen,noun,toe,палець ноги,"toe | phrase ""finger of the foot""",match,,палець ноги,match,de,,OK,,
+noun-buik,buik,noun,belly,живіт,stomach | also belly,close,,живіт,match,de,,OK,,
+verb-genezen,genezen,verb,to heal,одужувати,to recover | to get well,close,,одужувати,match,,,OK,,
+noun-bloed,bloed,noun,blood,кров,blood,match,,кров,match,het,,OK,,
+noun-schouder,schouder,noun,shoulder,плече,shoulder,match,,плече,match,de,,OK,,
+adj-zwanger,zwanger,adj,pregnant,вагітна,pregnant,match,,вагітний,match,,,OK,,
+noun-nek,nek,noun,neck,шия,neck,match,,шия,match,de,,OK,,
+noun-keel,keel,noun,throat,горло,throat,match,,горло,match,de,,OK,,
+verb-roken,roken,verb,to smoke,курити,to smoke,match,,курити,match,,,OK,,
+noun-tong,tong,noun,tongue,язик,tongue | also language,match,,язик,match,de,,OK,,
+verb-spelen,spelen,verb,to play,грати,to play,match,,грати,match,,,OK,,
+noun-film,film,noun,film,фільм,film,match,,фільм,match,de,,OK,,
+noun-muziek,muziek,noun,music,музика,music,match,,музика,match,de,,OK,,
+noun-foto,foto,noun,photo,фото,photo,match,,фото,match,de,,OK,,
+noun-televisie,televisie,noun,television,телебачення,television,match,,телевізор,close,de,,OK,,
+noun-vakantie,vakantie,noun,holiday,відпустка,holiday | also leave from work,match,,відпустка,match,de,,OK,,
+noun-sport,sport,noun,sport,спорт,sport,match,,спорт,match,de,,OK,,
+noun-voetbal,voetbal,noun,football,футбол,football,match,,футбол,match,het,,OK,,
+verb-zwemmen,zwemmen,verb,to swim,плавати,to swim,match,,плавати,match,,,OK,,
+noun-weer,weer,noun,weather,погода,weather,match,,погода,match,het,,OK,,
+noun-dier,dier,noun,animal,тварина,animal,match,,тварина,match,het,,OK,,
+noun-zee,zee,noun,sea,море,sea,match,,море,match,de,,OK,,
+noun-hond,hond,noun,dog,собака,dog,match,,собака,match,de,,OK,,
+noun-boom,boom,noun,tree,дерево,tree,match,,дерево,match,de,,OK,,
+noun-zon,zon,noun,sun,сонце,sun,match,,сонце,match,de,,OK,,
+verb-regenen,regenen,verb,to rain,іти (про дощ),"to rain | phrase ""to go (of rain)""; not a standalone verb",match,,іти (про дощ),match,,,OK,,
+verb-zijn,zijn,verb,to be,бути,to be,match,,бути,match,,,OK,,
+verb-hebben,hebben,verb,to have,мати,to have,match,,мати,match,,,OK,,
+verb-kunnen,kunnen,verb,to be able to,могти,to be able to,match,,могти,match,,,OK,,
+verb-gaan,gaan,verb,to go,йти,"to go | on foot or by vehicle, ambiguous",match,,іти,match,,,OK,,
+verb-komen,komen,verb,to come,приходити,to come,match,,приходити,match,,,OK,,
+verb-moeten,moeten,verb,to have to,мусити,"must | ""to have to""",close,,мусити,match,,,OK,,
+verb-maken,maken,verb,to make,робити (виготовляти),"to make | phrase ""to make (produce)""",match,,робити,match,,,OK,,
+verb-zien,zien,verb,to see,бачити,to see,match,,бачити,match,,,OK,,
+verb-doen,doen,verb,to do,робити,to do | also to make,match,,виконувати,close,,,OK,,
+verb-krijgen,krijgen,verb,to get,отримувати,to receive | also to get,close,,отримувати,match,,,OK,,
+verb-wassen,wassen,verb,to wash,мити,to wash,match,,мити,match,,,OK,,
+verb-staan,staan,verb,to stand,стояти,to stand,match,,стояти,match,,,OK,,
+verb-vinden,vinden,verb,to find,знаходити,to find,match,,знаходити,match,,,OK,,
+verb-nemen,nemen,verb,to take,брати,to take,match,,брати,match,,,OK,,
+verb-geven,geven,verb,to give,давати,to give,match,,давати,match,,,OK,,
+verb-willen,willen,verb,to want,хотіти,to want,match,,хотіти,match,,,OK,,
+verb-liggen,liggen,verb,to lie (down),лежати,to lie | lie down/be lying,match,,лежати,match,,,OK,,
+verb-beginnen,beginnen,verb,to begin,починати,to begin,match,,починати,match,,,OK,,
+verb-mogen,mogen,verb,to be allowed to,мати дозвіл,"to be allowed | phrase ""to have permission""",match,,мати дозвіл,match,,,OK,,
+verb-denken,denken,verb,to think,думати,to think,match,,думати,match,,,OK,,
+verb-zitten,zitten,verb,to sit,сидіти,to sit,match,,сидіти,match,,,OK,,
+verb-brengen,brengen,verb,to bring,приносити,to bring,match,,приносити,match,,,OK,,
+verb-lopen,lopen,verb,to walk,ходити пішки,"to walk | phrase ""to go on foot""",match,,ходити,match,,,OK,,
+verb-weten,weten,verb,to know,знати,to know,match,,знати,match,,,OK,,
+verb-kijken,kijken,verb,to look,дивитися,to watch | also to look,close,,дивитися,match,,,OK,,
+verb-openen,openen,verb,to open,відчиняти,to open,match,,відкривати,close,,,OK,,
+verb-horen,horen,verb,to hear,чути,to hear,match,,чути,match,,,OK,,
+verb-helpen,helpen,verb,to help,допомагати,to help,match,,допомагати,match,,,OK,,
+verb-sluiten,sluiten,verb,to close,зачиняти,to close,match,,закривати,close,,,OK,,
+verb-zoeken,zoeken,verb,to look for,шукати,to look for,match,,шукати,match,,,OK,,
+verb-wachten,wachten,verb,to wait,чекати,to wait,match,,чекати,match,,,OK,,
+verb-slapen,slapen,verb,to sleep,спати,to sleep,match,,спати,match,,,OK,,
+adj-moe,moe,adj,tired,втомлений,tired,match,,втомлений,match,,,OK,,
+adj-gelukkig,gelukkig,adj,happy,щасливий,happy,match,,щасливий,match,,,OK,,
+adj-bang,bang,adj,afraid,наляканий,scared,close,,наляканий,match,,,OK,,
+adj-boos,boos,adj,angry,сердитий,angry,match,,злий,close,,,OK,,
+adj-ander,ander,adj,other,інший,other,match,,інший,match,,,OK,,
+adj-groot,groot,adj,big,великий,big,match,,великий,match,,,OK,,
+adj-nieuw,nieuw,adj,new,новий,new,match,,новий,match,,,OK,,
+adj-lang,lang,adj,long,довгий,long,match,,довгий,match,,,OK,,
+adj-goed,goed,adj,good,хороший,good,match,,хороший,match,,,OK,,
+adj-ver,ver,adj,far,далекий,far | also distant,match,,далекий,match,,,OK,,
+adj-klein,klein,adj,small,маленький,small,match,,маленький,match,,,OK,,
+adj-hoog,hoog,adj,high,високий,tall | also high,close,,високий,match,,,OK,,
+adj-oud,oud,adj,old,старий,old,match,,старий,match,,,OK,,
+adj-snel,snel,adj,fast,швидкий,fast,match,,швидкий,match,,,OK,,
+adj-mooi,mooi,adj,beautiful,гарний,beautiful | also nice/handsome,match,,гарний,match,,,OK,,
+adj-jong,jong,adj,young,молодий,young,match,,молодий,match,,,OK,,
+adj-rood,rood,adj,red,червоний,red,match,,червоний,match,,,OK,,
+adj-moeilijk,moeilijk,adj,difficult,складний,difficult | also complex,match,,складний,match,,,OK,,
+adj-kort,kort,adj,short,короткий,short,match,,короткий,match,,,OK,,
+adj-laag,laag,adj,low,низький,low,match,,низький,match,,,OK,,
+adj-zwart,zwart,adj,black,чорний,black,match,,чорний,match,,,OK,,
+adj-leuk,leuk,adj,nice,приємний,pleasant | also nice,close,,приємний,match,,,OK,,
+adj-slecht,slecht,adj,bad,поганий,bad,match,,поганий,match,,,OK,,
+adj-groen,groen,adj,green,зелений,green,match,,зелений,match,,,OK,,
+adj-makkelijk,makkelijk,adj,easy,легкий,easy | also light,match,,легкий,match,,,OK,,
+adj-wit,wit,adj,white,білий,white,match,,білий,match,,,OK,,
+noun-kleur,kleur,noun,colour,колір,colour,match,,колір,match,de,,OK,,
+adj-dik,dik,adj,fat,товстий,fat | also thick,match,,товстий,match,,,OK,,
+adj-geel,geel,adj,yellow,жовтий,yellow,match,,жовтий,match,,,OK,,
+adj-oranje,oranje,adj,orange (colour),помаранчевий,orange,match,,помаранчевий,match,,,OK,,
+adj-langzaam,langzaam,adj,slow,повільний,slow,match,,повільний,match,,,OK,,
+adj-warm,warm,adj,warm,теплий,warm,match,,теплий,match,,,OK,,
+adj-blauw,blauw,adj,blue,синій,"blue | ""синій"" is dark blue; light blue is ""блакитний""",match,,синій,match,,,OK,,
+adj-bruin,bruin,adj,brown,коричневий,brown,match,,коричневий,match,,,OK,,
+adj-heet,heet,adj,hot,гарячий,hot,match,,гарячий,match,,,OK,,
+adj-grijs,grijs,adj,grey,сірий,grey,match,,сірий,match,,,OK,,
+adj-schoon,schoon,adj,clean,чистий,clean,match,,чистий,match,,,OK,,
+adj-koud,koud,adj,cold,холодний,cold,match,,холодний,match,,,OK,,
+verb-zeggen,zeggen,verb,to say,казати,to say,match,,казати,match,,,OK,,
+verb-vragen,vragen,verb,to ask,питати,to ask,match,,питати,match,,,OK,,
+verb-spreken,spreken,verb,to speak,говорити,to speak | also to talk,match,,говорити,match,,,OK,,
+noun-nummer,nummer,noun,number,номер,number,match,,номер,match,het,,OK,,
+noun-woord,woord,noun,word,слово,word,match,,слово,match,het,,OK,,
+noun-vraag,vraag,noun,question,питання,question,match,,питання,match,de,,OK,,
+verb-begrijpen,begrijpen,verb,to understand,розуміти,to understand,match,,розуміти,match,,,OK,,
+verb-heten,heten,verb,to be called,називатися,to be called | to be named; reflexive,match,,називатися,match,,,OK,,
+noun-taal,taal,noun,language,мова,language | also speech,match,,мова,match,de,,OK,,
+verb-praten,praten,verb,to talk,розмовляти,to talk | also to converse,match,,розмовляти,match,,,OK,,
+noun-telefoon,telefoon,noun,telephone,телефон,telephone,match,,телефон,match,de,,OK,,
+verb-luisteren,luisteren,verb,to listen,слухати,to listen,match,,слухати,match,,,OK,,
+verb-antwoorden,antwoorden,verb,to answer,відповідати,to answer,match,,відповідати,match,,,OK,,
+verb-bellen,bellen,verb,to phone,телефонувати,to phone | to call by phone,match,,телефонувати,match,,,OK,,
+noun-antwoord,antwoord,noun,answer,відповідь,answer,match,,відповідь,match,het,,OK,,
+noun-adres,adres,noun,address,адреса,address,match,,адреса,match,het,,OK,,
+noun-euro,euro,noun,euro,євро,euro,match,,євро,match,de,,OK,,
+verb-betalen,betalen,verb,to pay,платити,to pay,match,,платити,match,,,OK,,
+noun-geld,geld,noun,money,гроші,money,match,,гроші,match,het,,OK,,
+verb-kopen,kopen,verb,to buy,купувати,to buy,match,,купувати,match,,,OK,,
+noun-markt,markt,noun,market,ринок,market,match,,ринок,match,de,,OK,,
+adj-duur,duur,adj,expensive,дорогий,expensive | also dear,match,,дорогий,match,,,OK,,
+noun-winkel,winkel,noun,shop,крамниця,shop,match,,магазин,close,de,,OK,,
+noun-prijs,prijs,noun,price,ціна,price,match,,ціна,match,de,,OK,,
+noun-supermarkt,supermarkt,noun,supermarket,супермаркет,supermarket,match,,супермаркет,match,de,,OK,,
+adj-goedkoop,goedkoop,adj,cheap,дешевий,cheap,match,,дешевий,match,,,OK,,
+verb-dragen,dragen,verb,to carry,нести,to carry | also to bear,match,,носити,close,,,OK,,
+verb-passen,passen,verb,to fit,підходити (за розміром),"to fit | phrase ""to suit (in size)""",match,,підходити,match,,,OK,,
+noun-maat,maat,noun,size,розмір,size,match,,розмір,match,de,,OK,,
+noun-ring,ring,noun,ring,каблучка,ring,match,,каблучка,match,de,,OK,,
+noun-kleding,kleding,noun,clothing,одяг,clothes,close,,одяг,match,de,,OK,,
+noun-broek,broek,noun,trousers,штани,trousers,match,,штани,match,de,,OK,,
+noun-bril,bril,noun,glasses,окуляри,glasses,match,,окуляри,match,de,,OK,,
+adj-geboren,geboren,adj,born,народжений,"born | participle, ""born""",match,,народжений,match,,,OK,,
+adj-getrouwd,getrouwd,adj,married (everyday word),одружений,"married | for a man; woman would be ""заміжня""",match,,одружений,match,,,OK,,
+noun-echtgenoot,echtgenoot,noun,husband,чоловік (подружжя),"husband | phrase ""man (spouse)""",match,,чоловік,match,de,,OK,,
+noun-echtgenote,echtgenote,noun,wife,дружина,wife,match,,дружина,match,de,,OK,,
+adj-wakker,wakker,adj,awake,який не спить,"awake | phrase ""who does not sleep""; unnatural, not a single adjective",match,,неспящий,close,,"""який не спить"" is a phrase, not an adjective; the blind Dutch pass wrote ""неспящий"", also weak",owner,прокинутися,
+noun-twee,twee,noun,two,два,two,match,,два,match,de,,OK,,
+noun-drie,drie,noun,three,три,three,match,,три,match,de,,OK,,
+noun-miljoen,miljoen,noun,million,мільйон,million,match,,мільйон,match,het,,OK,,
+noun-januari,januari,noun,January,січень,January,match,,січень,match,de,,OK,,
+noun-vijf,vijf,noun,five,пʼять,five,match,,пʼять,match,de,,OK,,
+noun-mei,mei,noun,May,травень,May,match,,травень,match,de,,OK,,
+noun-juni,juni,noun,June,червень,June,match,,червень,match,de,,OK,,
+noun-september,september,noun,September,вересень,September,match,,вересень,match,de,,OK,,
+noun-april,april,noun,April,квітень,April,match,,квітень,match,de,,OK,,
+noun-oktober,oktober,noun,October,жовтень,October,match,,жовтень,match,de,,OK,,
+noun-december,december,noun,December,грудень,December,match,,грудень,match,de,,OK,,
+noun-juli,juli,noun,July,липень,July,match,,липень,match,de,,OK,,
+noun-zes,zes,noun,six,шість,six,match,,шість,match,de,,OK,,
+noun-november,november,noun,November,листопад,November,match,,листопад,match,de,,OK,,
+noun-augustus,augustus,noun,August,серпень,August,match,,серпень,match,de,,OK,,
+noun-tien,tien,noun,ten,десять,ten,match,,десять,match,de,,OK,,
+adj-half,half,adj,half,половинний,"half | adjective ""half""; unnatural, normally ""половина"" noun",match,,половинний,match,,"style: a rare adjective; both blind readers agree; ""половина"" would be a noun",OK,,
+noun-februari,februari,noun,February,лютий,"February | also ""fierce"" (adjective)",match,,лютий,match,de,,OK,,
+noun-miljard,miljard,noun,billion,мільярд,billion,match,,мільярд,match,het,,OK,,
+noun-vier,vier,noun,four,чотири,four,match,,чотири,match,de,,OK,,
+noun-maart,maart,noun,March,березень,March,match,,березень,match,de,,OK,,
+noun-vrijdag,vrijdag,noun,Friday,пʼятниця,Friday,match,,пʼятниця,match,de,,OK,,
+noun-zondag,zondag,noun,Sunday,неділя,"Sunday | ""неділя"" also means week in some contexts",match,,неділя,match,de,,OK,,
+noun-maandag,maandag,noun,Monday,понеділок,Monday,match,,понеділок,match,de,,OK,,
+noun-zaterdag,zaterdag,noun,Saturday,субота,Saturday,match,,субота,match,de,,OK,,
+noun-honderd,honderd,noun,hundred,сто,hundred,match,,сто,match,het,,OK,,
+noun-donderdag,donderdag,noun,Thursday,четвер,Thursday,match,,четвер,match,de,,OK,,
+noun-woensdag,woensdag,noun,Wednesday,середа,Wednesday | also middle,match,,середа,match,de,,OK,,
+noun-dinsdag,dinsdag,noun,Tuesday,вівторок,Tuesday,match,,вівторок,match,de,,OK,,
+noun-duizend,duizend,noun,thousand,тисяча,thousand,match,,тисяча,match,het,,OK,,
+noun-twintig,twintig,noun,twenty,двадцять,twenty,match,,двадцять,match,de,,OK,,
+noun-seconde,seconde,noun,second (of time),секунда,second | unit of time,match,,секунда,match,de,,OK,,
+noun-zeven,zeven,noun,seven,сім,seven,match,,сім,match,de,,OK,,
+noun-acht,acht,noun,eight,вісім,eight,match,,вісім,match,de,,OK,,
+noun-twaalf,twaalf,noun,twelve,дванадцять,twelve,match,,дванадцять,match,de,,OK,,
+noun-dertig,dertig,noun,thirty,тридцять,thirty,match,,тридцять,match,de,,OK,,
+noun-elf,elf,noun,eleven,одинадцять,eleven,match,,одинадцять,match,de,,OK,,
+noun-vijftien,vijftien,noun,fifteen,пʼятнадцять,fifteen,match,,пʼятнадцять,match,de,,OK,,
+noun-vijftig,vijftig,noun,fifty,пʼятдесят,fifty,match,,пʼятдесят,match,de,,OK,,
+noun-negen,negen,noun,nine,девʼять,nine,match,,девʼять,match,de,,OK,,
+noun-zestig,zestig,noun,sixty,шістдесят,sixty,match,,шістдесят,match,de,,OK,,
+noun-veertien,veertien,noun,fourteen,чотирнадцять,fourteen,match,,чотирнадцять,match,de,,OK,,
+noun-zestien,zestien,noun,sixteen,шістнадцять,sixteen,match,,шістнадцять,match,de,,OK,,
+noun-tachtig,tachtig,noun,eighty,вісімдесят,eighty,match,,вісімдесят,match,de,,OK,,
+noun-dertien,dertien,noun,thirteen,тринадцять,thirteen,match,,тринадцять,match,de,,OK,,
+noun-zeventig,zeventig,noun,seventy,сімдесят,seventy,match,,сімдесят,match,de,,OK,,
+noun-veertig,veertig,noun,forty,сорок,forty | also a magpie (сорока) as homonym,match,,сорок,match,de,,OK,,
+noun-nul,nul,noun,zero,нуль,zero,match,,нуль,match,de,,OK,,
+noun-negentig,negentig,noun,ninety,девʼяносто,ninety,match,,девʼяносто,match,de,,OK,,
+noun-achttien,achttien,noun,eighteen,вісімнадцять,eighteen,match,,вісімнадцять,match,de,,OK,,
+verb-vliegen,vliegen,verb,to fly,літати,to fly,match,,літати,match,,,OK,,
+noun-hart,hart,noun,heart,серце,heart,match,,серце,match,het,,OK,,
+verb-rusten,rusten,verb,to rest,відпочивати,to rest,match,,відпочивати,match,,,OK,,
+noun-borst,borst,noun,chest,груди,chest | plural form; also breasts,match,,груди,match,de,,OK,,
+noun-duim,duim,noun,thumb,великий палець,"thumb | phrase ""big finger""",match,,великий палець,match,de,,OK,,
+noun-knie,knie,noun,knee,коліно,knee,match,,коліно,match,de,,OK,,
+noun-zuiden,zuiden,noun,south,південь,south,match,,південь,match,het,,OK,,
+noun-westen,westen,noun,west,захід,west | also sunset,match,,захід,match,het,,OK,,
+noun-oosten,oosten,noun,east,схід,east,match,,схід,match,het,,OK,,
+verb-bouwen,bouwen,verb,to build,будувати,to build,match,,будувати,match,,,OK,,
+verb-groeien,groeien,verb,to grow,рости,to grow,match,,рости,match,,,OK,,
+verb-drukken,drukken,verb,to press,натискати,to press | also to push,match,,натискати,match,,,OK,,
+verb-draaien,draaien,verb,to turn (rotate),обертати,to turn | also to rotate,match,,крутити,close,,,OK,,
+verb-hoeven,hoeven,verb,to need to,потребувати,to need,match,,потребувати,match,,,OK,,
+verb-roepen,roepen,verb,to call (out),кликати,to call | also to summon,match,,кликати,match,,,OK,,
+verb-hangen,hangen,verb,to hang,висіти,to hang,match,,висіти,match,,,OK,,
+verb-breken,breken,verb,to break,ламати,to break,match,,ламати,match,,,OK,,
+verb-springen,springen,verb,to jump,стрибати,to jump,match,,стрибати,match,,,OK,,
+adj-rond,rond,adj,round,круглий,round,match,,круглий,match,,,OK,,
+adj-bezig,bezig,adj,busy (doing something),зайнятий,busy | also occupied,match,,зайнятий,match,,,OK,,
+adj-rijk,rijk,adj,rich,багатий,rich,match,,багатий,match,,,OK,,
+adj-diep,diep,adj,deep,глибокий,deep,match,,глибокий,match,,,OK,,
+adj-prima,prima,adj,fine (all right),чудовий,wonderful | also great,close,,чудовий,match,,,OK,,
+adj-gek,gek,adj,crazy,божевільний,crazy,match,,божевільний,match,,,OK,,
+adj-paars,paars,adj,purple,фіолетовий,purple | also violet,match,,фіолетовий,match,,,OK,,
+adj-roze,roze,adj,pink,рожевий,pink,match,,рожевий,match,,,OK,,
+noun-schoen,schoen,noun,shoe,черевик,shoe,match,,черевик,match,de,,OK,,
+noun-zeventien,zeventien,noun,seventeen,сімнадцять,seventeen,match,,сімнадцять,match,de,,OK,,
+noun-negentien,negentien,noun,nineteen,девʼятнадцять,nineteen,match,,девʼятнадцять,match,de,,OK,,
