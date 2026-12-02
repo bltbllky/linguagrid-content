@@ -585,8 +585,10 @@ describe('mt-check with Ukrainian (T-425)', () => {
   it('accepts --lang uk, targets DeepL UK, and still rejects other languages', () => {
     assert.equal(parseArgs(['--ids', 'a', '--lang', 'uk']).lang, 'uk');
     assert.equal(TARGETS.uk, 'UK');
-    assert.throws(() => parseArgs(['--ids', 'a', '--lang', 'ar']), /--lang must be tr or en or uk/);
-    assert.ok(USAGE.includes('--lang tr|en|uk'));
+    assert.equal(parseArgs(['--ids', 'a', '--lang', 'ar']).lang, 'ar');
+    assert.equal(TARGETS.ar, 'AR');
+    assert.throws(() => parseArgs(['--ids', 'a', '--lang', 'de']), /--lang must be tr or en or uk or ar/);
+    assert.ok(USAGE.includes('--lang tr|en|uk|ar'));
   });
 
   it('adds uk columns to the report only when uk has results', () => {

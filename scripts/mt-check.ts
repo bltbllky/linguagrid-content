@@ -13,7 +13,7 @@ export const RETRY_WAITS_MS = [1000, 2000, 4000];
 export const TIMEOUT_MS = 30_000;
 export const USAGE =
   `Usage: npm run mt-check -- --ids id1,id2 [--dry-run] [--lang ${REVIEW_LANGUAGES.join('|')}] [--release <n> | --stage <name> | --live] [--max-chars 100000]`;
-export const TARGETS: Record<MtLang, string> = { tr: 'TR', en: 'EN-GB', uk: 'UK' };
+export const TARGETS: Record<MtLang, string> = { tr: 'TR', en: 'EN-GB', uk: 'UK', ar: 'AR' };
 
 /** The languages a run covers by default: tr and en always (a missing file warns), any other only when the release has texts for it. */
 export function defaultLangs(translations: Partial<Record<MtLang, unknown>>): MtLang[] {

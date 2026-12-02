@@ -14,7 +14,7 @@ See `LICENSE-DATA.md` for licences and attribution.
 
 Every learner language is accepted by the round-trip check of ADR-012, and a human decides only the rows it flags:
 
-The tooling's language list is `REVIEW_LANGUAGES` in `scripts/languages.ts` (`tr`, `en`, `uk`); per-language text rules (Ukrainian: the apostrophe is U+02BC only) sit next to it.
+The tooling's language list is `REVIEW_LANGUAGES` in `scripts/languages.ts` (`tr`, `en`, `uk`, `ar`; `ar` is accepted by the tooling only and is never released); per-language text rules (Ukrainian: the apostrophe is U+02BC only; Arabic: no tatweel or bidirectional controls, identical prompts are an error, prompts equal only without vowel marks are a warning) sit next to it.
 
 1. `npm run export-review a1` writes `review/a1.csv` for Turkish; `npm run export-review -- --lang en a1` writes
    `review/en/a1.csv` with the Turkish text as context (T-030).

@@ -464,3 +464,63 @@ describe('validateContent for Ukrainian (T-425)', () => {
     assert.deepEqual(validateContent(content), []);
   });
 });
+
+describe('validateContent for Arabic (T-442)', () => {
+  const arContent = (a: string, b: string) => {
+    const content = validContent();
+    content.translations.ar = {
+      lang: 'ar',
+      words: [
+        { word_id: 'noun-tandarts', text: a, reviewed: false },
+        { word_id: 'verb-lopen', text: b, reviewed: false },
+      ],
+      categories: [],
+    };
+    return content;
+  };
+
+  it('accepts vowelled prompts, a phrase and a Dutch name inside a prompt', () => {
+    assert.deepEqual(validateContent(arContent('طَبِيبُ الأَسْنَانِ', 'مَشَى')), []);
+    assert.deepEqual(validateContent(arContent('طبيب Jansen', 'مشى')), []);
+  });
+
+  it('rejects tatweel, a bidirectional control and a non-NFC prompt, one error each', () => {
+    const tatweel = validateContent(arContent('كـتاب', 'مشى'));
+    assert.equal(tatweel.length, 1);
+    assert.match(tatweel[0], /^translations\/ar: noun-tandarts: text: .*U\+0640/);
+    const bidi = validateContent(arContent('كتاب', 'مشى\u202B'));
+    assert.equal(bidi.length, 1);
+    assert.match(bidi[0], /^translations\/ar: verb-lopen: text: /);
+    const decomposed = validateContent(arContent('\u0627\u0653', 'مشى'));
+    assert.equal(decomposed.length, 1);
+    assert.match(decomposed[0], /noun-tandarts: text is not normalised \(not NFC\)/);
+  });
+
+  it('flags two identical ar prompts as an error naming both ids', () => {
+    const errors = validateContent(arContent('كِتَابٌ', 'كِتَابٌ'));
+    assert.equal(errors.length, 1);
+    assert.match(errors[0], /^translations\/ar: noun-tandarts, verb-lopen: .*identical/);
+  });
+
+  it('gives a warning, not an error, for prompts that differ only by vowel marks', () => {
+    const content = arContent('كَتَبَ', 'كتب');
+    assert.deepEqual(validateContent(content), []);
+    const warnings = translationReport(content).filter((l) => l.startsWith('⚠ ar'));
+    assert.equal(warnings.length, 1);
+    assert.match(warnings[0], /noun-tandarts, verb-lopen/);
+    assert.match(warnings[0], /vowel/);
+  });
+
+  it('keeps identical prompts of other languages a report warning only', () => {
+    const content = validContent();
+    content.translations.en = {
+      lang: 'en',
+      words: [
+        { word_id: 'noun-tandarts', text: 'x', reviewed: false },
+        { word_id: 'verb-lopen', text: 'x', reviewed: false },
+      ],
+      categories: [],
+    };
+    assert.deepEqual(validateContent(content), []);
+  });
+});
