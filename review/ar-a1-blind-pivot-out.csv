@@ -1,0 +1,409 @@
+id,dutch,pos,ar,en_back
+noun-mens,mens,noun,إِنْسَان,human being
+noun-naam,naam,noun,اِسْم,name
+noun-inwoner,inwoner,noun,سَاكِن,resident
+noun-man,man,noun,رَجُل,man
+noun-leven,leven,noun,حَيَاة,life
+noun-vrouw,vrouw,noun,اِمْرَأَة,woman
+noun-kind,kind,noun,طِفْل,child
+noun-familie,familie,noun,عَائِلَة,family
+noun-zoon,zoon,noun,اِبْن,son
+noun-vader,vader,noun,أَب,father
+noun-persoon,persoon,noun,شَخْص,person
+noun-jongen,jongen,noun,وَلَد,boy
+noun-lid,lid,noun,عُضْو,member
+noun-leeftijd,leeftijd,noun,عُمْر,age (of a person)
+noun-moeder,moeder,noun,أُمّ,mother
+noun-vriend,vriend,noun,صَدِيق,friend (male)
+noun-dochter,dochter,noun,اِبْنَة,daughter
+noun-broer,broer,noun,أَخ,brother
+verb-trouwen,trouwen,verb,تَزَوَّجَ,to get married
+noun-ouder,ouder,noun,أَحَدُ الْوَالِدَيْن,one of the parents
+noun-relatie,relatie,noun,عَلَاقَة,relationship
+adj-persoonlijk,persoonlijk,adj,شَخْصِيّ,personal
+noun-huwelijk,huwelijk,noun,زَوَاج,marriage
+noun-meisje,meisje,noun,فَتَاة,girl
+noun-dame,dame,noun,سَيِّدَة,lady
+noun-zus,zus,noun,أُخْت,sister
+verb-ontmoeten,ontmoeten,verb,قَابَلَ,to meet
+noun-jeugd,jeugd,noun,شَبَاب,youth
+noun-vriendin,vriendin,noun,صَدِيقَة,friend (female)
+verb-scheiden,scheiden,verb,تَطَلَّقَ,to get divorced
+noun-meneer,meneer,noun,سَيِّدِي,sir / mister
+noun-mevrouw,mevrouw,noun,سَيِّدَتِي,madam / Mrs
+noun-gast,gast,noun,ضَيْف,guest
+noun-oom,oom,noun,عَمٌّ أَوْ خَال,uncle
+noun-baby,baby,noun,رَضِيع,baby / infant
+noun-buur,buur,noun,جَار,neighbor
+noun-geboorte,geboorte,noun,وِلَادَة,birth
+noun-neef,neef,noun,اِبْنُ عَمٍّ أَوْ أَخ,cousin or nephew
+noun-ontmoeting,ontmoeting,noun,لِقَاء,meeting
+noun-volwassene,volwassene,noun,بَالِغ,adult
+noun-tante,tante,noun,عَمَّةٌ أَوْ خَالَة,aunt
+noun-oma,oma,noun,جَدَّة,grandmother
+noun-opa,opa,noun,جَدّ,grandfather
+noun-mama,mama,noun,مَامَا,mama
+verb-wonen,wonen,verb,سَكَنَ,to live / dwell
+noun-huis,huis,noun,بَيْت,house
+noun-kamer,kamer,noun,غُرْفَة,room
+noun-woning,woning,noun,مَسْكَن,dwelling
+noun-deur,deur,noun,بَاب,door
+noun-buurt,buurt,noun,حَيّ,neighborhood / quarter
+noun-muur,muur,noun,جِدَار,wall
+verb-verhuizen,verhuizen,verb,غَيَّرَ مَسْكَنَهُ,to move house
+noun-tuin,tuin,noun,حَدِيقَة,garden
+noun-bed,bed,noun,سَرِير,bed
+noun-dak,dak,noun,سَقْف,roof / ceiling
+noun-apparaat,apparaat,noun,جِهَاز,device / appliance
+noun-verdieping,verdieping,noun,طَابِق,floor / storey
+verb-huren,huren,verb,اِسْتَأْجَرَ,to rent
+noun-kussen,kussen,noun,وِسَادَة,pillow / cushion
+noun-tafel,tafel,noun,طَاوِلَة,table
+noun-bord,bord,noun,صَحْن,plate / dish
+noun-appartement,appartement,noun,شَقَّة,apartment / flat
+noun-mes,mes,noun,سِكِّين,knife
+noun-huishouden,huishouden,noun,أَعْمَالُ الْبَيْت,housework
+noun-keuken,keuken,noun,مَطْبَخ,kitchen
+noun-raam,raam,noun,نَافِذَة,window
+noun-trap,trap,noun,دَرَج,stairs
+noun-afval,afval,noun,قُمَامَة,trash / garbage
+noun-kast,kast,noun,خِزَانَة,cupboard / wardrobe
+noun-spiegel,spiegel,noun,مِرْآة,mirror
+noun-doos,doos,noun,صُنْدُوق,box / chest
+noun-lamp,lamp,noun,مِصْبَاح,lamp
+noun-stoel,stoel,noun,كُرْسِيّ,chair
+noun-laken,laken,noun,مُلَاءَة,sheet (bed linen)
+noun-pan,pan,noun,قِدْر,cooking pot
+noun-flat,flat,noun,عِمَارَة,apartment building
+noun-sleutel,sleutel,noun,مِفْتَاح,key
+noun-toilet,toilet,noun,مِرْحَاض,toilet
+noun-balkon,balkon,noun,شُرْفَة,balcony
+verb-eten,eten,verb,أَكَلَ,to eat
+noun-water,water,noun,مَاء,water
+adj-lekker,lekker,adj,لَذِيذ,delicious
+noun-restaurant,restaurant,noun,مَطْعَم,restaurant
+verb-drinken,drinken,verb,شَرِبَ,to drink
+noun-bier,bier,noun,بِيرَة,beer
+verb-bereiden,bereiden,verb,أَعَدَّ,to prepare
+noun-glas,glas,noun,كَأْس,glass / cup
+noun-gerecht,gerecht,noun,طَبَق,dish (of food)
+noun-wijn,wijn,noun,نَبِيذ,wine
+noun-vlees,vlees,noun,لَحْم,meat
+verb-bakken,bakken,verb,خَبَزَ,to bake
+noun-vis,vis,noun,سَمَك,fish
+noun-brood,brood,noun,خُبْز,bread
+adj-vers,vers,adj,طَازَج,fresh
+noun-drank,drank,noun,مَشْرُوب,drink / beverage
+verb-snijden,snijden,verb,قَطَعَ,to cut
+noun-fles,fles,noun,زُجَاجَة,bottle
+verb-koken,koken,verb,طَبَخَ,to cook
+noun-koffie,koffie,noun,قَهْوَة,coffee
+noun-olie,olie,noun,زَيْت,oil
+adj-zuur,zuur,adj,حَامِض,sour
+noun-kaas,kaas,noun,جُبْن,cheese
+noun-smaak,smaak,noun,طَعْم,taste
+noun-kip,kip,noun,دَجَاجَة,chicken / hen
+noun-appel,appel,noun,تُفَّاحَة,apple
+noun-groente,groente,noun,خُضَار,vegetables
+noun-wortel,wortel,noun,جَزَر,carrot
+noun-recept,recept,noun,وَصْفَة,recipe / prescription
+noun-jaar,jaar,noun,سَنَة,year
+adj-laat,laat,adj,مُتَأَخِّر,late
+noun-tijd,tijd,noun,وَقْت,time
+noun-dag,dag,noun,يَوْم,day
+noun-seizoen,seizoen,noun,فَصْل,season
+noun-uur,uur,noun,سَاعَة,hour / clock
+noun-keer,keer,noun,مَرَّة,time (occasion) / once
+noun-moment,moment,noun,لَحْظَة,moment
+noun-maand,maand,noun,شَهْر,month
+adj-vorig,vorig,adj,سَابِق,previous / former
+noun-periode,periode,noun,فَتْرَة,period / interval
+noun-week,week,noun,أُسْبُوع,week
+adj-vroeg,vroeg,adj,مُبَكِّر,early
+verb-duren,duren,verb,اِسْتَمَرَّ,to continue / last
+noun-minuut,minuut,noun,دَقِيقَة,minute
+noun-nacht,nacht,noun,لَيْل,night
+noun-toekomst,toekomst,noun,مُسْتَقْبَل,future
+adj-dagelijks,dagelijks,adj,يَوْمِيّ,daily
+noun-datum,datum,noun,تَارِيخ,date / history
+noun-avond,avond,noun,مَسَاء,evening
+noun-weekend,weekend,noun,نِهَايَةُ الْأُسْبُوع,weekend
+noun-zomer,zomer,noun,صَيْف,summer
+noun-winter,winter,noun,شِتَاء,winter
+noun-ochtend,ochtend,noun,صَبَاح,morning
+noun-voorjaar,voorjaar,noun,رَبِيع,spring
+noun-verjaardag,verjaardag,noun,عِيدُ مِيلَاد,birthday
+noun-kwart,kwart,noun,رُبْع,quarter
+noun-agenda,agenda,noun,مُفَكِّرَة,diary / agenda
+noun-middag,middag,noun,بَعْدَ الظُّهْر,afternoon
+noun-kerst,kerst,noun,عِيدُ الْمِيلَادِ الْمَجِيد,Christmas
+noun-feestdag,feestdag,noun,عُطْلَةٌ رَسْمِيَّة,public holiday
+noun-herfst,herfst,noun,خَرِيف,autumn
+noun-kalender,kalender,noun,تَقْوِيم,calendar
+verb-werken,werken,verb,عَمِلَ,to work
+noun-werk,werk,noun,عَمَل,work / job
+verb-schrijven,schrijven,verb,كَتَبَ,to write
+verb-lezen,lezen,verb,قَرَأَ,to read
+verb-leren,leren,verb,تَعَلَّمَ,to learn
+noun-school,school,noun,مَدْرَسَة,school
+noun-les,les,noun,دَرْس,lesson
+noun-leraar,leraar,noun,مُعَلِّم,teacher
+noun-klas,klas,noun,صَفّ,class / row
+noun-computer,computer,noun,حَاسُوب,computer
+noun-stad,stad,noun,مَدِينَة,city
+noun-weg,weg,noun,طَرِيق,road
+noun-land,land,noun,بَلَد,country
+noun-auto,auto,noun,سَيَّارَة,car
+verb-rijden,rijden,verb,قَادَ سَيَّارَة,to drive a car
+noun-straat,straat,noun,شَارِع,street
+noun-station,station,noun,مَحَطَّة,station
+adj-rechts,rechts,adj,يَمِين,right
+noun-park,park,noun,حَدِيقَةٌ عَامَّة,public park
+adj-links,links,adj,يَسَار,left
+noun-trein,trein,noun,قِطَار,train
+noun-bus,bus,noun,حَافِلَة,bus
+noun-fiets,fiets,noun,دَرَّاجَة,bicycle
+noun-haar,haar,noun,شَعْر,hair
+noun-hand,hand,noun,يَد,hand
+verb-overlijden,overlijden,verb,تُوُفِّيَ,to pass away
+noun-ziekenhuis,ziekenhuis,noun,مُسْتَشْفَى,hospital
+noun-hoofd,hoofd,noun,رَأْس,head
+noun-patiënt,patiënt,noun,مَرِيض (شَخْص),patient
+noun-lichaam,lichaam,noun,جِسْم,body
+noun-oog,oog,noun,عَيْن,eye
+noun-ziekte,ziekte,noun,مَرَض,illness
+noun-arm,arm,noun,ذِرَاع,arm
+noun-voet,voet,noun,قَدَم,foot
+adj-ziek,ziek,adj,مَرِيض,sick
+noun-arts,arts,noun,طَبِيب,doctor
+noun-gezicht,gezicht,noun,وَجْه,face
+noun-gezondheid,gezondheid,noun,صِحَّة,health
+noun-klacht,klacht,noun,شَكْوَى,complaint
+noun-ongeluk,ongeluk,noun,حَادِث,accident
+verb-bewegen,bewegen,verb,تَحَرَّكَ,to move
+noun-tand,tand,noun,سِنّ,tooth
+noun-griep,griep,noun,إِنْفْلُوَنْزَا,influenza / flu
+noun-mond,mond,noun,فَم,mouth
+adj-gezond,gezond,adj,صِحِّيّ,healthy
+noun-neus,neus,noun,أَنْف,nose
+noun-oor,oor,noun,أُذُن,ear
+noun-pijn,pijn,noun,أَلَم,pain
+noun-medicijn,medicijn,noun,دَوَاء,medicine
+noun-huid,huid,noun,جِلْد,skin
+noun-rust,rust,noun,رَاحَة,rest
+noun-been,been,noun,سَاق,leg
+noun-vinger,vinger,noun,إِصْبَع,finger
+verb-bloeden,bloeden,verb,نَزَفَ,to bleed
+noun-teen,teen,noun,إِصْبَعُ الْقَدَم,toe
+noun-buik,buik,noun,بَطْن,stomach / belly
+verb-genezen,genezen,verb,شُفِيَ,to be cured
+noun-bloed,bloed,noun,دَم,blood
+noun-schouder,schouder,noun,كَتِف,shoulder
+adj-zwanger,zwanger,adj,حَامِل,pregnant
+noun-nek,nek,noun,رَقَبَة,neck
+noun-keel,keel,noun,حَلْق,throat
+verb-roken,roken,verb,دَخَّنَ,to smoke
+noun-tong,tong,noun,لِسَان,tongue
+verb-spelen,spelen,verb,لَعِبَ,to play
+noun-film,film,noun,فِيلْم,film
+noun-muziek,muziek,noun,مُوسِيقَى,music
+noun-foto,foto,noun,صُورَة,picture / photo
+noun-televisie,televisie,noun,تِلْفَاز,television
+noun-vakantie,vakantie,noun,عُطْلَة,holiday / vacation
+noun-sport,sport,noun,رِيَاضَة,sport
+noun-voetbal,voetbal,noun,كُرَةُ الْقَدَم,football (soccer)
+verb-zwemmen,zwemmen,verb,سَبَحَ,to swim
+noun-weer,weer,noun,طَقْس,weather
+noun-dier,dier,noun,حَيَوَان,animal
+noun-zee,zee,noun,بَحْر,sea
+noun-hond,hond,noun,كَلْب,dog
+noun-boom,boom,noun,شَجَرَة,tree
+noun-zon,zon,noun,شَمْس,sun
+verb-regenen,regenen,verb,أَمْطَرَتْ,it rained
+verb-zijn,zijn,verb,كَانَ,to be
+verb-hebben,hebben,verb,لَدَيْهِ,he has
+verb-kunnen,kunnen,verb,اِسْتَطَاعَ,to be able
+verb-gaan,gaan,verb,ذَهَبَ,to go
+verb-komen,komen,verb,جَاءَ,to come
+verb-moeten,moeten,verb,وَجَبَ عَلَيْهِ,he must
+verb-maken,maken,verb,صَنَعَ,to make
+verb-zien,zien,verb,رَأَى,to see
+verb-doen,doen,verb,فَعَلَ,to do
+verb-krijgen,krijgen,verb,حَصَلَ عَلَى,to get / obtain
+verb-wassen,wassen,verb,غَسَلَ,to wash
+verb-staan,staan,verb,وَقَفَ,to stand
+verb-vinden,vinden,verb,وَجَدَ,to find
+verb-nemen,nemen,verb,أَخَذَ,to take
+verb-geven,geven,verb,أَعْطَى,to give
+verb-willen,willen,verb,أَرَادَ,to want
+verb-liggen,liggen,verb,اِسْتَلْقَى,to lie down
+verb-beginnen,beginnen,verb,بَدَأَ,to begin
+verb-mogen,mogen,verb,سُمِحَ لَهُ,he is allowed
+verb-denken,denken,verb,فَكَّرَ,to think
+verb-zitten,zitten,verb,جَلَسَ,to sit
+verb-brengen,brengen,verb,أَحْضَرَ,to bring
+verb-lopen,lopen,verb,مَشَى,to walk
+verb-weten,weten,verb,عَرَفَ,to know
+verb-kijken,kijken,verb,نَظَرَ,to look
+verb-openen,openen,verb,فَتَحَ,to open
+verb-horen,horen,verb,سَمِعَ,to hear
+verb-helpen,helpen,verb,سَاعَدَ,to help
+verb-sluiten,sluiten,verb,أَغْلَقَ,to close
+verb-zoeken,zoeken,verb,بَحَثَ عَنْ,to search for
+verb-wachten,wachten,verb,اِنْتَظَرَ,to wait
+verb-slapen,slapen,verb,نَامَ,to sleep
+adj-moe,moe,adj,مُتْعَب,tired
+adj-gelukkig,gelukkig,adj,سَعِيد,happy
+adj-bang,bang,adj,خَائِف,afraid
+adj-boos,boos,adj,غَاضِب,angry
+adj-ander,ander,adj,آخَر,other
+adj-groot,groot,adj,كَبِير,big
+adj-nieuw,nieuw,adj,جَدِيد,new
+adj-lang,lang,adj,طَوِيل,long / tall
+adj-goed,goed,adj,جَيِّد,good
+adj-ver,ver,adj,بَعِيد,far
+adj-klein,klein,adj,صَغِير,small
+adj-hoog,hoog,adj,مُرْتَفِع,high
+adj-oud,oud,adj,مُسِنّ، قَدِيم,old (elderly; ancient)
+adj-snel,snel,adj,سَرِيع,fast
+adj-mooi,mooi,adj,جَمِيل,beautiful
+adj-jong,jong,adj,شَابّ,young
+adj-rood,rood,adj,أَحْمَر,red
+adj-moeilijk,moeilijk,adj,صَعْب,difficult
+adj-kort,kort,adj,قَصِير,short
+adj-laag,laag,adj,مُنْخَفِض,low
+adj-zwart,zwart,adj,أَسْوَد,black
+adj-leuk,leuk,adj,لَطِيف,nice / kind
+adj-slecht,slecht,adj,سَيِّئ,bad
+adj-groen,groen,adj,أَخْضَر,green
+adj-makkelijk,makkelijk,adj,سَهْل,easy
+adj-wit,wit,adj,أَبْيَض,white
+noun-kleur,kleur,noun,لَوْن,color
+adj-dik,dik,adj,سَمِين,fat
+adj-geel,geel,adj,أَصْفَر,yellow
+adj-oranje,oranje,adj,بُرْتُقَالِيّ,orange (colour)
+adj-langzaam,langzaam,adj,بَطِيء,slow
+adj-warm,warm,adj,دَافِئ,warm
+adj-blauw,blauw,adj,أَزْرَق,blue
+adj-bruin,bruin,adj,بُنِّيّ,brown
+adj-heet,heet,adj,حَارّ,hot
+adj-grijs,grijs,adj,رَمَادِيّ,gray
+adj-schoon,schoon,adj,نَظِيف,clean
+adj-koud,koud,adj,بَارِد,cold
+verb-zeggen,zeggen,verb,قَالَ,to say
+verb-vragen,vragen,verb,سَأَلَ,to ask
+verb-spreken,spreken,verb,تَكَلَّمَ,to speak
+noun-nummer,nummer,noun,رَقْم,number
+noun-woord,woord,noun,كَلِمَة,word
+noun-vraag,vraag,noun,سُؤَال,question
+verb-begrijpen,begrijpen,verb,فَهِمَ,to understand
+verb-heten,heten,verb,اِسْمُهُ,his name is
+noun-taal,taal,noun,لُغَة,language
+verb-praten,praten,verb,تَحَدَّثَ,to talk
+noun-telefoon,telefoon,noun,هَاتِف,telephone
+verb-luisteren,luisteren,verb,اِسْتَمَعَ,to listen
+verb-antwoorden,antwoorden,verb,أَجَابَ,to answer
+verb-bellen,bellen,verb,اِتَّصَلَ,to call (phone)
+noun-antwoord,antwoord,noun,جَوَاب,answer
+noun-adres,adres,noun,عُنْوَان,address
+noun-euro,euro,noun,يُورُو,euro
+verb-betalen,betalen,verb,دَفَعَ,to pay
+noun-geld,geld,noun,مَال,money
+verb-kopen,kopen,verb,اِشْتَرَى,to buy
+noun-markt,markt,noun,سُوق,market
+adj-duur,duur,adj,غَالٍ,expensive
+noun-winkel,winkel,noun,مَتْجَر,shop
+noun-prijs,prijs,noun,سِعْر,price
+noun-supermarkt,supermarkt,noun,سُوبَرْمَارْكِت,supermarket
+adj-goedkoop,goedkoop,adj,رَخِيص,cheap
+verb-dragen,dragen,verb,حَمَلَ,to carry / wear
+verb-passen,passen,verb,نَاسَبَ,to suit / fit
+noun-maat,maat,noun,مَقَاس,size
+noun-ring,ring,noun,خَاتَم,ring
+noun-kleding,kleding,noun,مَلَابِس,clothes
+noun-broek,broek,noun,سِرْوَال,trousers
+noun-bril,bril,noun,نَظَّارَة,glasses
+adj-geboren,geboren,adj,مَوْلُود,born
+adj-getrouwd,getrouwd,adj,مُتَزَوِّج,married
+noun-echtgenoot,echtgenoot,noun,زَوْج,husband
+noun-echtgenote,echtgenote,noun,زَوْجَة,wife
+adj-wakker,wakker,adj,مُسْتَيْقِظ,awake
+noun-twee,twee,noun,اِثْنَان,two
+noun-drie,drie,noun,ثَلَاثَة,three
+noun-miljoen,miljoen,noun,مِلْيُون,million
+noun-januari,januari,noun,يَنَايِر,January
+noun-vijf,vijf,noun,خَمْسَة,five
+noun-mei,mei,noun,مَايُو,May
+noun-juni,juni,noun,يُونْيُو,June
+noun-september,september,noun,سِبْتَمْبِر,September
+noun-april,april,noun,أَبْرِيل,April
+noun-oktober,oktober,noun,أُكْتُوبَر,October
+noun-december,december,noun,دِيسَمْبِر,December
+noun-juli,juli,noun,يُولْيُو,July
+noun-zes,zes,noun,سِتَّة,six
+noun-november,november,noun,نُوفَمْبِر,November
+noun-augustus,augustus,noun,أَغُسْطُس,August
+noun-tien,tien,noun,عَشَرَة,ten
+adj-half,half,adj,نِصْف,half
+noun-februari,februari,noun,فِبْرَايِر,February
+noun-miljard,miljard,noun,مِلْيَار,billion
+noun-vier,vier,noun,أَرْبَعَة,four
+noun-maart,maart,noun,مَارِس,March
+noun-vrijdag,vrijdag,noun,الْجُمُعَة,Friday
+noun-zondag,zondag,noun,الْأَحَد,Sunday
+noun-maandag,maandag,noun,الِاثْنَيْن,Monday
+noun-zaterdag,zaterdag,noun,السَّبْت,Saturday
+noun-honderd,honderd,noun,مِئَة,hundred
+noun-donderdag,donderdag,noun,الْخَمِيس,Thursday
+noun-woensdag,woensdag,noun,الْأَرْبِعَاء,Wednesday
+noun-dinsdag,dinsdag,noun,الثُّلَاثَاء,Tuesday
+noun-duizend,duizend,noun,أَلْف,thousand
+noun-twintig,twintig,noun,عِشْرُون,twenty
+noun-seconde,seconde,noun,ثَانِيَة,second (time)
+noun-zeven,zeven,noun,سَبْعَة,seven
+noun-acht,acht,noun,ثَمَانِيَة,eight
+noun-twaalf,twaalf,noun,اِثْنَا عَشَر,twelve
+noun-dertig,dertig,noun,ثَلَاثُون,thirty
+noun-elf,elf,noun,أَحَدَ عَشَر,eleven
+noun-vijftien,vijftien,noun,خَمْسَةَ عَشَر,fifteen
+noun-vijftig,vijftig,noun,خَمْسُون,fifty
+noun-negen,negen,noun,تِسْعَة,nine
+noun-zestig,zestig,noun,سِتُّون,sixty
+noun-veertien,veertien,noun,أَرْبَعَةَ عَشَر,fourteen
+noun-zestien,zestien,noun,سِتَّةَ عَشَر,sixteen
+noun-tachtig,tachtig,noun,ثَمَانُون,eighty
+noun-dertien,dertien,noun,ثَلَاثَةَ عَشَر,thirteen
+noun-zeventig,zeventig,noun,سَبْعُون,seventy
+noun-veertig,veertig,noun,أَرْبَعُون,forty
+noun-nul,nul,noun,صِفْر,zero
+noun-negentig,negentig,noun,تِسْعُون,ninety
+noun-achttien,achttien,noun,ثَمَانِيَةَ عَشَر,eighteen
+verb-vliegen,vliegen,verb,طَارَ,to fly
+noun-hart,hart,noun,قَلْب,heart
+verb-rusten,rusten,verb,اِسْتَرَاحَ,to rest
+noun-borst,borst,noun,صَدْر,chest
+noun-duim,duim,noun,إِبْهَام,thumb
+noun-knie,knie,noun,رُكْبَة,knee
+noun-zuiden,zuiden,noun,جَنُوب,south
+noun-westen,westen,noun,غَرْب,west
+noun-oosten,oosten,noun,شَرْق,east
+verb-bouwen,bouwen,verb,بَنَى,to build
+verb-groeien,groeien,verb,نَمَا,to grow
+verb-drukken,drukken,verb,ضَغَطَ,to press
+verb-draaien,draaien,verb,دَارَ,to turn / revolve
+verb-hoeven,hoeven,verb,اِحْتَاجَ,to need
+verb-roepen,roepen,verb,نَادَى,to call out
+verb-hangen,hangen,verb,عَلَّقَ,to hang
+verb-breken,breken,verb,كَسَرَ,to break
+verb-springen,springen,verb,قَفَزَ,to jump
+adj-rond,rond,adj,مُسْتَدِير,round
+adj-bezig,bezig,adj,مَشْغُول,busy
+adj-rijk,rijk,adj,غَنِيّ,rich
+adj-diep,diep,adj,عَمِيق,deep
+adj-prima,prima,adj,لَا بَأْسَ بِهِ,fine / not bad
+adj-gek,gek,adj,مَجْنُون,crazy
+adj-paars,paars,adj,بَنَفْسَجِيّ,purple
+adj-roze,roze,adj,وَرْدِيّ,pink
+noun-schoen,schoen,noun,حِذَاء,shoe
+noun-zeventien,zeventien,noun,سَبْعَةَ عَشَر,seventeen
+noun-negentien,negentien,noun,تِسْعَةَ عَشَر,nineteen

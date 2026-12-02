@@ -5,7 +5,7 @@ import { describe, it } from 'node:test';
 import { partialEnglish, validContent } from './fixtures/valid.ts';
 import { RELEASED_LEVELS, RELEASE_MINIMUMS, buildRelease } from './build-release.ts';
 import type { SentenceFileRow, SentenceStage } from './sentence-stage.ts';
-import { validateContent, withLegacyTurkish } from './validate.ts';
+import { loadContent, validateContent, withLegacyTurkish } from './validate.ts';
 import type { Content } from './validate.ts';
 
 /** Fixture with both words released in Turkish; English covers `englishReviewed` of them. */
@@ -439,5 +439,18 @@ describe('buildRelease with a Ukrainian file (T-425)', () => {
     for (const name of ['sentences.json', 'sentence-translations-tr.json', 'sentence-translations-en.json']) {
       assert.equal(release.files[name], base.files[name]);
     }
+  });
+});
+
+describe('the real content with the unreviewed Arabic file (T-443)', () => {
+  // allowPartial: the live content has no B2 words yet, so a release today runs with --allow-partial; ar stays out either way.
+  it('builds a release from the repository files that leaves ar out', () => {
+    const content = loadContent();
+    assert.ok(content.translations.ar, 'data/translations/ar.json is read');
+    const release = buildRelease(content, { minimums: RELEASE_MINIMUMS, allowPartial: true });
+    const codes = (release.manifest.languages ?? []).map((l) => (typeof l === 'string' ? l : l.code));
+    assert.ok(!codes.includes('ar'));
+    assert.equal(release.files['translations-ar.json'], undefined);
+    assert.ok(release.excluded.some((e) => e.startsWith('ar:')));
   });
 });
