@@ -1,0 +1,817 @@
+{
+  "lang": "ar",
+  "words": [
+    {
+      "word_id": "noun-mens",
+      "text": "إِنْسَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-naam",
+      "text": "اِسْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inwoner",
+      "text": "سَاكِن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-man",
+      "text": "رَجُل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leven",
+      "text": "حَيَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrouw",
+      "text": "اِمْرَأَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kind",
+      "text": "طِفْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-familie",
+      "text": "عَائِلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zoon",
+      "text": "اِبْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vader",
+      "text": "أَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-persoon",
+      "text": "شَخْص",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jongen",
+      "text": "وَلَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lid",
+      "text": "عُضْو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leeftijd",
+      "text": "عُمْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-moeder",
+      "text": "أُمّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vriend",
+      "text": "صَدِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dochter",
+      "text": "اِبْنَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-broer",
+      "text": "أَخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-trouwen",
+      "text": "تَزَوَّجَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ouder",
+      "text": "أَحَدُ الْوَالِدَيْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-relatie",
+      "text": "عَلَاقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-persoonlijk",
+      "text": "شَخْصِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huwelijk",
+      "text": "زَوَاج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meisje",
+      "text": "فَتَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dame",
+      "text": "سَيِّدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zus",
+      "text": "أُخْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontmoeten",
+      "text": "قَابَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jeugd",
+      "text": "شَبَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vriendin",
+      "text": "صَدِيقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-scheiden",
+      "text": "تَطَلَّقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meneer",
+      "text": "سَيِّدِي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mevrouw",
+      "text": "سَيِّدَتِي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gast",
+      "text": "ضَيْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oom",
+      "text": "عَمٌّ أَوْ خَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-baby",
+      "text": "رَضِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buur",
+      "text": "جَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geboorte",
+      "text": "وِلَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-neef",
+      "text": "اِبْنُ عَمٍّ أَوْ أَخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontmoeting",
+      "text": "لِقَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-volwassene",
+      "text": "بَالِغ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tante",
+      "text": "عَمَّةٌ أَوْ خَالَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oma",
+      "text": "جَدَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opa",
+      "text": "جَدّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mama",
+      "text": "مَامَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wonen",
+      "text": "سَكَنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huis",
+      "text": "بَيْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kamer",
+      "text": "غُرْفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woning",
+      "text": "مَسْكَن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deur",
+      "text": "بَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buurt",
+      "text": "حَيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muur",
+      "text": "جِدَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verhuizen",
+      "text": "غَيَّرَ مَسْكَنَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tuin",
+      "text": "حَدِيقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bed",
+      "text": "سَرِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dak",
+      "text": "سَقْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-apparaat",
+      "text": "جِهَاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verdieping",
+      "text": "طَابِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-huren",
+      "text": "اِسْتَأْجَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kussen",
+      "text": "وِسَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tafel",
+      "text": "طَاوِلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bord",
+      "text": "صَحْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-appartement",
+      "text": "شَقَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mes",
+      "text": "سِكِّين",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huishouden",
+      "text": "أَعْمَالُ الْبَيْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-keuken",
+      "text": "مَطْبَخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-raam",
+      "text": "نَافِذَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trap",
+      "text": "دَرَج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afval",
+      "text": "قُمَامَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kast",
+      "text": "خِزَانَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spiegel",
+      "text": "مِرْآة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doos",
+      "text": "صُنْدُوق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lamp",
+      "text": "مِصْبَاح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stoel",
+      "text": "كُرْسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laken",
+      "text": "مُلَاءَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pan",
+      "text": "قِدْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-flat",
+      "text": "عِمَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sleutel",
+      "text": "مِفْتَاح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toilet",
+      "text": "مِرْحَاض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-balkon",
+      "text": "شُرْفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-eten",
+      "text": "أَكَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-water",
+      "text": "مَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lekker",
+      "text": "لَذِيذ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-restaurant",
+      "text": "مَطْعَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-drinken",
+      "text": "شَرِبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bier",
+      "text": "بِيرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bereiden",
+      "text": "أَعَدَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-glas",
+      "text": "كَأْس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gerecht",
+      "text": "طَبَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wijn",
+      "text": "نَبِيذ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlees",
+      "text": "لَحْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bakken",
+      "text": "خَبَزَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vis",
+      "text": "سَمَك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brood",
+      "text": "خُبْز",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vers",
+      "text": "طَازَج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drank",
+      "text": "مَشْرُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-snijden",
+      "text": "قَطَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fles",
+      "text": "زُجَاجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-koken",
+      "text": "طَبَخَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koffie",
+      "text": "قَهْوَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-olie",
+      "text": "زَيْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zuur",
+      "text": "حَامِض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kaas",
+      "text": "جُبْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-smaak",
+      "text": "طَعْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kip",
+      "text": "دَجَاجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-appel",
+      "text": "تُفَّاحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-groente",
+      "text": "خُضَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wortel",
+      "text": "جَزَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-recept",
+      "text": "وَصْفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jaar",
+      "text": "سَنَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-laat",
+      "text": "مُتَأَخِّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijd",
+      "text": "وَقْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dag",
+      "text": "يَوْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-seizoen",
+      "text": "فَصْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uur",
+      "text": "سَاعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-keer",
+      "text": "مَرَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-moment",
+      "text": "لَحْظَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maand",
+      "text": "شَهْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vorig",
+      "text": "سَابِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-periode",
+      "text": "فَتْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-week",
+      "text": "أُسْبُوع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vroeg",
+      "text": "مُبَكِّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-duren",
+      "text": "اِسْتَمَرَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-minuut",
+      "text": "دَقِيقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nacht",
+      "text": "لَيْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toekomst",
+      "text": "مُسْتَقْبَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dagelijks",
+      "text": "يَوْمِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-datum",
+      "text": "تَارِيخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-avond",
+      "text": "مَسَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weekend",
+      "text": "نِهَايَةُ الْأُسْبُوع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zomer",
+      "text": "صَيْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-winter",
+      "text": "شِتَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ochtend",
+      "text": "صَبَاح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorjaar",
+      "text": "رَبِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verjaardag",
+      "text": "عِيدُ مِيلَاد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kwart",
+      "text": "رُبْع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-agenda",
+      "text": "مُفَكِّرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-middag",
+      "text": "بَعْدَ الظُّهْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kerst",
+      "text": "عِيدُ الْمِيلَادِ الْمَجِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-feestdag",
+      "text": "عُطْلَةٌ رَسْمِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herfst",
+      "text": "خَرِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kalender",
+      "text": "تَقْوِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-werken",
+      "text": "عَمِلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werk",
+      "text": "عَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schrijven",
+      "text": "كَتَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lezen",
+      "text": "قَرَأَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-leren",
+      "text": "تَعَلَّمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-school",
+      "text": "مَدْرَسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-les",
+      "text": "دَرْس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leraar",
+      "text": "مُعَلِّم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klas",
+      "text": "صَفّ",
+      "reviewed": false
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "a1-people",
+      "title": "النَّاسُ وَالْعَائِلَة"
+    },
+    {
+      "category_id": "a1-home",
+      "title": "الْبَيْت"
+    },
+    {
+      "category_id": "a1-food",
+      "title": "الطَّعَامُ وَالشَّرَاب"
+    },
+    {
+      "category_id": "a1-time",
+      "title": "الْوَقْت"
+    },
+    {
+      "category_id": "a1-school-work",
+      "title": "الْمَدْرَسَةُ وَالْعَمَل"
+    },
+    {
+      "category_id": "a1-city-travel",
+      "title": "الْمَدِينَةُ وَالْمُوَاصَلَات"
+    },
+    {
+      "category_id": "a1-body-health",
+      "title": "الْجِسْمُ وَالصِّحَّة"
+    },
+    {
+      "category_id": "a1-free-time",
+      "title": "وَقْتُ الْفَرَاغ"
+    },
+    {
+      "category_id": "a1-nature",
+      "title": "الطَّبِيعَةُ وَالطَّقْس"
+    },
+    {
+      "category_id": "a1-daily-verbs",
+      "title": "أَفْعَالٌ يَوْمِيَّة"
+    },
+    {
+      "category_id": "a1-feelings",
+      "title": "الْمَشَاعِر"
+    },
+    {
+      "category_id": "a1-describing",
+      "title": "الْوَصْف"
+    },
+    {
+      "category_id": "a1-communication",
+      "title": "التَّوَاصُل"
+    },
+    {
+      "category_id": "a1-shopping",
+      "title": "التَّسَوُّقُ وَالْمَال"
+    },
+    {
+      "category_id": "a1-clothes",
+      "title": "الْمَلَابِس"
+    }
+  ]
+}
