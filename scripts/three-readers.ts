@@ -24,6 +24,7 @@ const COLUMNS: Record<SameLang, { field: string; current: string; pivot: string;
   tr: { field: 'text', current: 'tr_existing', pivot: 'tr_blind', blind: 'tr_blind_nl' },
   en: { field: 'english', current: 'en_existing', pivot: 'en_blind_tr', blind: 'en_blind_nl' },
   uk: { field: 'ukrainian', current: 'uk_existing', pivot: 'uk_blind_en', blind: 'uk_blind_nl' },
+  ar: { field: 'arabic', current: 'ar_existing', pivot: 'ar_blind_en', blind: 'ar_blind_nl' },
 };
 
 const quote = (v: string) => (/[",\r\n]/.test(v) ? `"${v.replaceAll('"', '""')}"` : v);

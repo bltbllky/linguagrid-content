@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { Ajv } from 'ajv';
 
 import { CARDINALS } from './b1-pool.ts';
-import { languageTextIssue } from './languages.ts';
+import { languageTextIssue, stripArabicVowels } from './languages.ts';
 
 export const MAX_WORD_LENGTH = 12;
 
@@ -217,6 +217,17 @@ function validateTranslationFile(
     }
   }
 
+  // Arabic (T-442): the exact vowelled NFC text is the uniqueness key; vowel-only pairs are a report warning.
+  if (lang === 'ar') {
+    const byText = new Map<string, string[]>();
+    for (const word of file.words) {
+      if (!word.text.trim()) continue;
+      const key = word.text.normalize('NFC');
+      byText.set(key, [...(byText.get(key) ?? []), word.word_id]);
+    }
+    for (const [text, ids] of byText) if (ids.length > 1) errors.push(`${at}: ${ids.join(', ')}: identical prompt ${JSON.stringify(text)}`);
+  }
+
   return errors;
 }
 
@@ -243,6 +254,16 @@ export function translationReport(content: Content): string[] {
       byText.set(key, [...(byText.get(key) ?? []), t.word_id]);
     }
     for (const [text, ids] of byText) if (ids.length > 1) lines.push(`⚠ ${lang}: "${text}" is shared by ${ids.join(', ')}`);
+    if (lang === 'ar') {
+      const byBare = new Map<string, { id: string; text: string }[]>();
+      for (const t of byId.values()) {
+        const key = stripArabicVowels(t.text);
+        byBare.set(key, [...(byBare.get(key) ?? []), { id: t.word_id, text: t.text.normalize('NFC') }]);
+      }
+      for (const group of byBare.values()) {
+        if (new Set(group.map((g) => g.text)).size > 1) lines.push(`⚠ ar: ${group.map((g) => g.id).join(', ')} differ only by vowel marks`);
+      }
+    }
   }
   return lines;
 }
