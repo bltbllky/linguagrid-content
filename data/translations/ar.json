@@ -1500,6 +1500,546 @@
       "word_id": "noun-taal",
       "text": "لُغَة",
       "reviewed": false
+    },
+    {
+      "word_id": "verb-praten",
+      "text": "تَحَدَّثَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-telefoon",
+      "text": "هَاتِف",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-luisteren",
+      "text": "اِسْتَمَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-antwoorden",
+      "text": "أَجَابَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bellen",
+      "text": "اِتَّصَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-antwoord",
+      "text": "جَوَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-adres",
+      "text": "عُنْوَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-euro",
+      "text": "يُورُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-betalen",
+      "text": "دَفَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geld",
+      "text": "مَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kopen",
+      "text": "اِشْتَرَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-markt",
+      "text": "سُوق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-duur",
+      "text": "غَالٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-winkel",
+      "text": "مَتْجَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-prijs",
+      "text": "سِعْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-supermarkt",
+      "text": "سُوبَرْمَارْكِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-goedkoop",
+      "text": "رَخِيص",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-dragen",
+      "text": "حَمَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-passen",
+      "text": "نَاسَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maat",
+      "text": "مَقَاس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ring",
+      "text": "خَاتَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kleding",
+      "text": "مَلَابِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-broek",
+      "text": "سِرْوَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bril",
+      "text": "نَظَّارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geboren",
+      "text": "مَوْلُود",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-getrouwd",
+      "text": "مُتَزَوِّج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-echtgenoot",
+      "text": "زَوْج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-echtgenote",
+      "text": "زَوْجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wakker",
+      "text": "مُسْتَيْقِظ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-twee",
+      "text": "اِثْنَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drie",
+      "text": "ثَلَاثَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-miljoen",
+      "text": "مِلْيُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-januari",
+      "text": "يَنَايِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vijf",
+      "text": "خَمْسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mei",
+      "text": "مَايُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-juni",
+      "text": "يُونْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-september",
+      "text": "سِبْتَمْبِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-april",
+      "text": "أَبْرِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oktober",
+      "text": "أُكْتُوبَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-december",
+      "text": "دِيسَمْبِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-juli",
+      "text": "يُولْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zes",
+      "text": "سِتَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-november",
+      "text": "نُوفَمْبِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-augustus",
+      "text": "أَغُسْطُس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tien",
+      "text": "عَشَرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-half",
+      "text": "نِصْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-februari",
+      "text": "فِبْرَايِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-miljard",
+      "text": "مِلْيَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vier",
+      "text": "أَرْبَعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maart",
+      "text": "مَارِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrijdag",
+      "text": "الْجُمُعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zondag",
+      "text": "الْأَحَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maandag",
+      "text": "الِاثْنَيْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zaterdag",
+      "text": "السَّبْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-honderd",
+      "text": "مِئَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-donderdag",
+      "text": "الْخَمِيس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woensdag",
+      "text": "الْأَرْبِعَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dinsdag",
+      "text": "الثُّلَاثَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duizend",
+      "text": "أَلْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-twintig",
+      "text": "عِشْرُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-seconde",
+      "text": "ثَانِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeven",
+      "text": "سَبْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-acht",
+      "text": "ثَمَانِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-twaalf",
+      "text": "اِثْنَا عَشَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dertig",
+      "text": "ثَلَاثُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-elf",
+      "text": "أَحَدَ عَشَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vijftien",
+      "text": "خَمْسَةَ عَشَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vijftig",
+      "text": "خَمْسُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-negen",
+      "text": "تِسْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zestig",
+      "text": "سِتُّون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veertien",
+      "text": "أَرْبَعَةَ عَشَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zestien",
+      "text": "سِتَّةَ عَشَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tachtig",
+      "text": "ثَمَانُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dertien",
+      "text": "ثَلَاثَةَ عَشَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeventig",
+      "text": "سَبْعُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veertig",
+      "text": "أَرْبَعُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nul",
+      "text": "صِفْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-negentig",
+      "text": "تِسْعُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-achttien",
+      "text": "ثَمَانِيَةَ عَشَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vliegen",
+      "text": "طَارَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hart",
+      "text": "قَلْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-rusten",
+      "text": "اِسْتَرَاحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-borst",
+      "text": "صَدْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duim",
+      "text": "إِبْهَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-knie",
+      "text": "رُكْبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zuiden",
+      "text": "جَنُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-westen",
+      "text": "غَرْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oosten",
+      "text": "شَرْق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bouwen",
+      "text": "بَنَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-groeien",
+      "text": "نَمَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-drukken",
+      "text": "ضَغَطَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-draaien",
+      "text": "دَارَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hoeven",
+      "text": "اِحْتَاجَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-roepen",
+      "text": "نَادَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hangen",
+      "text": "عَلَّقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-breken",
+      "text": "كَسَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-springen",
+      "text": "قَفَزَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rond",
+      "text": "مُسْتَدِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bezig",
+      "text": "مَشْغُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rijk",
+      "text": "غَنِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-diep",
+      "text": "عَمِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-prima",
+      "text": "لَا بَأْسَ بِهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gek",
+      "text": "مَجْنُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-paars",
+      "text": "بَنَفْسَجِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-roze",
+      "text": "وَرْدِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schoen",
+      "text": "حِذَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeventien",
+      "text": "سَبْعَةَ عَشَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-negentien",
+      "text": "تِسْعَةَ عَشَر",
+      "reviewed": false
     }
   ],
   "categories": [
