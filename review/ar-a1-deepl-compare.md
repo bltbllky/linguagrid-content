@@ -1,7 +1,7 @@
 # Arabic A1: full DeepL comparison (2026-12-02)
 
 **Why this check:** no one on the team reads Arabic (ADR-032). As for uk, DeepL reads every row as a third, independent
-reader. The owner gets only the rows the round trip flags (ADR-012 rule 5) and sees DeepL's reading as advisory.
+reader. The owner gets only the rows the round trip flags (ADR-012 rule 5) and sees DeepL's reading as advisory. As for uk, DeepL on every row replaces the owner's spot check (owner decision 2026-12-02).
 
 ## Words (408)
 

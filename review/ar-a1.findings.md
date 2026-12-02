@@ -9,7 +9,7 @@
 - round trip: `review/ar-a1-result.csv`;
 - DeepL on all rows: `review/ar-a1-deepl-compare.md`;
 - owner sheet: `review/ar-a1-owner.csv`;
-- spot-check draw: `review/ar-a1-spot-check.csv`.
+- owner import sheet: `review/ar-a1-owner-import.csv`.
 
 ## Counts
 - **Findings** (`review/ar-a1.findings.csv`): 0 wrong, 22 unsure, 0 style. Every finding is an owner row.
@@ -80,20 +80,21 @@ None. No row had a clear error:
 - **Day names keep ال:** without it, `أَحَد` reads "someone". The blind writer wrote يَوْمُ + ال, so the meaning is the same.
 
 ## Spot check (ADR-019)
-- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261202 --result review/ar-a1-result.csv --exclude review/ar-a1-owner.csv`.
-  - The pool is 386 words, of which 0 were released. So all 20 come from ordinary round-trip rows.
-  - The 50-word rule is not forced.
-- **The sheet** (`review/ar-a1-spot-check.csv`): 20 initial words and 30 extension words.
-  - Each row carries the English prompt, the blind back-translation and DeepL's reading, so the owner judges them from
-    English.
-- **The rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 keep `ar` out.
-- **Not decided here:** for uk, the owner replaced the spot check with DeepL on every row (2026-12-01). Whether the same holds
-  for `ar` is the owner's call.
+The owner decided on 2026-12-02 ("onay", through the PM) that, as for uk, DeepL on every row replaces the 20-word spot check for `ar` A1. The DeepL comparison is `review/ar-a1-deepl-compare.md`.
+
+A draw had been made before the decision (seed 20261202: 20 words plus 30 for the extension, 0 of them released rows). It is not used, and the sheet was removed.
+
+## Owner decision (2026-12-02)
+The owner kept all 22 owner rows as drafted ("onay", through the PM):
+- the 19 rows of group T keep our text;
+- bakken and dragen keep our text;
+- voetbal keeps het.
+
+The decisions are recorded in two sheets:
+- `review/ar-a1-owner.csv` has `decision` = `OK` on every row;
+- `review/ar-a1-owner-import.csv` is the same decisions in the column layout `import-review` expects (`id,dutch,article,turkish,arabic,category,decision`).
+
+The article of voetbal needs no import: the annotation is unchanged and was already reviewed.
 
 ## How long the owner needs
-22 rows:
-- Group T takes one line.
-- bakken, dragen and voetbal are yes/no questions.
-- The 20-word spot check is read from English.
-
-About 10 minutes, or 15 if the spot check is done too.
+Done: the owner decided the 22 rows on 2026-12-02.
