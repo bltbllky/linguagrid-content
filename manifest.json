@@ -1,44 +1,52 @@
 {
-  "content_version": 5,
+  "content_version": 6,
   "min_app_version": {
     "ios": "0.1.0",
     "android": "0.1.0"
   },
   "languages": [
     "tr",
-    "en"
+    "en",
+    {
+      "code": "uk",
+      "reader_checked": false
+    }
   ],
   "files": [
     {
-      "path": "release/5/words.json",
+      "path": "release/6/words.json",
       "sha256": "078476a4c4aa69b0856f18fd037e6dd1901cab958e9d462f6509da02112af7c7"
     },
     {
-      "path": "release/5/annotations.json",
-      "sha256": "daabe3ed4da77b7ceb52c4329e66ab9884fd57b5ac12645261281ba0352db4ec"
+      "path": "release/6/annotations.json",
+      "sha256": "ed1e7dfbafac4d4a11ca0c621e7729ddb6b7d771ab9021733cc61721f18d09f9"
     },
     {
-      "path": "release/5/categories.json",
+      "path": "release/6/categories.json",
       "sha256": "78bb625c463309c1d5eb9048c4bf6b50e0171d0f7e0c606a1010355d6e87b487"
     },
     {
-      "path": "release/5/translations-tr.json",
-      "sha256": "20ddcd1b6f98ebb6e5b2e6f12a0fa714b5189a024561c4d92da58048d97d1f2a"
+      "path": "release/6/translations-tr.json",
+      "sha256": "8649019e5b921ad9a6aa15f03d6b5a54dda9e32472bebced0bcd2653d691a655"
     },
     {
-      "path": "release/5/translations-en.json",
-      "sha256": "7a6b15a045c6382c0fc66c18280e2ac9fb20f45e323c902ca6be5f38044f2a76"
+      "path": "release/6/translations-en.json",
+      "sha256": "038f4d79f0a507d413cdcd8eae8f611b67dd90b8e913e6f8485fb7ca708de572"
     },
     {
-      "path": "release/5/sentences.json",
+      "path": "release/6/translations-uk.json",
+      "sha256": "a55a2feff6fe7d9f2b4b427f5a0c58eeafd996f0db6e5df3a046b04a9373d19d"
+    },
+    {
+      "path": "release/6/sentences.json",
       "sha256": "747d2f0e6ff015cfa73dedc9d9926d7df24c17ead1030b8d4659ef27f2f442cc"
     },
     {
-      "path": "release/5/sentence-translations-tr.json",
+      "path": "release/6/sentence-translations-tr.json",
       "sha256": "9bfa438f95b1c52e531791a3569cbd32407a57409396bde924e252ecc58159c3"
     },
     {
-      "path": "release/5/sentence-translations-en.json",
+      "path": "release/6/sentence-translations-en.json",
       "sha256": "b656f34805190d54124b1a1a6febf0df22997d3b7ac0609dc2888e89e1aebd9a"
     }
   ]
