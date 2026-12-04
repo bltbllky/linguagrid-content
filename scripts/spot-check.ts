@@ -107,6 +107,20 @@ export function drawSentenceSpotCheck(
   return drawSpotCheck(pool, [], seed);
 }
 
+/** The ids with verdict OK of a result sheet (`id,...,verdict`), in file order. */
+export function resultOkIds(csv: string): string[] {
+  const [header, ...rows] = parseCsv(csv).filter((r) => r.some((f) => f !== ''));
+  const id = header ? header.indexOf('id') : -1;
+  const verdict = header ? header.indexOf('verdict') : -1;
+  if (id < 0 || verdict < 0) throw new Error('result sheet has no verdict column');
+  return rows.filter((r) => r[verdict] === 'OK').map((r) => r[id]);
+}
+
+/** The sentence spot check drawn before the import (T-483a): the pool is the OK rows of a result sheet, same 20 + 30 rules. */
+export function drawSentenceSpotCheckFromResult(csv: string, seed: number): { initial: string[]; extension: string[] } {
+  return drawSpotCheck(resultOkIds(csv), [], seed);
+}
+
 /**
  * Where the spot check of one language and level stands, from the tally entries with sheet `sentences-<level>`: `draw` (none yet),
  * `pass`, `extend` (one error in the first 20: draw 30 more) or `fail` (a second error: stop the import for this language and level).

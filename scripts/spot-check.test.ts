@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { drawSentenceSpotCheck, drawSpotCheck, judge, mulberry32, parseTally, sentenceSpotStatus, shuffle, tallyStatus } from './spot-check.ts';
+import { drawSentenceSpotCheck, drawSentenceSpotCheckFromResult, resultOkIds, drawSpotCheck, judge, mulberry32, parseTally, sentenceSpotStatus, shuffle, tallyStatus } from './spot-check.ts';
 import type { SentenceStage } from './sentence-stage.ts';
 
 const TALLY = `date,sheet,lang,words,errors,seed,note
@@ -122,4 +122,30 @@ test('sentenceSpotStatus: pass, extend after one error, stop after a second, per
 test('tallyStatus ignores sentence sheets', () => {
   const row = (sheet: string, errors: number) => ({ date: 'd', sheet, lang: 'tr', words: 50, errors, seed: '', note: '' });
   assert.deepEqual(tallyStatus([row('b1', 0), row('sentences-a1', 9)], 'tr'), { words: 50, errors: 0, full: false });
+});
+
+const resultCsv = (n: number, flagEvery = 5) =>
+  'id,class,class_nl,verdict\n' +
+  Array.from({ length: n }, (_, i) => `s${String(i).padStart(3, '0')},match,match,${i % flagEvery === 0 ? 'FLAG' : 'OK'}`).join('\n') +
+  '\n';
+
+test('resultOkIds keeps the OK rows of a result sheet, in file order', () => {
+  assert.deepEqual(resultOkIds('id,class,class_nl,verdict\na,match,match,OK\nb,close,match,FLAG\n\nc,match,close,OK\n'), ['a', 'c']);
+  assert.throws(() => resultOkIds('id,class\na,match\n'), /no verdict column/);
+});
+
+test('drawSentenceSpotCheckFromResult draws 20 then 30 from the OK rows, stable for a seed, same size rules', () => {
+  const csv = resultCsv(100); // 80 OK rows
+  const a = drawSentenceSpotCheckFromResult(csv, 20261204);
+  assert.equal(a.initial.length, 20);
+  assert.equal(a.extension.length, 30);
+  const all = [...a.initial, ...a.extension];
+  assert.equal(new Set(all).size, 50);
+  assert.equal(all.every((id) => Number(id.slice(1)) % 5 !== 0), true);
+  assert.deepEqual(drawSentenceSpotCheckFromResult(csv, 20261204), a);
+  assert.notDeepEqual(drawSentenceSpotCheckFromResult(csv, 1), a);
+});
+
+test('drawSentenceSpotCheckFromResult refuses fewer than 50 OK rows', () => {
+  assert.throws(() => drawSentenceSpotCheckFromResult(resultCsv(60), 1), /pool has 48 ids, need 50/);
 });

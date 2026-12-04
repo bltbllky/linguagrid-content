@@ -136,6 +136,11 @@ describe('the committed function-word list', () => {
       assert.ok(functionWords.has(t), t);
     }
   });
+  it('covers the B1 pilot additions (owner decision 2026-12-04)', () => {
+    for (const t of ['tijdens', 'anders', 'even', 'eens', 'soms', 'binnen', 'meer']) {
+      assert.ok(functionWords.has(t), t);
+    }
+  });
   it('rejects a list with an uppercase entry or a duplicate', () => {
     assert.throws(() => loadFunctionWords(['Ik']), /lowercase/);
     assert.throws(() => loadFunctionWords(['ik', 'ik']), /duplicate/);
