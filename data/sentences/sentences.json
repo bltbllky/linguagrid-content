@@ -1083,5 +1083,1655 @@
       "zwanger"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-doelstelling",
+    "nl": "Onze doelstelling is tien nieuwe klanten deze maand.",
+    "form": "doelstelling",
+    "distractors": [
+      "kantine",
+      "tolk",
+      "brandweerman"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-presteren",
+    "nl": "Zij moet in de wedstrijd goed presteren.",
+    "form": "presteren",
+    "distractors": [
+      "niezen",
+      "smelten",
+      "lekken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-waardering",
+    "nl": "Hij krijgt veel waardering van zijn baas.",
+    "form": "waardering",
+    "distractors": [
+      "saus",
+      "voeding",
+      "modder"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-werkloosheid",
+    "nl": "De werkloosheid wordt dit jaar weer hoger.",
+    "form": "werkloosheid",
+    "distractors": [
+      "kantine",
+      "tolk",
+      "werkplaats"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-fotograaf",
+    "nl": "De fotograaf maakt een foto van ons.",
+    "form": "fotograaf",
+    "distractors": [
+      "bonus",
+      "deadline",
+      "vacature"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schilder",
+    "nl": "De schilder verft onze muur wit.",
+    "form": "schilder",
+    "distractors": [
+      "kantine",
+      "vacature",
+      "deadline"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-efficiënt",
+    "nl": "Deze werkwijze is erg efficiënt.",
+    "form": "efficiënt",
+    "distractors": [
+      "schuin",
+      "vochtig",
+      "bewolkt"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ingenieur",
+    "nl": "De ingenieur werkt aan een nieuwe brug.",
+    "form": "ingenieur",
+    "distractors": [
+      "deadline",
+      "bijlage",
+      "werkloosheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-rapporteren",
+    "nl": "Wij moeten het probleem aan de baas rapporteren.",
+    "form": "rapporteren",
+    "distractors": [
+      "verven",
+      "boren",
+      "schroeven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-belonen",
+    "nl": "De baas wil zijn team met een bonus belonen.",
+    "form": "belonen",
+    "distractors": [
+      "isoleren",
+      "maaien",
+      "schroeven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bonus",
+    "nl": "Van mijn bonus koop ik een nieuwe fiets.",
+    "form": "bonus",
+    "distractors": [
+      "bijlage",
+      "deadline",
+      "vacature"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-meewerken",
+    "nl": "Wij willen graag aan het project meewerken.",
+    "form": "meewerken",
+    "distractors": [
+      "lekken",
+      "smelten",
+      "bloeien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-analyseren",
+    "nl": "Zij gaat de cijfers van dit jaar analyseren.",
+    "form": "analyseren",
+    "distractors": [
+      "maaien",
+      "plukken",
+      "vouwen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-afwezigheid",
+    "nl": "Door mijn afwezigheid blijft het werk liggen.",
+    "form": "afwezigheid",
+    "distractors": [
+      "kantine",
+      "kluis",
+      "vaas"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-instructie",
+    "nl": "Lees de instructie voor het apparaat goed.",
+    "form": "instructie",
+    "distractors": [
+      "kantine",
+      "brandweerman",
+      "werkplaats"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vervanging",
+    "nl": "De vervanging van de oude machine kost veel geld.",
+    "form": "vervanging",
+    "distractors": [
+      "bonus",
+      "deadline",
+      "vacature"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-flexibel",
+    "nl": "Mijn werk is gelukkig heel flexibel.",
+    "form": "flexibel",
+    "distractors": [
+      "schuin",
+      "vochtig",
+      "bewolkt"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ontwerper",
+    "nl": "De ontwerper maakt een mooie tekening voor ons.",
+    "form": "ontwerper",
+    "distractors": [
+      "deadline",
+      "vacature",
+      "kantine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-zorgvuldig",
+    "nl": "Zij is altijd zorgvuldig met haar werk.",
+    "form": "zorgvuldig",
+    "distractors": [
+      "bewolkt",
+      "schuin",
+      "vochtig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-conferentie",
+    "nl": "De conferentie begint morgen om negen uur.",
+    "form": "conferentie",
+    "distractors": [
+      "hamer",
+      "bonus",
+      "ketting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hoofdkantoor",
+    "nl": "Het hoofdkantoor van het bedrijf staat in de stad.",
+    "form": "hoofdkantoor",
+    "distractors": [
+      "verlof",
+      "minimumloon",
+      "leiderschap"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-motiveren",
+    "nl": "Een goede baas kan zijn team motiveren.",
+    "form": "motiveren",
+    "distractors": [
+      "vouwen",
+      "schroeven",
+      "maaien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-werkplaats",
+    "nl": "De fiets staat voor de reparatie in de werkplaats.",
+    "form": "werkplaats",
+    "distractors": [
+      "bonus",
+      "deadline",
+      "vacature"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-arbeidsmarkt",
+    "nl": "Veel mensen zoeken werk op de arbeidsmarkt.",
+    "form": "arbeidsmarkt",
+    "distractors": [
+      "bijlage",
+      "werkdruk",
+      "bonus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-leiderschap",
+    "nl": "Onze baas heeft veel leiderschap.",
+    "form": "leiderschap",
+    "distractors": [
+      "katoen",
+      "karton",
+      "aardgas"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-medewerking",
+    "nl": "Met jullie medewerking is het werk snel klaar.",
+    "form": "medewerking",
+    "distractors": [
+      "factuur",
+      "polis",
+      "mand"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-werkgroep",
+    "nl": "De werkgroep vergadert elke dinsdag om tien uur.",
+    "form": "werkgroep",
+    "distractors": [
+      "ladder",
+      "vacature",
+      "bonus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-ambitieus",
+    "nl": "Zij is jong, slim en erg ambitieus.",
+    "form": "ambitieus",
+    "distractors": [
+      "bewolkt",
+      "schuin",
+      "netto"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-haalbaar",
+    "nl": "Dit plan is niet haalbaar voor ons.",
+    "form": "haalbaar",
+    "distractors": [
+      "vochtig",
+      "schuin",
+      "glad"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-werkwijze",
+    "nl": "Haar werkwijze is snel en erg duidelijk.",
+    "form": "werkwijze",
+    "distractors": [
+      "kaars",
+      "werkplaats",
+      "kluis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inhuren",
+    "nl": "Het bedrijf wil een tolk voor de dag inhuren.",
+    "form": "inhuren",
+    "distractors": [
+      "vouwen",
+      "maaien",
+      "schillen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-motivatie",
+    "nl": "Zijn motivatie om te leren is groot.",
+    "form": "motivatie",
+    "distractors": [
+      "hamer",
+      "vaas",
+      "kaars"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inschatten",
+    "nl": "Ik kan de kosten van de reis niet inschatten.",
+    "form": "inschatten",
+    "distractors": [
+      "vouwen",
+      "zaaien",
+      "vegen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vergaderen",
+    "nl": "Wij willen morgen over het plan vergaderen.",
+    "form": "vergaderen",
+    "distractors": [
+      "lekken",
+      "smelten",
+      "bloeien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bewaker",
+    "nl": "De bewaker staat altijd bij de deur.",
+    "form": "bewaker",
+    "distractors": [
+      "bonus",
+      "staking",
+      "hypotheek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-beoordeling",
+    "nl": "Ik wacht nog op de beoordeling van mijn werk.",
+    "form": "beoordeling",
+    "distractors": [
+      "hamer",
+      "ladder",
+      "kluis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-organisator",
+    "nl": "De organisator opent het feest met een toespraak.",
+    "form": "organisator",
+    "distractors": [
+      "kraan",
+      "schuur",
+      "prullenbak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-staking",
+    "nl": "Door de staking rijden er geen treinen.",
+    "form": "staking",
+    "distractors": [
+      "airco",
+      "ventilator",
+      "bijlage"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verlof",
+    "nl": "Hij neemt volgend jaar drie weken verlof.",
+    "form": "verlof",
+    "distractors": [
+      "aardgas",
+      "tapijt",
+      "gereedschap"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-afwezig",
+    "nl": "Mijn collega is vandaag afwezig.",
+    "form": "afwezig",
+    "distractors": [
+      "bewolkt",
+      "draadloos",
+      "gevuld"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-werkloze",
+    "nl": "De werkloze zoekt elke dag een nieuwe baan.",
+    "form": "werkloze",
+    "distractors": [
+      "bijlage",
+      "wand",
+      "werkplaats"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vacature",
+    "nl": "In de krant staat een interessante vacature.",
+    "form": "vacature",
+    "distractors": [
+      "hamer",
+      "ladder",
+      "kraan"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-expertise",
+    "nl": "Zij heeft veel expertise met geld.",
+    "form": "expertise",
+    "distractors": [
+      "modder",
+      "uitstoot",
+      "droogte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bespreking",
+    "nl": "Na de bespreking drinken wij samen koffie.",
+    "form": "bespreking",
+    "distractors": [
+      "ladder",
+      "kluis",
+      "hamer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-werven",
+    "nl": "Het bedrijf wil nieuwe mensen werven.",
+    "form": "werven",
+    "distractors": [
+      "vouwen",
+      "maaien",
+      "schillen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-brandweerman",
+    "nl": "De brandweerman klimt snel de ladder op.",
+    "form": "brandweerman",
+    "distractors": [
+      "bijlage",
+      "helm",
+      "kabel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-doorzetten",
+    "nl": "Als het moeilijk wordt, moet je doorzetten.",
+    "form": "doorzetten",
+    "distractors": [
+      "bloeien",
+      "smelten",
+      "lekken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-magazijn",
+    "nl": "Het magazijn ligt achter het kantoor.",
+    "form": "magazijn",
+    "distractors": [
+      "aardgas",
+      "verlof",
+      "minimumloon"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-klus",
+    "nl": "Het schilderen van de kamer is een zware klus.",
+    "form": "klus",
+    "distractors": [
+      "stekker",
+      "printer",
+      "oplader"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-evalueren",
+    "nl": "Na een maand gaan wij het werk evalueren.",
+    "form": "evalueren",
+    "distractors": [
+      "maaien",
+      "vouwen",
+      "schroeven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-werkvloer",
+    "nl": "Op de werkvloer is het altijd erg druk.",
+    "form": "werkvloer",
+    "distractors": [
+      "rugzak",
+      "laars",
+      "kluis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-deadline",
+    "nl": "Morgen is de deadline voor mijn werk.",
+    "form": "deadline",
+    "distractors": [
+      "mand",
+      "hamer",
+      "ladder"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afhandelen",
+    "nl": "De klant wil het probleem snel afhandelen.",
+    "form": "afhandelen",
+    "distractors": [
+      "vouwen",
+      "schillen",
+      "maaien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-werkdruk",
+    "nl": "De werkdruk is deze maand erg hoog.",
+    "form": "werkdruk",
+    "distractors": [
+      "ketting",
+      "zeep",
+      "ingenieur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kantine",
+    "nl": "Wij eten samen in de kantine van het bedrijf.",
+    "form": "kantine",
+    "distractors": [
+      "ladder",
+      "prullenbak",
+      "airco"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-technicus",
+    "nl": "De technicus komt morgen naar ons kantoor.",
+    "form": "technicus",
+    "distractors": [
+      "tent",
+      "wand",
+      "brievenbus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-monteur",
+    "nl": "De monteur werkt aan onze auto in de garage.",
+    "form": "monteur",
+    "distractors": [
+      "bijlage",
+      "viool",
+      "kluis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-feedback",
+    "nl": "Ik wil graag feedback op mijn tekst.",
+    "form": "feedback",
+    "distractors": [
+      "zeep",
+      "mosterd",
+      "warmte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-deskundig",
+    "nl": "Onze monteur is erg deskundig.",
+    "form": "deskundig",
+    "distractors": [
+      "steil",
+      "vochtig",
+      "gevuld"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bijlage",
+    "nl": "De rekening staat in de bijlage van de brief.",
+    "form": "bijlage",
+    "distractors": [
+      "saus",
+      "kers",
+      "kraan"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tolk",
+    "nl": "De tolk helpt ons met de brief.",
+    "form": "tolk",
+    "distractors": [
+      "zalm",
+      "vijver",
+      "rots"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-secretaresse",
+    "nl": "De secretaresse neemt de telefoon op.",
+    "form": "secretaresse",
+    "distractors": [
+      "sollicitatie",
+      "premie",
+      "toeslag"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-minimumloon",
+    "nl": "Het minimumloon is dit jaar weer hoger.",
+    "form": "minimumloon",
+    "distractors": [
+      "tapijt",
+      "gereedschap",
+      "onderdak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onervaren",
+    "nl": "Deze jongen is nog erg onervaren.",
+    "form": "onervaren",
+    "distractors": [
+      "vochtig",
+      "schuin",
+      "steil"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-coördineren",
+    "nl": "Zij moet het project coördineren.",
+    "form": "coördineren",
+    "distractors": [
+      "plukken",
+      "boren",
+      "schillen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-sollicitatie",
+    "nl": "Ik schrijf mijn sollicitatie voor een nieuwe baan.",
+    "form": "sollicitatie",
+    "distractors": [
+      "beek",
+      "roos",
+      "kaars"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vergoeding",
+    "nl": "De vergoeding voor mijn reis is te laag.",
+    "form": "vergoeding",
+    "distractors": [
+      "kluis",
+      "rijkdom",
+      "feedback"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-beleggen",
+    "nl": "Hij wil zijn geld slim beleggen.",
+    "form": "beleggen",
+    "distractors": [
+      "schillen",
+      "verven",
+      "schroeven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verzekering",
+    "nl": "Ik heb een goede verzekering voor mijn auto.",
+    "form": "verzekering",
+    "distractors": [
+      "kraan",
+      "vaas",
+      "kaars"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verhoging",
+    "nl": "De verhoging van de prijs is erg groot.",
+    "form": "verhoging",
+    "distractors": [
+      "helm",
+      "kabel",
+      "stekker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-begroting",
+    "nl": "De begroting voor volgend jaar is te krap.",
+    "form": "begroting",
+    "distractors": [
+      "microfoon",
+      "vaas",
+      "kaars"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-financiering",
+    "nl": "De financiering van het project is nog niet klaar.",
+    "form": "financiering",
+    "distractors": [
+      "vlinder",
+      "tijger",
+      "schildpad"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-berekening",
+    "nl": "Ik maak een berekening van de kosten.",
+    "form": "berekening",
+    "distractors": [
+      "vaas",
+      "kaars",
+      "technicus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-transactie",
+    "nl": "De transactie op mijn rekening is niet gelukt.",
+    "form": "transactie",
+    "distractors": [
+      "secretaresse",
+      "bewaker",
+      "vaas"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-doneren",
+    "nl": "Wij willen geld aan een goed doel doneren.",
+    "form": "doneren",
+    "distractors": [
+      "schroeven",
+      "vegen",
+      "isoleren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rijkdom",
+    "nl": "Rijkdom maakt een mens niet altijd gelukkig.",
+    "form": "rijkdom",
+    "distractors": [
+      "zeep",
+      "droogte",
+      "mosterd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-premie",
+    "nl": "De premie van mijn verzekering is te hoog.",
+    "form": "premie",
+    "distractors": [
+      "huisgenoot",
+      "huurder",
+      "schuur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-erfenis",
+    "nl": "Zij krijgt een grote erfenis van haar oom.",
+    "form": "erfenis",
+    "distractors": [
+      "werkdruk",
+      "staking",
+      "verveling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bijstand",
+    "nl": "De bijstand is voor mensen zonder werk.",
+    "form": "bijstand",
+    "distractors": [
+      "ventilator",
+      "printer",
+      "oplader"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-betaalbaar",
+    "nl": "Deze woning is gelukkig nog betaalbaar.",
+    "form": "betaalbaar",
+    "distractors": [
+      "bewolkt",
+      "zoet",
+      "draadloos"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-toeslag",
+    "nl": "Zij krijgt elke maand een toeslag van de gemeente.",
+    "form": "toeslag",
+    "distractors": [
+      "rots",
+      "vlinder",
+      "geit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-zuinig",
+    "nl": "Mijn buur is erg zuinig met geld.",
+    "form": "zuinig",
+    "distractors": [
+      "bewolkt",
+      "schuin",
+      "vochtig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bezuinigen",
+    "nl": "Wij moeten dit jaar op eten bezuinigen.",
+    "form": "bezuinigen",
+    "distractors": [
+      "lekken",
+      "smelten",
+      "bloeien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-netto",
+    "nl": "Het bedrag op mijn rekening is netto.",
+    "form": "netto",
+    "distractors": [
+      "rauw",
+      "bitter",
+      "glad"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-donatie",
+    "nl": "Mijn donatie gaat naar een goed doel.",
+    "form": "donatie",
+    "distractors": [
+      "werkdruk",
+      "staking",
+      "schaamte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-bruto",
+    "nl": "Het bedrag in de brief is bruto.",
+    "form": "bruto",
+    "distractors": [
+      "steil",
+      "pittig",
+      "doof"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-krediet",
+    "nl": "Ik heb een krediet bij de bank.",
+    "form": "krediet",
+    "distractors": [
+      "tapijt",
+      "uitzicht",
+      "onderhoud"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verzekeraar",
+    "nl": "De verzekeraar belt mij over de polis.",
+    "form": "verzekeraar",
+    "distractors": [
+      "tent",
+      "viool",
+      "poster"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitbetalen",
+    "nl": "De bank wil het geld morgen uitbetalen.",
+    "form": "uitbetalen",
+    "distractors": [
+      "schillen",
+      "plukken",
+      "schroeven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bankrekening",
+    "nl": "Ik heb een nieuwe bankrekening bij deze bank.",
+    "form": "bankrekening",
+    "distractors": [
+      "kers",
+      "airco",
+      "saus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kluis",
+    "nl": "In de kluis liggen mijn belangrijke papieren.",
+    "form": "kluis",
+    "distractors": [
+      "besparing",
+      "berekening",
+      "werkdruk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-saldo",
+    "nl": "Het saldo op mijn rekening is vandaag laag.",
+    "form": "saldo",
+    "distractors": [
+      "tapijt",
+      "gereedschap",
+      "alarm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-overmaken",
+    "nl": "Ik wil het geld naar mijn zus overmaken.",
+    "form": "overmaken",
+    "distractors": [
+      "schillen",
+      "boren",
+      "verven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-contant",
+    "nl": "Ik betaal liever contant dan met de kaart.",
+    "form": "contant",
+    "distractors": [
+      "zoet",
+      "rauw",
+      "bitter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-valuta",
+    "nl": "In veel landen is de euro de valuta.",
+    "form": "valuta",
+    "distractors": [
+      "kers",
+      "zalm",
+      "vijver"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-besparing",
+    "nl": "De besparing op energie is dit jaar groot.",
+    "form": "besparing",
+    "distractors": [
+      "rots",
+      "kaars",
+      "beek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-belegging",
+    "nl": "Een goede belegging levert elk jaar geld op.",
+    "form": "belegging",
+    "distractors": [
+      "stekker",
+      "kabel",
+      "oplader"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-spaargeld",
+    "nl": "Mijn spaargeld gebruik ik voor een nieuwe auto.",
+    "form": "spaargeld",
+    "distractors": [
+      "tapijt",
+      "aardgas",
+      "uitzicht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-factuur",
+    "nl": "De factuur ligt al in de brievenbus.",
+    "form": "factuur",
+    "distractors": [
+      "monteur",
+      "technicus",
+      "ventilator"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bankbiljet",
+    "nl": "In mijn jas zit een bankbiljet.",
+    "form": "bankbiljet",
+    "distractors": [
+      "tapijt",
+      "uitzicht",
+      "stopcontact"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-polis",
+    "nl": "Mijn polis ligt thuis in de kast.",
+    "form": "polis",
+    "distractors": [
+      "secretaresse",
+      "werkdruk",
+      "bewaker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-renovatie",
+    "nl": "De renovatie van het huis duurt drie maanden.",
+    "form": "renovatie",
+    "distractors": [
+      "feedback",
+      "aannemer",
+      "notaris"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-isoleren",
+    "nl": "Wij willen het dak van ons huis isoleren.",
+    "form": "isoleren",
+    "distractors": [
+      "breien",
+      "plukken",
+      "kopiëren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verlichting",
+    "nl": "De verlichting in de gang gaat automatisch aan.",
+    "form": "verlichting",
+    "distractors": [
+      "huisgenoot",
+      "huurder",
+      "schuur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-baksteen",
+    "nl": "Ons huis is van rode baksteen gemaakt.",
+    "form": "baksteen",
+    "distractors": [
+      "zeep",
+      "mosterd",
+      "saus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-uitzicht",
+    "nl": "Het uitzicht op de berg is hier mooi.",
+    "form": "uitzicht",
+    "distractors": [
+      "stopcontact",
+      "alarm",
+      "comfort"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-nieuwbouw",
+    "nl": "Wij kopen liever een nieuwbouw dan een oud huis.",
+    "form": "nieuwbouw",
+    "distractors": [
+      "kabel",
+      "stekker",
+      "printer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-onderhoud",
+    "nl": "Het onderhoud van de tuin kost veel tijd.",
+    "form": "onderhoud",
+    "distractors": [
+      "onderdak",
+      "comfort",
+      "alarm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ladder",
+    "nl": "Ik pak de ladder om de lamp te vervangen.",
+    "form": "ladder",
+    "distractors": [
+      "factuur",
+      "polis",
+      "printer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-monteren",
+    "nl": "Hij gaat de nieuwe kast monteren.",
+    "form": "monteren",
+    "distractors": [
+      "breien",
+      "plukken",
+      "oogsten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-ophangen",
+    "nl": "Wij gaan het schilderij in de gang ophangen.",
+    "form": "ophangen",
+    "distractors": [
+      "boren",
+      "vegen",
+      "isoleren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verbouwing",
+    "nl": "De verbouwing van onze keuken begint volgende week.",
+    "form": "verbouwing",
+    "distractors": [
+      "oplader",
+      "rugzak",
+      "laars"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wand",
+    "nl": "De wand tussen de twee kamers is dun.",
+    "form": "wand",
+    "distractors": [
+      "kraan",
+      "mand",
+      "ketting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-onderdak",
+    "nl": "Zij zoeken een tijdelijk onderdak voor de nacht.",
+    "form": "onderdak",
+    "distractors": [
+      "uitzicht",
+      "comfort",
+      "alarm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-isolatie",
+    "nl": "Goede isolatie houdt de warmte in huis.",
+    "form": "isolatie",
+    "distractors": [
+      "zeep",
+      "viool",
+      "vijver"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kraan",
+    "nl": "De kraan in de badkamer lekt al weken.",
+    "form": "kraan",
+    "distractors": [
+      "tent",
+      "poster",
+      "schakelaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hypotheek",
+    "nl": "Wij betalen elke maand de hypotheek aan de bank.",
+    "form": "hypotheek",
+    "distractors": [
+      "saus",
+      "kers",
+      "zalm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aannemer",
+    "nl": "De aannemer bouwt een nieuw huis voor ons.",
+    "form": "aannemer",
+    "distractors": [
+      "rots",
+      "beek",
+      "roos"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-alarm",
+    "nl": "Het alarm in de gang staat aan.",
+    "form": "alarm",
+    "distractors": [
+      "onderhoud",
+      "gereedschap",
+      "uitzicht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-comfort",
+    "nl": "Dit hotel heeft veel comfort.",
+    "form": "comfort",
+    "distractors": [
+      "aardgas",
+      "gereedschap",
+      "alarm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ventilatie",
+    "nl": "Goede ventilatie is belangrijk in een kleine keuken.",
+    "form": "ventilatie",
+    "distractors": [
+      "modder",
+      "droogte",
+      "vorst"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opknappen",
+    "nl": "Wij willen het oude huis opknappen.",
+    "form": "opknappen",
+    "distractors": [
+      "plukken",
+      "oogsten",
+      "breien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gereedschap",
+    "nl": "In de schuur ligt mijn gereedschap.",
+    "form": "gereedschap",
+    "distractors": [
+      "uitzicht",
+      "aardgas",
+      "comfort"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schuur",
+    "nl": "Onze fietsen staan in de schuur achter het huis.",
+    "form": "schuur",
+    "distractors": [
+      "microfoon",
+      "fotograaf",
+      "monteur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-huisvesting",
+    "nl": "De huisvesting van studenten is een groot probleem.",
+    "form": "huisvesting",
+    "distractors": [
+      "beek",
+      "vijver",
+      "zalm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-boren",
+    "nl": "Ik moet een gat in de muur boren.",
+    "form": "boren",
+    "distractors": [
+      "plukken",
+      "oogsten",
+      "zaaien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-notaris",
+    "nl": "De notaris tekent het contract met ons.",
+    "form": "notaris",
+    "distractors": [
+      "transactie",
+      "rijkdom",
+      "feedback"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-woningbouw",
+    "nl": "De woningbouw in onze stad groeit snel.",
+    "form": "woningbouw",
+    "distractors": [
+      "printer",
+      "microfoon",
+      "poster"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vastgoed",
+    "nl": "Mijn oom werkt in het vastgoed en verkoopt huizen.",
+    "form": "vastgoed",
+    "distractors": [
+      "stopcontact",
+      "alarm",
+      "uitzicht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schimmel",
+    "nl": "De schimmel op de muur is groen.",
+    "form": "schimmel",
+    "distractors": [
+      "factuur",
+      "polis",
+      "erfenis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aardgas",
+    "nl": "Veel huizen verwarmen met aardgas.",
+    "form": "aardgas",
+    "distractors": [
+      "onderhoud",
+      "gereedschap",
+      "onderdak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kaars",
+    "nl": "De kaars geeft een zacht licht.",
+    "form": "kaars",
+    "distractors": [
+      "huisgenoot",
+      "huurder",
+      "prullenbak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-huurwoning",
+    "nl": "Deze huurwoning heeft geen tuin.",
+    "form": "huurwoning",
+    "distractors": [
+      "airco",
+      "ventilator",
+      "wand"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tapijt",
+    "nl": "Het tapijt in de kamer is erg zacht.",
+    "form": "tapijt",
+    "distractors": [
+      "stopcontact",
+      "alarm",
+      "onderhoud"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hamer",
+    "nl": "Ik pak een hamer uit de schuur.",
+    "form": "hamer",
+    "distractors": [
+      "hypotheek",
+      "isolatie",
+      "ventilatie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-schroeven",
+    "nl": "Ik ga de lamp aan de muur schroeven.",
+    "form": "schroeven",
+    "distractors": [
+      "boren",
+      "isoleren",
+      "vegen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-buitenwijk",
+    "nl": "Wij wonen in een rustige buitenwijk van de stad.",
+    "form": "buitenwijk",
+    "distractors": [
+      "brievenbus",
+      "ingenieur",
+      "helm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-brievenbus",
+    "nl": "De post ligt in de brievenbus bij de deur.",
+    "form": "brievenbus",
+    "distractors": [
+      "ketting",
+      "zeep",
+      "viool"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wachtlijst",
+    "nl": "Veel mensen staan op de wachtlijst voor een huis.",
+    "form": "wachtlijst",
+    "distractors": [
+      "kabel",
+      "stekker",
+      "oplader"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-huisgenoot",
+    "nl": "Mijn huisgenoot kookt vandaag voor ons.",
+    "form": "huisgenoot",
+    "distractors": [
+      "rugzak",
+      "laars",
+      "mand"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-woningmarkt",
+    "nl": "De woningmarkt is nu erg druk in de stad.",
+    "form": "woningmarkt",
+    "distractors": [
+      "oplader",
+      "poster",
+      "saus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vaas",
+    "nl": "Op tafel staat een vaas met mooie bloemen.",
+    "form": "vaas",
+    "distractors": [
+      "microfoon",
+      "stekker",
+      "printer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-maaien",
+    "nl": "Zij moet het gras in de tuin maaien.",
+    "form": "maaien",
+    "distractors": [
+      "boren",
+      "breien",
+      "kopiëren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-warmtepomp",
+    "nl": "Met een warmtepomp verwarm je je huis goedkoop.",
+    "form": "warmtepomp",
+    "distractors": [
+      "kers",
+      "zalm",
+      "vijver"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-airco",
+    "nl": "In de zomer zet ik de airco aan.",
+    "form": "airco",
+    "distractors": [
+      "beek",
+      "roos",
+      "tolk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ventilator",
+    "nl": "De ventilator maakt in de zomer veel herrie.",
+    "form": "ventilator",
+    "distractors": [
+      "rots",
+      "roos",
+      "wand"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-huurder",
+    "nl": "De huurder betaalt elke maand de huur.",
+    "form": "huurder",
+    "distractors": [
+      "ventilator",
+      "kraan",
+      "wand"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-prullenbak",
+    "nl": "Gooi dit papier maar in de prullenbak.",
+    "form": "prullenbak",
+    "distractors": [
+      "monteur",
+      "technicus",
+      "secretaresse"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-woonruimte",
+    "nl": "De woonruimte is te klein voor ons.",
+    "form": "woonruimte",
+    "distractors": [
+      "notaris",
+      "secretaresse",
+      "bewaker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-flatgebouw",
+    "nl": "Wij wonen in een groot flatgebouw in het centrum.",
+    "form": "flatgebouw",
+    "distractors": [
+      "stopcontact",
+      "onderdak",
+      "comfort"
+    ],
+    "reviewed": false
   }
 ]
