@@ -248,3 +248,28 @@ None left. Open questions are in the list below.
 3. Accept the cloze-false rate (about 5%) and the sensitive-word policy.
 4. Bulk size: about 50 s per row for writing and fixing, so 1164 words are about 16 hours of agent time; the PM sets the split (T-483 and T-484).
 5. The independent distractor fit check ran (see above); nothing is open on it.
+
+## T-483a: B1 batch 1 (150 words)
+
+Date 2026-12-04. 150 rows, all `reviewed: false`, with tr and en texts in `data/sentences/translations/{tr,en}.json` (also `reviewed: false`, no `review_source`). The blind passes, the DeepL reading and the independent distractor fit check have not run yet.
+
+Order for the next batches: the B1 words of `data/words-own.json` in file order (grouped by category), with the 100 pilot ids skipped. Batch 1 is the first 150 of that list: `noun-doelstelling` to `noun-flatgebouw` (66 work-career, 35 money-banking, 49 housing-contracts). Batch 2 continues with `noun-matras`, `noun-huiseigenaar` and the rest of housing-contracts, then the following category.
+
+| Measure | Value |
+|---|---|
+| Rows | 150: 92 de-nouns, 19 het-nouns, 26 verbs, 13 adjectives (the categories are verb-heavy in housing and noun-heavy in work, so this differs from the B1 list proportion) |
+| Token check, first pass | 114 of 150 (76%); the 36 rejects were all unknown tokens or length (`per`, `stijgt`, `allemaal`, `eerst`, `werktijden`, `hele`, `gebied`, `verslag`, `zaak`, `repareren`, `Nederlands`, `volgens`, `overheid`, `buurman`, `schade`, `pin`, `tas`, `vanuit`, `prachtig`, `zelf`, `af`, `iemand`, `steekt`, `helaas`, `plank`, `vanavond`, `allebei`, `lawaai`, `gezin`, `onduidelijk`, `loon` above level, 3 rows too long) |
+| After one rewrite | 150 of 150; none needed a second rewrite, none is left for a human |
+| Function-word list | none of `tijdens`, `anders`, `even`, `eens`, `soms`, `binnen`, `meer` was needed, so no row waits for the parallel list update |
+| Length | 5 to 9 tokens, at most 52 characters |
+| `cloze: false` | 0 rows written; the independent fit check may add some (intransitive verbs `presteren`, `meewerken`, `vergaderen`, `doorzetten`, `bezuinigen` have only intransitive distractors) |
+| Sensitive words | none of the 150 is on the list (`moordenaar`, `tumor`, `diarree`, `schietpartij`, `ontvoering`, `depressief` belong to later categories). `staking`, `werkloosheid`, `werkloze`, `bijstand`, `brandweerman`, `schimmel` were written with neutral sentences |
+| `sentence-check` / `validate --stage sentences` | 250 of 250 pass / valid (100 pilot + 150) |
+
+Distractor policy (owner decisions 2026-12-04): B1 words only, same part of speech and article, at most 7 uses per word. Verbs with an object have transitive distractors that cannot take that object (`maaien`, `schillen`, `schroeven`, `plukken`, `boren`, `verven`, `vegen`, `isoleren`); adjectives are mixed from weather, shape, taste and other fields (`bewolkt`, `schuin`, `vochtig`, `glad`, `steil`, `zoet`, `rauw`, `bitter`, `pittig`, `draadloos`, `gevuld`, `doof`).
+
+Deviations the fit check should look at:
+1. The same field alone cannot give 450 clean distractors under the 7-use cap. Abstract work and money nouns (`bonus`, `deadline`, `premie`, `toeslag`, ...) are used as distractors for concrete, place and person targets, and the reverse: concrete or person nouns (`hamer`, `ladder`, `kantine`, `helm`, `zalm`, `monteur`, ...) for abstract targets. About 40 distractors are B1 nouns of other fields (`helm`, `kabel`, `stekker`, `zalm`, `rots`, `viool`, ...). They are wrong by meaning but easy to spot.
+2. Frames that take almost any object ("betalen", "krijgen", "pakken") were avoided where possible; the likeliest weak rows are `noun-bijstand`, `noun-premie`, `noun-donatie`, `noun-polis` (abstract finance nouns as distractors for each other).
+3. Some distractors were swapped by script when a word reached 7 uses; the swap picks the least used word of the same type, not by reading the frame. Rows where the writer's own list was replaced are the first to check: `noun-organisator`, `noun-klus`, `noun-tolk`, `noun-secretaresse`, `noun-schuur`, `noun-warmtepomp`, `noun-airco`, `noun-woningbouw`, `noun-huisvesting`, `noun-ventilatie`.
+4. The data model has no field for "no suitable sentence"; none was needed in this batch.
