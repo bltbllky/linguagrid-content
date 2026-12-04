@@ -96,19 +96,32 @@ export function loadLiveRelease(root: string): Release {
   return { version: c.manifest.content_version, words: c.words, annotations: c.annotations, translations };
 }
 
-/** The A1/A2 sentences as a release (version 0, T-446): the Dutch sentence is the "lemma", so buildRows adds no article. */
-export function loadSentenceRelease(root: string): Release {
+/**
+ * The A1/A2 sentences as a release (version 0, T-446): the Dutch sentence is the "lemma", so buildRows adds no article.
+ * With `staged` the rows and texts of data/sentences (the B1 stage, T-483a) are added for ids the live files lack; live wins.
+ */
+export function loadSentenceRelease(root: string, staged = false): Release {
   const rows = readJson(join(root, 'data', 'sentences.json')) as { word_id: string; nl: string }[];
+  const stagedFile = join(root, 'data', 'sentences', 'sentences.json');
+  const stagedRows = staged && existsSync(stagedFile) ? (readJson(stagedFile) as { word_id: string; nl: string }[]) : [];
+  const liveIds = new Set(rows.map((r) => r.word_id));
+  const all = [...rows, ...stagedRows.filter((r) => !liveIds.has(r.word_id))];
   const translations: Release['translations'] = {};
   for (const lang of MT_LANGS) {
-    const file = join(root, 'data', 'sentence-translations', `${lang}.json`);
-    if (existsSync(file)) {
-      translations[lang] = (readJson(file) as Texts).map((t) => ({ word_id: t.word_id, text: t.text }));
+    const files = [join(root, 'data', 'sentence-translations', `${lang}.json`)];
+    if (staged) files.push(join(root, 'data', 'sentences', 'translations', `${lang}.json`));
+    const texts = new Map<string, string>();
+    let found = false;
+    for (const file of files) {
+      if (!existsSync(file)) continue;
+      found = true;
+      for (const t of readJson(file) as Texts) if (!texts.has(t.word_id)) texts.set(t.word_id, t.text);
     }
+    if (found) translations[lang] = [...texts].map(([word_id, text]) => ({ word_id, text }));
   }
   return {
     version: 0,
-    words: rows.map((r) => ({ id: r.word_id, lemma_nl: r.nl, pos: 'sentence' })),
+    words: all.map((r) => ({ id: r.word_id, lemma_nl: r.nl, pos: 'sentence' })),
     annotations: [],
     translations,
   };

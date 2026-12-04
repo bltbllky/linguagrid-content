@@ -509,6 +509,30 @@ describe('sentences (T-446)', () => {
     assert.equal(r.translations.en?.length, 3);
   });
 
+  it('with staged = true also resolves ids from data/sentences (T-483a), live rows winning, without it nothing changes', () => {
+    const root = sentenceRoot();
+    mkdirSync(join(root, 'data', 'sentences', 'translations'), { recursive: true });
+    const row = (id: string, nl: string) => ({ word_id: id, nl, form: 'x', distractors: [], reviewed: false });
+    writeFileSync(
+      join(root, 'data', 'sentences', 'sentences.json'),
+      JSON.stringify([row('noun-a', 'staged copy'), row('noun-b1', 'Een B1-zin.')]),
+    );
+    const t = (id: string, text: string) => ({ word_id: id, text, reviewed: false });
+    writeFileSync(
+      join(root, 'data', 'sentences', 'translations', 'tr.json'),
+      JSON.stringify([t('noun-a', 'staged tr a'), t('noun-b1', 'staged tr b1')]),
+    );
+    const live = loadSentenceRelease(root);
+    assert.throws(() => buildRows(live, 'tr', ['noun-b1']), /Unknown word id: noun-b1/);
+    assert.equal(live.words.length, 3);
+    const r = loadSentenceRelease(root, true);
+    assert.deepEqual(buildRows(r, 'tr', ['noun-b1']), [{ id: 'noun-b1', dutch: 'Een B1-zin.', ours: 'staged tr b1' }]);
+    assert.equal(buildRows(r, 'tr', ['noun-a'])[0].ours, 'ours-tr a');
+    assert.equal(r.words.length, 4);
+    assert.equal(r.translations.en?.length, 3); // no staged en file: the live one stays
+    assert.deepEqual(missingTexts(r, 'en', ['noun-b1']), ['noun-b1']);
+  });
+
   it('skips a language whose file is missing', () => {
     const root = sentenceRoot();
     rmSync(join(root, 'data', 'sentence-translations', 'en.json'));

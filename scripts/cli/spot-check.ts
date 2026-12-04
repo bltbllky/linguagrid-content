@@ -3,14 +3,14 @@ import { join } from 'node:path';
 
 import { parseCsv } from '../import-review.ts';
 import { loadSentenceStage } from '../sentence-stage.ts';
-import { drawSentenceSpotCheck, drawSpotCheck, parseTally, sentenceSpotStatus, tallyStatus } from '../spot-check.ts';
+import { drawSentenceSpotCheck, drawSentenceSpotCheckFromResult, drawSpotCheck, parseTally, sentenceSpotStatus, tallyStatus } from '../spot-check.ts';
 import { loadContent } from '../validate.ts';
 
 const root = join(import.meta.dirname, '..', '..');
 const USAGE =
   'Usage: npm run spot-check -- draw --lang tr --seed 20261204 --result review/roundtrip-b2/result.csv [--exclude a.csv,b.csv] [--tally review/spot-check-tally.csv]\n' +
   '       npm run spot-check -- tally [--tally review/spot-check-tally.csv]\n' +
-  '       npm run spot-check -- draw|tally --stage sentences --lang tr --level A1 --seed 20261204';
+  '       npm run spot-check -- draw|tally --stage sentences --lang tr --level A1 --seed 20261204 [--from-result review/sentences-b1a-tr-result.csv]';
 
 const args = process.argv.slice(2);
 const command = args.shift();
@@ -38,8 +38,11 @@ try {
       const seed = Number(flag('seed'));
       if (!Number.isInteger(seed)) throw new Error(USAGE);
       if (status === 'fail') throw new Error(`${lang} ${level}: two errors, the import stays stopped`);
+      const fromResult = flag('from-result'); // before the import: the pool is the OK rows of the result sheet
       const levels = new Map(loadContent().words.map((w) => [w.id, w.cefr]));
-      const { initial, extension } = drawSentenceSpotCheck(loadSentenceStage(), lang, level, (id) => levels.get(id), seed);
+      const { initial, extension } = fromResult
+        ? drawSentenceSpotCheckFromResult(readFileSync(fromResult, 'utf8'), seed)
+        : drawSentenceSpotCheck(loadSentenceStage(), lang, level, (id) => levels.get(id), seed);
       console.log(`Seed: ${seed}\n\nInitial (${initial.length}):\n${list(initial)}\n\nExtension (${extension.length}, after one error):\n${list(extension)}`);
     } else throw new Error(USAGE);
   } else if (command === 'tally') {
