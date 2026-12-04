@@ -8,6 +8,8 @@ Files, all bare JSON arrays, checked by `npm run validate -- --stage sentences` 
 - `irregular-forms.json`: irregular verb pasts, participles and plurals (`form: lemma`) that the spelling rules of
   `scripts/inflection.ts` cannot reach; only forms whose lemma is a live word count.
 
+The stage holds sentences for A1, A2 and B1 words; B2 follows later. B1 sentences keep the same distractor rules as A1 and A2: same part of speech, the same article for nouns, and wrong by meaning in the sentence.
+
 ## Licence (ADR-026 rule 7)
 
 The sentences and their translations are our own data, written by Claude and reviewed by the owner or a reviewer. They have the
