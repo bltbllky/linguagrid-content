@@ -27,7 +27,7 @@ const { dryRun, lang: langArg, release: releaseArg, stage, live, ids, cap } = pa
 
 const sentences = stage === 'sentences';
 const release = sentences
-  ? loadSentenceRelease(root)
+  ? loadSentenceRelease(root, ids.length > 0) // --ids may name staged B1 rows; no --ids stays the live A1/A2 rows
   : live
     ? loadLiveRelease(root)
     : stage
