@@ -165,7 +165,7 @@ Date 2026-12-04. All 100 rows are `reviewed: false`; no translations were writte
 | Token check, first pass | 84 of 100 (first draft was 99 rows: 83 passed, 16 rejected; `noun-router`, added afterwards, passed at once) |
 | Token check after rewrite | 100 of 100; every rejected row passed after one rewrite, none needed a third attempt, none is left for a human |
 | Rows rewritten | 16 token-check rewrites (one each). Distractors: 72 swaps to keep a distractor word at 6 uses or fewer, then 9 manual fixes after a fit read (adjective colour and fullness words fit the frame, so object-frame adjectives now use feeling adjectives); 5 rows are `cloze: false` |
-| Length | 4 to 9 tokens, at most 49 characters |
+| Length | 4 to 9 tokens, at most 47 characters |
 | `validate --stage sentences` | `Sentences stage is valid` (100 sentences) |
 | Time | about 50 minutes of agent time for 100 sentences, 300 distractors and the fixes; an estimate, not a clock measurement. Per row about 30 s of writing, 15 s of fixing on average |
 
@@ -200,13 +200,13 @@ Not yet done independently. I wrote the rows, so I cannot be the independent edi
 
 1. **B1 sentences need A1 to B1 words only, and the lists miss everyday words.** `boek`, `soms`, `anders`, `even`, `eens`, `tijdens`, `beetje`, `binnen`, `meer`, `milieu` are not in the A1 to B1 lists or the function-word list; in A1 the same was reported (`vandaag`, `altijd`, `veel`). Adding the adverbs and prepositions (`tijdens`, `anders`, `even`, `eens`, `soms`, `binnen`, `meer`) to `function-words.json` would lift the pass rate for the bulk; `boek` and `milieu` are list gaps (decide: add words or keep avoiding them).
 2. **Separable verbs.** Written as infinitives after a modal (`willen ... opzeggen`), `form_not_one_token` is never hit. A finite split verb (`log ... in`) cannot pass; `log` also is not resolved from `inloggen`. Bulk: keep infinitives or `te`-forms.
-3. **Distractor reuse.** Cap 6 per distractor word held (most used: `eten` 7 verbs, `lamp`, `trein`, `taal`, `deur`, `fles`, `hond`). B1 nouns are mostly specific, so the distractor pool is the A1/A2 nouns (a learner at B1 can exclude them by level); B1 distractors of the same article and field would be a better question but fit the frame more often. Owner decides what the bulk should do.
+3. **Distractor reuse.** Cap 7 per distractor word held (most used: `eten` 7, `lamp`, `trein`, `taal`, `deur`, `fles`, `hond`). B1 nouns are mostly specific, so the distractor pool is the A1/A2 nouns (a learner at B1 can exclude them by level); B1 distractors of the same article and field would be a better question but fit the frame more often. Owner decides what the bulk should do.
 4. **Cloze yield.** 5 of 100 rows (5%) have no clean question (person-state adjectives, verbs that take any adverbial). Expect the same for the bulk, about 60 of 1164.
 5. **Adjective frames.** Colour, size and fullness words fit nearly every "X is ADJ" frame; only feeling adjectives (`moe`, `bang`, `ziek`...) are wrong by meaning for objects. They are limited (about 16 words, cap 7 uses each), so about 110 object-frame adjective rows is the ceiling for one cap; the bulk needs a bigger distractor pool or more `cloze: false`.
 
 ### Sensitive words (not written in the pilot)
 
-Skipped because a neutral sentence is hard: `moordenaar`, `verkrachting`-type crime words, `tumor`, `diarree`, `schietpartij`, `ontvoering`, `depressief`. Sampled with a neutral sentence: `inbreker`, `buitenlander`, `activist`. Owner decides whether the bulk writes these words or leaves them "no suitable sentence".
+Skipped because a neutral sentence is hard: `moordenaar`, `tumor`, `diarree`, `schietpartij`, `ontvoering`, `depressief`. Sampled with a neutral sentence: `inbreker`, `buitenlander`, `activist`. Owner decides whether the bulk writes these words or leaves them "no suitable sentence".
 
 ### Rows for a human
 
@@ -215,7 +215,7 @@ None left. Open questions are in the list below.
 ### Owner decisions needed before T-483
 
 1. Add the adverbs and prepositions of pattern 1 to `function-words.json` (a scripts/data change in its own PR), and decide on `boek` and `milieu`.
-2. Distractor policy for B1: A1/A2 distractors (as in the pilot) or B1 distractors of the same field; reuse cap 6 or 7.
+2. Distractor policy for B1: A1/A2 distractors (as in the pilot) or B1 distractors of the same field; reuse cap 7 or lower.
 3. Accept the cloze-false rate (about 5%) and the sensitive-word policy.
 4. Bulk size: about 50 s per row for writing and fixing, so 1164 words are about 16 hours of agent time; the PM sets the split (T-483 and T-484).
 5. The independent distractor fit check of these 100 rows (an editor who did not write them) is still to be run before the owner sheet.
