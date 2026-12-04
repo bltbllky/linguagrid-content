@@ -292,6 +292,21 @@ describe('sentences (T-377)', () => {
     assert.deepEqual(Object.keys(r.files).filter((n) => n.startsWith('sentence')), []);
   });
 
+  it('leaves B1 out at 90 of 100 and ships it at 95 (T-481)', () => {
+    const b1 = () => {
+      const content = hundred();
+      content.words.forEach((w) => (w.cefr = 'B1'));
+      return content;
+    };
+    const out = buildRelease(b1(), { ...opts, sentences: sentences(ids(90)) });
+    assert.deepEqual(out.sentenceNotes, ['Sentences: B1 left out (90%)']);
+    assert.deepEqual(Object.keys(out.files).filter((n) => n.startsWith('sentence')), []);
+    const kept = buildRelease(b1(), { ...opts, sentences: sentences(ids(95)) });
+    assert.deepEqual(kept.sentenceNotes, []);
+    assert.deepEqual(parse(kept, 'sentences.json').map((r: { word_id: string }) => r.word_id), ids(95));
+    assert.equal(parse(kept, 'sentence-translations-en.json').rows.length, 95);
+  });
+
   it('refuses a malformed live row, naming it (a bad file makes every app build reject the update)', () => {
     const bad = sentences(ids(100));
     delete (bad.rows[3] as Partial<(typeof bad.rows)[0]>).form;

@@ -15,8 +15,9 @@ const WORDS = [
   w('noun', 'huis', 'A1'), w('noun', 'man', 'A1'), w('noun', 'boom', 'A1'), w('noun', 'kind', 'A1'), w('noun', 'foto', 'A1'),
   w('verb', 'wonen', 'A1'), w('verb', 'werken', 'A1'), w('noun', 'vergadering', 'B1'),
   w('noun', 'tuin', 'A2'), w('verb', 'bel', 'A1'), w('noun', 'bel', 'B1'),
+  w('noun', 'bureau', 'B1'), w('noun', 'dak', 'B1'), w('noun', 'pen', 'B1'), w('noun', 'raam', 'B1'), w('noun', 'regering', 'B2'),
 ];
-const OPENTAAL = new Set(['huis', 'huizen', 'woon', 'mannen', 'bomen', 'werkt']);
+const OPENTAAL = new Set(['bureau', 'dak', 'pen', 'raam', 'regering', 'huis', 'huizen', 'woon', 'mannen', 'bomen', 'werkt']);
 const env = {
   words: WORDS,
   annotations: [{ word_id: 'noun-huis', article: 'het' as const, category_id: 'c', reviewed: true }],
@@ -47,9 +48,15 @@ describe('validateSentenceStage', () => {
     assert.ok(errors(stage([row])).includes('sentences: noun-huis: digit 2'));
   });
 
-  it('a word id that is not a live or staged A1 or A2 word', () => {
+  it('a word id that is not a live or staged A1, A2 or B1 word', () => {
     assert.deepEqual(errors(stage([{ ...good(), word_id: 'noun-nergens' }])), ['sentences: noun-nergens: word_id_not_a1a2']);
-    assert.deepEqual(errors(stage([{ ...good(), word_id: 'noun-vergadering' }])), ['sentences: noun-vergadering: word_id_not_a1a2']);
+  });
+
+  it('a B1 row passes, a B2 distractor on it is rejected, a B2 word is not a sentence word (T-481)', () => {
+    const b1 = { word_id: 'noun-bureau', nl: 'Ik woon in een bureau.', form: 'bureau', distractors: ['dak', 'pen', 'raam'], reviewed: false };
+    assert.deepEqual(errors(stage([b1])), []);
+    assert.deepEqual(errors(stage([{ ...b1, distractors: ['dak', 'pen', 'regering'] }])), ['sentences: noun-bureau: distractor_above_level regering']);
+    assert.deepEqual(errors(stage([{ ...b1, word_id: 'noun-regering' }])), ['sentences: noun-regering: word_id_not_a1a2']);
   });
 
   it('two rows for one word', () => {
