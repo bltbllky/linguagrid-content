@@ -1,1 +1,1087 @@
-[]
+[
+  {
+    "word_id": "noun-mand",
+    "nl": "Zij legt het brood in de mand.",
+    "form": "mand",
+    "distractors": [
+      "verjaardag",
+      "naam",
+      "les"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aanbieding",
+    "nl": "Voor deze koffie is er een aanbieding.",
+    "form": "aanbieding",
+    "distractors": [
+      "lamp",
+      "zon",
+      "neus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verpakking",
+    "nl": "De verpakking van de kaas is open.",
+    "form": "verpakking",
+    "distractors": [
+      "pan",
+      "zomer",
+      "kast"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-laars",
+    "nl": "In de regen draag ik mijn laarzen.",
+    "form": "laarzen",
+    "distractors": [
+      "ogen",
+      "neuzen",
+      "deuren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-speeltuin",
+    "nl": "Na school gaan de kinderen naar de speeltuin.",
+    "form": "speeltuin",
+    "distractors": [
+      "nacht",
+      "naam",
+      "minuut"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tent",
+    "nl": "Wij slapen met vier mensen in een tent.",
+    "form": "tent",
+    "distractors": [
+      "muziek",
+      "prijs",
+      "winter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-melodie",
+    "nl": "Ik hoor een mooie melodie in de kamer.",
+    "form": "melodie",
+    "distractors": [
+      "tafel",
+      "tuin",
+      "doos"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hoofdletter",
+    "nl": "Een naam begint met een hoofdletter.",
+    "form": "hoofdletter",
+    "distractors": [
+      "spiegel",
+      "trein",
+      "ring"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aantekening",
+    "nl": "Ik schrijf in de les een aantekening.",
+    "form": "aantekening",
+    "distractors": [
+      "lamp",
+      "auto",
+      "herfst"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-leerkracht",
+    "nl": "De leerkracht legt de les goed uit.",
+    "form": "leerkracht",
+    "distractors": [
+      "pan",
+      "kast",
+      "doos"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-modder",
+    "nl": "Na de regen ligt er veel modder.",
+    "form": "modder",
+    "distractors": [
+      "koffie",
+      "kaas",
+      "muziek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-droogte",
+    "nl": "Door de droogte is de grond erg droog.",
+    "form": "droogte",
+    "distractors": [
+      "muziek",
+      "naam",
+      "lamp"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-geur",
+    "nl": "Ik vind de geur van verse koffie lekker.",
+    "form": "geur",
+    "distractors": [
+      "muziek",
+      "tijd",
+      "hand"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vijver",
+    "nl": "In onze tuin is een kleine vijver.",
+    "form": "vijver",
+    "distractors": [
+      "vraag",
+      "avond",
+      "taal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-regenbui",
+    "nl": "Op weg kreeg ik een korte regenbui.",
+    "form": "regenbui",
+    "distractors": [
+      "spiegel",
+      "deur",
+      "hond"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-glimlach",
+    "nl": "Hij zegt het met een glimlach.",
+    "form": "glimlach",
+    "distractors": [
+      "trein",
+      "schoen",
+      "pan"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-slager",
+    "nl": "De slager verkoopt vers vlees.",
+    "form": "slager",
+    "distractors": [
+      "arts",
+      "hond",
+      "lamp"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kers",
+    "nl": "In de zomer eet ik graag een kers.",
+    "form": "kers",
+    "distractors": [
+      "stoel",
+      "fles",
+      "deur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-pannenkoek",
+    "nl": "Ik bak een pannenkoek met kaas.",
+    "form": "pannenkoek",
+    "distractors": [
+      "pan",
+      "stoel",
+      "fles"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zalm",
+    "nl": "Wij eten vandaag zalm met rijst.",
+    "form": "zalm",
+    "distractors": [
+      "kast",
+      "doos",
+      "tafel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-inbreker",
+    "nl": "De inbreker klimt door het raam.",
+    "form": "inbreker",
+    "distractors": [
+      "taal",
+      "avond",
+      "kleur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-spier",
+    "nl": "Na het zwemmen doet elke spier pijn.",
+    "form": "spier",
+    "distractors": [
+      "school",
+      "winkel",
+      "auto"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-elleboog",
+    "nl": "Hij leunt met zijn elleboog op de tafel.",
+    "form": "elleboog",
+    "distractors": [
+      "school",
+      "trein",
+      "zon"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-heup",
+    "nl": "Mijn heup doet pijn na het fietsen.",
+    "form": "heup",
+    "distractors": [
+      "spiegel",
+      "lamp",
+      "zon"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-emmer",
+    "nl": "Ik vul de emmer met warm water.",
+    "form": "emmer",
+    "distractors": [
+      "deur",
+      "week",
+      "taal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schakelaar",
+    "nl": "Waar zit de schakelaar van het licht?",
+    "form": "schakelaar",
+    "distractors": [
+      "stoel",
+      "fles",
+      "bril"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verf",
+    "nl": "Ik koop witte verf voor de kamer.",
+    "form": "verf",
+    "distractors": [
+      "muziek",
+      "taal",
+      "week"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-redacteur",
+    "nl": "De redacteur leest de krant.",
+    "form": "redacteur",
+    "distractors": [
+      "hond",
+      "ring",
+      "auto"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-munt",
+    "nl": "Ik heb een oude munt in mijn hand.",
+    "form": "munt",
+    "distractors": [
+      "school",
+      "trein",
+      "boom"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-creditcard",
+    "nl": "Kan ik met een creditcard betalen?",
+    "form": "creditcard",
+    "distractors": [
+      "tafel",
+      "bril",
+      "lamp"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-toespraak",
+    "nl": "Zij houdt een korte toespraak voor haar vriend.",
+    "form": "toespraak",
+    "distractors": [
+      "hond",
+      "fiets",
+      "bril"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kleindochter",
+    "nl": "Mijn kleindochter speelt graag in mijn tuin.",
+    "form": "kleindochter",
+    "distractors": [
+      "fiets",
+      "kamer",
+      "school"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zwager",
+    "nl": "Mijn zwager werkt bij een bank.",
+    "form": "zwager",
+    "distractors": [
+      "auto",
+      "trein",
+      "fles"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-buitenlander",
+    "nl": "De buitenlander vraagt de weg naar het station.",
+    "form": "buitenlander",
+    "distractors": [
+      "fiets",
+      "boom",
+      "tafel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-activist",
+    "nl": "De activist praat over de toekomst.",
+    "form": "activist",
+    "distractors": [
+      "bril",
+      "tuin",
+      "deur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-printer",
+    "nl": "De printer heeft geen papier.",
+    "form": "printer",
+    "distractors": [
+      "boom",
+      "zon",
+      "trein"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tablet",
+    "nl": "Ik lees het nieuws op mijn tablet.",
+    "form": "tablet",
+    "distractors": [
+      "keuken",
+      "tuin",
+      "week"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-handleiding",
+    "nl": "Ik lees de handleiding van de nieuwe telefoon.",
+    "form": "handleiding",
+    "distractors": [
+      "zon",
+      "boom",
+      "hond"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-koptelefoon",
+    "nl": "Ik luister met mijn koptelefoon naar muziek.",
+    "form": "koptelefoon",
+    "distractors": [
+      "fiets",
+      "bril",
+      "schoen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-volgorde",
+    "nl": "De volgorde van de woorden is niet goed.",
+    "form": "volgorde",
+    "distractors": [
+      "fiets",
+      "deur",
+      "bril"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-planning",
+    "nl": "De planning voor volgende week is klaar.",
+    "form": "planning",
+    "distractors": [
+      "zon",
+      "neus",
+      "doos"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-navigatie",
+    "nl": "De navigatie wijst de weg naar het station.",
+    "form": "navigatie",
+    "distractors": [
+      "tuin",
+      "boom",
+      "fles"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-presentatie",
+    "nl": "Ik maak een presentatie met de computer.",
+    "form": "presentatie",
+    "distractors": [
+      "week",
+      "zomer",
+      "maandag"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-receptie",
+    "nl": "Bij de receptie vraag ik om een sleutel.",
+    "form": "receptie",
+    "distractors": [
+      "week",
+      "taal",
+      "naam"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-router",
+    "nl": "De router geeft ons wifi in huis.",
+    "form": "router",
+    "distractors": [
+      "boom",
+      "hond",
+      "fles"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kopie",
+    "nl": "Ik maak een kopie van de sleutel.",
+    "form": "kopie",
+    "distractors": [
+      "week",
+      "taal",
+      "vakantie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-abonnement",
+    "nl": "Ik heb een abonnement op de krant.",
+    "form": "abonnement",
+    "distractors": [
+      "bed",
+      "adres",
+      "raam"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-carnaval",
+    "nl": "Wij vieren carnaval met de familie.",
+    "form": "carnaval",
+    "distractors": [
+      "dier",
+      "raam",
+      "hoofd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-certificaat",
+    "nl": "Op het certificaat staat mijn naam.",
+    "form": "certificaat",
+    "distractors": [
+      "weer",
+      "uur",
+      "jaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-werkwoord",
+    "nl": "Dit woord is een werkwoord.",
+    "form": "werkwoord",
+    "distractors": [
+      "huis",
+      "glas",
+      "raam"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zonnepaneel",
+    "nl": "Wij hebben een zonnepaneel op ons dak.",
+    "form": "zonnepaneel",
+    "distractors": [
+      "brood",
+      "kind",
+      "bed"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-deksel",
+    "nl": "Doe het deksel op de fles.",
+    "form": "deksel",
+    "distractors": [
+      "water",
+      "brood",
+      "weer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tarief",
+    "nl": "Het tarief voor de trein is hoog.",
+    "form": "tarief",
+    "distractors": [
+      "brood",
+      "kind",
+      "weer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-misverstand",
+    "nl": "Dit is een misverstand tussen vrienden.",
+    "form": "misverstand",
+    "distractors": [
+      "adres",
+      "werk",
+      "weer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-account",
+    "nl": "Mijn account is niet veilig.",
+    "form": "account",
+    "distractors": [
+      "weer",
+      "brood",
+      "uur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wiel",
+    "nl": "Mijn fiets heeft een kapot wiel.",
+    "form": "wiel",
+    "distractors": [
+      "bed",
+      "raam",
+      "adres"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-visum",
+    "nl": "Mijn visum is nog een jaar geldig.",
+    "form": "visum",
+    "distractors": [
+      "bed",
+      "raam",
+      "brood"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rooster",
+    "nl": "Op mijn rooster staat elke dag een les.",
+    "form": "rooster",
+    "distractors": [
+      "bed",
+      "raam",
+      "huis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-pretpark",
+    "nl": "Mijn kinderen willen graag naar het pretpark.",
+    "form": "pretpark",
+    "distractors": [
+      "brood",
+      "weer",
+      "geld"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afrekenen",
+    "nl": "Ik wil in de winkel afrekenen.",
+    "form": "afrekenen",
+    "distractors": [
+      "koken",
+      "zwemmen",
+      "bakken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opzeggen",
+    "nl": "Ik wil mijn abonnement graag opzeggen.",
+    "form": "opzeggen",
+    "distractors": [
+      "drinken",
+      "eten",
+      "haten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-beklimmen",
+    "nl": "Wij willen morgen de berg beklimmen.",
+    "form": "beklimmen",
+    "distractors": [
+      "koken",
+      "lezen",
+      "zingen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-smelten",
+    "nl": "Het ijs begint in de zon te smelten.",
+    "form": "smelten",
+    "distractors": [
+      "dansen",
+      "vliegen",
+      "huilen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-plakken",
+    "nl": "Wij willen de foto op de deur plakken.",
+    "form": "plakken",
+    "distractors": [
+      "roepen",
+      "drinken",
+      "eten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-scheuren",
+    "nl": "Voorzichtig, je gaat het papier scheuren.",
+    "form": "scheuren",
+    "distractors": [
+      "wassen",
+      "leren",
+      "roepen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inpakken",
+    "nl": "Ik moet vandaag nog mijn koffer inpakken.",
+    "form": "inpakken",
+    "distractors": [
+      "bouwen",
+      "haten",
+      "rijden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aanzetten",
+    "nl": "Kun je de computer aanzetten?",
+    "form": "aanzetten",
+    "distractors": [
+      "koken",
+      "zingen",
+      "drinken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verven",
+    "nl": "Wij gaan dit weekend de kamer verven.",
+    "form": "verven",
+    "distractors": [
+      "eten",
+      "haten",
+      "leren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vegen",
+    "nl": "Ik moet nog de keuken vegen.",
+    "form": "vegen",
+    "distractors": [
+      "roepen",
+      "zingen",
+      "bakken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-lekken",
+    "nl": "De fles begint te lekken.",
+    "form": "lekken",
+    "distractors": [
+      "slapen",
+      "wonen",
+      "rijden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vergoeden",
+    "nl": "Mijn werkgever wil de reis vergoeden.",
+    "form": "vergoeden",
+    "distractors": [
+      "wassen",
+      "drinken",
+      "eten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-doorsturen",
+    "nl": "Wil je deze brief naar mij doorsturen?",
+    "form": "doorsturen",
+    "distractors": [
+      "haten",
+      "koken",
+      "zingen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inloggen",
+    "nl": "Ik kan niet op mijn account inloggen.",
+    "form": "inloggen",
+    "distractors": [
+      "zwemmen",
+      "koken",
+      "wonen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-instappen",
+    "nl": "Wij moeten nu in de trein instappen.",
+    "form": "instappen",
+    "distractors": [
+      "zwemmen",
+      "douchen",
+      "bakken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-oversteken",
+    "nl": "Wij mogen hier de straat niet oversteken.",
+    "form": "oversteken",
+    "distractors": [
+      "eten",
+      "lezen",
+      "leren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afslaan",
+    "nl": "Bij het station moet u links afslaan.",
+    "form": "afslaan",
+    "distractors": [
+      "slapen",
+      "leren",
+      "lezen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-tanken",
+    "nl": "Ik moet de auto nog vol tanken.",
+    "form": "tanken",
+    "distractors": [
+      "roepen",
+      "wassen",
+      "bakken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-langskomen",
+    "nl": "Mijn zus wil morgen bij ons langskomen.",
+    "form": "langskomen",
+    "distractors": [],
+    "reviewed": false,
+    "cloze": false
+  },
+  {
+    "word_id": "verb-samenwonen",
+    "nl": "Mijn zus wil graag met haar vriend samenwonen.",
+    "form": "samenwonen",
+    "distractors": [],
+    "reviewed": false,
+    "cloze": false
+  },
+  {
+    "word_id": "verb-discussiëren",
+    "nl": "Wij willen niet over geld discussiëren.",
+    "form": "discussiëren",
+    "distractors": [
+      "zwemmen",
+      "bakken",
+      "slapen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inplannen",
+    "nl": "Kunnen wij een afspraak voor maandag inplannen?",
+    "form": "inplannen",
+    "distractors": [
+      "drinken",
+      "eten",
+      "haten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opschieten",
+    "nl": "Wij moeten opschieten of wij missen de trein.",
+    "form": "opschieten",
+    "distractors": [
+      "koken",
+      "leren",
+      "wassen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bezichtigen",
+    "nl": "Wij willen volgende week het huis bezichtigen.",
+    "form": "bezichtigen",
+    "distractors": [
+      "roepen",
+      "zingen",
+      "bakken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-tweedehands",
+    "nl": "Mijn fiets is tweedehands.",
+    "form": "tweedehands",
+    "distractors": [
+      "verliefd",
+      "zwanger",
+      "bang"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-zelfgemaakt",
+    "nl": "Het brood is zelfgemaakt.",
+    "form": "zelfgemaakt",
+    "distractors": [
+      "moe",
+      "ziek",
+      "gelukkig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-rauw",
+    "nl": "Ik eet geen rauw vlees.",
+    "form": "rauw",
+    "distractors": [
+      "boos",
+      "trots",
+      "jaloers"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-zoet",
+    "nl": "Deze koffie is te zoet voor mij.",
+    "form": "zoet",
+    "distractors": [
+      "bang",
+      "nerveus",
+      "eenzaam"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-bewolkt",
+    "nl": "Het is vandaag bewolkt en koud.",
+    "form": "bewolkt",
+    "distractors": [
+      "moe",
+      "vrolijk",
+      "jaloers"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-nuttig",
+    "nl": "Deze les is erg nuttig voor mij.",
+    "form": "nuttig",
+    "distractors": [
+      "bezorgd",
+      "dankbaar",
+      "verbaasd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-waardevol",
+    "nl": "Deze oude ring is erg waardevol.",
+    "form": "waardevol",
+    "distractors": [
+      "boos",
+      "trots",
+      "nieuwsgierig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onhandig",
+    "nl": "Mijn broer is erg onhandig.",
+    "form": "onhandig",
+    "distractors": [],
+    "reviewed": false,
+    "cloze": false
+  },
+  {
+    "word_id": "adj-ontevreden",
+    "nl": "Hij is ontevreden over de prijs.",
+    "form": "ontevreden",
+    "distractors": [],
+    "reviewed": false,
+    "cloze": false
+  },
+  {
+    "word_id": "adj-schadelijk",
+    "nl": "Te veel zon is schadelijk voor de huid.",
+    "form": "schadelijk",
+    "distractors": [
+      "moe",
+      "ziek",
+      "verliefd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-schuin",
+    "nl": "De tafel staat schuin.",
+    "form": "schuin",
+    "distractors": [
+      "bang",
+      "gelukkig",
+      "jaloers"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-verwarrend",
+    "nl": "Deze weg is erg verwarrend.",
+    "form": "verwarrend",
+    "distractors": [
+      "moe",
+      "ziek",
+      "trots"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-begrijpelijk",
+    "nl": "De tekst is kort en begrijpelijk.",
+    "form": "begrijpelijk",
+    "distractors": [
+      "bezorgd",
+      "eenzaam",
+      "moe"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-alleenstaand",
+    "nl": "Mijn buur is alleenstaand.",
+    "form": "alleenstaand",
+    "distractors": [],
+    "reviewed": false,
+    "cloze": false
+  },
+  {
+    "word_id": "adj-ongeldig",
+    "nl": "Deze oude kaart is nu ongeldig.",
+    "form": "ongeldig",
+    "distractors": [
+      "bang",
+      "boos",
+      "verbaasd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-oneerlijk",
+    "nl": "Dat spel is erg oneerlijk.",
+    "form": "oneerlijk",
+    "distractors": [
+      "moe",
+      "nerveus",
+      "ziek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-eenmalig",
+    "nl": "Deze prijs is eenmalig.",
+    "form": "eenmalig",
+    "distractors": [
+      "gelukkig",
+      "dankbaar",
+      "zwanger"
+    ],
+    "reviewed": false
+  }
+]
