@@ -171,7 +171,7 @@
     "distractors": [
       "trein",
       "schoen",
-      "ring"
+      "pan"
     ],
     "reviewed": false
   },
@@ -444,9 +444,9 @@
     "nl": "De planning voor volgende week is klaar.",
     "form": "planning",
     "distractors": [
-      "fiets",
-      "tuin",
-      "deur"
+      "zon",
+      "neus",
+      "doos"
     ],
     "reviewed": false
   },
@@ -545,18 +545,18 @@
     "distractors": [
       "huis",
       "glas",
-      "geld"
+      "raam"
     ],
     "reviewed": false
   },
   {
     "word_id": "noun-zonnepaneel",
-    "nl": "Wij hebben een zonnepaneel op ons huis.",
+    "nl": "Wij hebben een zonnepaneel op ons dak.",
     "form": "zonnepaneel",
     "distractors": [
       "brood",
       "kind",
-      "geld"
+      "bed"
     ],
     "reviewed": false
   },
@@ -606,7 +606,7 @@
   },
   {
     "word_id": "noun-wiel",
-    "nl": "Mijn fiets heeft een lek wiel.",
+    "nl": "Mijn fiets heeft een kapot wiel.",
     "form": "wiel",
     "distractors": [
       "bed",
@@ -664,9 +664,9 @@
     "nl": "Ik wil mijn abonnement graag opzeggen.",
     "form": "opzeggen",
     "distractors": [
-      "zwemmen",
-      "koken",
-      "rijden"
+      "drinken",
+      "eten",
+      "haten"
     ],
     "reviewed": false
   },
@@ -697,9 +697,9 @@
     "nl": "Wij willen de foto op de deur plakken.",
     "form": "plakken",
     "distractors": [
-      "douchen",
+      "roepen",
       "drinken",
-      "werken"
+      "eten"
     ],
     "reviewed": false
   },
@@ -708,9 +708,9 @@
     "nl": "Voorzichtig, je gaat het papier scheuren.",
     "form": "scheuren",
     "distractors": [
-      "wonen",
-      "wachten",
-      "drinken"
+      "wassen",
+      "leren",
+      "roepen"
     ],
     "reviewed": false
   },
@@ -719,9 +719,9 @@
     "nl": "Ik moet vandaag nog mijn koffer inpakken.",
     "form": "inpakken",
     "distractors": [
-      "rijden",
-      "wonen",
-      "werken"
+      "bouwen",
+      "haten",
+      "rijden"
     ],
     "reviewed": false
   },
@@ -730,9 +730,9 @@
     "nl": "Kun je de computer aanzetten?",
     "form": "aanzetten",
     "distractors": [
-      "wonen",
-      "eten",
-      "zingen"
+      "koken",
+      "zingen",
+      "drinken"
     ],
     "reviewed": false
   },
@@ -741,9 +741,9 @@
     "nl": "Wij gaan dit weekend de kamer verven.",
     "form": "verven",
     "distractors": [
-      "lopen",
       "eten",
-      "zingen"
+      "haten",
+      "leren"
     ],
     "reviewed": false
   },
@@ -752,9 +752,9 @@
     "nl": "Ik moet nog de keuken vegen.",
     "form": "vegen",
     "distractors": [
-      "eten",
+      "roepen",
       "zingen",
-      "wachten"
+      "bakken"
     ],
     "reviewed": false
   },
@@ -774,9 +774,9 @@
     "nl": "Mijn werkgever wil de reis vergoeden.",
     "form": "vergoeden",
     "distractors": [
-      "slapen",
-      "koken",
-      "wonen"
+      "wassen",
+      "drinken",
+      "eten"
     ],
     "reviewed": false
   },
@@ -785,9 +785,9 @@
     "nl": "Wil je deze brief naar mij doorsturen?",
     "form": "doorsturen",
     "distractors": [
-      "dansen",
-      "vliegen",
-      "huilen"
+      "haten",
+      "koken",
+      "zingen"
     ],
     "reviewed": false
   },
@@ -819,8 +819,8 @@
     "form": "oversteken",
     "distractors": [
       "eten",
-      "leren",
-      "werken"
+      "lezen",
+      "leren"
     ],
     "reviewed": false
   },
@@ -840,9 +840,9 @@
     "nl": "Ik moet de auto nog vol tanken.",
     "form": "tanken",
     "distractors": [
-      "eten",
-      "leren",
-      "wachten"
+      "roepen",
+      "wassen",
+      "bakken"
     ],
     "reviewed": false
   },
@@ -878,9 +878,9 @@
     "nl": "Kunnen wij een afspraak voor maandag inplannen?",
     "form": "inplannen",
     "distractors": [
+      "drinken",
       "eten",
-      "bakken",
-      "zwemmen"
+      "haten"
     ],
     "reviewed": false
   },
@@ -889,9 +889,9 @@
     "nl": "Wij moeten opschieten of wij missen de trein.",
     "form": "opschieten",
     "distractors": [
-      "slapen",
+      "koken",
       "leren",
-      "bakken"
+      "wassen"
     ],
     "reviewed": false
   },
@@ -900,9 +900,9 @@
     "nl": "Wij willen volgende week het huis bezichtigen.",
     "form": "bezichtigen",
     "distractors": [
-      "eten",
-      "bakken",
-      "slapen"
+      "roepen",
+      "zingen",
+      "bakken"
     ],
     "reviewed": false
   },
@@ -957,7 +957,7 @@
     "distractors": [
       "moe",
       "vrolijk",
-      "verdrietig"
+      "jaloers"
     ],
     "reviewed": false
   },
