@@ -3756,5 +3756,522 @@
       "doof"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "verb-verstrekken",
+    "nl": "De gemeente moet deze informatie verstrekken.",
+    "form": "verstrekken",
+    "distractors": [
+      "ondervragen",
+      "beroven",
+      "vaccineren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onschuldig",
+    "nl": "De jurist zegt dat de man onschuldig is.",
+    "form": "onschuldig",
+    "distractors": [
+      "levenslang",
+      "opzettelijk",
+      "ongeldig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-misdrijf",
+    "nl": "Een auto stelen is een misdrijf.",
+    "form": "misdrijf",
+    "distractors": [
+      "testament",
+      "stadhuis",
+      "stadsdeel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-levenslang",
+    "nl": "Dit diploma is levenslang geldig.",
+    "form": "levenslang",
+    "distractors": [
+      "onschuldig",
+      "strafbaar",
+      "opzettelijk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-overtreding",
+    "nl": "Door rood rijden is een overtreding.",
+    "form": "overtreding",
+    "distractors": [
+      "diefstal",
+      "ambassade",
+      "rechtszaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-diefstal",
+    "nl": "Na de diefstal van mijn fiets was ik boos.",
+    "form": "diefstal",
+    "distractors": [
+      "ambassade",
+      "rechtszaal",
+      "plicht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-goedkeuring",
+    "nl": "Voor deze verbouwing heb je goedkeuring nodig.",
+    "form": "goedkeuring",
+    "distractors": [
+      "rechtspraak",
+      "celstraf",
+      "verdenking"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-strafbaar",
+    "nl": "Rijden zonder rijbewijs is strafbaar.",
+    "form": "strafbaar",
+    "distractors": [
+      "levenslang",
+      "ongeldig",
+      "erfelijk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-celstraf",
+    "nl": "De dief krijgt een celstraf van twee jaar.",
+    "form": "celstraf",
+    "distractors": [
+      "ambassade",
+      "wijkagent",
+      "rechtszaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verdenking",
+    "nl": "De politie heeft een sterke verdenking tegen hem.",
+    "form": "verdenking",
+    "distractors": [
+      "stempel",
+      "minderjarige",
+      "voorziening"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-ondervragen",
+    "nl": "De politie wil de dief morgen ondervragen.",
+    "form": "ondervragen",
+    "distractors": [
+      "verstrekken",
+      "overtreden",
+      "zaaien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-overvallen",
+    "nl": "Twee mannen wilden de bank overvallen.",
+    "form": "overvallen",
+    "distractors": [
+      "overtreden",
+      "verstrekken",
+      "vaccineren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-testament",
+    "nl": "Mijn opa schrijft zijn wensen in een testament.",
+    "form": "testament",
+    "distractors": [
+      "stadhuis",
+      "stadsdeel",
+      "misdrijf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stadhuis",
+    "nl": "Zij trouwen morgen in het stadhuis.",
+    "form": "stadhuis",
+    "distractors": [
+      "testament",
+      "vonnis",
+      "bezwaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-veroordeling",
+    "nl": "Na zijn veroordeling kreeg hij een celstraf.",
+    "form": "veroordeling",
+    "distractors": [
+      "stempel",
+      "voorziening",
+      "goedkeuring"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-plicht",
+    "nl": "Belasting betalen is een plicht voor alle mensen.",
+    "form": "plicht",
+    "distractors": [
+      "inbraak",
+      "ambassade",
+      "rechtszaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-inspectie",
+    "nl": "De inspectie controleert elk jaar onze keuken.",
+    "form": "inspectie",
+    "distractors": [
+      "celstraf",
+      "veroordeling",
+      "plicht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-beroven",
+    "nl": "De dief wilde een toerist beroven.",
+    "form": "beroven",
+    "distractors": [
+      "overtreden",
+      "verstrekken",
+      "uitschrijven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-overtreden",
+    "nl": "Je mag de regels van de school niet overtreden.",
+    "form": "overtreden",
+    "distractors": [
+      "ondervragen",
+      "beroven",
+      "aanklagen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aanklacht",
+    "nl": "De aanklager leest de aanklacht tegen de man.",
+    "form": "aanklacht",
+    "distractors": [
+      "wijkagent",
+      "inbraak",
+      "voorziening"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wetsvoorstel",
+    "nl": "Dit wetsvoorstel wordt volgend jaar een wet.",
+    "form": "wetsvoorstel",
+    "distractors": [
+      "stadhuis",
+      "strafblad",
+      "misdrijf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-legaal",
+    "nl": "Is het legaal om hier te parkeren?",
+    "form": "legaal",
+    "distractors": [
+      "onschuldig",
+      "levenslang",
+      "opzettelijk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ambassade",
+    "nl": "Voor een visum ga ik naar de ambassade.",
+    "form": "ambassade",
+    "distractors": [
+      "rechtszaal",
+      "celstraf",
+      "diefstal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aanhouding",
+    "nl": "Na de aanhouding brengt de politie de dief weg.",
+    "form": "aanhouding",
+    "distractors": [
+      "stempel",
+      "plicht",
+      "goedkeuring"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dief",
+    "nl": "De dief pakt mijn fiets uit de tuin.",
+    "form": "dief",
+    "distractors": [
+      "stempel",
+      "celstraf",
+      "aanklacht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-overval",
+    "nl": "De overval op de winkel duurde vijf minuten.",
+    "form": "overval",
+    "distractors": [
+      "jurist",
+      "registratie",
+      "plicht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stadsdeel",
+    "nl": "Wij wonen in een rustig stadsdeel met veel bomen.",
+    "form": "stadsdeel",
+    "distractors": [
+      "vonnis",
+      "bezwaar",
+      "strafblad"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aanklager",
+    "nl": "De aanklager vraagt om een lange celstraf.",
+    "form": "aanklager",
+    "distractors": [
+      "inbraak",
+      "overtreding",
+      "voorziening"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bezwaar",
+    "nl": "Ik heb een bezwaar tegen dit nieuwe plan.",
+    "form": "bezwaar",
+    "distractors": [
+      "testament",
+      "strafblad",
+      "stadhuis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aanklagen",
+    "nl": "De vrouw wil het bedrijf aanklagen.",
+    "form": "aanklagen",
+    "distractors": [
+      "verstrekken",
+      "overtreden",
+      "vaccineren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vonnis",
+    "nl": "Morgen hoort de man het vonnis in de rechtszaal.",
+    "form": "vonnis",
+    "distractors": [
+      "stadhuis",
+      "stadsdeel",
+      "wetsvoorstel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opsporen",
+    "nl": "De politie kan de dief niet opsporen.",
+    "form": "opsporen",
+    "distractors": [
+      "overtreden",
+      "verstrekken",
+      "blussen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stempel",
+    "nl": "Op dit formulier staat een stempel van de gemeente.",
+    "form": "stempel",
+    "distractors": [
+      "rechtszaal",
+      "inbraak",
+      "minderjarige"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-minderjarige",
+    "nl": "Een minderjarige mag geen alcohol kopen.",
+    "form": "minderjarige",
+    "distractors": [
+      "stempel",
+      "overtreding",
+      "rechtspraak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-inbraak",
+    "nl": "Na de inbraak in ons huis kwam de politie.",
+    "form": "inbraak",
+    "distractors": [
+      "ambassade",
+      "jurist",
+      "goedkeuring"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitschrijven",
+    "nl": "Ik wil mij bij de gemeente laten uitschrijven.",
+    "form": "uitschrijven",
+    "distractors": [
+      "overtreden",
+      "verstrekken",
+      "zaaien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-jurist",
+    "nl": "Een jurist legt mij het contract uit.",
+    "form": "jurist",
+    "distractors": [
+      "celstraf",
+      "ambassade",
+      "overtreding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-opzettelijk",
+    "nl": "Het was geen ongeluk, hij deed het opzettelijk.",
+    "form": "opzettelijk",
+    "distractors": [
+      "strafbaar",
+      "ongeldig",
+      "erfelijk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-registratie",
+    "nl": "De registratie van uw auto duurt een week.",
+    "form": "registratie",
+    "distractors": [
+      "ambassade",
+      "wijkagent",
+      "rechtszaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rechtspraak",
+    "nl": "In dit land is de rechtspraak eerlijk.",
+    "form": "rechtspraak",
+    "distractors": [
+      "stempel",
+      "inbraak",
+      "registratie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-strafblad",
+    "nl": "Voor deze baan mag je geen strafblad hebben.",
+    "form": "strafblad",
+    "distractors": [
+      "stadhuis",
+      "stadsdeel",
+      "wetsvoorstel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-oplichter",
+    "nl": "De oplichter vroeg mijn oma om veel geld.",
+    "form": "oplichter",
+    "distractors": [
+      "stempel",
+      "registratie",
+      "plicht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rechtszaal",
+    "nl": "De aanklager komt de rechtszaal binnen.",
+    "form": "rechtszaal",
+    "distractors": [
+      "celstraf",
+      "verdenking",
+      "goedkeuring"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inbreken",
+    "nl": "Een dief wilde vandaag bij ons inbreken.",
+    "form": "inbreken",
+    "distractors": [
+      "smelten",
+      "bloeien",
+      "afstuderen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-misdadiger",
+    "nl": "De politie zoekt een gevaarlijke misdadiger.",
+    "form": "misdadiger",
+    "distractors": [
+      "verdenking",
+      "goedkeuring",
+      "rechtspraak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-voorziening",
+    "nl": "Een bibliotheek is een belangrijke voorziening in de wijk.",
+    "form": "voorziening",
+    "distractors": [
+      "celstraf",
+      "aanklacht",
+      "minderjarige"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wijkagent",
+    "nl": "De wijkagent praat vaak met mensen in onze buurt.",
+    "form": "wijkagent",
+    "distractors": [
+      "diefstal",
+      "veroordeling",
+      "rechtspraak"
+    ],
+    "reviewed": false
   }
 ]
