@@ -5963,7 +5963,7 @@
     "form": "koopkracht",
     "distractors": [
       "accountant",
-      "leverancier",
+      "zakenman",
       "econoom"
     ],
     "reviewed": false
@@ -6127,7 +6127,7 @@
     "nl": "Een windmolen maakt stroom van de wind.",
     "form": "windmolen",
     "distractors": [
-      "kerncentrale",
+      "oever",
       "waterval",
       "vulkaan"
     ],
@@ -6171,7 +6171,7 @@
     "nl": "Er zit een kleine teek op mijn been.",
     "form": "teek",
     "distractors": [
-      "tijger",
+      "woestijn",
       "waterval",
       "kerncentrale"
     ],
@@ -6183,7 +6183,7 @@
     "form": "overstroming",
     "distractors": [
       "droogte",
-      "helling",
+      "struik",
       "duif"
     ],
     "reviewed": false
@@ -6205,7 +6205,7 @@
     "form": "neerslag",
     "distractors": [
       "warmte",
-      "bewolking",
+      "duurzaamheid",
       "geur"
     ],
     "reviewed": false
@@ -6215,7 +6215,7 @@
     "nl": "Planten gebruiken stikstof uit de grond om te groeien.",
     "form": "stikstof",
     "distractors": [
-      "neerslag",
+      "geur",
       "bewolking",
       "duurzaamheid"
     ],
@@ -6261,7 +6261,7 @@
     "distractors": [
       "hittegolf",
       "regenbui",
-      "waterval"
+      "voorspelling"
     ],
     "reviewed": false
   },
@@ -6336,7 +6336,7 @@
     "nl": "Ons dorp ligt twee meter onder de zeespiegel.",
     "form": "zeespiegel",
     "distractors": [
-      "bewolking",
+      "opwarming",
       "duurzaamheid",
       "kikker"
     ],
