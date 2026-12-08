@@ -5391,8 +5391,8 @@
     "form": "integratie",
     "distractors": [
       "godsdienst",
-      "minderheid",
-      "onrust"
+      "lijsttrekker",
+      "partijleider"
     ],
     "reviewed": false
   },
@@ -5401,7 +5401,7 @@
     "nl": "Elke godsdienst heeft eigen feesten en regels.",
     "form": "godsdienst",
     "distractors": [
-      "bevrijding",
+      "agressie",
       "corruptie",
       "vooruitgang"
     ],
@@ -5599,8 +5599,8 @@
     "nl": "Wie de wereld wil veranderen, is vaak progressief.",
     "form": "progressief",
     "distractors": [
-      "corrupt",
-      "racistisch",
+      "telefonisch",
+      "schriftelijk",
       "vermist"
     ],
     "reviewed": false
@@ -5643,9 +5643,9 @@
     "nl": "Nieuwkomers moeten binnen drie jaar inburgeren.",
     "form": "inburgeren",
     "distractors": [
-      "aftreden",
+      "citeren",
       "herdenken",
-      "protesteren"
+      "weglaten"
     ],
     "reviewed": false
   },
@@ -5744,7 +5744,7 @@
     "distractors": [
       "inflatie",
       "recessie",
-      "staatsschuld"
+      "boekhouding"
     ],
     "reviewed": false
   },
