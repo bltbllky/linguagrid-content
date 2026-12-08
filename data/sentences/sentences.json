@@ -2733,5 +2733,522 @@
       "comfort"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-matras",
+    "nl": "Ik slaap slecht op dit harde matras.",
+    "form": "matras",
+    "distractors": [
+      "stopcontact",
+      "flatgebouw",
+      "vastgoed"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-huiseigenaar",
+    "nl": "De huiseigenaar vraagt een hogere huur.",
+    "form": "huiseigenaar",
+    "distractors": [
+      "schimmel",
+      "emmer",
+      "brievenbus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-herrie",
+    "nl": "De buren maken elke nacht veel herrie.",
+    "form": "herrie",
+    "distractors": [
+      "schimmel",
+      "isolatie",
+      "ventilatie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-koopwoning",
+    "nl": "Zij willen een koopwoning, geen huurwoning.",
+    "form": "koopwoning",
+    "distractors": [
+      "wachtlijst",
+      "brievenbus",
+      "baksteen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stopcontact",
+    "nl": "De stekker past niet in dit stopcontact.",
+    "form": "stopcontact",
+    "distractors": [
+      "matras",
+      "flatgebouw",
+      "onderhoud"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aandoening",
+    "nl": "Zij heeft een aandoening aan haar hart.",
+    "form": "aandoening",
+    "distractors": [
+      "ambulance",
+      "psycholoog",
+      "sigaret"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-herstel",
+    "nl": "Na de operatie duurt het herstel lang.",
+    "form": "herstel",
+    "distractors": [
+      "gehoor",
+      "gebit",
+      "verpleeghuis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bevallen",
+    "nl": "Zij gaat volgende maand in het ziekenhuis bevallen.",
+    "form": "bevallen",
+    "distractors": [
+      "niezen",
+      "zweten",
+      "ademen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gewonde",
+    "nl": "De ambulance brengt de gewonde naar het ziekenhuis.",
+    "form": "gewonde",
+    "distractors": [
+      "bloeddruk",
+      "geneeskunde",
+      "levensstijl"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-geheugen",
+    "nl": "Ik vergeet veel, ik heb een slecht geheugen.",
+    "form": "geheugen",
+    "distractors": [
+      "gehoor",
+      "gebit",
+      "dieet"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ambulance",
+    "nl": "De ambulance rijdt snel naar het ziekenhuis.",
+    "form": "ambulance",
+    "distractors": [
+      "wang",
+      "vitamine",
+      "hoest"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gehoor",
+    "nl": "Opa praat hard, want zijn gehoor is slecht.",
+    "form": "gehoor",
+    "distractors": [
+      "geheugen",
+      "gebit",
+      "litteken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verpleeghuis",
+    "nl": "Mijn oma woont nu in een verpleeghuis.",
+    "form": "verpleeghuis",
+    "distractors": [
+      "hulpmiddel",
+      "litteken",
+      "dieet"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bewustzijn",
+    "nl": "Na een uur kwam hij weer bij bewustzijn.",
+    "form": "bewustzijn",
+    "distractors": [
+      "herstel",
+      "overgewicht",
+      "letsel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zuurstof",
+    "nl": "Zonder zuurstof kunnen mensen niet leven.",
+    "form": "zuurstof",
+    "distractors": [
+      "vermoeidheid",
+      "hoest",
+      "verkoudheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-ademen",
+    "nl": "Door mijn neus kan ik moeilijk ademen.",
+    "form": "ademen",
+    "distractors": [
+      "zweten",
+      "bevallen",
+      "inbreken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wang",
+    "nl": "Zij geeft haar oma een kus op de wang.",
+    "form": "wang",
+    "distractors": [
+      "nier",
+      "darm",
+      "spier"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-besmettelijk",
+    "nl": "Deze ziekte is erg besmettelijk, blijf thuis.",
+    "form": "besmettelijk",
+    "distractors": [
+      "doof",
+      "dronken",
+      "stijf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-breuk",
+    "nl": "De arts ziet een breuk in mijn arm.",
+    "form": "breuk",
+    "distractors": [
+      "nier",
+      "hoest",
+      "kliniek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bacterie",
+    "nl": "Deze bacterie maakt veel mensen ziek.",
+    "form": "bacterie",
+    "distractors": [
+      "heup",
+      "elleboog",
+      "rolstoel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hulpdienst",
+    "nl": "Bij een ongeluk komt de hulpdienst heel snel.",
+    "form": "hulpdienst",
+    "distractors": [
+      "vitamine",
+      "nagel",
+      "zwangerschap"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dosis",
+    "nl": "Neem elke dag een kleine dosis van dit medicijn.",
+    "form": "dosis",
+    "distractors": [
+      "kliniek",
+      "hartslag",
+      "chirurg"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hals",
+    "nl": "Zij draagt een mooie ketting om haar hals.",
+    "form": "hals",
+    "distractors": [
+      "nagel",
+      "darm",
+      "wang"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vaccinatie",
+    "nl": "Na de vaccinatie deed mijn arm pijn.",
+    "form": "vaccinatie",
+    "distractors": [
+      "levensstijl",
+      "adem",
+      "hygiëne"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-acuut",
+    "nl": "De pijn is acuut, bel nu de arts.",
+    "form": "acuut",
+    "distractors": [
+      "giftig",
+      "doof",
+      "verkouden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-giftig",
+    "nl": "Eet deze plant niet, want hij is giftig.",
+    "form": "giftig",
+    "distractors": [
+      "bewusteloos",
+      "misselijk",
+      "verslaafd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-diagnose",
+    "nl": "De arts stelt na een week een diagnose.",
+    "form": "diagnose",
+    "distractors": [
+      "spier",
+      "rolstoel",
+      "verkoudheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vaccineren",
+    "nl": "De arts gaat vandaag alle kinderen vaccineren.",
+    "form": "vaccineren",
+    "distractors": [
+      "overtreden",
+      "blussen",
+      "zaaien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vitamine",
+    "nl": "In deze groente zit een belangrijke vitamine.",
+    "form": "vitamine",
+    "distractors": [
+      "psychiater",
+      "ambulance",
+      "elleboog"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hulpverlener",
+    "nl": "De hulpverlener helpt mensen met problemen thuis.",
+    "form": "hulpverlener",
+    "distractors": [
+      "sigaret",
+      "nier",
+      "bloeding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ingreep",
+    "nl": "De chirurg doet morgen een kleine ingreep.",
+    "form": "ingreep",
+    "distractors": [
+      "heup",
+      "conditie",
+      "dierenarts"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-infectie",
+    "nl": "Door een infectie heeft hij hoge koorts.",
+    "form": "infectie",
+    "distractors": [
+      "rolstoel",
+      "psycholoog",
+      "hals"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-geneeskunde",
+    "nl": "Mijn zus studeert geneeskunde, zij wordt arts.",
+    "form": "geneeskunde",
+    "distractors": [
+      "zuurstof",
+      "vermoeidheid",
+      "beterschap"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-erfelijk",
+    "nl": "Deze ziekte is erfelijk in onze familie.",
+    "form": "erfelijk",
+    "distractors": [
+      "dronken",
+      "verkouden",
+      "stijf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kliniek",
+    "nl": "Zij werkt als arts in een kleine kliniek.",
+    "form": "kliniek",
+    "distractors": [
+      "dosis",
+      "darm",
+      "vitamine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hulpmiddel",
+    "nl": "Een rolstoel is een handig hulpmiddel.",
+    "form": "hulpmiddel",
+    "distractors": [
+      "gebit",
+      "litteken",
+      "trauma"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-chronisch",
+    "nl": "Deze pijn is chronisch en gaat niet weg.",
+    "form": "chronisch",
+    "distractors": [
+      "dronken",
+      "doof",
+      "verslaafd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zwangerschap",
+    "nl": "Tijdens de zwangerschap rookt zij niet.",
+    "form": "zwangerschap",
+    "distractors": [
+      "nagel",
+      "hartslag",
+      "bacterie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-psycholoog",
+    "nl": "Zij praat elke week met een psycholoog.",
+    "form": "psycholoog",
+    "distractors": [
+      "griepprik",
+      "brandwond",
+      "bloeddruk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-levensstijl",
+    "nl": "Sporten hoort bij een gezonde levensstijl.",
+    "form": "levensstijl",
+    "distractors": [
+      "ambulance",
+      "breuk",
+      "sigaret"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-conditie",
+    "nl": "Ik sport veel, dus ik heb een goede conditie.",
+    "form": "conditie",
+    "distractors": [
+      "injectie",
+      "kliniek",
+      "darm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-sigaret",
+    "nl": "Hij rookt na het eten altijd een sigaret.",
+    "form": "sigaret",
+    "distractors": [
+      "rolstoel",
+      "heup",
+      "diagnose"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-nagel",
+    "nl": "Zij knipt de nagels van haar dochter.",
+    "form": "nagels",
+    "distractors": [
+      "nieren",
+      "spieren",
+      "heupen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dieet",
+    "nl": "De arts zegt dat ik een dieet moet volgen.",
+    "form": "dieet",
+    "distractors": [
+      "gebit",
+      "litteken",
+      "verpleeghuis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-letsel",
+    "nl": "Bij het ongeluk had hij geen ernstig letsel.",
+    "form": "letsel",
+    "distractors": [
+      "gehoor",
+      "herstel",
+      "geheugen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-therapie",
+    "nl": "Voor mijn knie volg ik een therapie.",
+    "form": "therapie",
+    "distractors": [
+      "bacterie",
+      "wang",
+      "hartslag"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-plassen",
+    "nl": "Het kind moet tijdens de reis vaak plassen.",
+    "form": "plassen",
+    "distractors": [
+      "bevallen",
+      "bloeien",
+      "smelten"
+    ],
+    "reviewed": false
   }
 ]
