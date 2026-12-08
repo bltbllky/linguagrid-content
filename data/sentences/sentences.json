@@ -5857,5 +5857,555 @@
       "leverancier"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-marktaandeel",
+    "nl": "Ons bedrijf heeft een marktaandeel van tien procent.",
+    "form": "marktaandeel",
+    "distractors": [
+      "filiaal",
+      "bankbiljet",
+      "spaargeld"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-staatsschuld",
+    "nl": "Het land betaalt elk jaar rente over de staatsschuld.",
+    "form": "staatsschuld",
+    "distractors": [
+      "marketing",
+      "detailhandel",
+      "zakenman"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-concurreren",
+    "nl": "Kleine winkels kunnen moeilijk met de supermarkt concurreren.",
+    "form": "concurreren",
+    "distractors": [
+      "importeren",
+      "promoten",
+      "uitbetalen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-adverteren",
+    "nl": "Wij adverteren elke week in de krant.",
+    "form": "adverteren",
+    "distractors": [
+      "importeren",
+      "exporteren",
+      "overmaken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-accountant",
+    "nl": "De accountant controleert elk jaar onze boekhouding.",
+    "form": "accountant",
+    "distractors": [
+      "consumptie",
+      "bedrijfstak",
+      "grondstof"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-detailhandel",
+    "nl": "In de detailhandel werk je vaak op zaterdag.",
+    "form": "detailhandel",
+    "distractors": [
+      "koopkracht",
+      "kostprijs",
+      "staatsschuld"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kostprijs",
+    "nl": "De kostprijs van dit product is twee euro.",
+    "form": "kostprijs",
+    "distractors": [
+      "leverancier",
+      "welvaart",
+      "detailhandel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aanbieder",
+    "nl": "Deze aanbieder levert internet aan onze straat.",
+    "form": "aanbieder",
+    "distractors": [
+      "kostprijs",
+      "welvaart",
+      "consumptie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bedrijfstak",
+    "nl": "De bouw is een grote bedrijfstak in ons land.",
+    "form": "bedrijfstak",
+    "distractors": [
+      "accountant",
+      "zakenman",
+      "kostprijs"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-koopkracht",
+    "nl": "Door de hoge prijzen wordt onze koopkracht kleiner.",
+    "form": "koopkracht",
+    "distractors": [
+      "accountant",
+      "leverancier",
+      "econoom"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-winstgevend",
+    "nl": "Dit bedrijf is winstgevend en verdient veel geld.",
+    "form": "winstgevend",
+    "distractors": [
+      "contant",
+      "netto",
+      "bruto"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-boekhouding",
+    "nl": "Ik doe de boekhouding van mijn eigen winkel.",
+    "form": "boekhouding",
+    "distractors": [
+      "zakenman",
+      "investeerder",
+      "koopkracht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-helling",
+    "nl": "Wij lopen langzaam de helling van de berg op.",
+    "form": "helling",
+    "distractors": [
+      "woestijn",
+      "wesp",
+      "neerslag"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-uitstoot",
+    "nl": "Elektrische bussen hebben geen uitstoot van gas.",
+    "form": "uitstoot",
+    "distractors": [
+      "neerslag",
+      "oever",
+      "struik"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-oever",
+    "nl": "De boot ligt aan de oever van de rivier.",
+    "form": "oever",
+    "distractors": [
+      "vulkaan",
+      "voorspelling",
+      "bewolking"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rots",
+    "nl": "De kinderen klimmen op een grote rots aan zee.",
+    "form": "rots",
+    "distractors": [
+      "regenbui",
+      "overstroming",
+      "neerslag"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-beek",
+    "nl": "Er zwemmen kleine vissen in de beek.",
+    "form": "beek",
+    "distractors": [
+      "helling",
+      "struik",
+      "windmolen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-container",
+    "nl": "Gooi het oude papier in de blauwe container.",
+    "form": "container",
+    "distractors": [
+      "streek",
+      "opwarming",
+      "wesp"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-streek",
+    "nl": "Deze streek is bekend om haar kaas.",
+    "form": "streek",
+    "distractors": [
+      "orkaan",
+      "wesp",
+      "zeespiegel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-natuurgebied",
+    "nl": "In dit natuurgebied leven veel vogels en andere dieren.",
+    "form": "natuurgebied",
+    "distractors": [
+      "zonnepaneel",
+      "drinkwater",
+      "kenteken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-roos",
+    "nl": "Hij geeft zijn vrouw een rode roos.",
+    "form": "roos",
+    "distractors": [
+      "kerncentrale",
+      "vulkaan",
+      "helling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-warmte",
+    "nl": "De verwarming geeft veel warmte in de kamer.",
+    "form": "warmte",
+    "distractors": [
+      "neerslag",
+      "modder",
+      "bewolking"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-platteland",
+    "nl": "Opa woont op het platteland, ver van de stad.",
+    "form": "platteland",
+    "distractors": [
+      "zonnepaneel",
+      "drinkwater",
+      "verkeersbord"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-beer",
+    "nl": "In dit bos woont een grote bruine beer.",
+    "form": "beer",
+    "distractors": [
+      "regenbui",
+      "helling",
+      "zeespiegel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-windmolen",
+    "nl": "Een windmolen maakt stroom van de wind.",
+    "form": "windmolen",
+    "distractors": [
+      "kerncentrale",
+      "waterval",
+      "vulkaan"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bloeien",
+    "nl": "In de lente bloeien de bloemen in onze tuin.",
+    "form": "bloeien",
+    "distractors": [
+      "recyclen",
+      "verspillen",
+      "verbruiken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vorst",
+    "nl": "Door de vorst ligt er ijs op het water.",
+    "form": "vorst",
+    "distractors": [
+      "hittegolf",
+      "kikker",
+      "struik"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kikker",
+    "nl": "De kikker springt in het water van de vijver.",
+    "form": "kikker",
+    "distractors": [
+      "roos",
+      "windmolen",
+      "woestijn"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-teek",
+    "nl": "Er zit een kleine teek op mijn been.",
+    "form": "teek",
+    "distractors": [
+      "tijger",
+      "waterval",
+      "kerncentrale"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-overstroming",
+    "nl": "Door de overstroming staat onze straat onder water.",
+    "form": "overstroming",
+    "distractors": [
+      "droogte",
+      "helling",
+      "duif"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-zaaien",
+    "nl": "Je moet deze bloemen in de lente zaaien.",
+    "form": "zaaien",
+    "distractors": [
+      "verbruiken",
+      "vervuilen",
+      "verspillen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-neerslag",
+    "nl": "Morgen valt er veel neerslag in het land.",
+    "form": "neerslag",
+    "distractors": [
+      "warmte",
+      "bewolking",
+      "geur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stikstof",
+    "nl": "Planten gebruiken stikstof uit de grond om te groeien.",
+    "form": "stikstof",
+    "distractors": [
+      "neerslag",
+      "bewolking",
+      "duurzaamheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-oogsten",
+    "nl": "In de herfst oogsten de boeren hun appels.",
+    "form": "oogsten",
+    "distractors": [
+      "vervuilen",
+      "recyclen",
+      "hergebruiken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-struik",
+    "nl": "Deze struik krijgt in de lente witte bloemen.",
+    "form": "struik",
+    "distractors": [
+      "kikker",
+      "duif",
+      "wesp"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verbruiken",
+    "nl": "Oude koelkasten verbruiken veel stroom.",
+    "form": "verbruiken",
+    "distractors": [
+      "oogsten",
+      "bevriezen",
+      "recyclen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aardbeving",
+    "nl": "Bij een aardbeving beweegt de grond onder je voeten.",
+    "form": "aardbeving",
+    "distractors": [
+      "hittegolf",
+      "regenbui",
+      "waterval"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-woestijn",
+    "nl": "In de woestijn is het erg warm en droog.",
+    "form": "woestijn",
+    "distractors": [
+      "regenbui",
+      "zeespiegel",
+      "waterval"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-weiland",
+    "nl": "De paarden van de boer staan in het weiland.",
+    "form": "weiland",
+    "distractors": [
+      "zonnepaneel",
+      "drinkwater",
+      "verkeersbord"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bevriezen",
+    "nl": "In de winter kan het water buiten bevriezen.",
+    "form": "bevriezen",
+    "distractors": [
+      "verspillen",
+      "hergebruiken",
+      "inzamelen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vlinder",
+    "nl": "Een gele vlinder vliegt van bloem naar bloem.",
+    "form": "vlinder",
+    "distractors": [
+      "kikker",
+      "schildpad",
+      "geit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schildpad",
+    "nl": "Een schildpad loopt langzaam en kan heel oud worden.",
+    "form": "schildpad",
+    "distractors": [
+      "wesp",
+      "vlinder",
+      "orkaan"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vulkaan",
+    "nl": "Uit de vulkaan komt rook en vuur.",
+    "form": "vulkaan",
+    "distractors": [
+      "waterval",
+      "woestijn",
+      "zeespiegel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zeespiegel",
+    "nl": "Ons dorp ligt twee meter onder de zeespiegel.",
+    "form": "zeespiegel",
+    "distractors": [
+      "bewolking",
+      "duurzaamheid",
+      "kikker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vervuilen",
+    "nl": "Oude fabrieken vervuilen de lucht in de stad.",
+    "form": "vervuilen",
+    "distractors": [
+      "oogsten",
+      "bevriezen",
+      "zaaien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-orkaan",
+    "nl": "Een orkaan is een storm met heel harde wind.",
+    "form": "orkaan",
+    "distractors": [
+      "aardbeving",
+      "hittegolf",
+      "droogte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-duurzaamheid",
+    "nl": "Duurzaamheid betekent goed zorgen voor de aarde.",
+    "form": "duurzaamheid",
+    "distractors": [
+      "vervuiling",
+      "neerslag",
+      "uitstoot"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-opwarming",
+    "nl": "Door de opwarming van de aarde smelt het ijs.",
+    "form": "opwarming",
+    "distractors": [
+      "vorst",
+      "oever",
+      "schildpad"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-duif",
+    "nl": "Een grijze duif vliegt naar het dak.",
+    "form": "duif",
+    "distractors": [
+      "geit",
+      "schildpad",
+      "kikker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-hergebruiken",
+    "nl": "Deze glazen fles kun je vaak hergebruiken.",
+    "form": "hergebruiken",
+    "distractors": [
+      "oogsten",
+      "bloeien",
+      "verspillen"
+    ],
+    "reviewed": false
   }
 ]
