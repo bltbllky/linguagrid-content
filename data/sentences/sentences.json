@@ -3840,7 +3840,7 @@
     "form": "strafbaar",
     "distractors": [
       "levenslang",
-      "ongeldig",
+      "besmettelijk",
       "erfelijk"
     ],
     "reviewed": false
@@ -3894,8 +3894,8 @@
     "nl": "Mijn opa schrijft zijn wensen in een testament.",
     "form": "testament",
     "distractors": [
-      "stadhuis",
-      "stadsdeel",
+      "strafblad",
+      "bezwaar",
       "misdrijf"
     ],
     "reviewed": false
@@ -3918,7 +3918,7 @@
     "distractors": [
       "stempel",
       "voorziening",
-      "goedkeuring"
+      "wijkagent"
     ],
     "reviewed": false
   },
@@ -3993,7 +3993,7 @@
     "nl": "Is het legaal om hier te parkeren?",
     "form": "legaal",
     "distractors": [
-      "onschuldig",
+      "giftig",
       "levenslang",
       "opzettelijk"
     ],
@@ -4004,7 +4004,7 @@
     "nl": "Voor een visum ga ik naar de ambassade.",
     "form": "ambassade",
     "distractors": [
-      "rechtszaal",
+      "verdenking",
       "celstraf",
       "diefstal"
     ],
@@ -4017,7 +4017,7 @@
     "distractors": [
       "stempel",
       "plicht",
-      "goedkeuring"
+      "voorziening"
     ],
     "reviewed": false
   },
@@ -4059,8 +4059,8 @@
     "nl": "De aanklager vraagt om een lange celstraf.",
     "form": "aanklager",
     "distractors": [
-      "inbraak",
-      "overtreding",
+      "registratie",
+      "goedkeuring",
       "voorziening"
     ],
     "reviewed": false
@@ -4193,7 +4193,7 @@
     "distractors": [
       "stempel",
       "inbraak",
-      "registratie"
+      "diefstal"
     ],
     "reviewed": false
   },
