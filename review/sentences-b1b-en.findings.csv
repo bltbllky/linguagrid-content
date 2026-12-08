@@ -1,0 +1,3 @@
+id,dutch,field,current,suggestion,reason,severity
+noun-huiseigenaar,De huiseigenaar vraagt een hogere huur.,text,The homeowner is asking for a higher rent.,The landlord is asking for a higher rent.,"Both readers wrote ""landlord""; a ""homeowner"" (the word gloss) lives in the home and does not ask for rent, so in this sentence the stored word reads oddly. The Turkish ""ev sahibi"" covers both.",unsure
+noun-psychiater,De psychiater praat met haar over haar angst.,text,The psychiatrist talks with her about her fear.,The psychiatrist talks with her about her anxiety.,"Both readers wrote ""anxiety"" for ""angst""; with a psychiatrist that is the usual English word, stored ""fear"" is the literal one. The target word (psychiatrist) is not in doubt.",style
