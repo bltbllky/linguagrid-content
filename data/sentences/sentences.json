@@ -4273,5 +4273,555 @@
       "rechtspraak"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-tabel",
+    "nl": "De cijfers staan in de tabel op pagina tien.",
+    "form": "tabel",
+    "distractors": [
+      "leerkracht",
+      "vaardigheid",
+      "concentratie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-diploma",
+    "nl": "Na vier jaar studie kreeg zij haar diploma.",
+    "form": "diploma",
+    "distractors": [
+      "alfabet",
+      "meervoud",
+      "schooljaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-begeleiding",
+    "nl": "De begeleiding van nieuwe studenten kost veel tijd.",
+    "form": "begeleiding",
+    "distractors": [
+      "grammatica",
+      "campus",
+      "driehoek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hogeschool",
+    "nl": "Mijn zus studeert aan een hogeschool in het noorden.",
+    "form": "hogeschool",
+    "distractors": [
+      "vragenlijst",
+      "samenvatting",
+      "aantekening"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vaardigheid",
+    "nl": "Goed luisteren is een belangrijke vaardigheid.",
+    "form": "vaardigheid",
+    "distractors": [
+      "tabel",
+      "afkorting",
+      "faculteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-concentratie",
+    "nl": "Mijn concentratie is slecht als ik moe ben.",
+    "form": "concentratie",
+    "distractors": [
+      "hogeschool",
+      "master",
+      "komma"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opleiden",
+    "nl": "Dit bedrijf wil nieuwe medewerkers opleiden.",
+    "form": "opleiden",
+    "distractors": [
+      "inleveren",
+      "afstuderen",
+      "aftrekken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-beheersen",
+    "nl": "Ik wil deze moeilijke taal goed beheersen.",
+    "form": "beheersen",
+    "distractors": [
+      "opleiden",
+      "inleveren",
+      "optellen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inleveren",
+    "nl": "Je moet de opdracht voor vrijdag inleveren.",
+    "form": "inleveren",
+    "distractors": [
+      "optellen",
+      "opleiden",
+      "afstuderen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-oefening",
+    "nl": "In deze oefening maak ik nog veel fouten.",
+    "form": "oefening",
+    "distractors": [
+      "klasgenoot",
+      "driehoek",
+      "komma"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-campus",
+    "nl": "Op de campus staan veel gebouwen en een bibliotheek.",
+    "form": "campus",
+    "distractors": [
+      "afkorting",
+      "samenvatting",
+      "vaardigheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-academisch",
+    "nl": "Deze tekst is te academisch voor jonge kinderen.",
+    "form": "academisch",
+    "distractors": [
+      "schriftelijk",
+      "mondeling",
+      "geslaagd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-geslaagd",
+    "nl": "Mijn dochter is geslaagd voor haar examen.",
+    "form": "geslaagd",
+    "distractors": [
+      "academisch",
+      "onregelmatig",
+      "schriftelijk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-examen",
+    "nl": "Het examen wiskunde duurt drie uur.",
+    "form": "examen",
+    "distractors": [
+      "diploma",
+      "klaslokaal",
+      "werkwoord"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-faculteit",
+    "nl": "Onze faculteit heeft meer dan duizend studenten.",
+    "form": "faculteit",
+    "distractors": [
+      "alinea",
+      "aantekening",
+      "spelling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-grafiek",
+    "nl": "De grafiek toont de prijzen van dit jaar.",
+    "form": "grafiek",
+    "distractors": [
+      "spelling",
+      "concentratie",
+      "afkorting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-corrigeren",
+    "nl": "Wil je de fouten in mijn tekst corrigeren?",
+    "form": "corrigeren",
+    "distractors": [
+      "opleiden",
+      "lesgeven",
+      "afstuderen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-herhaling",
+    "nl": "Deze les is een herhaling van hoofdstuk twee.",
+    "form": "herhaling",
+    "distractors": [
+      "komma",
+      "klasgenoot",
+      "vaardigheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afstuderen",
+    "nl": "Mijn broer wil volgend jaar afstuderen als ingenieur.",
+    "form": "afstuderen",
+    "distractors": [
+      "optellen",
+      "inleveren",
+      "weglaten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-schriftelijk",
+    "nl": "Stuur je klacht schriftelijk naar de gemeente.",
+    "form": "schriftelijk",
+    "distractors": [
+      "geslaagd",
+      "academisch",
+      "mondeling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-afkorting",
+    "nl": "Wat betekent deze afkorting van drie letters?",
+    "form": "afkorting",
+    "distractors": [
+      "alinea",
+      "grafiek",
+      "komma"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-toetsen",
+    "nl": "De leraar wil onze spelling elke maand toetsen.",
+    "form": "toetsen",
+    "distractors": [
+      "afstuderen",
+      "voorlezen",
+      "aftrekken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-markeren",
+    "nl": "Ik wil de belangrijke zinnen geel markeren.",
+    "form": "markeren",
+    "distractors": [
+      "optellen",
+      "lesgeven",
+      "beheersen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-master",
+    "nl": "Zij volgt een master van twee jaar.",
+    "form": "master",
+    "distractors": [
+      "samenvatting",
+      "vragenlijst",
+      "hoofdletter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schooljaar",
+    "nl": "Het nieuwe schooljaar begint in augustus.",
+    "form": "schooljaar",
+    "distractors": [
+      "diploma",
+      "alfabet",
+      "proefschrift"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onregelmatig",
+    "nl": "Dit werkwoord is onregelmatig, dus leer het goed.",
+    "form": "onregelmatig",
+    "distractors": [
+      "tweetalig",
+      "geslaagd",
+      "mondeling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-driehoek",
+    "nl": "Een driehoek heeft drie hoeken.",
+    "form": "driehoek",
+    "distractors": [
+      "alinea",
+      "komma",
+      "afkorting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-spelling",
+    "nl": "Let goed op de spelling van dit lange woord.",
+    "form": "spelling",
+    "distractors": [
+      "hogeschool",
+      "grafiek",
+      "begeleiding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-essay",
+    "nl": "Ik schrijf een essay over de geschiedenis.",
+    "form": "essay",
+    "distractors": [
+      "klaslokaal",
+      "schooljaar",
+      "meervoud"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-proefschrift",
+    "nl": "Zij werkte vier jaar aan haar proefschrift.",
+    "form": "proefschrift",
+    "distractors": [
+      "alfabet",
+      "meervoud",
+      "klaslokaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opletten",
+    "nl": "Je moet goed opletten als je op straat fietst.",
+    "form": "opletten",
+    "distractors": [
+      "afstuderen",
+      "lesgeven",
+      "inleveren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-optellen",
+    "nl": "Kun je deze twee getallen optellen?",
+    "form": "optellen",
+    "distractors": [
+      "opleiden",
+      "toetsen",
+      "beheersen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-weglaten",
+    "nl": "Je kunt dit woord in de zin weglaten.",
+    "form": "weglaten",
+    "distractors": [
+      "opletten",
+      "lesgeven",
+      "inleveren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-psychologie",
+    "nl": "Psychologie gaat over hoe mensen denken en voelen.",
+    "form": "psychologie",
+    "distractors": [
+      "scheikunde",
+      "geografie",
+      "grammatica"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-correctie",
+    "nl": "De leraar schrijft elke correctie met rode pen.",
+    "form": "correctie",
+    "distractors": [
+      "hogeschool",
+      "vaardigheid",
+      "psychologie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-biologie",
+    "nl": "Bij biologie leren wij over planten en dieren.",
+    "form": "biologie",
+    "distractors": [
+      "psychologie",
+      "grammatica",
+      "scheikunde"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-samenvatting",
+    "nl": "Schrijf een korte samenvatting van dit hoofdstuk.",
+    "form": "samenvatting",
+    "distractors": [
+      "driehoek",
+      "komma",
+      "faculteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-lesgeven",
+    "nl": "Mijn moeder wil graag lesgeven op een basisschool.",
+    "form": "lesgeven",
+    "distractors": [
+      "inleveren",
+      "weglaten",
+      "aftrekken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-inleiding",
+    "nl": "Een goede tekst begint met een korte inleiding.",
+    "form": "inleiding",
+    "distractors": [
+      "klasgenoot",
+      "campus",
+      "driehoek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opschrijven",
+    "nl": "Ik wil je nieuwe adres even opschrijven.",
+    "form": "opschrijven",
+    "distractors": [
+      "optellen",
+      "toetsen",
+      "lesgeven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-mondeling",
+    "nl": "Deze test is mondeling, dus je schrijft niet.",
+    "form": "mondeling",
+    "distractors": [
+      "schriftelijk",
+      "geslaagd",
+      "onregelmatig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-voorlezen",
+    "nl": "Papa wil de kinderen een verhaal voorlezen.",
+    "form": "voorlezen",
+    "distractors": [
+      "toetsen",
+      "aftrekken",
+      "opletten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-alfabet",
+    "nl": "Kinderen leren op school de letters van het alfabet.",
+    "form": "alfabet",
+    "distractors": [
+      "diploma",
+      "schooljaar",
+      "klaslokaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-nakijken",
+    "nl": "De leraar moet vandaag al het huiswerk nakijken.",
+    "form": "nakijken",
+    "distractors": [
+      "opletten",
+      "optellen",
+      "aftrekken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-geografie",
+    "nl": "Bij geografie leren wij over landen, bergen en rivieren.",
+    "form": "geografie",
+    "distractors": [
+      "grammatica",
+      "scheikunde",
+      "spelling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aftrekken",
+    "nl": "Je moet de kosten van de prijs aftrekken.",
+    "form": "aftrekken",
+    "distractors": [
+      "lesgeven",
+      "toetsen",
+      "voorlezen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aanmelding",
+    "nl": "De aanmelding voor deze cursus is tot vrijdag open.",
+    "form": "aanmelding",
+    "distractors": [
+      "hoofdletter",
+      "biologie",
+      "spelling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-eindexamen",
+    "nl": "Na het eindexamen krijg je je diploma.",
+    "form": "eindexamen",
+    "distractors": [
+      "alfabet",
+      "meervoud",
+      "klaslokaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-klasgenoot",
+    "nl": "Ik maak mijn huiswerk samen met een klasgenoot.",
+    "form": "klasgenoot",
+    "distractors": [
+      "samenvatting",
+      "afkorting",
+      "driehoek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-meervoud",
+    "nl": "Het meervoud van kind is kinderen.",
+    "form": "meervoud",
+    "distractors": [
+      "werkwoord",
+      "alfabet",
+      "essay"
+    ],
+    "reviewed": false
   }
 ]
