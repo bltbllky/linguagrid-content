@@ -3250,5 +3250,511 @@
       "smelten"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-verzorging",
+    "nl": "Mijn opa heeft elke dag verzorging nodig.",
+    "form": "verzorging",
+    "distractors": [
+      "verkoudheid",
+      "vermoeidheid",
+      "hoest"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hoest",
+    "nl": "Ik heb al een week een vervelende hoest.",
+    "form": "hoest",
+    "distractors": [
+      "chirurg",
+      "kliniek",
+      "ambulance"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-psychiater",
+    "nl": "De psychiater praat met haar over haar angst.",
+    "form": "psychiater",
+    "distractors": [
+      "injectie",
+      "heup",
+      "vitamine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-handicap",
+    "nl": "Door zijn handicap kan hij niet lopen.",
+    "form": "handicap",
+    "distractors": [
+      "griepprik",
+      "hygiëne",
+      "vitamine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-prikken",
+    "nl": "De arts moet even in mijn arm prikken.",
+    "form": "prikken",
+    "distractors": [
+      "ademen",
+      "zweten",
+      "niezen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-lichamelijk",
+    "nl": "Hij doet zwaar lichamelijk werk.",
+    "form": "lichamelijk",
+    "distractors": [
+      "erfelijk",
+      "besmettelijk",
+      "verkouden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hygiëne",
+    "nl": "Goede hygiëne is belangrijk in een ziekenhuis.",
+    "form": "hygiëne",
+    "distractors": [
+      "diabetes",
+      "verslaving",
+      "verkoudheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-overgewicht",
+    "nl": "Door te veel eten krijg je overgewicht.",
+    "form": "overgewicht",
+    "distractors": [
+      "gehoor",
+      "bewustzijn",
+      "geheugen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-stijf",
+    "nl": "Na het sporten zijn mijn benen stijf.",
+    "form": "stijf",
+    "distractors": [
+      "dronken",
+      "verkouden",
+      "misselijk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rolstoel",
+    "nl": "Na het ongeluk zit hij in een rolstoel.",
+    "form": "rolstoel",
+    "distractors": [
+      "diagnose",
+      "nier",
+      "verkoudheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-adem",
+    "nl": "Na het rennen heb ik geen adem meer.",
+    "form": "adem",
+    "distractors": [
+      "hygiëne",
+      "geneeskunde",
+      "voorlichting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-voorlichting",
+    "nl": "De school geeft voorlichting over gezond eten.",
+    "form": "voorlichting",
+    "distractors": [
+      "zuurstof",
+      "adem",
+      "bloeddruk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-bewusteloos",
+    "nl": "Hij viel en bleef even bewusteloos liggen.",
+    "form": "bewusteloos",
+    "distractors": [
+      "erfelijk",
+      "chronisch",
+      "giftig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-darm",
+    "nl": "Het eten gaat van de maag naar de darm.",
+    "form": "darm",
+    "distractors": [
+      "elleboog",
+      "heup",
+      "wang"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-chirurg",
+    "nl": "De chirurg werkt elke dag in het ziekenhuis.",
+    "form": "chirurg",
+    "distractors": [
+      "zwangerschap",
+      "hals",
+      "sigaret"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-injectie",
+    "nl": "De arts geeft mij een injectie in mijn arm.",
+    "form": "injectie",
+    "distractors": [
+      "levensstijl",
+      "dierenarts",
+      "conditie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verkoudheid",
+    "nl": "Met een verkoudheid blijf ik liever thuis.",
+    "form": "verkoudheid",
+    "distractors": [
+      "chirurg",
+      "nier",
+      "hals"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-nier",
+    "nl": "Hij kreeg een nier van zijn broer.",
+    "form": "nier",
+    "distractors": [
+      "wang",
+      "hals",
+      "elleboog"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bloeddruk",
+    "nl": "De arts zegt dat mijn bloeddruk te hoog is.",
+    "form": "bloeddruk",
+    "distractors": [
+      "adem",
+      "wang",
+      "verkoudheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verslaving",
+    "nl": "Roken is voor veel mensen een verslaving.",
+    "form": "verslaving",
+    "distractors": [
+      "heup",
+      "ambulance",
+      "dierenarts"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-zweten",
+    "nl": "Bij warm weer begin ik snel te zweten.",
+    "form": "zweten",
+    "distractors": [
+      "bevallen",
+      "inbreken",
+      "plassen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-preventie",
+    "nl": "Goede preventie is belangrijk voor onze gezondheid.",
+    "form": "preventie",
+    "distractors": [
+      "hoest",
+      "diabetes",
+      "verslaving"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ontsteking",
+    "nl": "Ik heb een ontsteking in mijn oor.",
+    "form": "ontsteking",
+    "distractors": [
+      "psychiater",
+      "levensstijl",
+      "griepprik"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-dronken",
+    "nl": "Na vijf glazen bier was hij dronken.",
+    "form": "dronken",
+    "distractors": [
+      "erfelijk",
+      "chronisch",
+      "besmettelijk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-diabetes",
+    "nl": "Door zijn diabetes eet hij geen suiker.",
+    "form": "diabetes",
+    "distractors": [
+      "geneeskunde",
+      "adem",
+      "beterschap"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dierenarts",
+    "nl": "Onze hond is ziek en moet naar de dierenarts.",
+    "form": "dierenarts",
+    "distractors": [
+      "psycholoog",
+      "verslaving",
+      "hartslag"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-trauma",
+    "nl": "Het ongeluk was voor haar een groot trauma.",
+    "form": "trauma",
+    "distractors": [
+      "dieet",
+      "gebit",
+      "antibioticum"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ontspanning",
+    "nl": "Voor ontspanning ga ik graag zwemmen.",
+    "form": "ontspanning",
+    "distractors": [
+      "geneeskunde",
+      "diabetes",
+      "voorlichting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vermoeidheid",
+    "nl": "Door vermoeidheid maakt hij veel fouten.",
+    "form": "vermoeidheid",
+    "distractors": [
+      "ontspanning",
+      "hygiëne",
+      "preventie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mantelzorger",
+    "nl": "Als mantelzorger helpt zij haar zieke moeder.",
+    "form": "mantelzorger",
+    "distractors": [
+      "bacterie",
+      "rolstoel",
+      "injectie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-psychisch",
+    "nl": "Haar probleem is niet lichamelijk maar psychisch.",
+    "form": "psychisch",
+    "distractors": [
+      "doof",
+      "giftig",
+      "dronken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-litteken",
+    "nl": "Hij heeft een litteken op zijn knie.",
+    "form": "litteken",
+    "distractors": [
+      "gebit",
+      "dieet",
+      "verpleeghuis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-revalidatie",
+    "nl": "Na de operatie begint zijn revalidatie.",
+    "form": "revalidatie",
+    "distractors": [
+      "dierenarts",
+      "wang",
+      "nagel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-doof",
+    "nl": "Mijn opa is doof en hoort mij niet.",
+    "form": "doof",
+    "distractors": [
+      "verkouden",
+      "verslaafd",
+      "misselijk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hartslag",
+    "nl": "Tijdens het sporten is mijn hartslag hoog.",
+    "form": "hartslag",
+    "distractors": [
+      "darm",
+      "kliniek",
+      "sigaret"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-spoedeisend",
+    "nl": "Dit is spoedeisend, bel nu een ambulance.",
+    "form": "spoedeisend",
+    "distractors": [
+      "erfelijk",
+      "stijf",
+      "verkouden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-brandwond",
+    "nl": "Ik heb een brandwond van het hete water.",
+    "form": "brandwond",
+    "distractors": [
+      "breuk",
+      "verkoudheid",
+      "vitamine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-niezen",
+    "nl": "Door de bloemen moet ik vaak niezen.",
+    "form": "niezen",
+    "distractors": [
+      "bevallen",
+      "plassen",
+      "inbreken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gebit",
+    "nl": "De tandarts zegt dat mijn gebit gezond is.",
+    "form": "gebit",
+    "distractors": [
+      "gehoor",
+      "geheugen",
+      "trauma"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bloeding",
+    "nl": "De arts kan de bloeding snel stoppen.",
+    "form": "bloeding",
+    "distractors": [
+      "spier",
+      "conditie",
+      "psycholoog"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-antibioticum",
+    "nl": "De arts geeft mij een antibioticum voor mijn keel.",
+    "form": "antibioticum",
+    "distractors": [
+      "litteken",
+      "verpleeghuis",
+      "trauma"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-verslaafd",
+    "nl": "Hij is verslaafd aan zijn telefoon.",
+    "form": "verslaafd",
+    "distractors": [
+      "doof",
+      "stijf",
+      "bewusteloos"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-verkouden",
+    "nl": "Ik ben verkouden en mijn neus zit dicht.",
+    "form": "verkouden",
+    "distractors": [
+      "erfelijk",
+      "giftig",
+      "chronisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-beterschap",
+    "nl": "Ik wens je veel beterschap met je been.",
+    "form": "beterschap",
+    "distractors": [
+      "hygiëne",
+      "zuurstof",
+      "bloeddruk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-griepprik",
+    "nl": "In de herfst haal ik mijn griepprik.",
+    "form": "griepprik",
+    "distractors": [
+      "breuk",
+      "darm",
+      "bloeddruk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-misselijk",
+    "nl": "Van de bus word ik altijd misselijk.",
+    "form": "misselijk",
+    "distractors": [
+      "besmettelijk",
+      "giftig",
+      "doof"
+    ],
+    "reviewed": false
   }
 ]
