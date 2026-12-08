@@ -6407,5 +6407,555 @@
       "verspillen"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-voorspelling",
+    "nl": "De voorspelling zegt dat het morgen gaat regenen.",
+    "form": "voorspelling",
+    "distractors": [
+      "beer",
+      "container",
+      "teek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-drinkwater",
+    "nl": "Uit de kraan komt schoon drinkwater.",
+    "form": "drinkwater",
+    "distractors": [
+      "weiland",
+      "platteland",
+      "natuurgebied"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kerncentrale",
+    "nl": "De kerncentrale levert stroom aan veel huizen.",
+    "form": "kerncentrale",
+    "distractors": [
+      "mier",
+      "oever",
+      "voorspelling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hittegolf",
+    "nl": "Tijdens de hittegolf was het elke dag erg warm.",
+    "form": "hittegolf",
+    "distractors": [
+      "vorst",
+      "mier",
+      "container"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vervuiling",
+    "nl": "Plastic in de zee is ook vervuiling.",
+    "form": "vervuiling",
+    "distractors": [
+      "duurzaamheid",
+      "warmte",
+      "stikstof"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-waterval",
+    "nl": "Bij een waterval valt het water van een rots.",
+    "form": "waterval",
+    "distractors": [
+      "vulkaan",
+      "windmolen",
+      "tijger"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mier",
+    "nl": "Een mier is heel klein en kan veel dragen.",
+    "form": "mier",
+    "distractors": [
+      "beer",
+      "tijger",
+      "geit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tijger",
+    "nl": "Een tijger is een groot dier dat vlees eet.",
+    "form": "tijger",
+    "distractors": [
+      "geit",
+      "mier",
+      "duif"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inzamelen",
+    "nl": "Wij gaan zaterdag oud papier inzamelen in de buurt.",
+    "form": "inzamelen",
+    "distractors": [
+      "bevriezen",
+      "afkoelen",
+      "vervuilen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-geit",
+    "nl": "Deze kaas is van de melk van een geit.",
+    "form": "geit",
+    "distractors": [
+      "duif",
+      "teek",
+      "mier"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afkoelen",
+    "nl": "Laat de soep even afkoelen voor je eet.",
+    "form": "afkoelen",
+    "distractors": [
+      "inzamelen",
+      "recyclen",
+      "vervuilen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verspillen",
+    "nl": "Je moet geen eten verspillen, eet je bord leeg.",
+    "form": "verspillen",
+    "distractors": [
+      "recyclen",
+      "zaaien",
+      "tanken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bewolking",
+    "nl": "Door de bewolking zien wij de zon niet.",
+    "form": "bewolking",
+    "distractors": [
+      "teek",
+      "vorst",
+      "stikstof"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wesp",
+    "nl": "Een wesp is geel en zwart en kan prikken.",
+    "form": "wesp",
+    "distractors": [
+      "vlinder",
+      "schildpad",
+      "geit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-recyclen",
+    "nl": "De fabriek kan oud plastic recyclen tot nieuwe flessen.",
+    "form": "recyclen",
+    "distractors": [
+      "bevriezen",
+      "oogsten",
+      "verspillen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zadel",
+    "nl": "Het zadel van deze fiets zit niet lekker.",
+    "form": "zadel",
+    "distractors": [
+      "visum",
+      "verblijf",
+      "metrostation"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-spoorweg",
+    "nl": "De trein rijdt over de spoorweg naar de stad.",
+    "form": "spoorweg",
+    "distractors": [
+      "helm",
+      "gordel",
+      "landing"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kruising",
+    "nl": "Op deze kruising komen vier straten samen.",
+    "form": "kruising",
+    "distractors": [
+      "zitplaats",
+      "veerboot",
+      "terugreis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-helikopter",
+    "nl": "De helikopter vliegt laag boven de stad.",
+    "form": "helikopter",
+    "distractors": [
+      "truck",
+      "veerboot",
+      "brommer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-botsing",
+    "nl": "Door de botsing is mijn auto kapot.",
+    "form": "botsing",
+    "distractors": [
+      "plattegrond",
+      "luchtvaart",
+      "zitplaats"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-botsen",
+    "nl": "Pas op, anders botsen wij tegen die boom.",
+    "form": "botsen",
+    "distractors": [
+      "tanken",
+      "verdwalen",
+      "overnachten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-motorfiets",
+    "nl": "Hij rijdt op zijn motorfiets naar zijn werk.",
+    "form": "motorfiets",
+    "distractors": [
+      "gordel",
+      "plattegrond",
+      "laadpaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zitplaats",
+    "nl": "In deze bus is geen zitplaats meer vrij.",
+    "form": "zitplaats",
+    "distractors": [
+      "rotonde",
+      "afrit",
+      "veerboot"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-voorrang",
+    "nl": "Verkeer van rechts heeft hier voorrang.",
+    "form": "voorrang",
+    "distractors": [
+      "diesel",
+      "drukte",
+      "luchtvaart"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-remmen",
+    "nl": "Voor een rood licht moet je op tijd remmen.",
+    "form": "remmen",
+    "distractors": [
+      "leasen",
+      "overnachten",
+      "verdwalen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-landing",
+    "nl": "Het vliegtuig maakt een veilige landing op de luchthaven.",
+    "form": "landing",
+    "distractors": [
+      "rijstrook",
+      "laadpaal",
+      "voetganger"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-diesel",
+    "nl": "Deze oude auto rijdt nog op diesel.",
+    "form": "diesel",
+    "distractors": [
+      "voorrang",
+      "drukte",
+      "luchtvaart"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verblijf",
+    "nl": "Wij wensen u een fijn verblijf in ons hotel.",
+    "form": "verblijf",
+    "distractors": [
+      "kenteken",
+      "zadel",
+      "wiel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-drukte",
+    "nl": "Door de drukte op de weg ben ik laat.",
+    "form": "drukte",
+    "distractors": [
+      "luchtvaart",
+      "zitplaats",
+      "plattegrond"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-helm",
+    "nl": "Op een scooter moet je een helm dragen.",
+    "form": "helm",
+    "distractors": [
+      "veerboot",
+      "rotonde",
+      "afrit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inhalen",
+    "nl": "De bus wil de langzame truck inhalen.",
+    "form": "inhalen",
+    "distractors": [
+      "overnachten",
+      "verdwalen",
+      "opstijgen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-fietspad",
+    "nl": "Je moet hier op het fietspad rijden.",
+    "form": "fietspad",
+    "distractors": [
+      "kenteken",
+      "visum",
+      "verblijf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rijstrook",
+    "nl": "Deze rijstrook is alleen voor bussen.",
+    "form": "rijstrook",
+    "distractors": [
+      "helm",
+      "landing",
+      "rugzak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-luchtvaart",
+    "nl": "Mijn broer werkt als piloot in de luchtvaart.",
+    "form": "luchtvaart",
+    "distractors": [
+      "voorrang",
+      "diesel",
+      "plattegrond"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mobiliteit",
+    "nl": "Goede bussen zijn belangrijk voor de mobiliteit van ouderen.",
+    "form": "mobiliteit",
+    "distractors": [
+      "diesel",
+      "luchtvaart",
+      "landing"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-truck",
+    "nl": "De truck brengt elke dag groente naar de supermarkt.",
+    "form": "truck",
+    "distractors": [
+      "afrit",
+      "kruising",
+      "gordel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-voetganger",
+    "nl": "Een voetganger loopt en heeft geen fiets of auto.",
+    "form": "voetganger",
+    "distractors": [
+      "rotonde",
+      "laadpaal",
+      "gordel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kenteken",
+    "nl": "De politie schrijft het kenteken van de auto op.",
+    "form": "kenteken",
+    "distractors": [
+      "wiel",
+      "zadel",
+      "fietspad"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stadscentrum",
+    "nl": "In het stadscentrum zijn veel winkels en mensen.",
+    "form": "stadscentrum",
+    "distractors": [
+      "visum",
+      "zadel",
+      "wiel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-scooter",
+    "nl": "Met mijn scooter ben ik snel in de stad.",
+    "form": "scooter",
+    "distractors": [
+      "gordel",
+      "zitplaats",
+      "afrit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-metrostation",
+    "nl": "De metro stopt bij elk metrostation in de stad.",
+    "form": "metrostation",
+    "distractors": [
+      "visum",
+      "zadel",
+      "kenteken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rotonde",
+    "nl": "Op de rotonde ga je links, naar de snelweg.",
+    "form": "rotonde",
+    "distractors": [
+      "zitplaats",
+      "helm",
+      "luchtvaart"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-afrit",
+    "nl": "Neem de volgende afrit van de snelweg.",
+    "form": "afrit",
+    "distractors": [
+      "rugzak",
+      "gordel",
+      "voetganger"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-plattegrond",
+    "nl": "Op deze plattegrond staan alle straten van de stad.",
+    "form": "plattegrond",
+    "distractors": [
+      "bumper",
+      "zitplaats",
+      "landing"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-accommodatie",
+    "nl": "Wij zoeken een goedkope accommodatie met ontbijt.",
+    "form": "accommodatie",
+    "distractors": [
+      "rotonde",
+      "kruising",
+      "rijstrook"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-caravan",
+    "nl": "Onze auto trekt de caravan naar de camping.",
+    "form": "caravan",
+    "distractors": [
+      "rotonde",
+      "veerboot",
+      "helikopter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-overnachten",
+    "nl": "Wij overnachten dit weekend in een klein hotel.",
+    "form": "overnachten",
+    "distractors": [
+      "tanken",
+      "remmen",
+      "leasen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-laadpaal",
+    "nl": "Bij deze laadpaal kun je je auto opladen.",
+    "form": "laadpaal",
+    "distractors": [
+      "helm",
+      "plattegrond",
+      "terugweg"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-camper",
+    "nl": "In onze camper kunnen wij slapen, koken en rijden.",
+    "form": "camper",
+    "distractors": [
+      "laadpaal",
+      "brommer",
+      "helikopter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opstijgen",
+    "nl": "Het vliegtuig gaat over tien minuten opstijgen.",
+    "form": "opstijgen",
+    "distractors": [
+      "overnachten",
+      "leasen",
+      "verdwalen"
+    ],
+    "reviewed": false
   }
 ]
