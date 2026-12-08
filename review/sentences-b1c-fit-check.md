@@ -14,3 +14,5 @@ Rows 1 to 50: 8 WEAK, 0 FIT, 142 OK. Replaced (old to new):
 | verb-optellen | toetsen | opletten |
 | noun-correctie | vaardigheid | faculteit |
 | verb-opschrijven | toetsen | aftrekken |
+
+Rows 51 to 100: 4 WEAK replaced: verb-ontploffen instorten to kletsen; noun-schandaal magazine to stembiljet; noun-referendum vooroordeel to stembureau; verb-integreren emigreren to citeren.
