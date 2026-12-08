@@ -5307,5 +5307,555 @@
       "vooruitgang"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-bevrijding",
+    "nl": "In mei vieren wij de bevrijding van ons land.",
+    "form": "bevrijding",
+    "distractors": [
+      "corruptie",
+      "onrust",
+      "agressie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-immigratie",
+    "nl": "Immigratie brengt nieuwe inwoners naar ons land.",
+    "form": "immigratie",
+    "distractors": [
+      "integratie",
+      "agressie",
+      "solidariteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vooruitgang",
+    "nl": "De leerling maakt elke week vooruitgang met lezen.",
+    "form": "vooruitgang",
+    "distractors": [
+      "godsdienst",
+      "herkomst",
+      "immigratie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-minderheid",
+    "nl": "Een minderheid van de inwoners is tegen het plan.",
+    "form": "minderheid",
+    "distractors": [
+      "herkomst",
+      "voedselbank",
+      "bevrijding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-solidariteit",
+    "nl": "De inwoners tonen solidariteit met hun zieke buren.",
+    "form": "solidariteit",
+    "distractors": [
+      "corruptie",
+      "immigratie",
+      "migratie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-onrecht",
+    "nl": "Zij heeft in haar leven veel onrecht meegemaakt.",
+    "form": "onrecht",
+    "distractors": [
+      "asiel",
+      "stemrecht",
+      "binnenland"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-herdenken",
+    "nl": "Wij willen deze dag elk jaar samen herdenken.",
+    "form": "herdenken",
+    "distractors": [
+      "aftreden",
+      "emigreren",
+      "inburgeren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-integratie",
+    "nl": "Een baan helpt bij de integratie van nieuwkomers.",
+    "form": "integratie",
+    "distractors": [
+      "godsdienst",
+      "minderheid",
+      "onrust"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-godsdienst",
+    "nl": "Elke godsdienst heeft eigen feesten en regels.",
+    "form": "godsdienst",
+    "distractors": [
+      "bevrijding",
+      "corruptie",
+      "vooruitgang"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aftreden",
+    "nl": "Na het schandaal moet de directeur aftreden.",
+    "form": "aftreden",
+    "distractors": [
+      "integreren",
+      "inburgeren",
+      "herdenken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-migratie",
+    "nl": "Migratie betekent verhuizen naar een ander land.",
+    "form": "migratie",
+    "distractors": [
+      "integratie",
+      "gelijkheid",
+      "vooruitgang"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-buurland",
+    "nl": "Wij gaan vaak op vakantie naar een buurland.",
+    "form": "buurland",
+    "distractors": [
+      "stembureau",
+      "buurthuis",
+      "referendum"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-herdenking",
+    "nl": "Bij de herdenking is het twee minuten stil.",
+    "form": "herdenking",
+    "distractors": [
+      "herkomst",
+      "vooruitgang",
+      "gelijkheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-lijsttrekker",
+    "nl": "De lijsttrekker spreekt vandaag op televisie.",
+    "form": "lijsttrekker",
+    "distractors": [
+      "herkomst",
+      "migratie",
+      "integratie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-nieuwkomer",
+    "nl": "Elke nieuwkomer volgt een cursus over de taal.",
+    "form": "nieuwkomer",
+    "distractors": [
+      "herdenking",
+      "bevrijding",
+      "godsdienst"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-protesteren",
+    "nl": "De studenten willen morgen protesteren tegen de hoge huur.",
+    "form": "protesteren",
+    "distractors": [
+      "aftreden",
+      "emigreren",
+      "integreren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-voedselbank",
+    "nl": "Elke week haalt zij eten bij de voedselbank.",
+    "form": "voedselbank",
+    "distractors": [
+      "gelijkheid",
+      "migratie",
+      "integratie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-partijleider",
+    "nl": "De partijleider wil na tien jaar stoppen.",
+    "form": "partijleider",
+    "distractors": [
+      "solidariteit",
+      "onrust",
+      "bevrijding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-emigreren",
+    "nl": "Onze buren willen naar het buitenland emigreren.",
+    "form": "emigreren",
+    "distractors": [
+      "aftreden",
+      "protesteren",
+      "herdenken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-asiel",
+    "nl": "De familie vraagt asiel aan in een veilig land.",
+    "form": "asiel",
+    "distractors": [
+      "onrecht",
+      "nepnieuws",
+      "binnenland"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stemrecht",
+    "nl": "In dit land heeft elke volwassene stemrecht.",
+    "form": "stemrecht",
+    "distractors": [
+      "asiel",
+      "onrecht",
+      "nepnieuws"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vooroordeel",
+    "nl": "Dat jonge mensen lui zijn, is een vooroordeel.",
+    "form": "vooroordeel",
+    "distractors": [
+      "referendum",
+      "stembiljet",
+      "buurthuis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-agressie",
+    "nl": "De winkel accepteert geen agressie van klanten.",
+    "form": "agressie",
+    "distractors": [
+      "migratie",
+      "vooruitgang",
+      "bevrijding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gelijkheid",
+    "nl": "Gelijkheid tussen mannen en vrouwen is belangrijk.",
+    "form": "gelijkheid",
+    "distractors": [
+      "corruptie",
+      "migratie",
+      "opvang"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dakloze",
+    "nl": "Een dakloze heeft geen huis en slaapt vaak buiten.",
+    "form": "dakloze",
+    "distractors": [
+      "voedselbank",
+      "herdenking",
+      "bevrijding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-corrupt",
+    "nl": "Deze ambtenaar vraagt stiekem geld, dus hij is corrupt.",
+    "form": "corrupt",
+    "distractors": [
+      "racistisch",
+      "progressief",
+      "vermist"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-progressief",
+    "nl": "Wie de wereld wil veranderen, is vaak progressief.",
+    "form": "progressief",
+    "distractors": [
+      "corrupt",
+      "racistisch",
+      "vermist"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stembiljet",
+    "nl": "Je vult het stembiljet in met een rood potlood.",
+    "form": "stembiljet",
+    "distractors": [
+      "buurland",
+      "raadslid",
+      "vooroordeel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stembureau",
+    "nl": "Het stembureau is open tot negen uur.",
+    "form": "stembureau",
+    "distractors": [
+      "stembiljet",
+      "raadslid",
+      "vooroordeel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-statushouder",
+    "nl": "Een statushouder mag in dit land blijven en werken.",
+    "form": "statushouder",
+    "distractors": [
+      "herdenking",
+      "gelijkheid",
+      "onrust"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-inburgeren",
+    "nl": "Nieuwkomers moeten binnen drie jaar inburgeren.",
+    "form": "inburgeren",
+    "distractors": [
+      "aftreden",
+      "herdenken",
+      "protesteren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-buurthuis",
+    "nl": "Elke dinsdag drinken wij koffie in het buurthuis.",
+    "form": "buurthuis",
+    "distractors": [
+      "stembiljet",
+      "referendum",
+      "stemrecht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-leverancier",
+    "nl": "Onze leverancier brengt elke ochtend vers brood.",
+    "form": "leverancier",
+    "distractors": [
+      "inflatie",
+      "kostprijs",
+      "koopkracht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-investeerder",
+    "nl": "Het jonge bedrijf zoekt een investeerder met veel geld.",
+    "form": "investeerder",
+    "distractors": [
+      "recessie",
+      "staatsschuld",
+      "consumptie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-marketing",
+    "nl": "Hij werkt op de afdeling marketing.",
+    "form": "marketing",
+    "distractors": [
+      "inflatie",
+      "welvaart",
+      "recessie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-grondstof",
+    "nl": "Hout is een belangrijke grondstof voor papier.",
+    "form": "grondstof",
+    "distractors": [
+      "boekhouding",
+      "accountant",
+      "recessie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-innovatie",
+    "nl": "De elektrische fiets was een grote innovatie.",
+    "form": "innovatie",
+    "distractors": [
+      "staatsschuld",
+      "kostprijs",
+      "econoom"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-export",
+    "nl": "De export van kaas naar het buitenland groeit.",
+    "form": "export",
+    "distractors": [
+      "inflatie",
+      "koopkracht",
+      "econoom"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-importeren",
+    "nl": "Wij moeten veel fruit uit het buitenland importeren.",
+    "form": "importeren",
+    "distractors": [
+      "concurreren",
+      "bezuinigen",
+      "uitbetalen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-welvaart",
+    "nl": "Door de welvaart kunnen veel mensen een auto kopen.",
+    "form": "welvaart",
+    "distractors": [
+      "inflatie",
+      "recessie",
+      "staatsschuld"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-econoom",
+    "nl": "De econoom legt op televisie de hoge prijzen uit.",
+    "form": "econoom",
+    "distractors": [
+      "grondstof",
+      "export",
+      "consumptie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-promoten",
+    "nl": "De zanger wil zijn lied op de radio promoten.",
+    "form": "promoten",
+    "distractors": [
+      "importeren",
+      "exporteren",
+      "concurreren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zakenman",
+    "nl": "De zakenman reist vaak voor zijn werk.",
+    "form": "zakenman",
+    "distractors": [
+      "bedrijfstak",
+      "detailhandel",
+      "boekhouding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-inflatie",
+    "nl": "De inflatie is dit jaar vier procent.",
+    "form": "inflatie",
+    "distractors": [
+      "leverancier",
+      "grondstof",
+      "boekhouding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-import",
+    "nl": "De import van olie uit het buitenland is duur.",
+    "form": "import",
+    "distractors": [
+      "welvaart",
+      "koopkracht",
+      "recessie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-consumptie",
+    "nl": "De consumptie van suiker is hier te hoog.",
+    "form": "consumptie",
+    "distractors": [
+      "recessie",
+      "investeerder",
+      "boekhouding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-exporteren",
+    "nl": "De boer wil zijn kaas naar het buitenland exporteren.",
+    "form": "exporteren",
+    "distractors": [
+      "concurreren",
+      "vergoeden",
+      "adverteren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-filiaal",
+    "nl": "De supermarkt opent een nieuw filiaal in onze wijk.",
+    "form": "filiaal",
+    "distractors": [
+      "marktaandeel",
+      "saldo",
+      "tarief"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-innovatief",
+    "nl": "Een innovatief idee kan de wereld veranderen.",
+    "form": "innovatief",
+    "distractors": [
+      "contant",
+      "netto",
+      "bruto"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-recessie",
+    "nl": "Tijdens een recessie verliezen veel mensen hun baan.",
+    "form": "recessie",
+    "distractors": [
+      "grondstof",
+      "kostprijs",
+      "leverancier"
+    ],
+    "reviewed": false
   }
 ]
