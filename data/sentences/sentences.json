@@ -6957,5 +6957,555 @@
       "verdwalen"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-terugweg",
+    "nl": "Op de terugweg naar huis gaan wij tanken.",
+    "form": "terugweg",
+    "distractors": [
+      "bumper",
+      "accommodatie",
+      "botsing"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gordel",
+    "nl": "Doe in de auto altijd je gordel om.",
+    "form": "gordel",
+    "distractors": [
+      "caravan",
+      "spoorweg",
+      "omweg"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verdwalen",
+    "nl": "Zonder kaart kun je in dit bos verdwalen.",
+    "form": "verdwalen",
+    "distractors": [
+      "tanken",
+      "leasen",
+      "opstijgen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tankstation",
+    "nl": "Bij het tankstation koop ik benzine en koffie.",
+    "form": "tankstation",
+    "distractors": [
+      "fietspad",
+      "verblijf",
+      "wiel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-veerboot",
+    "nl": "De veerboot brengt ons over zee naar het eiland.",
+    "form": "veerboot",
+    "distractors": [
+      "kruising",
+      "bumper",
+      "omweg"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rugzak",
+    "nl": "Hij draagt zijn laptop in een rugzak naar school.",
+    "form": "rugzak",
+    "distractors": [
+      "omweg",
+      "kruising",
+      "terugreis"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-omweg",
+    "nl": "Door het ongeluk moeten wij een omweg maken.",
+    "form": "omweg",
+    "distractors": [
+      "truck",
+      "brommer",
+      "bumper"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bumper",
+    "nl": "De bumper van mijn auto is kapot.",
+    "form": "bumper",
+    "distractors": [
+      "omweg",
+      "terugweg",
+      "spoorweg"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-leasen",
+    "nl": "Bij mijn werk kan ik een auto leasen.",
+    "form": "leasen",
+    "distractors": [
+      "oversteken",
+      "opstijgen",
+      "instappen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verkeersbord",
+    "nl": "Op het verkeersbord staat hoe snel je mag rijden.",
+    "form": "verkeersbord",
+    "distractors": [
+      "zadel",
+      "wiel",
+      "verblijf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-brommer",
+    "nl": "Hij rijdt op een brommer zonder helm.",
+    "form": "brommer",
+    "distractors": [
+      "caravan",
+      "veerboot",
+      "accommodatie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-terugreis",
+    "nl": "De terugreis met de trein duurde vijf uur.",
+    "form": "terugreis",
+    "distractors": [
+      "bumper",
+      "scooter",
+      "truck"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-apparatuur",
+    "nl": "De apparatuur in dit ziekenhuis is erg duur.",
+    "form": "apparatuur",
+    "distractors": [
+      "hacker",
+      "volger",
+      "zoekmachine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opstarten",
+    "nl": "Mijn oude laptop wil niet meer opstarten.",
+    "form": "opstarten",
+    "distractors": [
+      "uitvinden",
+      "liken",
+      "aanmaken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-downloaden",
+    "nl": "Je kunt deze app gratis downloaden.",
+    "form": "downloaden",
+    "distractors": [
+      "opladen",
+      "afdrukken",
+      "vastlopen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-laden",
+    "nl": "Deze website heeft veel tijd nodig om te laden.",
+    "form": "laden",
+    "distractors": [
+      "gamen",
+      "liken",
+      "klikken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ontwikkelaar",
+    "nl": "De ontwikkelaar bouwt een nieuwe app voor de bank.",
+    "form": "ontwikkelaar",
+    "distractors": [
+      "storing",
+      "koptelefoon",
+      "accu"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kabel",
+    "nl": "Je hebt een lange kabel nodig voor de televisie.",
+    "form": "kabel",
+    "distractors": [
+      "storing",
+      "database",
+      "zoekmachine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-volger",
+    "nl": "Zij heeft een nieuwe volger op haar account.",
+    "form": "volger",
+    "distractors": [
+      "router",
+      "accu",
+      "kabel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-gamen",
+    "nl": "Mijn zoon wil elke avond met zijn vrienden gamen.",
+    "form": "gamen",
+    "distractors": [
+      "uitvinden",
+      "aanmaken",
+      "vastlopen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-klikken",
+    "nl": "Je moet op de groene knop klikken.",
+    "form": "klikken",
+    "distractors": [
+      "gamen",
+      "crashen",
+      "googelen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-chip",
+    "nl": "In elke telefoon zit een kleine chip.",
+    "form": "chip",
+    "distractors": [
+      "ontwikkelaar",
+      "volger",
+      "provider"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-accu",
+    "nl": "De accu van mijn elektrische fiets is leeg.",
+    "form": "accu",
+    "distractors": [
+      "browser",
+      "cookie",
+      "zoekmachine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-activeren",
+    "nl": "Je moet de nieuwe kaart activeren voor je betaalt.",
+    "form": "activeren",
+    "distractors": [
+      "streamen",
+      "herstarten",
+      "crashen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-beveiliging",
+    "nl": "Een goed wachtwoord is belangrijk voor de beveiliging.",
+    "form": "beveiliging",
+    "distractors": [
+      "accu",
+      "koptelefoon",
+      "uitvinding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-beveiligen",
+    "nl": "Je moet je laptop goed beveiligen tegen een hacker.",
+    "form": "beveiligen",
+    "distractors": [
+      "opladen",
+      "afdrukken",
+      "liken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-crashen",
+    "nl": "Als ik dit programma open, gaat mijn laptop crashen.",
+    "form": "crashen",
+    "distractors": [
+      "googelen",
+      "liken",
+      "uitvinden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-uitvinding",
+    "nl": "Het wiel is een heel oude uitvinding.",
+    "form": "uitvinding",
+    "distractors": [
+      "storing",
+      "handleiding",
+      "provider"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opladen",
+    "nl": "Ik moet mijn telefoon elke nacht opladen.",
+    "form": "opladen",
+    "distractors": [
+      "afdrukken",
+      "uitvinden",
+      "inloggen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-kopiëren",
+    "nl": "Je mag de tekst van een ander niet kopiëren.",
+    "form": "kopiëren",
+    "distractors": [
+      "opladen",
+      "herstarten",
+      "inloggen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-storing",
+    "nl": "Door een storing werkt het internet vandaag niet.",
+    "form": "storing",
+    "distractors": [
+      "volger",
+      "koptelefoon",
+      "handleiding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-microfoon",
+    "nl": "Spreek in de microfoon, dan horen wij je goed.",
+    "form": "microfoon",
+    "distractors": [
+      "router",
+      "handleiding",
+      "accu"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitvinden",
+    "nl": "Hij wil een auto uitvinden die kan vliegen.",
+    "form": "uitvinden",
+    "distractors": [
+      "inloggen",
+      "klikken",
+      "streamen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-database",
+    "nl": "Alle namen van onze klanten staan in een database.",
+    "form": "database",
+    "distractors": [
+      "chip",
+      "router",
+      "accu"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-toetsenbord",
+    "nl": "Ik typ op het toetsenbord van mijn laptop.",
+    "form": "toetsenbord",
+    "distractors": [
+      "account",
+      "wachtwoord",
+      "computerspel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wachtwoord",
+    "nl": "Ik ben het wachtwoord van mijn mail vergeten.",
+    "form": "wachtwoord",
+    "distractors": [
+      "toetsenbord",
+      "beeldscherm",
+      "computerspel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aanmaken",
+    "nl": "Voor deze app moet je een account aanmaken.",
+    "form": "aanmaken",
+    "distractors": [
+      "opladen",
+      "afdrukken",
+      "streamen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-draadloos",
+    "nl": "Mijn nieuwe koptelefoon is draadloos, zonder kabel.",
+    "form": "draadloos",
+    "distractors": [
+      "virtueel",
+      "schriftelijk",
+      "ondiep"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hacker",
+    "nl": "Een hacker wil mijn wachtwoord stelen.",
+    "form": "hacker",
+    "distractors": [
+      "router",
+      "handleiding",
+      "uitvinding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-virtueel",
+    "nl": "Op deze website kun je een virtueel museum bezoeken.",
+    "form": "virtueel",
+    "distractors": [
+      "draadloos",
+      "mondeling",
+      "contant"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-browser",
+    "nl": "Open de website in een andere browser.",
+    "form": "browser",
+    "distractors": [
+      "accu",
+      "microfoon",
+      "hacker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-herstarten",
+    "nl": "Als de computer vastloopt, moet je hem herstarten.",
+    "form": "herstarten",
+    "distractors": [
+      "liken",
+      "googelen",
+      "afdrukken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-filter",
+    "nl": "Met deze filter zie je alleen goedkope hotels.",
+    "form": "filter",
+    "distractors": [
+      "koptelefoon",
+      "microfoon",
+      "oplader"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stekker",
+    "nl": "Doe de stekker van de lamp in het stopcontact.",
+    "form": "stekker",
+    "distractors": [
+      "database",
+      "browser",
+      "zoekmachine"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afdrukken",
+    "nl": "Ik wil dit document afdrukken op papier.",
+    "form": "afdrukken",
+    "distractors": [
+      "opstarten",
+      "opladen",
+      "crashen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-programmeren",
+    "nl": "Zij wil leren programmeren om een app te maken.",
+    "form": "programmeren",
+    "distractors": [
+      "crashen",
+      "vastlopen",
+      "opladen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-beeldscherm",
+    "nl": "Deze film is mooier op een groot beeldscherm.",
+    "form": "beeldscherm",
+    "distractors": [
+      "toetsenbord",
+      "account",
+      "wachtwoord"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-elektronica",
+    "nl": "De elektronica van deze oude radio is kapot.",
+    "form": "elektronica",
+    "distractors": [
+      "cookie",
+      "hacker",
+      "provider"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-provider",
+    "nl": "Ik bel mijn provider omdat het internet niet werkt.",
+    "form": "provider",
+    "distractors": [
+      "chip",
+      "filter",
+      "uitvinding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wifi",
+    "nl": "Wat is het wachtwoord van de wifi?",
+    "form": "wifi",
+    "distractors": [
+      "koptelefoon",
+      "handleiding",
+      "uitvinding"
+    ],
+    "reviewed": false
   }
 ]
