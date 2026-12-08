@@ -2807,7 +2807,7 @@
     "distractors": [
       "gehoor",
       "gebit",
-      "verpleeghuis"
+      "hulpmiddel"
     ],
     "reviewed": false
   },
@@ -2838,9 +2838,9 @@
     "nl": "Ik vergeet veel, ik heb een slecht geheugen.",
     "form": "geheugen",
     "distractors": [
-      "gehoor",
-      "gebit",
-      "dieet"
+      "litteken",
+      "letsel",
+      "trauma"
     ],
     "reviewed": false
   },
@@ -2860,7 +2860,7 @@
     "nl": "Opa praat hard, want zijn gehoor is slecht.",
     "form": "gehoor",
     "distractors": [
-      "geheugen",
+      "dieet",
       "gebit",
       "litteken"
     ],
@@ -3069,7 +3069,7 @@
     "nl": "De chirurg doet morgen een kleine ingreep.",
     "form": "ingreep",
     "distractors": [
-      "heup",
+      "bacterie",
       "conditie",
       "dierenarts"
     ],
@@ -3267,7 +3267,7 @@
     "nl": "Ik heb al een week een vervelende hoest.",
     "form": "hoest",
     "distractors": [
-      "chirurg",
+      "dosis",
       "kliniek",
       "ambulance"
     ],
