@@ -4823,5 +4823,489 @@
       "essay"
     ],
     "reviewed": false
+  },
+  {
+    "word_id": "noun-komma",
+    "nl": "Zet een komma tussen deze twee woorden.",
+    "form": "komma",
+    "distractors": [
+      "hogeschool",
+      "vaardigheid",
+      "begeleiding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-tweetalig",
+    "nl": "Onze dochter groeit tweetalig op.",
+    "form": "tweetalig",
+    "distractors": [
+      "schriftelijk",
+      "mondeling",
+      "geslaagd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vragenlijst",
+    "nl": "Wil je deze vragenlijst voor ons invullen?",
+    "form": "vragenlijst",
+    "distractors": [
+      "concentratie",
+      "faculteit",
+      "leerkracht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-klaslokaal",
+    "nl": "In ons klaslokaal staan twintig tafels en stoelen.",
+    "form": "klaslokaal",
+    "distractors": [
+      "eindexamen",
+      "certificaat",
+      "werkwoord"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-alinea",
+    "nl": "Elke alinea van de tekst heeft vijf zinnen.",
+    "form": "alinea",
+    "distractors": [
+      "hoofdletter",
+      "grafiek",
+      "leerkracht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-scheikunde",
+    "nl": "Bij scheikunde leren wij over gas, metaal en zout.",
+    "form": "scheikunde",
+    "distractors": [
+      "psychologie",
+      "grammatica",
+      "spelling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-grammatica",
+    "nl": "De grammatica van deze taal heeft veel regels.",
+    "form": "grammatica",
+    "distractors": [
+      "biologie",
+      "campus",
+      "driehoek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-doorbraak",
+    "nl": "Het nieuwe medicijn is een doorbraak voor veel patiënten.",
+    "form": "doorbraak",
+    "distractors": [
+      "podcast",
+      "rubriek",
+      "verslaggever"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-actueel",
+    "nl": "Deze informatie is oud en niet meer actueel.",
+    "form": "actueel",
+    "distractors": [
+      "vermist",
+      "gewelddadig",
+      "telefonisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-magazine",
+    "nl": "Dit magazine verschijnt elke maand en kost vijf euro.",
+    "form": "magazine",
+    "distractors": [
+      "binnenland",
+      "schandaal",
+      "citaat"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dreiging",
+    "nl": "Door de dreiging blijft het station vandaag dicht.",
+    "form": "dreiging",
+    "distractors": [
+      "ondertitel",
+      "podcast",
+      "nieuwsbrief"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-column",
+    "nl": "Zij schrijft elke week een column voor de krant.",
+    "form": "column",
+    "distractors": [
+      "verslaggever",
+      "doorbraak",
+      "censuur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aankondiging",
+    "nl": "Heb je de aankondiging van het concert gelezen?",
+    "form": "aankondiging",
+    "distractors": [
+      "redacteur",
+      "soap",
+      "dreiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-ontploffen",
+    "nl": "Een fles met gas kan bij brand ontploffen.",
+    "form": "ontploffen",
+    "distractors": [
+      "citeren",
+      "evacueren",
+      "instorten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-binnenland",
+    "nl": "De krant heeft veel nieuws uit het binnenland.",
+    "form": "binnenland",
+    "distractors": [
+      "citaat",
+      "nepnieuws",
+      "stemrecht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-enquête",
+    "nl": "De gemeente houdt een enquête onder alle inwoners.",
+    "form": "enquête",
+    "distractors": [
+      "ondertitel",
+      "episode",
+      "redacteur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-instorten",
+    "nl": "Het oude gebouw kan elk moment instorten.",
+    "form": "instorten",
+    "distractors": [
+      "citeren",
+      "fluisteren",
+      "kletsen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-podcast",
+    "nl": "In de trein luister ik vaak naar een podcast.",
+    "form": "podcast",
+    "distractors": [
+      "ondertitel",
+      "nieuwsbrief",
+      "doorbraak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verslaggever",
+    "nl": "De verslaggever praat op straat met de inwoners.",
+    "form": "verslaggever",
+    "distractors": [
+      "aankondiging",
+      "enquête",
+      "episode"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schandaal",
+    "nl": "Klanten zijn boos over het schandaal bij de bank.",
+    "form": "schandaal",
+    "distractors": [
+      "binnenland",
+      "magazine",
+      "citaat"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ontploffing",
+    "nl": "Door de ontploffing zijn alle ramen kapot.",
+    "form": "ontploffing",
+    "distractors": [
+      "podcast",
+      "column",
+      "ondertitel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-citeren",
+    "nl": "In mijn essay wil ik deze schrijver citeren.",
+    "form": "citeren",
+    "distractors": [
+      "evacueren",
+      "ontploffen",
+      "instorten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-evacueren",
+    "nl": "De brandweer wil alle mensen uit het gebouw evacueren.",
+    "form": "evacueren",
+    "distractors": [
+      "citeren",
+      "ontploffen",
+      "instorten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-blog",
+    "nl": "Op haar blog schrijft zij over koken en reizen.",
+    "form": "blog",
+    "distractors": [
+      "doorbraak",
+      "enquête",
+      "ondertitel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rubriek",
+    "nl": "Ik lees in de krant altijd de rubriek sport.",
+    "form": "rubriek",
+    "distractors": [
+      "podcast",
+      "ondertitel",
+      "dreiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-episode",
+    "nl": "Elke episode van deze serie duurt een uur.",
+    "form": "episode",
+    "distractors": [
+      "verslaggever",
+      "nieuwsbrief",
+      "blog"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-citaat",
+    "nl": "Dit citaat komt uit een bekende roman.",
+    "form": "citaat",
+    "distractors": [
+      "magazine",
+      "schandaal",
+      "binnenland"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-censuur",
+    "nl": "Door de censuur kunnen journalisten niet vrij schrijven.",
+    "form": "censuur",
+    "distractors": [
+      "soap",
+      "episode",
+      "rubriek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-vermist",
+    "nl": "Onze poes is al drie dagen vermist.",
+    "form": "vermist",
+    "distractors": [
+      "actueel",
+      "schokkend",
+      "telefonisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-gewelddadig",
+    "nl": "Deze film is te gewelddadig voor kinderen.",
+    "form": "gewelddadig",
+    "distractors": [
+      "vermist",
+      "oneens",
+      "telefonisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-nepnieuws",
+    "nl": "Dit verhaal is niet waar, het is nepnieuws.",
+    "form": "nepnieuws",
+    "distractors": [
+      "binnenland",
+      "stemrecht",
+      "taalgebruik"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-soap",
+    "nl": "Mijn oma kijkt elke avond een soap.",
+    "form": "soap",
+    "distractors": [
+      "column",
+      "nieuwsbrief",
+      "enquête"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-schokkend",
+    "nl": "Het nieuws over de brand was schokkend.",
+    "form": "schokkend",
+    "distractors": [
+      "vermist",
+      "telefonisch",
+      "oneens"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ondertitel",
+    "nl": "Zonder ondertitel begrijp ik deze film niet.",
+    "form": "ondertitel",
+    "distractors": [
+      "rubriek",
+      "blog",
+      "doorbraak"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-nieuwsbrief",
+    "nl": "De school stuurt elke maand een nieuwsbrief aan ouders.",
+    "form": "nieuwsbrief",
+    "distractors": [
+      "soap",
+      "doorbraak",
+      "episode"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-racistisch",
+    "nl": "Die grap is racistisch en niet grappig.",
+    "form": "racistisch",
+    "distractors": [
+      "corrupt",
+      "vermist",
+      "telefonisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-onrust",
+    "nl": "De onrust in het land duurt al drie weken.",
+    "form": "onrust",
+    "distractors": [
+      "voedselbank",
+      "herkomst",
+      "lijsttrekker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-referendum",
+    "nl": "Het land houdt een referendum over de nieuwe regels.",
+    "form": "referendum",
+    "distractors": [
+      "buurland",
+      "raadslid",
+      "vooroordeel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-opvang",
+    "nl": "De gemeente zoekt opvang voor honderd nieuwkomers.",
+    "form": "opvang",
+    "distractors": [
+      "herkomst",
+      "corruptie",
+      "immigratie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-slavernij",
+    "nl": "Tijdens de slavernij waren veel mensen niet vrij.",
+    "form": "slavernij",
+    "distractors": [
+      "gelijkheid",
+      "solidariteit",
+      "voedselbank"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-herkomst",
+    "nl": "Op het pak staat de herkomst van het vlees.",
+    "form": "herkomst",
+    "distractors": [
+      "godsdienst",
+      "minderheid",
+      "solidariteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-raadslid",
+    "nl": "Het raadslid praat met inwoners over hun wijk.",
+    "form": "raadslid",
+    "distractors": [
+      "stembiljet",
+      "vooroordeel",
+      "stemrecht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-integreren",
+    "nl": "Nieuwkomers moeten in hun nieuwe land integreren.",
+    "form": "integreren",
+    "distractors": [
+      "aftreden",
+      "herdenken",
+      "emigreren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-corruptie",
+    "nl": "Geld vragen voor een paspoort is corruptie.",
+    "form": "corruptie",
+    "distractors": [
+      "solidariteit",
+      "immigratie",
+      "vooruitgang"
+    ],
+    "reviewed": false
   }
 ]
