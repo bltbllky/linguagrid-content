@@ -29,7 +29,7 @@ const deeplFile = flag('--deepl');
 const otherFile = flag('--other-findings');
 const hold = flag('--hold');
 if (args.length > 0 || !isReviewLanguage(lang) || !resultFile || !findingsFile || !deeplFile) throw new Error(USAGE);
-if (stage !== undefined && (stage !== 'sentences' || (lang !== 'tr' && lang !== 'en') || !pivotFile || !blindFile)) throw new Error(USAGE);
+if ((stage === undefined && (pivotFile !== undefined || blindFile !== undefined)) || (stage !== undefined && (stage !== 'sentences' || (lang !== 'tr' && lang !== 'en') || !pivotFile || !blindFile))) throw new Error(USAGE);
 
 const read = (f: string) => readFileSync(f, 'utf8');
 const common = {

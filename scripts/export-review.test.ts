@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
 import { partialEnglish, validContent } from './fixtures/valid.ts';
-import { exportReview, reviewColumns, sentenceBlindSheets, sentenceOwnerSheet } from './export-review.ts';
+import { exportReview, readIds, reviewColumns, sentenceBlindSheets, sentenceOwnerSheet } from './export-review.ts';
 import type { SentenceStage } from './sentence-stage.ts';
 
 describe('exportReview', () => {
@@ -100,6 +100,30 @@ describe('sentence sheets', () => {
       csv,
       'id,lang,dutch,turkish,english,decision\nnoun-huis,tr,Ik woon in een huis.,Bir evde oturuyorum.,I live in a house.,\n',
     );
+  });
+
+  it('with ids, both sentence sheets keep only those rows of the level (T-552)', () => {
+    const ids = new Set(['noun-huis']);
+    assert.equal(sentenceBlindSheets(stage, 'A1', 'tr', levelOf, ids).dutch, 'id,dutch\nnoun-huis,Ik woon in een huis.\n');
+    assert.match(sentenceOwnerSheet(stage, 'A1', levelOf, { tr: new Set(['noun-huis', 'noun-vergadering']) }, ids), /^id,lang,dutch,turkish,english,decision\nnoun-huis,tr,.*\n$/);
+    const other = new Set(['noun-vergadering']); // B1, not in level A1
+    assert.equal(sentenceBlindSheets(stage, 'A1', 'tr', levelOf, other).dutch, 'id,dutch\n');
+    assert.equal(sentenceBlindSheets(stage, 'A1', 'tr', levelOf, other).pivot, 'id,dutch,english\n');
+    assert.equal(sentenceOwnerSheet(stage, 'A1', levelOf, { tr: new Set(['noun-huis']) }, other), 'id,lang,dutch,turkish,english,decision\n');
+  });
+});
+
+describe('readIds (T-552)', () => {
+  it('reads the id column of a CSV, or one id per line without blank and # lines', () => {
+    assert.deepEqual([...readIds('id,class\na,b\nc,d\n')], ['a', 'c']);
+    assert.deepEqual([...readIds('a\n\n# note\nb\n')], ['a', 'b']);
+    assert.deepEqual([...readIds('\ufeffid,class\r\na,b\r\n')], ['a']);
+  });
+
+  it('throws on an empty text', () => {
+    assert.throws(() => readIds(''), /no ids/);
+    assert.throws(() => readIds('\n# only a note\n'), /no ids/);
+    assert.throws(() => readIds('id,class\n'), /no ids/);
   });
 });
 

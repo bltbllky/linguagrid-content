@@ -300,6 +300,13 @@ describe('releaseSentenceRows (T-551)', () => {
     assert.throws(() => releaseSentenceRows({ ...base, ...good, blindOut: csv('id,dutch', 'noun-a,nl') }), /Not a blind-pass output/);
   });
 
+  it('rejects a blind output that lists an id twice instead of letting the last one win', () => {
+    const base = { lang: 'tr' as const, result: csv(R_HEAD, resRow('noun-a')), findings: csv(F_HEAD, finding('noun-a')), deepl: deepl(['noun-a', 'tr', T]), stored: new Map([['noun-a', T]]) };
+    const good = outs('tr', { 'noun-a': T }, { 'noun-a': T });
+    assert.throws(() => releaseSentenceRows({ ...base, ...good, blindOut: good.blindOut + 'noun-a,nl,other\n' }), /duplicate id noun-a/);
+    assert.throws(() => releaseSentenceRows({ ...base, ...good, pivotOut: good.pivotOut + 'noun-a,nl,x,other\n' }), /duplicate id noun-a/);
+  });
+
   it('is idempotent and sends a released row back to FLAG when a reading changes', () => {
     const first = sent({});
     const rerun = (pivot: string) => sent({ result: first.result, findingsCsv: first.findings, pivot: { 'noun-a': pivot } });
