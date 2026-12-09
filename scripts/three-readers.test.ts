@@ -4,7 +4,7 @@ import { describe, it } from 'node:test';
 import { validContent } from './fixtures/valid.ts';
 import { applyRoundtrip } from './import-roundtrip.ts';
 import { parseCsv } from './import-review.ts';
-import { releaseRows } from './three-readers.ts';
+import { releaseRows, releaseSentenceRows } from './three-readers.ts';
 
 const SENTENCE = 'Released: three readers agree (ADR-019).';
 const TR_HEAD = 'id,dutch,en,tr_existing,tr_blind,class,reason,tr_blind_nl,class_nl,article_check,verdict';
@@ -208,5 +208,106 @@ describe('releaseRows for Ukrainian (T-425)', () => {
       deepl: deepl(['noun-munt', 'uk', 'мʼята']),
     });
     assert.deepEqual(o.released, ['noun-munt']);
+  });
+});
+
+describe('releaseSentenceRows (T-551)', () => {
+  const R_HEAD = 'id,class,class_nl,verdict';
+  const P_HEAD = (lang: 'tr' | 'en') => (lang === 'tr' ? 'id,dutch,english,tr_blind_pivot' : 'id,dutch,turkish,en_blind_pivot');
+  const T = 'Bu sert yatakta kötü uyuyorum.';
+  const resRow = (id: string, cls = 'match', clsNl = 'match', verdict = 'FLAG') => [id, cls, clsNl, verdict].join(',');
+  const outs = (lang: 'tr' | 'en', pivot: Record<string, string>, nl: Record<string, string>) => ({
+    pivotOut: csv(P_HEAD(lang), ...Object.entries(pivot).map(([id, t]) => [id, 'nl', 'x', t].map(q).join(','))),
+    blindOut: csv(`id,dutch,${lang}_blind_nl`, ...Object.entries(nl).map(([id, t]) => [id, 'nl', t].map(q).join(','))),
+  });
+  interface Opts {
+    lang?: 'tr' | 'en';
+    rows?: string[];
+    findings?: string[];
+    stored?: [string, string][];
+    pivot?: Record<string, string>;
+    nl?: Record<string, string>;
+    d?: [string, string, string][];
+    hold?: string[];
+    result?: string;
+    findingsCsv?: string;
+  }
+  function sent(o: Opts) {
+    const lang = o.lang ?? 'tr';
+    return releaseSentenceRows({
+      lang,
+      result: o.result ?? csv(R_HEAD, ...(o.rows ?? [resRow('noun-a')])),
+      findings: o.findingsCsv ?? csv(F_HEAD, ...(o.findings ?? [finding('noun-a')])),
+      deepl: deepl(...(o.d ?? [['noun-a', lang, T]])),
+      stored: new Map(o.stored ?? [['noun-a', T]]),
+      ...outs(lang, o.pivot ?? { 'noun-a': T }, o.nl ?? { 'noun-a': T }),
+      hold: o.hold,
+    });
+  }
+  const verdictOf = (o: ReturnType<typeof sent>) => cols(o, 'noun-a');
+
+  it('releases a tr FLAG row on the four-column sheet and keeps the column order', () => {
+    const o = sent({});
+    const c = verdictOf(o);
+    assert.deepEqual([c.verdict, c.deepl_same, c.deepl], ['OK', 'yes', T]);
+    assert.deepEqual(out(o)[0], ['id', 'class', 'class_nl', 'verdict', 'deepl', 'deepl_same']);
+    assert.deepEqual(o.released, ['noun-a']);
+    assert.ok(parseCsv(o.findings)[1][5].endsWith(SENTENCE));
+    const crlf = sent({ result: csv(R_HEAD, resRow('noun-a')).replaceAll('\n', '\r\n') });
+    assert.deepEqual(crlf.released, ['noun-a']);
+  });
+
+  it('releases an en row with the findings field text, and needs no article check for a noun id', () => {
+    const e = 'I sleep badly.';
+    const o = sent({ lang: 'en', stored: [['noun-a', e]], pivot: { 'noun-a': e }, nl: { 'noun-a': e }, d: [['noun-a', 'en', e]] });
+    assert.deepEqual(o.released, ['noun-a']);
+    assert.deepEqual(sent({}).released, ['noun-a']);
+  });
+
+  it('holds a row whose pivot reading differs and sets it to FLAG', () => {
+    const o = sent({ pivot: { 'noun-a': 'Farklı bir cümle.' } });
+    const c = verdictOf(o);
+    assert.deepEqual([c.verdict, c.deepl_same], ['FLAG', 'no']);
+    assert.deepEqual(o.held, [{ id: 'noun-a', why: 'differ' }]);
+  });
+
+  it('holds for class, severity, not-text and hold', () => {
+    assert.deepEqual(sent({ rows: [resRow('noun-a', 'close')] }).held, [{ id: 'noun-a', why: 'class' }]);
+    assert.deepEqual(sent({ findings: [finding('noun-a', 'text', 'x', 'style')] }).held, [{ id: 'noun-a', why: 'severity' }]);
+    assert.deepEqual(sent({ findings: [finding('noun-a'), finding('noun-a')] }).held, [{ id: 'noun-a', why: 'not-text' }]);
+    assert.deepEqual(sent({ hold: ['noun-a'] }).held, [{ id: 'noun-a', why: 'hold' }]);
+  });
+
+  it('leaves a plain OK row alone', () => {
+    const o = sent({ rows: [resRow('noun-a', 'match', 'match', 'OK')], findings: [] });
+    const c = verdictOf(o);
+    assert.deepEqual([c.verdict, c.deepl], ['OK', '']);
+    assert.deepEqual(o.released, []);
+  });
+
+  it('holds no-reading when the stored text, the pivot or the blind reading is missing', () => {
+    for (const o of [sent({ stored: [] }), sent({ pivot: {} }), sent({ nl: {} })]) {
+      assert.deepEqual(o.held, [{ id: 'noun-a', why: 'no-reading' }]);
+      assert.deepEqual(o.released, []);
+      assert.equal(verdictOf(o).verdict, 'FLAG');
+    }
+  });
+
+  it('rejects a blind output without its column', () => {
+    const base = { lang: 'tr' as const, result: csv(R_HEAD, resRow('noun-a')), findings: csv(F_HEAD, finding('noun-a')), deepl: deepl(['noun-a', 'tr', T]), stored: new Map([['noun-a', T]]) };
+    const good = outs('tr', { 'noun-a': T }, { 'noun-a': T });
+    assert.throws(() => releaseSentenceRows({ ...base, ...good, pivotOut: csv('id,dutch,english', 'noun-a,nl,x') }), /Not a blind-pass output/);
+    assert.throws(() => releaseSentenceRows({ ...base, ...good, blindOut: csv('id,dutch', 'noun-a,nl') }), /Not a blind-pass output/);
+  });
+
+  it('is idempotent and sends a released row back to FLAG when a reading changes', () => {
+    const first = sent({});
+    const rerun = (pivot: string) => sent({ result: first.result, findingsCsv: first.findings, pivot: { 'noun-a': pivot } });
+    const again = rerun(T);
+    assert.equal(again.result, first.result);
+    assert.equal(again.findings, first.findings);
+    const changed = rerun('Farklı bir cümle.');
+    assert.equal(verdictOf(changed).verdict, 'FLAG');
+    assert.ok(!parseCsv(changed.findings)[1][5].includes(SENTENCE));
   });
 });

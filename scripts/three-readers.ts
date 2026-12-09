@@ -40,11 +40,22 @@ function table(text: string): { header: string[]; rows: string[][] } {
  * classes `match`, is released (`OK`) when the current text, both blind readings and the DeepL reading agree.
  */
 export function releaseRows(input: ReleaseInput): ReleaseOutput {
+  return release(input, { field: COLUMNS[input.lang].field, article: input.lang === 'tr', sentence: false });
+}
+
+interface Mode {
+  field: string;
+  article: boolean;
+  /** A row without a stored text or a blind reading is held `no-reading` before any other check. */
+  sentence: boolean;
+}
+
+function release(input: ReleaseInput, mode: Mode): ReleaseOutput {
   const { lang } = input;
   const col = COLUMNS[lang];
   const res = table(input.result);
   const need = ['id', 'verdict', 'class', 'class_nl', col.current, col.pivot, col.blind];
-  if (lang === 'tr') need.push('article_check');
+  if (mode.article) need.push('article_check');
   if (need.some((c) => !res.header.includes(c))) {
     throw new Error(`Not a round-trip sheet; expected columns ${need.join(', ')}`);
   }
@@ -111,12 +122,13 @@ export function releaseRows(input: ReleaseInput): ReleaseOutput {
   });
 
   function ineligible(id: string, found: string[][], r: string[]): string | undefined {
+    if (mode.sentence && [col.current, col.pivot, col.blind].some((c) => r[at(c)].trim() === '')) return 'no-reading';
     const [one] = found;
-    if (found.length !== 1 || one[f('field')].trim() !== col.field) return 'not-text';
+    if (found.length !== 1 || one[f('field')].trim() !== mode.field) return 'not-text';
     if (one[f('severity')].trim() !== 'unsure') return 'severity';
     if (/^remove/i.test(one[f('suggestion')].trim())) return 'removal';
     if (r[at('class')].trim() !== 'match' || r[at('class_nl')].trim() !== 'match') return 'class';
-    if (lang === 'tr' && id.startsWith('noun-') && r[at('article_check')].trim() !== 'match') return 'article';
+    if (mode.article && id.startsWith('noun-') && r[at('article_check')].trim() !== 'match') return 'article';
     if (hold.has(id)) return 'hold';
     if (other.has(id)) return 'shared';
     return undefined;
@@ -131,4 +143,56 @@ export function releaseRows(input: ReleaseInput): ReleaseOutput {
   });
 
   return { result: toCsv([header, ...rows]), findings: toCsv([fin.header, ...findings]), released, held, counts };
+}
+
+export interface SentenceReleaseInput {
+  lang: 'tr' | 'en';
+  /** The sentence result sheet: `id,class,class_nl,verdict`, verdict `OK` or `FLAG`. */
+  result: string;
+  findings: string;
+  deepl: string;
+  /** Word id to the stored sentence text of `lang`. */
+  stored: ReadonlyMap<string, string>;
+  pivotOut: string;
+  blindOut: string;
+  otherFindings?: string;
+  hold?: string[];
+}
+
+/** The reading of each id from a blind-pass output; `column` must exist. */
+function readings(text: string, column: string): Map<string, string> {
+  const t = table(text);
+  if (!t.header.includes('id') || !t.header.includes(column)) throw new Error(`Not a blind-pass output; expected columns id, ${column}`);
+  return new Map(t.rows.map((r) => [r[t.header.indexOf('id')], r[t.header.indexOf(column)] ?? '']));
+}
+
+/**
+ * The sentence flow of ADR-019 (rows are sentences, so no article check and the findings field is `text`): the short
+ * result sheet is widened in memory to the round-trip shape, released by the shared rules, and narrowed again.
+ */
+export function releaseSentenceRows(input: SentenceReleaseInput): ReleaseOutput {
+  const { lang } = input;
+  const col = COLUMNS[lang];
+  const pivot = readings(input.pivotOut, `${lang}_blind_pivot`);
+  const blind = readings(input.blindOut, `${lang}_blind_nl`);
+  const res = table(input.result);
+  for (const c of ['id', 'class', 'class_nl', 'verdict']) {
+    if (!res.header.includes(c)) throw new Error('Not a sentence result sheet; expected columns id, class, class_nl, verdict');
+  }
+  const extra = [col.current, col.pivot, col.blind, 'article_check'];
+  const idAt = res.header.indexOf('id');
+  const verdictAt = res.header.indexOf('verdict');
+  const wide = res.rows.map((row) => {
+    const r = Array.from({ length: res.header.length }, (_, i) => row[i] ?? '');
+    const id = r[idAt];
+    if (r[verdictAt].trim() === 'FLAG') r[verdictAt] = 'owner';
+    return [...r, input.stored.get(id) ?? '', pivot.get(id) ?? '', blind.get(id) ?? '', 'match'];
+  });
+  const out = release({ ...input, result: toCsv([[...res.header, ...extra], ...wide]) }, { field: 'text', article: false, sentence: true });
+
+  const back = table(out.result);
+  const keep = back.header.map((c, i) => i).filter((i) => !extra.includes(back.header[i]));
+  const vAt = back.header.indexOf('verdict');
+  const rows = back.rows.map((r) => keep.map((i) => (i === vAt && r[i] === 'owner' ? 'FLAG' : r[i])));
+  return { ...out, result: toCsv([keep.map((i) => back.header[i]), ...rows]) };
 }
