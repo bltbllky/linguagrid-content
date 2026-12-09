@@ -3,8 +3,10 @@
 ## Earlier releases (NT2Lex)
 
 Content releases 1 and 2 contained words, parts of speech and CEFR levels derived from NT2Lex (Tack, François, Desmet & Fairon, 2018;
-https://cental.uclouvain.be/nt2lex/), shared under CC BY-NC-SA 4.0. From content release 3 (US-023, ADR-022) no file in this repository
-and no release holds NT2Lex data; `data/words.json` is empty.
+https://cental.uclouvain.be/nt2lex/), shared under CC BY-NC-SA 4.0. The folders of these two releases (`release/1/`, `release/2/`; about 1,000 NT2Lex-derived words each in
+`words.json`) are still kept in this repository, under the same licence (CC BY-NC-SA 4.0) and with the attribution above. Since content
+release 3 (US-023, ADR-022) no release (`release/3/` and later) and no current data file holds NT2Lex data: `data/words.json` is empty and
+`data/words-own.json` has none.
 
 ## LinguaGrid annotations and translations — `data/annotations.json`, `data/categories.json`, `data/translations/*.json`, `data/words-own.json`, `data/b2/*`
 
