@@ -109,7 +109,7 @@ export function drawSentenceSpotCheck(
 
 /** The ids with verdict OK of a result sheet (`id,...,verdict`), in file order. */
 export function resultOkIds(csv: string): string[] {
-  const [header, ...rows] = parseCsv(csv).filter((r) => r.some((f) => f !== ''));
+  const [header, ...rows] = parseCsv(csv.replace(/^\uFEFF/, '')).filter((r) => r.some((f) => f !== ''));
   const id = header ? header.indexOf('id') : -1;
   const verdict = header ? header.indexOf('verdict') : -1;
   if (id < 0 || verdict < 0) throw new Error('result sheet has no verdict column');

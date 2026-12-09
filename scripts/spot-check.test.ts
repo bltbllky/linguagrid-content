@@ -134,6 +134,10 @@ test('resultOkIds keeps the OK rows of a result sheet, in file order', () => {
   assert.throws(() => resultOkIds('id,class\na,match\n'), /no verdict column/);
 });
 
+test('resultOkIds ignores a BOM at the start of the sheet', () => {
+  assert.deepEqual(resultOkIds('\uFEFFid,class,class_nl,verdict\na,match,match,OK\nb,close,match,FLAG\n'), ['a']);
+});
+
 test('drawSentenceSpotCheckFromResult draws 20 then 30 from the OK rows, stable for a seed, same size rules', () => {
   const csv = resultCsv(100); // 80 OK rows
   const a = drawSentenceSpotCheckFromResult(csv, 20261204);

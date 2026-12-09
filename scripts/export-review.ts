@@ -1,4 +1,5 @@
 import type { Content } from './validate.ts';
+import { parseCsv } from './import-review.ts';
 import type { SentenceStage } from './sentence-stage.ts';
 
 export const REVIEW_COLUMNS = ['id', 'dutch', 'article', 'turkish', 'category', 'decision'] as const;
@@ -48,11 +49,17 @@ const csvOf = (rows: string[][]) => rows.map((row) => row.map(quote).join(',')).
  * The two blind-pass sheets of ADR-012 for the sentences of one level and language: `dutch` (the Dutch sentence only) and `pivot`
  * (the Dutch sentence and the other language's text: English for Turkish, Turkish for English). The text under test is never in them.
  */
-export function sentenceBlindSheets(stage: SentenceStage, level: string, lang: string, levelOf: (wordId: string) => string | undefined) {
+export function sentenceBlindSheets(
+  stage: SentenceStage,
+  level: string,
+  lang: string,
+  levelOf: (wordId: string) => string | undefined,
+  ids?: ReadonlySet<string>,
+) {
   const pivot = PIVOT[lang];
   if (!pivot) throw new Error(`No pivot language for ${lang}`);
   const pivotText = new Map((stage.translations[pivot.lang] ?? []).map((t) => [t.word_id, t.text]));
-  const rows = stage.rows.filter((r) => levelOf(r.word_id) === level.toUpperCase());
+  const rows = stage.rows.filter((r) => levelOf(r.word_id) === level.toUpperCase() && (!ids || ids.has(r.word_id)));
   return {
     dutch: csvOf([['id', 'dutch'], ...rows.map((r) => [r.word_id, r.nl])]),
     pivot: csvOf([['id', 'dutch', pivot.column], ...rows.map((r) => [r.word_id, r.nl, pivotText.get(r.word_id) ?? ''])]),
@@ -65,12 +72,36 @@ export function sentenceOwnerSheet(
   level: string,
   levelOf: (wordId: string) => string | undefined,
   flagged: Record<string, ReadonlySet<string>>,
+  ids?: ReadonlySet<string>,
 ): string {
   const text = (lang: string, id: string) => (stage.translations[lang] ?? []).find((t) => t.word_id === id)?.text ?? '';
-  const rows = Object.entries(flagged).flatMap(([lang, ids]) =>
+  const rows = Object.entries(flagged).flatMap(([lang, fl]) =>
     stage.rows
-      .filter((r) => ids.has(r.word_id) && levelOf(r.word_id) === level.toUpperCase())
+      .filter((r) => fl.has(r.word_id) && levelOf(r.word_id) === level.toUpperCase() && (!ids || ids.has(r.word_id)))
       .map((r) => [r.word_id, lang, r.nl, text('tr', r.word_id), text('en', r.word_id), '']),
   );
   return csvOf([['id', 'lang', 'dutch', 'turkish', 'english', 'decision'], ...rows]);
+}
+
+/** The word ids of a batch file: the `id` column of a CSV with an `id` header, otherwise one id per line (blank and `#` lines skipped). */
+export function readIds(text: string): Set<string> {
+  const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/);
+  const first = lines.find((l) => l.trim() !== '' && !l.startsWith('#')) ?? '';
+  const header = first.includes(',') ? parseCsv(first)[0] : [];
+  const at = header.indexOf('id');
+  const found =
+    at >= 0
+      ? parseCsv(text.replace(/^\uFEFF/, ''))
+          .filter((r) => r.some((f) => f !== ''))
+          .slice(1)
+          .map((r) => (r[at] ?? '').trim())
+      : lines.map((l) => l.trim()).filter((l) => l !== '' && !l.startsWith('#'));
+  const ids = new Set(found.filter(Boolean));
+  if (ids.size === 0) throw new Error('no ids');
+  return ids;
+}
+
+/** `--ids` writes a subset, so it must name a batch: without one the files would overwrite the whole-level sheets. */
+export function requireBatchForIds(idsFile: string | undefined, batch: string | undefined): void {
+  if (idsFile !== undefined && batch === undefined) throw new Error('--ids needs --batch (a subset must not overwrite the level sheets)');
 }

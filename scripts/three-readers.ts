@@ -163,7 +163,13 @@ export interface SentenceReleaseInput {
 function readings(text: string, column: string): Map<string, string> {
   const t = table(text);
   if (!t.header.includes('id') || !t.header.includes(column)) throw new Error(`Not a blind-pass output; expected columns id, ${column}`);
-  return new Map(t.rows.map((r) => [r[t.header.indexOf('id')], r[t.header.indexOf(column)] ?? '']));
+  const at = t.header.indexOf('id');
+  const seen = new Map<string, string>();
+  for (const r of t.rows) {
+    if (seen.has(r[at])) throw new Error(`Blind-pass output has a duplicate id ${r[at]} (${column})`);
+    seen.set(r[at], r[t.header.indexOf(column)] ?? '');
+  }
+  return seen;
 }
 
 /**
