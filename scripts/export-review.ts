@@ -100,3 +100,8 @@ export function readIds(text: string): Set<string> {
   if (ids.size === 0) throw new Error('no ids');
   return ids;
 }
+
+/** `--ids` writes a subset, so it must name a batch: without one the files would overwrite the whole-level sheets. */
+export function requireBatchForIds(idsFile: string | undefined, batch: string | undefined): void {
+  if (idsFile !== undefined && batch === undefined) throw new Error('--ids needs --batch (a subset must not overwrite the level sheets)');
+}

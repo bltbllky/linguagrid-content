@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
 import { partialEnglish, validContent } from './fixtures/valid.ts';
-import { exportReview, readIds, reviewColumns, sentenceBlindSheets, sentenceOwnerSheet } from './export-review.ts';
+import { exportReview, readIds, requireBatchForIds, reviewColumns, sentenceBlindSheets, sentenceOwnerSheet } from './export-review.ts';
 import type { SentenceStage } from './sentence-stage.ts';
 
 describe('exportReview', () => {
@@ -114,6 +114,12 @@ describe('sentence sheets', () => {
 });
 
 describe('readIds (T-552)', () => {
+  it('requires --batch with --ids', () => {
+    assert.throws(() => requireBatchForIds('ids.txt', undefined), /--ids needs --batch/);
+    requireBatchForIds('ids.txt', 'b1b');
+    requireBatchForIds(undefined, undefined);
+  });
+
   it('reads the id column of a CSV, or one id per line without blank and # lines', () => {
     assert.deepEqual([...readIds('id,class\na,b\nc,d\n')], ['a', 'c']);
     assert.deepEqual([...readIds('a\n\n# note\nb\n')], ['a', 'b']);

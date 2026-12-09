@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { exportReview, readIds, sentenceBlindSheets, sentenceOwnerSheet } from '../export-review.ts';
+import { exportReview, readIds, requireBatchForIds, sentenceBlindSheets, sentenceOwnerSheet } from '../export-review.ts';
 import { parseCsv } from '../import-review.ts';
 import { loadSentenceStage } from '../sentence-stage.ts';
 import { STAGES, mergeStage, takeStage } from '../stage.ts';
@@ -32,6 +32,7 @@ if (args[args.indexOf('--stage') + 1] === 'sentences') {
   const batchArg = take('--batch');
   const idsFile = take('--ids');
   const only = take('--only');
+  requireBatchForIds(idsFile, batchArg);
   if (only !== undefined && only !== 'blind' && only !== 'owner') throw new Error(SENTENCE_USAGE);
   if (only === 'owner' && Object.keys(results).length === 0) throw new Error(`--only owner needs --result\n${SENTENCE_USAGE}`);
   const level = (args[0] ?? 'A1').toUpperCase();
