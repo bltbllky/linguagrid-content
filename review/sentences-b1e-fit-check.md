@@ -63,3 +63,60 @@ Rows read with care and left OK (the hardest questions of the batch):
    `noun-haat`, `noun-frustratie`; every distractor is a count or abstract noun that cannot stand there.
 4. `noun-tatoeage` postzegel: "a big stamp on his arm" is a hand stamp in English, but `postzegel` is only a postage
    stamp; OK.
+
+## Independent fit check (2026-12-11)
+
+By a content-editor run that wrote none of the rows (Opus, PM item T-483e), on the data as committed in `2c9f11f` (after the
+writer's 14 replacements). Same scale as above and as `data/sentences/README.md` "Distractor fit check". All 149 rows (447
+distractors) were read in their frame with the Dutch sentence, the en text and the level, article and category of every
+distractor (dumped from `data/words-own.json` and `data/annotations.json`).
+
+| Result | Distractors |
+|---|---|
+| FIT | 0 |
+| WEAK | 6 (5 rows) |
+| OK | 441 |
+| Wrong level, part of speech or article | 0 |
+| Sentences changed | 0 |
+| `cloze: false` added | 0 |
+
+WEAK (6), each replaced in `data/sentences/sentences.json` (same part of speech and article, B1, at most 7 uses over the B1
+rows after the change):
+- A bare role noun that makes sense (1): `noun-vrijgezel` kleuter. Dutch puts stage and role nouns bare after "zijn" ("hij
+  is nog student"), so "Mijn broer is nog kleuter, hij heeft geen vriendin" is a sensible sentence about a little brother.
+- Sensible meaning, only the preposition excludes it (2): `noun-hekel` passie ("a passion for rain"; only "aan" instead of
+  "voor" rules it out); `adj-geliefd` loyaal ("this teacher is very loyal to the pupils").
+- A likely second reading (2): `noun-saus` borrel (`een borrel` is also "a drink", so "Wil je borrel bij je vlees?" reads
+  as "a drink with your meat"; only the missing article rules it out); `adj-geliefd` romantisch (the writer's own
+  replacement for `spontaan`: "erg romantisch bij de leerlingen" reads as a teacher romantic with pupils, the same "with
+  the pupils" reading the writer flagged, and a touchy one).
+- A same-kind word a learner could defend (1): `verb-opgroeien` flirten (the writer's replacement for `daten`; "Kinderen
+  moeten veilig kunnen flirten" has the same online-safety reading the writer flagged for `daten`).
+
+| word_id | replaced | new | uses after (B1) |
+|---|---|---|---|
+| noun-vrijgezel | kleuter | kennismaking | 3 |
+| noun-hekel | passie | stilte | 6 |
+| adj-geliefd | romantisch, loyaal | onbeperkt, houdbaar (consumer-shopping, food-cooking) | 3, 5 |
+| noun-saus | borrel | airfryer | 4 |
+| verb-opgroeien | flirten | vergeven | 5 |
+
+`adj-geliefd` now has two borrowed adjectives: every feelings adjective of the field can describe a teacher ("erg oprecht /
+slordig / wreed bij de leerlingen"), so a clean set needs adjectives that cannot. Clean but easy; not a `cloze: false`
+candidate (the frame and `benieuwd` stay a fair question).
+
+Agreed with the writer's check (left OK after a second look):
+1. The writer's 14 replacements other than the two above are clean in their frames.
+2. Same-kind sets against a stated fact (question (d) of the owner notes): the in-law and generation definitions, the age
+   frames (`kleuter`, `puber`, `peuter`, `grootouder`), `plagen` pesten, `romantisch` somber, vijandig, gemeen,
+   `boekhandel` bouwmarkt and `bouwmarkt` boekhandel (a dictionary, paint and wood). Same position as the owner's batch 2
+   to 4 rulings.
+3. Frames where only a preposition or object marker separates the distractor but the meaning is nonsense, so OK:
+   `terugbrengen` afhalen ("naar de winkel"), `smeren` mengen ("op mijn brood"), `mengsel` deksel ("in een warme pan"),
+   `benieuwd` stoer ("naar").
+4. Sentences: all 149 read as natural B1 Dutch in the word's B1 sense (`exclusief` "excluding", `ontvangst` "receipt",
+   `trakteren` "to treat", `stoer` "cool-looking"). "Hij vertelt niet de waarheid" (`bedriegen`) is a common spoken order
+   ("de waarheid niet" is the neutral one); left as is.
+5. Sensitive and touchy rules (owner 2026-12-04 and the batch 2 to 4 decisions of 2026-12-11): `noun-uitvaart` skipped
+   under the same reading the owner kept; the 11 touchy words of question (b) have neutral sentences and none names a
+   victim. No other word of the range needs a skip.
