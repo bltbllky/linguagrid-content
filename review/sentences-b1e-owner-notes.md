@@ -102,3 +102,14 @@ fit checks left them OK. **Recommended: keep them**, as the owner ruled for batc
 ## Owner time
 About 20 minutes: 8 decision rows (about 5), 40 spot-check rows (20 per language, about 12) and the four questions
 (about 3).
+
+## Owner decisions (2026-12-11)
+Owner 2026-12-11 22:00 via coordinator: "ikisi de onay" (all proposed decisions accepted; the second item of that answer,
+three word-gloss changes, is handled outside this task).
+- Owner sheet: each `decision` holds the finding's suggested text (tr 5, en 3); imported with `import-review` (corrected
+  tr 5, en 3, pending 0), then `import-roundtrip` accepted tr 144 and en 146 (human rows overwritten: 0).
+- Spot check (seed 20261211): the 20 tr and 20 en ids accepted, 0 errors (tallied).
+- (a) `noun-uitvaart` stays skipped. (b) All 11 touchy words kept as written. (c) No `cloze: false`. (d) The same-kind
+  distractor sets stay as both fit checks left them.
+- Follow-up outside this task: the word glosses of `balie`, `mixen`, `airfryer`, `bedriegen`, `uitlachen` (tr) and
+  `stoer`, `knuffelen`, `hekel` (en) may need the same look (`data/translations/`, not touched here).

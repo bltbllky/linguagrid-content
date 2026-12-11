@@ -3506,746 +3506,895 @@
   {
     "word_id": "verb-scannen",
     "text": "Bu formu tarayıp bana e-postayla gönderebilir misin?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-computerspel",
     "text": "Erkek kardeşim her akşam bir bilgisayar oyunu oynuyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-cookie",
     "text": "Bu web sitesi bilgisayarına bir çerez kaydediyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zoekmachine",
     "text": "Bir arama motoruyla hızlıca bilgi bulursun.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-uploaden",
     "text": "Videoyu yarın internete yükleyebilir misin?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-liken",
     "text": "Birçok kişi köpeğimin fotoğrafını beğeniyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-oplader",
     "text": "Telefonumun şarj aletini unuttum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-vastlopen",
     "text": "Eski dizüstü bilgisayarım sürekli donuyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-googelen",
     "text": "Bu kelimeyi anlamıyorum, Google'da arayacağım.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-streamen",
     "text": "Evde internetten bir film izleyebiliriz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-ruilen",
     "text": "Bu pantolon çok küçük, değiştirebilir miyim?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mode",
     "text": "Bu renk şu an çok moda.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-terugbrengen",
     "text": "Lambayı mağazaya geri götürmem gerekiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-annuleren",
     "text": "Hastayım, bu yüzden randevuyu iptal etmem gerekiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-korting",
     "text": "Bugün tüm ayakkabılarda indirim var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-shirt",
     "text": "Bugün beyaz bir tişört giyiyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-exclusief",
     "text": "Fiyata yiyecek ve içecek dahil değil.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ontvangst",
     "text": "Paketi teslim aldıktan sonra faturayı ödersin.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-lidmaatschap",
     "text": "Spor salonu üyeliğim çok paraya mal oluyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-levering",
     "text": "Yeni kanepenin teslimatı iki hafta sürüyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-garantie",
     "text": "Bu telefonun iki yıl garantisi var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-winkelier",
     "text": "Dükkân sahibi yardıma ihtiyacım olup olmadığını soruyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ketting",
     "text": "Boynunda bir kolye takıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-veiling",
     "text": "Açık artırmada eski tablolar satın alıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-knoop",
     "text": "Ceketimin bir düğmesi eksik.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-catalogus",
     "text": "Katalogda tüm yeni mobilyalar var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verzenden",
     "text": "Mağaza paketini yarın kargoya verebilir.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zeep",
     "text": "Ellerini su ve sabunla yıka.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-levensduur",
     "text": "İyi bir bisikletin kullanım ömrü uzundur.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-reparatie",
     "text": "Bisikletimin tamiri yirmi euro tutuyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mouw",
     "text": "Kazağımın kolu çok uzun.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-terugsturen",
     "text": "Ayakkabılar ayağına olmazsa onları geri gönderebilirsin.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-assortiment",
     "text": "Bu mağazada geniş bir ayakkabı çeşidi var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-sieraad",
     "text": "Annem doğum gününde hediye olarak güzel bir takı alıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-postzegel",
     "text": "Mektubun üzerine pul yapıştırman gerekiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-voordelig",
     "text": "Bu mağazada fiyatlar hesaplı.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-boekhandel",
     "text": "Kitabevinden bir sözlük alıyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-afhalen",
     "text": "Siparişin hazır, şimdi gidip alabilirsin.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-onbeperkt",
     "text": "Bu abonelikle sınırsız konuşabilirsin.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-etiket",
     "text": "Fiyat etiketin üzerinde yazıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-balie",
-    "text": "Anahtarınızı danışma masasından alırsınız.",
-    "reviewed": false
+    "text": "Anahtarınızı resepsiyondan alırsınız.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-karton",
     "text": "Bu kutu kalın kartondan.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-luxueus",
     "text": "Lüks bir otelde kalıyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wachtrij",
     "text": "Kasada uzun bir kuyruk var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-winkelketen",
     "text": "Bu mağaza zincirinin yüzden fazla mağazası var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kapsel",
     "text": "Kuaför bana yeni bir saç modeli yapıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-inbegrepen",
     "text": "Kahvaltı fiyata dahil.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opsturen",
     "text": "Mektubu benim için postalayabilir misin?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kledingstuk",
     "text": "Mont sıcak bir kıyafettir.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-terugkrijgen",
     "text": "Lamba bozuk, paramı geri almak istiyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-katoen",
     "text": "Bu tişört pamuklu.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-tatoeage",
     "text": "Kolunda büyük bir dövme var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-peperduur",
     "text": "Bu saat bin euro, çok pahalı.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-brochure",
     "text": "Bu broşürde gezi hakkında bilgi var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bouwmarkt",
     "text": "Yapı marketten boya ve tahta alıyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bezorger",
     "text": "Kurye paketi evime getiriyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-toiletpapier",
     "text": "Banyoda hiç tuvalet kâğıdı kalmadı.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-vrijblijvend",
     "text": "Bu ürünü hiçbir yükümlülük olmadan bir hafta deneyebilirsin.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-parfum",
     "text": "Bu parfüm çiçek kokuyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-reservering",
     "text": "İki kişilik bir rezervasyonum var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-afzender",
     "text": "Bu paketi gönderen kim?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-mengen",
     "text": "Unu ve sütü iyice karıştırman gerekiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-proeven",
     "text": "Bu çorbanın tadına bakmak ister misin?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-gevuld",
     "text": "Bu ekmeğin içi peynirle dolu.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voeding",
     "text": "Sağlıklı beslenme çocuklar için önemlidir.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-eiwit",
     "text": "Et ve balıkta çok protein var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-graan",
     "text": "Ekmek tahıldan yapılır.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-bitter",
     "text": "Şekersiz bu kahve çok acı.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-plukken",
     "text": "Sonbaharda burada elma toplayabilirsin.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-menu",
     "text": "Restoranda bize menüyü veriyorlar.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-mixen",
-    "text": "Çorbayı tencerede mikserle karıştıracağım.",
-    "reviewed": false
+    "text": "Çorbayı tencerede blenderdan geçireceğim.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-mengsel",
     "text": "Karışımı sıcak bir tavaya koy.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-schillen",
     "text": "Pişirmeden önce patatesleri soyman gerekiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-pittig",
     "text": "Bu çorba acılı, içinde biber var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-houdbaar",
     "text": "Bu süt gelecek haftaya kadar bozulmaz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diner",
     "text": "Cumartesi on misafir için bir akşam yemeği veriyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-saus",
     "text": "Etinin yanına sos ister misin?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mosterd",
     "text": "Bu sosisin yanında hardal yemeyi severim.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-portie",
     "text": "Küçük bir porsiyon pilav istiyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-vegetarisch",
     "text": "Kız kardeşim et yemiyor, o vejetaryen.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-trakteren",
     "text": "Sınavdan sonra arkadaşlarıma bir şeyler ısmarlamak istiyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-borrel",
     "text": "İşten sonra birlikte içki içmeye gidiyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kruid",
     "text": "Bu ot çorbaya güzel bir tat veriyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-rijp",
     "text": "Bu muz henüz olgun değil.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-airfryer",
-    "text": "Yağsız fritözde patatesleri yağ kullanmadan pişirebilirsin.",
-    "reviewed": false
+    "text": "Airfryer'da patatesleri yağ kullanmadan pişirebilirsin.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-deeg",
     "text": "Hamurun bir saat dinlenmesi gerekiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-smeren",
     "text": "Ekmeğime tereyağı sürmek istiyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bederven",
     "text": "Hava sıcak olunca balık çabuk bozulabilir.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-ruziën",
     "text": "Erkek kardeşimle sık sık televizyon yüzünden kavga ediyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-opvoeding",
     "text": "Çocuk yetiştirmek çok zaman alır.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-pesten",
     "text": "Okulda diğer çocuklara zorbalık yapmamalısın.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opgroeien",
     "text": "Çocuklar güvenle büyüyebilmeli.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-bevriend",
     "text": "İş arkadaşımla çok iyi arkadaşız.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kleinzoon",
     "text": "Oğlumun oğlu benim torunumdur.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-vergeven",
     "text": "Yaptığı şey için onu affedemem.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verwelkomen",
     "text": "Yeni komşulara hoş geldin demek istiyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-adopteren",
     "text": "Çocukları olamıyor, bu yüzden evlat edinmek istiyorlar.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bedriegen",
-    "text": "Doğruyu söylemiyor, beni aldatmak istiyor.",
-    "reviewed": false
+    "text": "Doğruyu söylemiyor, beni kandırmak istiyor.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-gastheer",
     "text": "Ev sahibi misafirleri için kapıyı açıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-grootouder",
     "text": "Annem artık büyükanne de oldu.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-gehuwd",
     "text": "Yüzük takıyor, çünkü evli.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kleuter",
     "text": "Kızım dört yaşında, anaokulu çağında.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-tweeling",
     "text": "O iki oğlan ikiz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-plagen",
     "text": "O kötü biri değil, sadece sana takılmak istiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verwennen",
     "text": "Büyükanne ve büyükbaba çocukları oyuncaklarla şımartıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-knuffelen",
     "text": "Seni özledim, sana sarılmak istiyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-schoonzoon",
     "text": "Kızımın kocası benim damadımdır.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-flirten",
     "text": "Ona gülümsüyor, onunla flört etmek istiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-daten",
     "text": "Arkadaşım bekâr ve biriyle çıkmak istiyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-schoonvader",
     "text": "Kocamın babası benim kayınpederimdir.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-schoonmoeder",
     "text": "Karımın annesi benim kayınvalidemdir.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gezinslid",
     "text": "Köpeğim de bir aile üyesi.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-puber",
     "text": "Oğlum on beş yaşında, tam bir ergen.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-jarige",
     "text": "Doğum günü olan kişi için şarkı söyleyip pasta yiyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verloofde",
     "text": "Nişanlım ve ben gelecek yıl evleniyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vrijgezel",
     "text": "Erkek kardeşim hâlâ bekâr, kız arkadaşı yok.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kennismaking",
     "text": "Tanıştıktan sonra birlikte kahve içiyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-uitlachen",
-    "text": "Düşersem benimle alay etmemelisiniz.",
-    "reviewed": false
+    "text": "Düşersem bana gülmemelisiniz.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-peuter",
     "text": "İki yaşındaki küçük çocuğum çok uyuyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-discipline",
     "text": "Her gün spor yapmak çok disiplin ister.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-zielig",
     "text": "Yağmurdaki o küçük köpek çok zavallı.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gewoonte",
     "text": "Her sabah kahve içmek benim bir alışkanlığım.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-benieuwd",
     "text": "Yeni evini çok merak ediyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verwarring",
     "text": "Yeni kurallar çok kafa karışıklığına yol açıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-moed",
     "text": "Fikrini söylemek çok cesaret ister.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-spontaan",
     "text": "Plansız, spontane olarak yola çıkıyoruz.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stilte",
     "text": "Sorusundan sonra uzun bir sessizlik oldu.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hekel",
     "text": "Yağmurdan hiç hoşlanmam.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-oprecht",
     "text": "Ona inanıyorum, pişmanlığı içten.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-haat",
     "text": "Artık sevgi değil, sadece nefret hissediyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-stoer",
     "text": "Motosikletinin üstünde çok havalı görünüyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-gemeen",
     "text": "Diğer çocuklarla alay etmek çok kötü.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-frustratie",
     "text": "Üç saat bekledikten sonra büyük bir hüsran hissediyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-romantisch",
     "text": "Ona güller veriyor, çok romantik biri.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-bescheiden",
     "text": "Kazandığı ödülden bahsetmiyor, alçakgönüllü biri.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-geliefd",
     "text": "Bu öğretmen öğrenciler tarafından çok seviliyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-kwetsen",
     "text": "Sözlerimle seni incitmek istemiyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-passie",
     "text": "Yemek yapmak onun büyük tutkusu.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bewonderen",
     "text": "Birçok insan cesaretinden dolayı ona hayran.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-stom",
     "text": "Anahtarlarımı unuttum, ne aptalca.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wantrouwen",
     "text": "Sık sık yalan söylediği için ona karşı çok güvensizlik var.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verbazing",
     "text": "Şaşkınlıkla gördüm ki dükkân kapalıydı.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-fantasie",
     "text": "Hayal gücünle güzel hikâyeler uydurabilirsin.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-geduld",
     "text": "Küçük çocuklarla çok sabır gerekir.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-vijandig",
     "text": "Toplantıdaki hava düşmancaydı.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-spijt",
     "text": "Söylediklerimden pişmanım.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-enthousiasme",
     "text": "İnsanlar büyük bir coşkuyla alkışlıyor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-schrik",
     "text": "Köpek yüzünden çok korktum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-somber",
     "text": "Hava gri ve kendimi karamsar hissediyorum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   }
 ]
