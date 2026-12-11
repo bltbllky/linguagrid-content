@@ -4563,5 +4563,1733 @@
     ],
     "reviewed": true,
     "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-tabel",
+    "nl": "De cijfers staan in de tabel op pagina tien.",
+    "form": "tabel",
+    "distractors": [
+      "leerkracht",
+      "vaardigheid",
+      "concentratie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-diploma",
+    "nl": "Na vier jaar studie kreeg zij haar diploma.",
+    "form": "diploma",
+    "distractors": [
+      "alfabet",
+      "meervoud",
+      "schooljaar"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-begeleiding",
+    "nl": "De begeleiding van nieuwe studenten kost veel tijd.",
+    "form": "begeleiding",
+    "distractors": [
+      "hoofdletter",
+      "campus",
+      "driehoek"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hogeschool",
+    "nl": "Mijn zus studeert aan een hogeschool in het noorden.",
+    "form": "hogeschool",
+    "distractors": [
+      "vragenlijst",
+      "samenvatting",
+      "aantekening"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vaardigheid",
+    "nl": "Goed luisteren is een belangrijke vaardigheid.",
+    "form": "vaardigheid",
+    "distractors": [
+      "tabel",
+      "afkorting",
+      "faculteit"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-concentratie",
+    "nl": "Mijn concentratie is slecht als ik moe ben.",
+    "form": "concentratie",
+    "distractors": [
+      "hogeschool",
+      "master",
+      "komma"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-opleiden",
+    "nl": "Dit bedrijf wil nieuwe medewerkers opleiden.",
+    "form": "opleiden",
+    "distractors": [
+      "opletten",
+      "afstuderen",
+      "aftrekken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-beheersen",
+    "nl": "Ik wil deze moeilijke taal goed beheersen.",
+    "form": "beheersen",
+    "distractors": [
+      "opleiden",
+      "inleveren",
+      "optellen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-inleveren",
+    "nl": "Je moet de opdracht voor vrijdag inleveren.",
+    "form": "inleveren",
+    "distractors": [
+      "optellen",
+      "opleiden",
+      "afstuderen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-oefening",
+    "nl": "In deze oefening maak ik nog veel fouten.",
+    "form": "oefening",
+    "distractors": [
+      "klasgenoot",
+      "driehoek",
+      "komma"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-campus",
+    "nl": "Op de campus staan veel gebouwen en een bibliotheek.",
+    "form": "campus",
+    "distractors": [
+      "afkorting",
+      "samenvatting",
+      "vaardigheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-academisch",
+    "nl": "Deze tekst is te academisch voor jonge kinderen.",
+    "form": "academisch",
+    "distractors": [
+      "schriftelijk",
+      "mondeling",
+      "geslaagd"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-geslaagd",
+    "nl": "Mijn dochter is geslaagd voor haar examen.",
+    "form": "geslaagd",
+    "distractors": [
+      "academisch",
+      "onregelmatig",
+      "schriftelijk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-examen",
+    "nl": "Het examen wiskunde duurt drie uur.",
+    "form": "examen",
+    "distractors": [
+      "diploma",
+      "klaslokaal",
+      "werkwoord"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-faculteit",
+    "nl": "Onze faculteit heeft meer dan duizend studenten.",
+    "form": "faculteit",
+    "distractors": [
+      "alinea",
+      "aantekening",
+      "spelling"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-grafiek",
+    "nl": "De grafiek toont de prijzen van dit jaar.",
+    "form": "grafiek",
+    "distractors": [
+      "spelling",
+      "concentratie",
+      "afkorting"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-corrigeren",
+    "nl": "Wil je de fouten in mijn tekst corrigeren?",
+    "form": "corrigeren",
+    "distractors": [
+      "opleiden",
+      "lesgeven",
+      "afstuderen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-herhaling",
+    "nl": "Deze les is een herhaling van hoofdstuk twee.",
+    "form": "herhaling",
+    "distractors": [
+      "komma",
+      "klasgenoot",
+      "vaardigheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-afstuderen",
+    "nl": "Mijn broer wil volgend jaar afstuderen als ingenieur.",
+    "form": "afstuderen",
+    "distractors": [
+      "optellen",
+      "inleveren",
+      "weglaten"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-schriftelijk",
+    "nl": "Stuur je klacht schriftelijk naar de gemeente.",
+    "form": "schriftelijk",
+    "distractors": [
+      "geslaagd",
+      "academisch",
+      "onregelmatig"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-afkorting",
+    "nl": "Wat betekent deze afkorting van drie letters?",
+    "form": "afkorting",
+    "distractors": [
+      "alinea",
+      "grafiek",
+      "komma"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-toetsen",
+    "nl": "De leraar wil onze spelling elke maand toetsen.",
+    "form": "toetsen",
+    "distractors": [
+      "afstuderen",
+      "opleiden",
+      "aftrekken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-markeren",
+    "nl": "Ik wil de belangrijke zinnen geel markeren.",
+    "form": "markeren",
+    "distractors": [
+      "optellen",
+      "lesgeven",
+      "beheersen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-master",
+    "nl": "Zij volgt een master van twee jaar.",
+    "form": "master",
+    "distractors": [
+      "samenvatting",
+      "vragenlijst",
+      "hoofdletter"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-schooljaar",
+    "nl": "Het nieuwe schooljaar begint in augustus.",
+    "form": "schooljaar",
+    "distractors": [
+      "diploma",
+      "alfabet",
+      "proefschrift"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-onregelmatig",
+    "nl": "Dit werkwoord is onregelmatig, dus leer het goed.",
+    "form": "onregelmatig",
+    "distractors": [
+      "tweetalig",
+      "geslaagd",
+      "mondeling"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-driehoek",
+    "nl": "Een driehoek heeft drie hoeken.",
+    "form": "driehoek",
+    "distractors": [
+      "alinea",
+      "komma",
+      "afkorting"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-spelling",
+    "nl": "Let goed op de spelling van dit lange woord.",
+    "form": "spelling",
+    "distractors": [
+      "hogeschool",
+      "grafiek",
+      "begeleiding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-essay",
+    "nl": "Ik schrijf een essay over de geschiedenis.",
+    "form": "essay",
+    "distractors": [
+      "klaslokaal",
+      "schooljaar",
+      "meervoud"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-proefschrift",
+    "nl": "Zij werkte vier jaar aan haar proefschrift.",
+    "form": "proefschrift",
+    "distractors": [
+      "alfabet",
+      "meervoud",
+      "werkwoord"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-opletten",
+    "nl": "Je moet goed opletten als je op straat fietst.",
+    "form": "opletten",
+    "distractors": [
+      "afstuderen",
+      "lesgeven",
+      "inleveren"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-optellen",
+    "nl": "Kun je deze twee getallen optellen?",
+    "form": "optellen",
+    "distractors": [
+      "opleiden",
+      "opletten",
+      "beheersen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-weglaten",
+    "nl": "Je kunt dit woord in de zin weglaten.",
+    "form": "weglaten",
+    "distractors": [
+      "opletten",
+      "lesgeven",
+      "inleveren"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-psychologie",
+    "nl": "Psychologie gaat over hoe mensen denken en voelen.",
+    "form": "psychologie",
+    "distractors": [
+      "scheikunde",
+      "geografie",
+      "grammatica"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-correctie",
+    "nl": "De leraar schrijft elke correctie met rode pen.",
+    "form": "correctie",
+    "distractors": [
+      "hogeschool",
+      "faculteit",
+      "psychologie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-biologie",
+    "nl": "Bij biologie leren wij over planten en dieren.",
+    "form": "biologie",
+    "distractors": [
+      "psychologie",
+      "grammatica",
+      "scheikunde"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-samenvatting",
+    "nl": "Schrijf een korte samenvatting van dit hoofdstuk.",
+    "form": "samenvatting",
+    "distractors": [
+      "driehoek",
+      "komma",
+      "faculteit"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-lesgeven",
+    "nl": "Mijn moeder wil graag lesgeven op een basisschool.",
+    "form": "lesgeven",
+    "distractors": [
+      "inleveren",
+      "weglaten",
+      "aftrekken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-inleiding",
+    "nl": "Een goede tekst begint met een korte inleiding.",
+    "form": "inleiding",
+    "distractors": [
+      "klasgenoot",
+      "campus",
+      "driehoek"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-opschrijven",
+    "nl": "Ik wil je nieuwe adres even opschrijven.",
+    "form": "opschrijven",
+    "distractors": [
+      "optellen",
+      "aftrekken",
+      "lesgeven"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-mondeling",
+    "nl": "Deze test is mondeling, dus je schrijft niet.",
+    "form": "mondeling",
+    "distractors": [
+      "schriftelijk",
+      "geslaagd",
+      "onregelmatig"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-voorlezen",
+    "nl": "Papa wil de kinderen een verhaal voorlezen.",
+    "form": "voorlezen",
+    "distractors": [
+      "toetsen",
+      "aftrekken",
+      "opletten"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-alfabet",
+    "nl": "Kinderen leren op school de letters van het alfabet.",
+    "form": "alfabet",
+    "distractors": [
+      "diploma",
+      "schooljaar",
+      "klaslokaal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-nakijken",
+    "nl": "De leraar moet vandaag al het huiswerk nakijken.",
+    "form": "nakijken",
+    "distractors": [
+      "opletten",
+      "optellen",
+      "aftrekken"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-geografie",
+    "nl": "Bij geografie leren wij over landen, bergen en rivieren.",
+    "form": "geografie",
+    "distractors": [
+      "grammatica",
+      "scheikunde",
+      "spelling"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-aftrekken",
+    "nl": "Je moet de kosten van de prijs aftrekken.",
+    "form": "aftrekken",
+    "distractors": [
+      "lesgeven",
+      "toetsen",
+      "voorlezen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aanmelding",
+    "nl": "De aanmelding voor deze cursus is tot vrijdag open.",
+    "form": "aanmelding",
+    "distractors": [
+      "hoofdletter",
+      "biologie",
+      "spelling"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-eindexamen",
+    "nl": "Na het eindexamen krijg je je diploma.",
+    "form": "eindexamen",
+    "distractors": [
+      "alfabet",
+      "meervoud",
+      "klaslokaal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-klasgenoot",
+    "nl": "Ik maak mijn huiswerk samen met een klasgenoot.",
+    "form": "klasgenoot",
+    "distractors": [
+      "samenvatting",
+      "afkorting",
+      "driehoek"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-meervoud",
+    "nl": "Het meervoud van kind is kinderen.",
+    "form": "meervoud",
+    "distractors": [
+      "werkwoord",
+      "alfabet",
+      "essay"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-komma",
+    "nl": "Zet een komma tussen deze twee woorden.",
+    "form": "komma",
+    "distractors": [
+      "hogeschool",
+      "vaardigheid",
+      "begeleiding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-tweetalig",
+    "nl": "Onze dochter groeit tweetalig op.",
+    "form": "tweetalig",
+    "distractors": [
+      "schriftelijk",
+      "mondeling",
+      "geslaagd"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vragenlijst",
+    "nl": "Wil je deze vragenlijst voor ons invullen?",
+    "form": "vragenlijst",
+    "distractors": [
+      "concentratie",
+      "faculteit",
+      "leerkracht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-klaslokaal",
+    "nl": "In ons klaslokaal staan twintig tafels en stoelen.",
+    "form": "klaslokaal",
+    "distractors": [
+      "eindexamen",
+      "certificaat",
+      "werkwoord"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-alinea",
+    "nl": "Elke alinea van de tekst heeft vijf zinnen.",
+    "form": "alinea",
+    "distractors": [
+      "hoofdletter",
+      "grafiek",
+      "leerkracht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-scheikunde",
+    "nl": "Bij scheikunde leren wij over gas, metaal en zout.",
+    "form": "scheikunde",
+    "distractors": [
+      "psychologie",
+      "grammatica",
+      "spelling"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-grammatica",
+    "nl": "De grammatica van deze taal heeft veel regels.",
+    "form": "grammatica",
+    "distractors": [
+      "biologie",
+      "campus",
+      "driehoek"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-doorbraak",
+    "nl": "Het nieuwe medicijn is een doorbraak voor veel patiënten.",
+    "form": "doorbraak",
+    "distractors": [
+      "podcast",
+      "rubriek",
+      "verslaggever"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-actueel",
+    "nl": "Deze informatie is oud en niet meer actueel.",
+    "form": "actueel",
+    "distractors": [
+      "vermist",
+      "gewelddadig",
+      "telefonisch"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-magazine",
+    "nl": "Dit magazine verschijnt elke maand en kost vijf euro.",
+    "form": "magazine",
+    "distractors": [
+      "binnenland",
+      "schandaal",
+      "citaat"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dreiging",
+    "nl": "Door de dreiging blijft het station vandaag dicht.",
+    "form": "dreiging",
+    "distractors": [
+      "ondertitel",
+      "podcast",
+      "nieuwsbrief"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-column",
+    "nl": "Zij schrijft elke week een column voor de krant.",
+    "form": "column",
+    "distractors": [
+      "verslaggever",
+      "doorbraak",
+      "censuur"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aankondiging",
+    "nl": "Heb je de aankondiging van het concert gelezen?",
+    "form": "aankondiging",
+    "distractors": [
+      "redacteur",
+      "soap",
+      "dreiging"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-ontploffen",
+    "nl": "Een fles met gas kan bij brand ontploffen.",
+    "form": "ontploffen",
+    "distractors": [
+      "citeren",
+      "evacueren",
+      "kletsen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-binnenland",
+    "nl": "De krant heeft veel nieuws uit het binnenland.",
+    "form": "binnenland",
+    "distractors": [
+      "citaat",
+      "nepnieuws",
+      "stemrecht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-enquête",
+    "nl": "De gemeente houdt een enquête onder alle inwoners.",
+    "form": "enquête",
+    "distractors": [
+      "ondertitel",
+      "episode",
+      "redacteur"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-instorten",
+    "nl": "Het oude gebouw kan elk moment instorten.",
+    "form": "instorten",
+    "distractors": [
+      "citeren",
+      "fluisteren",
+      "kletsen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-podcast",
+    "nl": "In de trein luister ik vaak naar een podcast.",
+    "form": "podcast",
+    "distractors": [
+      "ondertitel",
+      "nieuwsbrief",
+      "doorbraak"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verslaggever",
+    "nl": "De verslaggever praat op straat met de inwoners.",
+    "form": "verslaggever",
+    "distractors": [
+      "aankondiging",
+      "enquête",
+      "episode"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-schandaal",
+    "nl": "Klanten zijn boos over het schandaal bij de bank.",
+    "form": "schandaal",
+    "distractors": [
+      "binnenland",
+      "stembiljet",
+      "citaat"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ontploffing",
+    "nl": "Door de ontploffing zijn alle ramen kapot.",
+    "form": "ontploffing",
+    "distractors": [
+      "podcast",
+      "column",
+      "ondertitel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-citeren",
+    "nl": "In mijn essay wil ik deze schrijver citeren.",
+    "form": "citeren",
+    "distractors": [
+      "evacueren",
+      "ontploffen",
+      "instorten"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-evacueren",
+    "nl": "De brandweer wil alle mensen uit het gebouw evacueren.",
+    "form": "evacueren",
+    "distractors": [
+      "citeren",
+      "ontploffen",
+      "instorten"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-blog",
+    "nl": "Op haar blog schrijft zij over koken en reizen.",
+    "form": "blog",
+    "distractors": [
+      "doorbraak",
+      "enquête",
+      "ondertitel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rubriek",
+    "nl": "Ik lees in de krant altijd de rubriek sport.",
+    "form": "rubriek",
+    "distractors": [
+      "podcast",
+      "ondertitel",
+      "dreiging"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-episode",
+    "nl": "Elke episode van deze serie duurt een uur.",
+    "form": "episode",
+    "distractors": [
+      "verslaggever",
+      "nieuwsbrief",
+      "blog"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-citaat",
+    "nl": "Dit citaat komt uit een bekende roman.",
+    "form": "citaat",
+    "distractors": [
+      "magazine",
+      "schandaal",
+      "binnenland"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-censuur",
+    "nl": "Door de censuur kunnen journalisten niet vrij schrijven.",
+    "form": "censuur",
+    "distractors": [
+      "soap",
+      "episode",
+      "rubriek"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-vermist",
+    "nl": "Onze poes is al drie dagen vermist.",
+    "form": "vermist",
+    "distractors": [
+      "actueel",
+      "schokkend",
+      "telefonisch"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-gewelddadig",
+    "nl": "Deze film is te gewelddadig voor kinderen.",
+    "form": "gewelddadig",
+    "distractors": [
+      "vermist",
+      "oneens",
+      "telefonisch"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-nepnieuws",
+    "nl": "Dit verhaal is niet waar, het is nepnieuws.",
+    "form": "nepnieuws",
+    "distractors": [
+      "binnenland",
+      "stemrecht",
+      "taalgebruik"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-soap",
+    "nl": "Mijn oma kijkt elke avond een soap.",
+    "form": "soap",
+    "distractors": [
+      "column",
+      "nieuwsbrief",
+      "enquête"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-schokkend",
+    "nl": "Het nieuws over de brand was schokkend.",
+    "form": "schokkend",
+    "distractors": [
+      "vermist",
+      "telefonisch",
+      "oneens"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ondertitel",
+    "nl": "Zonder ondertitel begrijp ik deze film niet.",
+    "form": "ondertitel",
+    "distractors": [
+      "rubriek",
+      "blog",
+      "doorbraak"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-nieuwsbrief",
+    "nl": "De school stuurt elke maand een nieuwsbrief aan ouders.",
+    "form": "nieuwsbrief",
+    "distractors": [
+      "soap",
+      "doorbraak",
+      "episode"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-racistisch",
+    "nl": "Die grap is racistisch en niet grappig.",
+    "form": "racistisch",
+    "distractors": [
+      "corrupt",
+      "vermist",
+      "telefonisch"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-onrust",
+    "nl": "De onrust in het land duurt al drie weken.",
+    "form": "onrust",
+    "distractors": [
+      "voedselbank",
+      "herkomst",
+      "lijsttrekker"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-referendum",
+    "nl": "Het land houdt een referendum over de nieuwe regels.",
+    "form": "referendum",
+    "distractors": [
+      "buurland",
+      "raadslid",
+      "stembureau"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-opvang",
+    "nl": "De gemeente zoekt opvang voor honderd nieuwkomers.",
+    "form": "opvang",
+    "distractors": [
+      "herkomst",
+      "corruptie",
+      "immigratie"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-slavernij",
+    "nl": "Tijdens de slavernij waren veel mensen niet vrij.",
+    "form": "slavernij",
+    "distractors": [
+      "gelijkheid",
+      "solidariteit",
+      "voedselbank"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-herkomst",
+    "nl": "Op de verpakking staat de herkomst van het vlees.",
+    "form": "herkomst",
+    "distractors": [
+      "godsdienst",
+      "minderheid",
+      "solidariteit"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-raadslid",
+    "nl": "Het raadslid praat met inwoners over hun wijk.",
+    "form": "raadslid",
+    "distractors": [
+      "stembiljet",
+      "vooroordeel",
+      "stemrecht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-integreren",
+    "nl": "Nieuwkomers moeten in hun nieuwe land integreren.",
+    "form": "integreren",
+    "distractors": [
+      "aftreden",
+      "herdenken",
+      "citeren"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-corruptie",
+    "nl": "Geld vragen voor een paspoort is corruptie.",
+    "form": "corruptie",
+    "distractors": [
+      "solidariteit",
+      "immigratie",
+      "vooruitgang"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bevrijding",
+    "nl": "In mei vieren wij de bevrijding van ons land.",
+    "form": "bevrijding",
+    "distractors": [
+      "corruptie",
+      "onrust",
+      "agressie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-immigratie",
+    "nl": "Immigratie brengt nieuwe inwoners naar ons land.",
+    "form": "immigratie",
+    "distractors": [
+      "integratie",
+      "agressie",
+      "solidariteit"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vooruitgang",
+    "nl": "De leerling maakt elke week vooruitgang met lezen.",
+    "form": "vooruitgang",
+    "distractors": [
+      "godsdienst",
+      "herkomst",
+      "immigratie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-minderheid",
+    "nl": "Een minderheid van de inwoners is tegen het plan.",
+    "form": "minderheid",
+    "distractors": [
+      "herkomst",
+      "voedselbank",
+      "bevrijding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-solidariteit",
+    "nl": "De inwoners tonen solidariteit met hun zieke buren.",
+    "form": "solidariteit",
+    "distractors": [
+      "corruptie",
+      "immigratie",
+      "migratie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-onrecht",
+    "nl": "Zij heeft in haar leven veel onrecht meegemaakt.",
+    "form": "onrecht",
+    "distractors": [
+      "asiel",
+      "stemrecht",
+      "binnenland"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-herdenken",
+    "nl": "Wij willen deze dag elk jaar samen herdenken.",
+    "form": "herdenken",
+    "distractors": [
+      "aftreden",
+      "emigreren",
+      "inburgeren"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-integratie",
+    "nl": "Een baan helpt bij de integratie van nieuwkomers.",
+    "form": "integratie",
+    "distractors": [
+      "godsdienst",
+      "lijsttrekker",
+      "partijleider"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-godsdienst",
+    "nl": "Elke godsdienst heeft eigen feesten en regels.",
+    "form": "godsdienst",
+    "distractors": [
+      "agressie",
+      "corruptie",
+      "vooruitgang"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-aftreden",
+    "nl": "Na het schandaal moet de directeur aftreden.",
+    "form": "aftreden",
+    "distractors": [
+      "integreren",
+      "inburgeren",
+      "herdenken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-migratie",
+    "nl": "Migratie betekent verhuizen naar een ander land.",
+    "form": "migratie",
+    "distractors": [
+      "integratie",
+      "gelijkheid",
+      "vooruitgang"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-buurland",
+    "nl": "Wij gaan vaak op vakantie naar een buurland.",
+    "form": "buurland",
+    "distractors": [
+      "stembureau",
+      "buurthuis",
+      "referendum"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-herdenking",
+    "nl": "Bij de herdenking is het twee minuten stil.",
+    "form": "herdenking",
+    "distractors": [
+      "herkomst",
+      "vooruitgang",
+      "gelijkheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-lijsttrekker",
+    "nl": "De lijsttrekker spreekt vandaag op televisie.",
+    "form": "lijsttrekker",
+    "distractors": [
+      "herkomst",
+      "migratie",
+      "integratie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-nieuwkomer",
+    "nl": "Elke nieuwkomer volgt een cursus over de taal.",
+    "form": "nieuwkomer",
+    "distractors": [
+      "herdenking",
+      "bevrijding",
+      "godsdienst"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-protesteren",
+    "nl": "De studenten willen morgen protesteren tegen de hoge huur.",
+    "form": "protesteren",
+    "distractors": [
+      "aftreden",
+      "emigreren",
+      "integreren"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-voedselbank",
+    "nl": "Elke week haalt zij eten bij de voedselbank.",
+    "form": "voedselbank",
+    "distractors": [
+      "gelijkheid",
+      "migratie",
+      "integratie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-partijleider",
+    "nl": "De partijleider wil na tien jaar stoppen.",
+    "form": "partijleider",
+    "distractors": [
+      "solidariteit",
+      "onrust",
+      "bevrijding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-emigreren",
+    "nl": "Onze buren willen naar het buitenland emigreren.",
+    "form": "emigreren",
+    "distractors": [
+      "aftreden",
+      "protesteren",
+      "herdenken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-asiel",
+    "nl": "De familie vraagt asiel aan in een veilig land.",
+    "form": "asiel",
+    "distractors": [
+      "onrecht",
+      "nepnieuws",
+      "binnenland"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stemrecht",
+    "nl": "In dit land heeft elke volwassene stemrecht.",
+    "form": "stemrecht",
+    "distractors": [
+      "asiel",
+      "onrecht",
+      "nepnieuws"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vooroordeel",
+    "nl": "Dat jonge mensen lui zijn, is een vooroordeel.",
+    "form": "vooroordeel",
+    "distractors": [
+      "referendum",
+      "stembiljet",
+      "buurthuis"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-agressie",
+    "nl": "De winkel accepteert geen agressie van klanten.",
+    "form": "agressie",
+    "distractors": [
+      "migratie",
+      "vooruitgang",
+      "bevrijding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-gelijkheid",
+    "nl": "Gelijkheid tussen mannen en vrouwen is belangrijk.",
+    "form": "gelijkheid",
+    "distractors": [
+      "corruptie",
+      "migratie",
+      "opvang"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dakloze",
+    "nl": "Een dakloze heeft geen huis en slaapt vaak buiten.",
+    "form": "dakloze",
+    "distractors": [
+      "voedselbank",
+      "herdenking",
+      "bevrijding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-corrupt",
+    "nl": "Deze ambtenaar vraagt stiekem geld, dus hij is corrupt.",
+    "form": "corrupt",
+    "distractors": [
+      "racistisch",
+      "progressief",
+      "vermist"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "adj-progressief",
+    "nl": "Wie de wereld wil veranderen, is vaak progressief.",
+    "form": "progressief",
+    "distractors": [
+      "telefonisch",
+      "schriftelijk",
+      "vermist"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stembiljet",
+    "nl": "Je vult het stembiljet in met een rood potlood.",
+    "form": "stembiljet",
+    "distractors": [
+      "buurland",
+      "raadslid",
+      "vooroordeel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stembureau",
+    "nl": "Het stembureau is open tot negen uur.",
+    "form": "stembureau",
+    "distractors": [
+      "stembiljet",
+      "raadslid",
+      "vooroordeel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-statushouder",
+    "nl": "Een statushouder mag in dit land blijven en werken.",
+    "form": "statushouder",
+    "distractors": [
+      "herdenking",
+      "gelijkheid",
+      "onrust"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-inburgeren",
+    "nl": "Nieuwkomers moeten binnen drie jaar inburgeren.",
+    "form": "inburgeren",
+    "distractors": [
+      "citeren",
+      "herdenken",
+      "weglaten"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-buurthuis",
+    "nl": "Elke dinsdag drinken wij koffie in het buurthuis.",
+    "form": "buurthuis",
+    "distractors": [
+      "stembiljet",
+      "referendum",
+      "stemrecht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-leverancier",
+    "nl": "Onze leverancier brengt elke ochtend vers brood.",
+    "form": "leverancier",
+    "distractors": [
+      "inflatie",
+      "kostprijs",
+      "koopkracht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-investeerder",
+    "nl": "Het jonge bedrijf zoekt een investeerder met veel geld.",
+    "form": "investeerder",
+    "distractors": [
+      "recessie",
+      "staatsschuld",
+      "consumptie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-marketing",
+    "nl": "Hij werkt op de afdeling marketing.",
+    "form": "marketing",
+    "distractors": [
+      "inflatie",
+      "welvaart",
+      "recessie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-grondstof",
+    "nl": "Hout is een belangrijke grondstof voor papier.",
+    "form": "grondstof",
+    "distractors": [
+      "boekhouding",
+      "accountant",
+      "recessie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-innovatie",
+    "nl": "De elektrische fiets was een grote innovatie.",
+    "form": "innovatie",
+    "distractors": [
+      "staatsschuld",
+      "kostprijs",
+      "econoom"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-export",
+    "nl": "De export van kaas naar het buitenland groeit.",
+    "form": "export",
+    "distractors": [
+      "inflatie",
+      "koopkracht",
+      "econoom"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-importeren",
+    "nl": "Wij moeten veel fruit uit het buitenland importeren.",
+    "form": "importeren",
+    "distractors": [
+      "concurreren",
+      "bezuinigen",
+      "uitbetalen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-welvaart",
+    "nl": "Door de welvaart kunnen veel mensen een auto kopen.",
+    "form": "welvaart",
+    "distractors": [
+      "inflatie",
+      "recessie",
+      "boekhouding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-econoom",
+    "nl": "De econoom legt op televisie de hoge prijzen uit.",
+    "form": "econoom",
+    "distractors": [
+      "grondstof",
+      "export",
+      "consumptie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-promoten",
+    "nl": "De zanger wil zijn lied op de radio promoten.",
+    "form": "promoten",
+    "distractors": [
+      "importeren",
+      "exporteren",
+      "concurreren"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-zakenman",
+    "nl": "De zakenman reist vaak voor zijn werk.",
+    "form": "zakenman",
+    "distractors": [
+      "bedrijfstak",
+      "detailhandel",
+      "boekhouding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-inflatie",
+    "nl": "De inflatie is dit jaar vier procent.",
+    "form": "inflatie",
+    "distractors": [
+      "leverancier",
+      "grondstof",
+      "boekhouding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-import",
+    "nl": "De import van olie uit het buitenland is duur.",
+    "form": "import",
+    "distractors": [
+      "welvaart",
+      "koopkracht",
+      "recessie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-consumptie",
+    "nl": "De consumptie van suiker is hier te hoog.",
+    "form": "consumptie",
+    "distractors": [
+      "recessie",
+      "investeerder",
+      "boekhouding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-exporteren",
+    "nl": "De boer wil zijn kaas naar het buitenland exporteren.",
+    "form": "exporteren",
+    "distractors": [
+      "concurreren",
+      "vergoeden",
+      "adverteren"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-filiaal",
+    "nl": "De supermarkt opent een nieuw filiaal in onze wijk.",
+    "form": "filiaal",
+    "distractors": [
+      "marktaandeel",
+      "saldo",
+      "tarief"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-innovatief",
+    "nl": "Een innovatief idee kan de wereld veranderen.",
+    "form": "innovatief",
+    "distractors": [
+      "contant",
+      "netto",
+      "bruto"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-recessie",
+    "nl": "Tijdens een recessie verliezen veel mensen hun baan.",
+    "form": "recessie",
+    "distractors": [
+      "grondstof",
+      "kostprijs",
+      "leverancier"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
   }
 ]
