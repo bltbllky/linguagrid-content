@@ -6301,7 +6301,8 @@
       "bankbiljet",
       "spaargeld"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-staatsschuld",
@@ -6312,7 +6313,8 @@
       "detailhandel",
       "zakenman"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-concurreren",
@@ -6323,7 +6325,8 @@
       "promoten",
       "uitbetalen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-adverteren",
@@ -6334,7 +6337,8 @@
       "exporteren",
       "overmaken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-accountant",
@@ -6345,7 +6349,8 @@
       "bedrijfstak",
       "grondstof"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-detailhandel",
@@ -6356,7 +6361,8 @@
       "kostprijs",
       "staatsschuld"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kostprijs",
@@ -6367,7 +6373,8 @@
       "welvaart",
       "detailhandel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aanbieder",
@@ -6378,7 +6385,8 @@
       "welvaart",
       "consumptie"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bedrijfstak",
@@ -6389,7 +6397,8 @@
       "zakenman",
       "kostprijs"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-koopkracht",
@@ -6400,7 +6409,8 @@
       "zakenman",
       "econoom"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-winstgevend",
@@ -6411,7 +6421,8 @@
       "netto",
       "bruto"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-boekhouding",
@@ -6422,7 +6433,8 @@
       "investeerder",
       "koopkracht"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-helling",
@@ -6433,7 +6445,8 @@
       "wesp",
       "neerslag"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-uitstoot",
@@ -6444,7 +6457,8 @@
       "oever",
       "struik"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-oever",
@@ -6455,7 +6469,8 @@
       "voorspelling",
       "bewolking"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rots",
@@ -6466,7 +6481,8 @@
       "overstroming",
       "neerslag"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beek",
@@ -6477,7 +6493,8 @@
       "struik",
       "windmolen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-container",
@@ -6488,7 +6505,8 @@
       "opwarming",
       "wesp"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-streek",
@@ -6499,7 +6517,8 @@
       "wesp",
       "zeespiegel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-natuurgebied",
@@ -6510,7 +6529,8 @@
       "drinkwater",
       "kenteken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-roos",
@@ -6521,7 +6541,8 @@
       "vulkaan",
       "helling"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-warmte",
@@ -6532,7 +6553,8 @@
       "modder",
       "bewolking"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-platteland",
@@ -6543,7 +6565,8 @@
       "drinkwater",
       "verkeersbord"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beer",
@@ -6554,7 +6577,8 @@
       "helling",
       "zeespiegel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-windmolen",
@@ -6565,7 +6589,8 @@
       "waterval",
       "vulkaan"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bloeien",
@@ -6576,7 +6601,8 @@
       "verspillen",
       "verbruiken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vorst",
@@ -6587,7 +6613,8 @@
       "kikker",
       "struik"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kikker",
@@ -6598,7 +6625,8 @@
       "windmolen",
       "woestijn"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-teek",
@@ -6609,7 +6637,8 @@
       "waterval",
       "kerncentrale"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-overstroming",
@@ -6620,7 +6649,8 @@
       "struik",
       "duif"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-zaaien",
@@ -6631,7 +6661,8 @@
       "vervuilen",
       "verspillen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-neerslag",
@@ -6642,7 +6673,8 @@
       "duurzaamheid",
       "geur"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stikstof",
@@ -6653,7 +6685,8 @@
       "bewolking",
       "duurzaamheid"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-oogsten",
@@ -6664,7 +6697,8 @@
       "recyclen",
       "hergebruiken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-struik",
@@ -6675,7 +6709,8 @@
       "duif",
       "wesp"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verbruiken",
@@ -6686,7 +6721,8 @@
       "bevriezen",
       "recyclen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aardbeving",
@@ -6697,7 +6733,8 @@
       "regenbui",
       "voorspelling"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-woestijn",
@@ -6708,7 +6745,8 @@
       "zeespiegel",
       "waterval"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-weiland",
@@ -6719,7 +6757,8 @@
       "drinkwater",
       "verkeersbord"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bevriezen",
@@ -6730,7 +6769,8 @@
       "hergebruiken",
       "inzamelen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-vlinder",
@@ -6741,7 +6781,8 @@
       "schildpad",
       "geit"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-schildpad",
@@ -6752,7 +6793,8 @@
       "vlinder",
       "orkaan"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vulkaan",
@@ -6763,7 +6805,8 @@
       "woestijn",
       "zeespiegel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zeespiegel",
@@ -6774,7 +6817,8 @@
       "duurzaamheid",
       "kikker"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-vervuilen",
@@ -6785,7 +6829,8 @@
       "bevriezen",
       "zaaien"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-orkaan",
@@ -6796,7 +6841,8 @@
       "hittegolf",
       "droogte"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-duurzaamheid",
@@ -6807,7 +6853,8 @@
       "neerslag",
       "uitstoot"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-opwarming",
@@ -6818,7 +6865,8 @@
       "oever",
       "schildpad"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-duif",
@@ -6829,7 +6877,8 @@
       "schildpad",
       "kikker"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-hergebruiken",
@@ -6840,7 +6889,8 @@
       "bloeien",
       "verspillen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voorspelling",
@@ -6851,7 +6901,8 @@
       "container",
       "teek"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-drinkwater",
@@ -6862,7 +6913,8 @@
       "platteland",
       "graan"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kerncentrale",
@@ -6873,7 +6925,8 @@
       "oever",
       "voorspelling"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hittegolf",
@@ -6884,7 +6937,8 @@
       "mier",
       "container"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vervuiling",
@@ -6895,7 +6949,8 @@
       "warmte",
       "stikstof"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-waterval",
@@ -6906,7 +6961,8 @@
       "windmolen",
       "tijger"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mier",
@@ -6917,7 +6973,8 @@
       "tijger",
       "geit"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-tijger",
@@ -6928,7 +6985,8 @@
       "mier",
       "duif"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-inzamelen",
@@ -6939,7 +6997,8 @@
       "afkoelen",
       "vervuilen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-geit",
@@ -6950,7 +7009,8 @@
       "teek",
       "mier"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-afkoelen",
@@ -6961,7 +7021,8 @@
       "recyclen",
       "vervuilen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verspillen",
@@ -6972,7 +7033,8 @@
       "zaaien",
       "tanken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bewolking",
@@ -6983,7 +7045,8 @@
       "streek",
       "mier"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-wesp",
@@ -6994,7 +7057,8 @@
       "schildpad",
       "geit"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-recyclen",
@@ -7005,7 +7069,8 @@
       "oogsten",
       "verspillen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zadel",
@@ -7016,7 +7081,8 @@
       "verblijf",
       "metrostation"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-spoorweg",
@@ -7027,7 +7093,8 @@
       "gordel",
       "landing"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kruising",
@@ -7038,7 +7105,8 @@
       "veerboot",
       "terugreis"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-helikopter",
@@ -7049,7 +7117,8 @@
       "veerboot",
       "brommer"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-botsing",
@@ -7060,7 +7129,8 @@
       "luchtvaart",
       "zitplaats"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-botsen",
@@ -7071,7 +7141,8 @@
       "verdwalen",
       "overnachten"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-motorfiets",
@@ -7082,7 +7153,8 @@
       "plattegrond",
       "laadpaal"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zitplaats",
@@ -7093,7 +7165,8 @@
       "afrit",
       "veerboot"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voorrang",
@@ -7104,7 +7177,8 @@
       "drukte",
       "luchtvaart"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-remmen",
@@ -7115,7 +7189,8 @@
       "overnachten",
       "verdwalen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-landing",
@@ -7126,7 +7201,8 @@
       "laadpaal",
       "voetganger"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diesel",
@@ -7137,7 +7213,8 @@
       "drukte",
       "luchtvaart"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verblijf",
@@ -7148,7 +7225,8 @@
       "zadel",
       "wiel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-drukte",
@@ -7159,7 +7237,8 @@
       "zitplaats",
       "plattegrond"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-helm",
@@ -7170,7 +7249,8 @@
       "rotonde",
       "afrit"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-inhalen",
@@ -7181,7 +7261,8 @@
       "verdwalen",
       "opstijgen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-fietspad",
@@ -7192,7 +7273,8 @@
       "visum",
       "verblijf"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rijstrook",
@@ -7203,7 +7285,8 @@
       "landing",
       "rugzak"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-luchtvaart",
@@ -7214,7 +7297,8 @@
       "diesel",
       "plattegrond"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mobiliteit",
@@ -7225,7 +7309,8 @@
       "luchtvaart",
       "landing"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-truck",
@@ -7236,7 +7321,8 @@
       "kruising",
       "gordel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voetganger",
@@ -7247,7 +7333,8 @@
       "laadpaal",
       "gordel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kenteken",
@@ -7258,7 +7345,8 @@
       "zadel",
       "fietspad"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stadscentrum",
@@ -7269,7 +7357,8 @@
       "zadel",
       "wiel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-scooter",
@@ -7280,7 +7369,8 @@
       "zitplaats",
       "laadpaal"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-metrostation",
@@ -7291,7 +7381,8 @@
       "zadel",
       "kenteken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rotonde",
@@ -7302,7 +7393,8 @@
       "helm",
       "luchtvaart"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-afrit",
@@ -7313,7 +7405,8 @@
       "gordel",
       "voetganger"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-plattegrond",
@@ -7324,7 +7417,8 @@
       "zitplaats",
       "landing"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-accommodatie",
@@ -7335,7 +7429,8 @@
       "kruising",
       "rijstrook"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-caravan",
@@ -7346,7 +7441,8 @@
       "veerboot",
       "helikopter"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-overnachten",
@@ -7357,7 +7453,8 @@
       "remmen",
       "leasen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-laadpaal",
@@ -7368,7 +7465,8 @@
       "plattegrond",
       "terugweg"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-camper",
@@ -7379,7 +7477,8 @@
       "brommer",
       "helikopter"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opstijgen",
@@ -7390,7 +7489,8 @@
       "leasen",
       "verdwalen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-terugweg",
@@ -7401,7 +7501,8 @@
       "accommodatie",
       "botsing"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gordel",
@@ -7412,7 +7513,8 @@
       "spoorweg",
       "omweg"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verdwalen",
@@ -7423,7 +7525,8 @@
       "leasen",
       "opstijgen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-tankstation",
@@ -7434,7 +7537,8 @@
       "verblijf",
       "wiel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-veerboot",
@@ -7445,7 +7549,8 @@
       "bumper",
       "rugzak"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rugzak",
@@ -7456,7 +7561,8 @@
       "kruising",
       "terugreis"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-omweg",
@@ -7467,7 +7573,8 @@
       "botsing",
       "accommodatie"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bumper",
@@ -7478,7 +7585,8 @@
       "terugweg",
       "spoorweg"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-leasen",
@@ -7489,7 +7597,8 @@
       "opstijgen",
       "instappen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verkeersbord",
@@ -7500,7 +7609,8 @@
       "wiel",
       "verblijf"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-brommer",
@@ -7511,7 +7621,8 @@
       "veerboot",
       "accommodatie"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-terugreis",
@@ -7522,7 +7633,8 @@
       "scooter",
       "truck"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-apparatuur",
@@ -7533,7 +7645,8 @@
       "volger",
       "zoekmachine"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opstarten",
@@ -7544,7 +7657,8 @@
       "liken",
       "aanmaken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-downloaden",
@@ -7555,7 +7669,8 @@
       "afdrukken",
       "vastlopen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-laden",
@@ -7566,7 +7681,8 @@
       "liken",
       "klikken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ontwikkelaar",
@@ -7577,7 +7693,8 @@
       "koptelefoon",
       "accu"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kabel",
@@ -7588,7 +7705,8 @@
       "database",
       "zoekmachine"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-volger",
@@ -7599,7 +7717,8 @@
       "accu",
       "kabel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-gamen",
@@ -7610,7 +7729,8 @@
       "aanmaken",
       "vastlopen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-klikken",
@@ -7621,7 +7741,8 @@
       "crashen",
       "streamen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-chip",
@@ -7632,7 +7753,8 @@
       "volger",
       "provider"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-accu",
@@ -7643,7 +7765,8 @@
       "cookie",
       "zoekmachine"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-activeren",
@@ -7654,7 +7777,8 @@
       "inloggen",
       "crashen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beveiliging",
@@ -7665,7 +7789,8 @@
       "koptelefoon",
       "uitvinding"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-beveiligen",
@@ -7676,7 +7801,8 @@
       "afdrukken",
       "liken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-crashen",
@@ -7687,7 +7813,8 @@
       "liken",
       "uitvinden"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-uitvinding",
@@ -7698,7 +7825,8 @@
       "handleiding",
       "provider"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opladen",
@@ -7709,7 +7837,8 @@
       "uitvinden",
       "inloggen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-kopiëren",
@@ -7720,7 +7849,8 @@
       "herstarten",
       "inloggen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-storing",
@@ -7731,7 +7861,8 @@
       "koptelefoon",
       "handleiding"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-microfoon",
@@ -7742,7 +7873,8 @@
       "handleiding",
       "accu"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-uitvinden",
@@ -7753,7 +7885,8 @@
       "klikken",
       "streamen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-database",
@@ -7764,7 +7897,8 @@
       "router",
       "accu"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-toetsenbord",
@@ -7775,7 +7909,8 @@
       "wachtwoord",
       "computerspel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wachtwoord",
@@ -7786,7 +7921,8 @@
       "beeldscherm",
       "computerspel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-aanmaken",
@@ -7797,7 +7933,8 @@
       "afdrukken",
       "streamen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-draadloos",
@@ -7808,7 +7945,8 @@
       "schriftelijk",
       "ondiep"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hacker",
@@ -7819,7 +7957,8 @@
       "handleiding",
       "uitvinding"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-virtueel",
@@ -7830,7 +7969,8 @@
       "mondeling",
       "contant"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-browser",
@@ -7841,7 +7981,8 @@
       "microfoon",
       "hacker"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-herstarten",
@@ -7852,7 +7993,8 @@
       "uitvinden",
       "afdrukken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-filter",
@@ -7863,7 +8005,8 @@
       "microfoon",
       "oplader"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stekker",
@@ -7874,7 +8017,8 @@
       "browser",
       "zoekmachine"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-afdrukken",
@@ -7885,7 +8029,8 @@
       "opladen",
       "crashen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-programmeren",
@@ -7896,7 +8041,8 @@
       "vastlopen",
       "opladen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beeldscherm",
@@ -7907,7 +8053,8 @@
       "account",
       "wachtwoord"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-elektronica",
@@ -7918,7 +8065,8 @@
       "hacker",
       "provider"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-provider",
@@ -7929,7 +8077,8 @@
       "filter",
       "uitvinding"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wifi",
@@ -7940,6 +8089,7 @@
       "handleiding",
       "uitvinding"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   }
 ]

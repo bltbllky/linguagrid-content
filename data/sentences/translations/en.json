@@ -2606,751 +2606,901 @@
   {
     "word_id": "noun-marktaandeel",
     "text": "Our company has a market share of ten percent.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-staatsschuld",
     "text": "The country pays interest on the national debt every year.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-concurreren",
     "text": "Small shops find it hard to compete with the supermarket.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-adverteren",
     "text": "We advertise in the newspaper every week.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-accountant",
     "text": "The accountant checks our bookkeeping every year.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-detailhandel",
     "text": "In retail you often work on Saturdays.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kostprijs",
     "text": "The cost price of this product is two euros.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aanbieder",
     "text": "This provider supplies internet to our street.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bedrijfstak",
-    "text": "Construction is a big branch of industry in our country.",
-    "reviewed": false
+    "text": "Construction is a big industry in our country.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-koopkracht",
     "text": "Because of the high prices our purchasing power is getting smaller.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-winstgevend",
     "text": "This company is profitable and earns a lot of money.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-boekhouding",
     "text": "I do the bookkeeping of my own shop.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-helling",
     "text": "We walk slowly up the slope of the mountain.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-uitstoot",
     "text": "Electric buses have no gas emissions.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-oever",
     "text": "The boat lies at the bank of the river.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rots",
     "text": "The children climb onto a big rock by the sea.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beek",
     "text": "Small fish swim in the stream.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-container",
     "text": "Throw the old paper into the blue container.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-streek",
     "text": "This region is known for its cheese.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-natuurgebied",
     "text": "Many birds and other animals live in this nature reserve.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-roos",
     "text": "He gives his wife a red rose.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-warmte",
     "text": "The heating gives a lot of warmth in the room.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-platteland",
     "text": "My grandfather lives in the countryside, far from the city.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beer",
     "text": "A big brown bear lives in this forest.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-windmolen",
     "text": "A windmill makes electricity from the wind.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bloeien",
     "text": "In spring the flowers in our garden bloom.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vorst",
     "text": "Because of the frost there is ice on the water.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kikker",
     "text": "The frog jumps into the water of the pond.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-teek",
     "text": "There is a small tick on my leg.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-overstroming",
     "text": "Because of the flood our street is under water.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-zaaien",
     "text": "You have to sow these flowers in spring.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-neerslag",
     "text": "Tomorrow there will be a lot of precipitation in the country.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stikstof",
     "text": "Plants use nitrogen from the soil to grow.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-oogsten",
     "text": "In autumn the farmers harvest their apples.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-struik",
     "text": "This bush gets white flowers in spring.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verbruiken",
     "text": "Old fridges consume a lot of electricity.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aardbeving",
     "text": "In an earthquake the ground moves under your feet.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-woestijn",
     "text": "In the desert it is very warm and dry.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-weiland",
     "text": "The farmer's horses are standing in the meadow.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bevriezen",
     "text": "In winter the water outside can freeze.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vlinder",
     "text": "A yellow butterfly flies from flower to flower.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-schildpad",
     "text": "A turtle walks slowly and can get very old.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vulkaan",
     "text": "Smoke and fire come out of the volcano.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zeespiegel",
     "text": "Our village lies two metres below sea level.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-vervuilen",
     "text": "Old factories pollute the air in the city.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-orkaan",
     "text": "A hurricane is a storm with very strong wind.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-duurzaamheid",
     "text": "Sustainability means taking good care of the earth.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-opwarming",
     "text": "Because of the warming of the earth the ice is melting.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-duif",
     "text": "A grey pigeon flies to the roof.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-hergebruiken",
     "text": "You can reuse this glass bottle many times.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voorspelling",
     "text": "The forecast says that it is going to rain tomorrow.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-drinkwater",
     "text": "Clean drinking water comes out of the tap.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kerncentrale",
     "text": "The nuclear power station supplies electricity to many houses.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hittegolf",
     "text": "During the heatwave it was very warm every day.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vervuiling",
     "text": "Plastic in the sea is also pollution.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-waterval",
     "text": "At a waterfall the water falls from a rock.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mier",
     "text": "An ant is very small and can carry a lot.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-tijger",
     "text": "A tiger is a big animal that eats meat.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-inzamelen",
     "text": "On Saturday we are going to collect old paper in the neighbourhood.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-geit",
     "text": "This cheese is made from the milk of a goat.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-afkoelen",
     "text": "Let the soup cool down a little before you eat.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verspillen",
     "text": "You should not waste food, finish your plate.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bewolking",
     "text": "Because of the cloud cover we cannot see the sun.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wesp",
     "text": "A wasp is yellow and black and can sting.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-recyclen",
     "text": "The factory can recycle old plastic into new bottles.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zadel",
     "text": "The saddle of this bike is not comfortable.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-spoorweg",
     "text": "The train runs along the railway to the city.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kruising",
     "text": "Four streets come together at this crossroads.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-helikopter",
     "text": "The helicopter flies low above the city.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-botsing",
     "text": "Because of the collision my car is broken.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-botsen",
     "text": "Watch out, otherwise we will collide with that tree.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-motorfiets",
     "text": "He rides his motorcycle to work.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zitplaats",
     "text": "There is no seat left in this bus.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voorrang",
     "text": "Traffic from the right has right of way here.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-remmen",
     "text": "You have to brake in time for a red light.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-landing",
     "text": "The plane makes a safe landing at the airport.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diesel",
     "text": "This old car still runs on diesel.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verblijf",
     "text": "We wish you a pleasant stay in our hotel.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-drukte",
     "text": "Because of the heavy traffic on the road I am late.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-helm",
     "text": "On a scooter you have to wear a helmet.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-inhalen",
     "text": "The bus wants to overtake the slow lorry.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-fietspad",
     "text": "You have to ride on the cycle path here.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rijstrook",
     "text": "This lane is for buses only.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-luchtvaart",
     "text": "My brother works as a pilot in aviation.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mobiliteit",
     "text": "Good buses are important for the mobility of older people.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-truck",
     "text": "The lorry brings vegetables to the supermarket every day.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voetganger",
     "text": "A pedestrian walks and has no bike or car.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kenteken",
     "text": "The police write down the number plate of the car.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stadscentrum",
     "text": "There are many shops and people in the city centre.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-scooter",
     "text": "With my scooter I am in town quickly.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-metrostation",
     "text": "The metro stops at every metro station in the city.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rotonde",
     "text": "At the roundabout you go left, towards the motorway.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-afrit",
     "text": "Take the next exit off the motorway.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-plattegrond",
     "text": "This street map shows all the streets of the city.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-accommodatie",
     "text": "We are looking for cheap accommodation with breakfast.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-caravan",
     "text": "Our car pulls the caravan to the campsite.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-overnachten",
     "text": "This weekend we are spending the night in a small hotel.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-laadpaal",
     "text": "At this charging point you can charge your car.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-camper",
     "text": "In our camper van we can sleep, cook and drive.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opstijgen",
     "text": "The plane is going to take off in ten minutes.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-terugweg",
     "text": "On the way back home we are going to fill up.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gordel",
     "text": "Always put on your seat belt in the car.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verdwalen",
     "text": "Without a map you can get lost in this forest.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-tankstation",
     "text": "At the petrol station I buy petrol and coffee.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-veerboot",
     "text": "The ferry takes us across the sea to the island.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rugzak",
     "text": "He carries his laptop to school in a backpack.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-omweg",
     "text": "Because of the accident we have to make a detour.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bumper",
     "text": "The bumper of my car is broken.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-leasen",
     "text": "Through my work I can lease a car.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verkeersbord",
     "text": "The road sign says how fast you may drive.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-brommer",
     "text": "He rides a moped without a helmet.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-terugreis",
     "text": "The return journey by train took five hours.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-apparatuur",
     "text": "The equipment in this hospital is very expensive.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opstarten",
     "text": "My old laptop will not start up any more.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-downloaden",
     "text": "You can download this app for free.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-laden",
     "text": "This website needs a lot of time to load.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ontwikkelaar",
     "text": "The developer is building a new app for the bank.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kabel",
     "text": "You need a long cable for the television.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-volger",
     "text": "She has a new follower on her account.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-gamen",
     "text": "My son wants to play video games with his friends every evening.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-klikken",
     "text": "You have to click on the green button.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-chip",
     "text": "There is a small chip in every phone.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-accu",
     "text": "The battery of my electric bike is empty.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-activeren",
     "text": "You have to activate the new card before you pay.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beveiliging",
     "text": "A good password is important for security.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-beveiligen",
     "text": "You have to secure your laptop well against a hacker.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-crashen",
     "text": "When I open this program, my laptop crashes.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-uitvinding",
     "text": "The wheel is a very old invention.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opladen",
     "text": "I have to charge my phone every night.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-kopiëren",
     "text": "You may not copy someone else's text.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-storing",
-    "text": "Because of a malfunction the internet is not working today.",
-    "reviewed": false
+    "text": "Because of an outage the internet is not working today.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-microfoon",
     "text": "Speak into the microphone, then we can hear you well.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-uitvinden",
     "text": "He wants to invent a car that can fly.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-database",
     "text": "All the names of our customers are in a database.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-toetsenbord",
     "text": "I type on the keyboard of my laptop.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wachtwoord",
     "text": "I have forgotten the password of my email.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-aanmaken",
     "text": "For this app you have to create an account.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-draadloos",
     "text": "My new headphones are wireless, without a cable.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hacker",
     "text": "A hacker wants to steal my password.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-virtueel",
     "text": "On this website you can visit a virtual museum.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-browser",
     "text": "Open the website in another browser.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-herstarten",
     "text": "If the computer freezes, you have to restart it.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-filter",
     "text": "With this filter you only see cheap hotels.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stekker",
     "text": "Put the plug of the lamp into the socket.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-afdrukken",
     "text": "I want to print this document on paper.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-programmeren",
     "text": "She wants to learn to program in order to make an app.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beeldscherm",
     "text": "This film is nicer on a big screen.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-elektronica",
     "text": "The electronics of this old radio are broken.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-provider",
     "text": "I am calling my internet provider because the internet is not working.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wifi",
     "text": "What is the wifi password?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   }
 ]

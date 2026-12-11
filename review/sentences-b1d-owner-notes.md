@@ -104,3 +104,15 @@ About 25 minutes: 6 decision rows (about 4), 40 spot-check rows (20 per language
 - `export-review` also wrote the four whole-level blind sheets `review/sentences-b1-*-blind-*.csv`; they were deleted
   again and the owner sheet was renamed to `sentences-b1d-owner.csv` with the `deepl_advisory` column added (the export
   already held only batch 4 rows).
+
+## Owner decisions (2026-12-11)
+Owner 2026-12-11 06:15 via coordinator: "decision lar gayet anlamlı ve uygun görünüyor" (all proposed decisions accepted).
+- Owner sheet: each `decision` holds the finding's suggested text (tr 4, en 2); imported with `import-review`, then
+  `import-roundtrip` accepted tr 146 and en 148.
+- Spot check (seed 20261208): the 20 tr and 20 en ids accepted, 0 errors (tallied).
+- (a) Touchy words: all 7 kept as written. (b) `noun-filter`: kept as `de filter` ("deze filter"), as written; the notes
+  and the fit check found the row consistent and safe, and no change was asked. (c) `cloze: false` not set for
+  `adj-winstgevend`, `adj-draadloos`, `adj-virtueel` (the fit check's position: clean as written). (d) The four
+  same-kind distractor sets stay as the fit check left them.
+- Follow-up outside this task: the word glosses of `bevriezen`, `bewolking`, `drukte` (only if wanted), `wifi` (tr) and
+  `bedrijfstak`, `storing` (en) may need the same look (`data/translations/`, not touched here).
