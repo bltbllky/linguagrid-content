@@ -2893,7 +2893,8 @@
       "flatgebouw",
       "vastgoed"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-huiseigenaar",
@@ -2904,7 +2905,8 @@
       "emmer",
       "brievenbus"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-herrie",
@@ -2915,7 +2917,8 @@
       "isolatie",
       "ventilatie"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-koopwoning",
@@ -2926,7 +2929,8 @@
       "brievenbus",
       "baksteen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-stopcontact",
@@ -2937,7 +2941,8 @@
       "flatgebouw",
       "onderhoud"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aandoening",
@@ -2948,7 +2953,8 @@
       "psycholoog",
       "sigaret"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-herstel",
@@ -2959,7 +2965,8 @@
       "gebit",
       "hulpmiddel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bevallen",
@@ -2970,7 +2977,8 @@
       "zweten",
       "ademen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gewonde",
@@ -2981,7 +2989,8 @@
       "geneeskunde",
       "levensstijl"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-geheugen",
@@ -2992,7 +3001,8 @@
       "letsel",
       "trauma"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ambulance",
@@ -3003,7 +3013,8 @@
       "vitamine",
       "hoest"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gehoor",
@@ -3014,7 +3025,8 @@
       "gebit",
       "litteken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verpleeghuis",
@@ -3025,7 +3037,8 @@
       "litteken",
       "dieet"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bewustzijn",
@@ -3036,7 +3049,8 @@
       "overgewicht",
       "letsel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zuurstof",
@@ -3047,7 +3061,8 @@
       "hoest",
       "verkoudheid"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-ademen",
@@ -3058,7 +3073,8 @@
       "bevallen",
       "inbreken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wang",
@@ -3069,7 +3085,8 @@
       "darm",
       "spier"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-besmettelijk",
@@ -3080,7 +3097,8 @@
       "dronken",
       "stijf"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-breuk",
@@ -3091,7 +3109,8 @@
       "hoest",
       "kliniek"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bacterie",
@@ -3102,7 +3121,8 @@
       "elleboog",
       "rolstoel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hulpdienst",
@@ -3113,7 +3133,8 @@
       "nagel",
       "zwangerschap"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-dosis",
@@ -3124,7 +3145,8 @@
       "hartslag",
       "chirurg"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hals",
@@ -3135,7 +3157,8 @@
       "darm",
       "wang"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vaccinatie",
@@ -3146,7 +3169,8 @@
       "adem",
       "hygiëne"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-acuut",
@@ -3157,7 +3181,8 @@
       "doof",
       "verkouden"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "adj-giftig",
@@ -3168,7 +3193,8 @@
       "misselijk",
       "verslaafd"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diagnose",
@@ -3179,7 +3205,8 @@
       "rolstoel",
       "verkoudheid"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-vaccineren",
@@ -3190,7 +3217,8 @@
       "blussen",
       "zaaien"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vitamine",
@@ -3201,7 +3229,8 @@
       "ambulance",
       "elleboog"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hulpverlener",
@@ -3212,7 +3241,8 @@
       "nier",
       "bloeding"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ingreep",
@@ -3223,7 +3253,8 @@
       "conditie",
       "dierenarts"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-infectie",
@@ -3234,7 +3265,8 @@
       "psycholoog",
       "hals"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-geneeskunde",
@@ -3245,7 +3277,8 @@
       "vermoeidheid",
       "beterschap"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-erfelijk",
@@ -3256,7 +3289,8 @@
       "verkouden",
       "stijf"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kliniek",
@@ -3267,7 +3301,8 @@
       "darm",
       "vitamine"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hulpmiddel",
@@ -3278,7 +3313,8 @@
       "litteken",
       "trauma"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-chronisch",
@@ -3289,7 +3325,8 @@
       "doof",
       "verslaafd"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zwangerschap",
@@ -3300,7 +3337,8 @@
       "hartslag",
       "bacterie"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-psycholoog",
@@ -3311,7 +3349,8 @@
       "brandwond",
       "bloeddruk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-levensstijl",
@@ -3322,7 +3361,8 @@
       "breuk",
       "sigaret"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-conditie",
@@ -3333,7 +3373,8 @@
       "kliniek",
       "darm"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-sigaret",
@@ -3344,7 +3385,8 @@
       "heup",
       "diagnose"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-nagel",
@@ -3355,7 +3397,8 @@
       "spieren",
       "heupen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-dieet",
@@ -3366,7 +3409,8 @@
       "litteken",
       "verpleeghuis"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-letsel",
@@ -3377,7 +3421,8 @@
       "herstel",
       "geheugen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-therapie",
@@ -3388,7 +3433,8 @@
       "wang",
       "hartslag"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "verb-plassen",
@@ -3399,7 +3445,8 @@
       "bloeien",
       "smelten"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verzorging",
@@ -3410,7 +3457,8 @@
       "vermoeidheid",
       "hoest"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hoest",
@@ -3421,7 +3469,8 @@
       "kliniek",
       "ambulance"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-psychiater",
@@ -3432,7 +3481,8 @@
       "heup",
       "vitamine"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-handicap",
@@ -3443,7 +3493,8 @@
       "hygiëne",
       "vitamine"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-prikken",
@@ -3454,7 +3505,8 @@
       "zweten",
       "niezen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-lichamelijk",
@@ -3465,7 +3517,8 @@
       "besmettelijk",
       "verkouden"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hygiëne",
@@ -3476,7 +3529,8 @@
       "verslaving",
       "verkoudheid"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-overgewicht",
@@ -3487,7 +3541,8 @@
       "bewustzijn",
       "geheugen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-stijf",
@@ -3498,7 +3553,8 @@
       "verkouden",
       "misselijk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rolstoel",
@@ -3509,7 +3565,8 @@
       "nier",
       "verkoudheid"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-adem",
@@ -3520,7 +3577,8 @@
       "geneeskunde",
       "voorlichting"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voorlichting",
@@ -3531,7 +3589,8 @@
       "adem",
       "bloeddruk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-bewusteloos",
@@ -3542,7 +3601,8 @@
       "chronisch",
       "giftig"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-darm",
@@ -3553,7 +3613,8 @@
       "nagel",
       "wang"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-chirurg",
@@ -3564,7 +3625,8 @@
       "hals",
       "sigaret"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-injectie",
@@ -3575,7 +3637,8 @@
       "dierenarts",
       "conditie"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verkoudheid",
@@ -3586,7 +3649,8 @@
       "nier",
       "hals"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-nier",
@@ -3597,7 +3661,8 @@
       "hals",
       "spier"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bloeddruk",
@@ -3608,7 +3673,8 @@
       "wang",
       "verkoudheid"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verslaving",
@@ -3619,7 +3685,8 @@
       "ambulance",
       "dierenarts"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-zweten",
@@ -3630,7 +3697,8 @@
       "inbreken",
       "plassen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-preventie",
@@ -3641,7 +3709,8 @@
       "diabetes",
       "verslaving"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-ontsteking",
@@ -3652,7 +3721,8 @@
       "levensstijl",
       "griepprik"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-dronken",
@@ -3663,7 +3733,8 @@
       "chronisch",
       "besmettelijk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diabetes",
@@ -3674,7 +3745,8 @@
       "adem",
       "beterschap"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-dierenarts",
@@ -3685,7 +3757,8 @@
       "verslaving",
       "hartslag"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-trauma",
@@ -3696,7 +3769,8 @@
       "gebit",
       "antibioticum"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ontspanning",
@@ -3707,7 +3781,8 @@
       "adem",
       "voorlichting"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vermoeidheid",
@@ -3718,7 +3793,8 @@
       "hygiëne",
       "preventie"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mantelzorger",
@@ -3729,7 +3805,8 @@
       "rolstoel",
       "injectie"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-psychisch",
@@ -3740,7 +3817,8 @@
       "giftig",
       "dronken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-litteken",
@@ -3751,7 +3829,8 @@
       "dieet",
       "verpleeghuis"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-revalidatie",
@@ -3762,7 +3841,8 @@
       "wang",
       "nagel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-doof",
@@ -3773,7 +3853,8 @@
       "verslaafd",
       "misselijk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hartslag",
@@ -3784,7 +3865,8 @@
       "kliniek",
       "sigaret"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-spoedeisend",
@@ -3795,7 +3877,8 @@
       "stijf",
       "verkouden"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-brandwond",
@@ -3806,7 +3889,8 @@
       "verkoudheid",
       "vitamine"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-niezen",
@@ -3817,7 +3901,8 @@
       "plassen",
       "inbreken"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gebit",
@@ -3828,7 +3913,8 @@
       "geheugen",
       "trauma"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bloeding",
@@ -3839,7 +3925,8 @@
       "conditie",
       "psycholoog"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-antibioticum",
@@ -3850,7 +3937,8 @@
       "verpleeghuis",
       "trauma"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-verslaafd",
@@ -3861,7 +3949,8 @@
       "stijf",
       "bewusteloos"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-verkouden",
@@ -3872,7 +3961,8 @@
       "giftig",
       "chronisch"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beterschap",
@@ -3883,7 +3973,8 @@
       "zuurstof",
       "bloeddruk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-griepprik",
@@ -3894,7 +3985,8 @@
       "darm",
       "bloeddruk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-misselijk",
@@ -3905,7 +3997,8 @@
       "chronisch",
       "acuut"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verstrekken",
@@ -3916,7 +4009,8 @@
       "beroven",
       "vaccineren"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "adj-onschuldig",
@@ -3927,7 +4021,8 @@
       "opzettelijk",
       "ongeldig"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-misdrijf",
@@ -3938,7 +4033,8 @@
       "stadhuis",
       "stadsdeel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-levenslang",
@@ -3949,7 +4045,8 @@
       "strafbaar",
       "opzettelijk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-overtreding",
@@ -3960,7 +4057,8 @@
       "ambassade",
       "rechtszaal"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diefstal",
@@ -3971,7 +4069,8 @@
       "rechtszaal",
       "plicht"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-goedkeuring",
@@ -3982,7 +4081,8 @@
       "veroordeling",
       "verdenking"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-strafbaar",
@@ -3993,7 +4093,8 @@
       "besmettelijk",
       "erfelijk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-celstraf",
@@ -4004,7 +4105,8 @@
       "wijkagent",
       "rechtszaal"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verdenking",
@@ -4015,7 +4117,8 @@
       "minderjarige",
       "voorziening"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-ondervragen",
@@ -4026,7 +4129,8 @@
       "overtreden",
       "zaaien"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-overvallen",
@@ -4037,7 +4141,8 @@
       "verstrekken",
       "vaccineren"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-testament",
@@ -4048,7 +4153,8 @@
       "bezwaar",
       "misdrijf"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stadhuis",
@@ -4059,7 +4165,8 @@
       "vonnis",
       "bezwaar"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-veroordeling",
@@ -4070,7 +4177,8 @@
       "voorziening",
       "wijkagent"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-plicht",
@@ -4081,7 +4189,8 @@
       "ambassade",
       "rechtszaal"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-inspectie",
@@ -4092,7 +4201,8 @@
       "veroordeling",
       "plicht"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-beroven",
@@ -4103,7 +4213,8 @@
       "verstrekken",
       "uitschrijven"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-overtreden",
@@ -4114,7 +4225,8 @@
       "beroven",
       "aanklagen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aanklacht",
@@ -4125,7 +4237,8 @@
       "inbraak",
       "voorziening"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-wetsvoorstel",
@@ -4136,7 +4249,8 @@
       "strafblad",
       "misdrijf"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-legaal",
@@ -4147,7 +4261,8 @@
       "levenslang",
       "opzettelijk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ambassade",
@@ -4158,7 +4273,8 @@
       "celstraf",
       "diefstal"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aanhouding",
@@ -4169,7 +4285,8 @@
       "plicht",
       "voorziening"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-dief",
@@ -4180,7 +4297,8 @@
       "celstraf",
       "aanklacht"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-overval",
@@ -4191,7 +4309,8 @@
       "registratie",
       "plicht"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stadsdeel",
@@ -4202,7 +4321,8 @@
       "bezwaar",
       "strafblad"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-aanklager",
@@ -4213,7 +4333,8 @@
       "goedkeuring",
       "voorziening"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bezwaar",
@@ -4224,7 +4345,8 @@
       "strafblad",
       "stadhuis"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-aanklagen",
@@ -4235,7 +4357,8 @@
       "overtreden",
       "vaccineren"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vonnis",
@@ -4246,7 +4369,8 @@
       "stadsdeel",
       "wetsvoorstel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opsporen",
@@ -4257,7 +4381,8 @@
       "verstrekken",
       "blussen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stempel",
@@ -4268,7 +4393,8 @@
       "inbraak",
       "minderjarige"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-minderjarige",
@@ -4279,7 +4405,8 @@
       "overtreding",
       "rechtspraak"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-inbraak",
@@ -4290,7 +4417,8 @@
       "jurist",
       "goedkeuring"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "verb-uitschrijven",
@@ -4301,7 +4429,8 @@
       "verstrekken",
       "zaaien"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-jurist",
@@ -4312,7 +4441,8 @@
       "ambassade",
       "overtreding"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-opzettelijk",
@@ -4323,7 +4453,8 @@
       "ongeldig",
       "erfelijk"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-registratie",
@@ -4334,7 +4465,8 @@
       "wijkagent",
       "rechtszaal"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rechtspraak",
@@ -4345,7 +4477,8 @@
       "inbraak",
       "diefstal"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-strafblad",
@@ -4356,7 +4489,8 @@
       "stadsdeel",
       "wetsvoorstel"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-oplichter",
@@ -4367,7 +4501,8 @@
       "registratie",
       "plicht"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rechtszaal",
@@ -4378,7 +4513,8 @@
       "verdenking",
       "goedkeuring"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-inbreken",
@@ -4389,7 +4525,8 @@
       "bloeien",
       "afstuderen"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-misdadiger",
@@ -4400,7 +4537,8 @@
       "goedkeuring",
       "rechtspraak"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voorziening",
@@ -4411,7 +4549,8 @@
       "aanklacht",
       "minderjarige"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-wijkagent",
@@ -4422,6 +4561,7 @@
       "veroordeling",
       "rechtspraak"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   }
 ]

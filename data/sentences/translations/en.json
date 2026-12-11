@@ -902,701 +902,841 @@
   {
     "word_id": "noun-matras",
     "text": "I sleep badly on this hard mattress.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-huiseigenaar",
-    "text": "The homeowner is asking for a higher rent.",
-    "reviewed": false
+    "text": "The landlord is asking for a higher rent.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-herrie",
     "text": "The neighbours make a lot of noise every night.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-koopwoning",
     "text": "They want a home to buy, not a rental home.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stopcontact",
     "text": "The plug does not fit in this socket.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aandoening",
     "text": "She has a heart condition.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-herstel",
     "text": "After the operation the recovery takes a long time.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-bevallen",
     "text": "She is going to give birth in hospital next month.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gewonde",
     "text": "The ambulance takes the injured person to hospital.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-geheugen",
     "text": "I forget a lot; I have a bad memory.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ambulance",
     "text": "The ambulance drives quickly to the hospital.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gehoor",
     "text": "Grandpa talks loudly because his hearing is bad.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verpleeghuis",
     "text": "My grandma now lives in a nursing home.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bewustzijn",
     "text": "After an hour he regained consciousness.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zuurstof",
     "text": "People cannot live without oxygen.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-ademen",
     "text": "I find it hard to breathe through my nose.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wang",
     "text": "She gives her grandma a kiss on the cheek.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-besmettelijk",
     "text": "This illness is very contagious, stay at home.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-breuk",
     "text": "The doctor sees a fracture in my arm.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bacterie",
     "text": "This bacterium makes many people ill.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hulpdienst",
     "text": "When there is an accident the emergency service comes very quickly.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-dosis",
     "text": "Take a small dose of this medicine every day.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hals",
     "text": "She wears a beautiful necklace around her neck.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vaccinatie",
     "text": "After the vaccination my arm hurt.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-acuut",
     "text": "The pain is acute, call the doctor now.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-giftig",
     "text": "Do not eat this plant, because it is poisonous.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diagnose",
     "text": "The doctor makes a diagnosis after a week.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-vaccineren",
     "text": "The doctor is going to vaccinate all the children today.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vitamine",
     "text": "This vegetable contains an important vitamin.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hulpverlener",
     "text": "The care worker helps people with problems at home.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ingreep",
     "text": "The surgeon will perform a small procedure tomorrow.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-infectie",
     "text": "He has a high fever because of an infection.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-geneeskunde",
     "text": "My sister studies medicine; she is going to be a doctor.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-erfelijk",
     "text": "This disease is hereditary in our family.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-kliniek",
     "text": "She works as a doctor in a small clinic.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hulpmiddel",
     "text": "A wheelchair is a handy aid.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-chronisch",
     "text": "This pain is chronic and does not go away.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-zwangerschap",
     "text": "She does not smoke during the pregnancy.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-psycholoog",
     "text": "She talks to a psychologist every week.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-levensstijl",
     "text": "Exercise is part of a healthy lifestyle.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-conditie",
     "text": "I exercise a lot, so I am in good shape.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-sigaret",
     "text": "He always smokes a cigarette after dinner.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-nagel",
     "text": "She cuts her daughter's nails.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-dieet",
     "text": "The doctor says that I have to follow a diet.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-letsel",
     "text": "He had no serious injury in the accident.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-therapie",
     "text": "I am having therapy for my knee.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-plassen",
     "text": "The child often has to pee during the trip.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verzorging",
     "text": "My grandpa needs care every day.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hoest",
     "text": "I have had an annoying cough for a week.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-psychiater",
-    "text": "The psychiatrist talks with her about her fear.",
-    "reviewed": false
+    "text": "The psychiatrist talks with her about her anxiety.",
+    "reviewed": true,
+    "review_source": "owner"
   },
   {
     "word_id": "noun-handicap",
     "text": "Because of his disability he cannot walk.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-prikken",
     "text": "The doctor has to prick my arm for a moment.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-lichamelijk",
     "text": "He does heavy physical work.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hygiëne",
     "text": "Good hygiene is important in a hospital.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-overgewicht",
     "text": "Eating too much makes you overweight.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-stijf",
     "text": "After exercising my legs are stiff.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rolstoel",
     "text": "After the accident he is in a wheelchair.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-adem",
     "text": "After running I am out of breath.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voorlichting",
     "text": "The school gives information about healthy eating.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-bewusteloos",
     "text": "He fell and lay unconscious for a moment.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-darm",
     "text": "Food goes from the stomach to the intestine.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-chirurg",
     "text": "The surgeon works at the hospital every day.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-injectie",
     "text": "The doctor gives me an injection in my arm.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verkoudheid",
     "text": "With a cold I prefer to stay at home.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-nier",
     "text": "He got a kidney from his brother.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bloeddruk",
     "text": "The doctor says that my blood pressure is too high.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verslaving",
     "text": "Smoking is an addiction for many people.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-zweten",
     "text": "In warm weather I quickly start to sweat.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-preventie",
     "text": "Good prevention is important for our health.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ontsteking",
     "text": "I have an inflammation in my ear.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-dronken",
     "text": "After five glasses of beer he was drunk.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diabetes",
     "text": "Because of his diabetes he eats no sugar.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-dierenarts",
     "text": "Our dog is ill and has to go to the vet.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-trauma",
     "text": "The accident was a great trauma for her.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ontspanning",
     "text": "For relaxation I like to go swimming.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vermoeidheid",
     "text": "Because of fatigue he makes many mistakes.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-mantelzorger",
     "text": "As an informal carer she helps her sick mother.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-psychisch",
     "text": "Her problem is not physical but mental.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-litteken",
     "text": "He has a scar on his knee.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-revalidatie",
     "text": "After the operation his rehabilitation begins.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-doof",
     "text": "My grandpa is deaf and does not hear me.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-hartslag",
     "text": "During exercise my heart rate is high.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-spoedeisend",
     "text": "This is urgent, call an ambulance now.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-brandwond",
     "text": "I have a burn from the hot water.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-niezen",
     "text": "Because of the flowers I often have to sneeze.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-gebit",
     "text": "The dentist says that my teeth are healthy.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bloeding",
     "text": "The doctor can stop the bleeding quickly.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-antibioticum",
     "text": "The doctor gives me an antibiotic for my throat.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-verslaafd",
     "text": "He is addicted to his phone.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-verkouden",
     "text": "I have a cold and my nose is blocked.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-beterschap",
     "text": "I wish you a good recovery with your leg.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-griepprik",
     "text": "In the autumn I get my flu jab.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-misselijk",
     "text": "The bus always makes me feel sick.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-verstrekken",
     "text": "The municipality must provide this information.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-onschuldig",
     "text": "The legal expert says that the man is innocent.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-misdrijf",
     "text": "Stealing a car is a crime.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-levenslang",
     "text": "This diploma is valid for life.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-overtreding",
     "text": "Driving through a red light is a violation.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-diefstal",
     "text": "After the theft of my bicycle I was angry.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-goedkeuring",
     "text": "You need approval for this renovation.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-strafbaar",
     "text": "Driving without a licence is punishable.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-celstraf",
     "text": "The thief gets a prison sentence of two years.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-verdenking",
     "text": "The police have a strong suspicion against him.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-ondervragen",
     "text": "The police want to question the thief tomorrow.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-overvallen",
     "text": "Two men wanted to rob the bank.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-testament",
     "text": "My grandpa writes his wishes in a will.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stadhuis",
     "text": "They are getting married at the city hall tomorrow.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-veroordeling",
     "text": "After his conviction he got a prison sentence.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-plicht",
     "text": "Paying tax is a duty for all people.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-inspectie",
     "text": "The inspectorate checks our kitchen every year.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-beroven",
     "text": "The thief wanted to rob a tourist.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-overtreden",
     "text": "You must not break the school's rules.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aanklacht",
     "text": "The prosecutor reads the charge against the man.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wetsvoorstel",
     "text": "This bill will become a law next year.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-legaal",
     "text": "Is it legal to park here?",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-ambassade",
     "text": "I go to the embassy for a visa.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aanhouding",
     "text": "After the arrest the police take the thief away.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-dief",
     "text": "The thief takes my bicycle from the garden.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-overval",
     "text": "The robbery at the shop lasted five minutes.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stadsdeel",
     "text": "We live in a quiet district with many trees.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-aanklager",
     "text": "The prosecutor asks for a long prison sentence.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-bezwaar",
     "text": "I have an objection to this new plan.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-aanklagen",
     "text": "The woman wants to sue the company.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-vonnis",
     "text": "Tomorrow the man will hear the verdict in the courtroom.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-opsporen",
     "text": "The police cannot track down the thief.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-stempel",
     "text": "There is a stamp from the municipality on this form.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-minderjarige",
     "text": "A minor is not allowed to buy alcohol.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-inbraak",
     "text": "After the burglary at our house the police came.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-uitschrijven",
     "text": "I want to deregister at the municipality.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-jurist",
     "text": "A legal expert explains the contract to me.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "adj-opzettelijk",
     "text": "It was not an accident; he did it deliberately.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-registratie",
     "text": "The registration of your car takes a week.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rechtspraak",
     "text": "In this country the justice system is fair.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-strafblad",
     "text": "For this job you must not have a criminal record.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-oplichter",
     "text": "The scammer asked my grandma for a lot of money.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-rechtszaal",
     "text": "The prosecutor enters the courtroom.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "verb-inbreken",
     "text": "A thief wanted to break into our house today.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-misdadiger",
     "text": "The police are looking for a dangerous criminal.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-voorziening",
     "text": "A library is an important facility in the neighbourhood.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   },
   {
     "word_id": "noun-wijkagent",
     "text": "The community police officer often talks to people in our neighbourhood.",
-    "reviewed": false
+    "reviewed": true,
+    "review_source": "roundtrip"
   }
 ]
