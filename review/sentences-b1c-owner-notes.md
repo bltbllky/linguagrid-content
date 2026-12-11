@@ -92,3 +92,14 @@ About 25 minutes: 7 decision rows (about 5), 40 spot-check rows (20 per language
 - `export-review` also wrote the four whole-level blind sheets `review/sentences-b1-*-blind-*.csv`; they were deleted
   again and the owner sheet was renamed to `sentences-b1c-owner.csv` with the `deepl_advisory` column added (the export
   already held only batch 3 rows).
+
+## Owner decisions (2026-12-11)
+Owner 2026-12-11 06:15 via coordinator: "decision lar gayet anlamlı ve uygun görünüyor" (all proposed decisions accepted).
+- Owner sheet: each `decision` holds the finding's suggested text (tr 5, en 2); imported with `import-review`, then
+  `import-roundtrip` accepted tr 139 and en 142.
+- Spot check (seed 20261208): the 20 tr and 20 en ids accepted, 0 errors (tallied).
+- (a) The four "similar" sensitive skips stay skipped. (b) Touchy words: all 25 kept as written (none dropped).
+- (c) `cloze: false` not set for `verb-inburgeren` and `adj-progressief` (the fit check's position: clean as written);
+  the 7 same-kind distractors stay as the fit check left them.
+- Follow-up outside this task: the tr word glosses of `nakijken`, `klaslokaal`, `herkomst`, `corrupt`, `recessie` may
+  need the same look (`data/translations/tr.json`, not touched here).
