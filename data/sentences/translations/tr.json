@@ -898,5 +898,845 @@
     "text": "Merkezde büyük bir apartman binasında oturuyoruz.",
     "reviewed": true,
     "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-matras",
+    "text": "Bu sert yatakta kötü uyuyorum.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-huiseigenaar",
+    "text": "Ev sahibi daha yüksek bir kira istiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-herrie",
+    "text": "Komşular her gece çok gürültü patırtı yapıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-koopwoning",
+    "text": "Kiralık değil, satın alınacak bir ev istiyorlar.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-stopcontact",
+    "text": "Fiş bu prize uymuyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aandoening",
+    "text": "Kalbinde bir rahatsızlık var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-herstel",
+    "text": "Ameliyattan sonra iyileşme uzun sürüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-bevallen",
+    "text": "Gelecek ay hastanede doğum yapacak.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-gewonde",
+    "text": "Ambulans yaralıyı hastaneye götürüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-geheugen",
+    "text": "Çok şey unutuyorum, hafızam kötü.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ambulance",
+    "text": "Ambulans hızla hastaneye gidiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-gehoor",
+    "text": "Dedem yüksek sesle konuşuyor çünkü işitmesi kötü.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verpleeghuis",
+    "text": "Büyükannem artık bir bakımevinde yaşıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bewustzijn",
+    "text": "Bir saat sonra bilinci yeniden yerine geldi.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-zuurstof",
+    "text": "İnsanlar oksijen olmadan yaşayamaz.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-ademen",
+    "text": "Burnumdan zor nefes alıyorum.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-wang",
+    "text": "Büyükannesini yanağından öpüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-besmettelijk",
+    "text": "Bu hastalık çok bulaşıcı, evde kal.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-breuk",
+    "text": "Doktor kolumda bir kırık görüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bacterie",
+    "text": "Bu bakteri birçok insanı hasta ediyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hulpdienst",
+    "text": "Kaza olduğunda acil durum servisi çok hızlı geliyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dosis",
+    "text": "Bu ilaçtan her gün küçük bir doz al.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hals",
+    "text": "Boynuna güzel bir kolye takıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vaccinatie",
+    "text": "Aşılamadan sonra kolum ağrıdı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-acuut",
+    "text": "Ağrı ani ve şiddetli, hemen doktoru ara.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "adj-giftig",
+    "text": "Bu bitkiyi yeme çünkü zehirli.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-diagnose",
+    "text": "Doktor bir hafta sonra teşhis koyuyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-vaccineren",
+    "text": "Doktor bugün bütün çocukları aşılayacak.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vitamine",
+    "text": "Bu sebzede önemli bir vitamin var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hulpverlener",
+    "text": "Yardım görevlisi sorunları olan insanlara evde yardım ediyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ingreep",
+    "text": "Cerrah yarın küçük bir müdahale yapacak.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-infectie",
+    "text": "Bir enfeksiyon yüzünden yüksek ateşi var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-geneeskunde",
+    "text": "Kız kardeşim tıp okuyor, doktor olacak.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-erfelijk",
+    "text": "Bu hastalık ailemizde kalıtsal.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-kliniek",
+    "text": "Küçük bir klinikte doktor olarak çalışıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hulpmiddel",
+    "text": "Tekerlekli sandalye kullanışlı bir yardımcı araçtır.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-chronisch",
+    "text": "Bu ağrı kronik ve geçmiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-zwangerschap",
+    "text": "Hamilelik boyunca sigara içmiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-psycholoog",
+    "text": "Her hafta bir psikologla konuşuyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-levensstijl",
+    "text": "Spor yapmak sağlıklı bir yaşam tarzının parçasıdır.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-conditie",
+    "text": "Çok spor yapıyorum, bu yüzden kondisyonum iyi.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-sigaret",
+    "text": "Yemekten sonra hep bir sigara içer.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-nagel",
+    "text": "Kızının tırnaklarını kesiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dieet",
+    "text": "Doktor diyet yapmam gerektiğini söylüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-letsel",
+    "text": "Kazada ciddi bir yaralanması olmadı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-therapie",
+    "text": "Dizim için tedavi görüyorum.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "verb-plassen",
+    "text": "Çocuk yolculuk sırasında sık sık çiş yapmak zorunda.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verzorging",
+    "text": "Dedemin her gün bakıma ihtiyacı var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hoest",
+    "text": "Bir haftadır can sıkıcı bir öksürüğüm var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-psychiater",
+    "text": "Psikiyatr onunla korkusu hakkında konuşuyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-handicap",
+    "text": "Engeli yüzünden yürüyemiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-prikken",
+    "text": "Doktorun koluma iğne yapması gerekiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-lichamelijk",
+    "text": "Ağır bedensel iş yapıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hygiëne",
+    "text": "Hastanede iyi hijyen önemlidir.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-overgewicht",
+    "text": "Çok fazla yemek yersen fazla kilo alırsın.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-stijf",
+    "text": "Spordan sonra bacaklarım tutuluyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rolstoel",
+    "text": "Kazadan sonra tekerlekli sandalyede oturuyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-adem",
+    "text": "Koştuktan sonra nefesim kalmıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-voorlichting",
+    "text": "Okul sağlıklı beslenme hakkında bilgilendirme yapıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-bewusteloos",
+    "text": "Düştü ve bir süre baygın yattı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-darm",
+    "text": "Yemek mideden bağırsağa gider.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-chirurg",
+    "text": "Cerrah her gün hastanede çalışıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-injectie",
+    "text": "Doktor koluma bir enjeksiyon yapıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verkoudheid",
+    "text": "Soğuk algınlığım olunca evde kalmayı tercih ederim.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-nier",
+    "text": "Erkek kardeşinden bir böbrek aldı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bloeddruk",
+    "text": "Doktor tansiyonumun çok yüksek olduğunu söylüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verslaving",
+    "text": "Sigara içmek birçok insan için bir bağımlılıktır.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-zweten",
+    "text": "Sıcak havada çabuk terlemeye başlarım.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-preventie",
+    "text": "Hastalıklardan korunma sağlığımız için önemlidir.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-ontsteking",
+    "text": "Kulağımda iltihap var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-dronken",
+    "text": "Beş bardak biradan sonra sarhoştu.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-diabetes",
+    "text": "Şeker hastalığı yüzünden şeker yemiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dierenarts",
+    "text": "Köpeğimiz hasta ve veterinere gitmesi gerekiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-trauma",
+    "text": "Kaza onun için büyük bir travmaydı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ontspanning",
+    "text": "Rahatlamak için yüzmeye gitmeyi severim.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vermoeidheid",
+    "text": "Yorgunluk yüzünden çok hata yapıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-mantelzorger",
+    "text": "Bakım veren yakını olarak hasta annesine yardım ediyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-psychisch",
+    "text": "Onun sorunu bedensel değil, ruhsal.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-litteken",
+    "text": "Dizinde bir yara izi var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-revalidatie",
+    "text": "Ameliyattan sonra rehabilitasyonu başlıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-doof",
+    "text": "Dedem sağır ve beni duymuyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hartslag",
+    "text": "Spor sırasında nabzım yüksek oluyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-spoedeisend",
+    "text": "Bu acil bir durum, hemen ambulans çağır.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-brandwond",
+    "text": "Sıcak sudan dolayı bir yanığım var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-niezen",
+    "text": "Çiçekler yüzünden sık sık hapşırıyorum.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-gebit",
+    "text": "Diş hekimi dişlerimin sağlıklı olduğunu söylüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bloeding",
+    "text": "Doktor kanamayı hızla durdurabiliyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-antibioticum",
+    "text": "Doktor boğazım için bana bir antibiyotik veriyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-verslaafd",
+    "text": "Telefonuna bağımlı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-verkouden",
+    "text": "Nezle oldum ve burnum tıkalı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-beterschap",
+    "text": "Bacağın için çok geçmiş olsun.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-griepprik",
+    "text": "Sonbaharda grip aşımı oluyorum.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-misselijk",
+    "text": "Otobüste hep midem bulanıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-verstrekken",
+    "text": "Belediye bu bilgiyi vermek zorunda.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "adj-onschuldig",
+    "text": "Hukukçu, adamın masum olduğunu söylüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-misdrijf",
+    "text": "Araba çalmak bir suçtur.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-levenslang",
+    "text": "Bu diploma ömür boyu geçerlidir.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-overtreding",
+    "text": "Kırmızı ışıkta geçmek bir ihlaldir.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-diefstal",
+    "text": "Bisikletimin çalınmasından sonra kızgındım.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-goedkeuring",
+    "text": "Bu tadilat için onaya ihtiyacın var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-strafbaar",
+    "text": "Ehliyetsiz araç kullanmak suç sayılır.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-celstraf",
+    "text": "Hırsız iki yıl hapis cezası alıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verdenking",
+    "text": "Polisin ona karşı güçlü bir şüphesi var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-ondervragen",
+    "text": "Polis yarın hırsızı sorgulamak istiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-overvallen",
+    "text": "İki adam bankayı soymak istedi.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-testament",
+    "text": "Dedem dileklerini bir vasiyete yazıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stadhuis",
+    "text": "Yarın belediye sarayında evleniyorlar.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-veroordeling",
+    "text": "Mahkûmiyetinden sonra hapis cezası aldı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-plicht",
+    "text": "Vergi ödemek bütün insanlar için bir yükümlülüktür.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-inspectie",
+    "text": "Denetim kurumu her yıl mutfağımızı kontrol ediyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-beroven",
+    "text": "Hırsız bir turisti soymak istedi.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-overtreden",
+    "text": "Okulun kurallarını ihlal etmemelisin.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aanklacht",
+    "text": "Savcı adama karşı iddianameyi okuyor.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-wetsvoorstel",
+    "text": "Bu yasa tasarısı gelecek yıl yasa olacak.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-legaal",
+    "text": "Buraya park etmek yasal mı?",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ambassade",
+    "text": "Vize için büyükelçiliğe gidiyorum.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aanhouding",
+    "text": "Gözaltından sonra polis hırsızı götürüyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dief",
+    "text": "Hırsız bisikletimi bahçeden alıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-overval",
+    "text": "Dükkâna yapılan soygun beş dakika sürdü.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stadsdeel",
+    "text": "Çok ağaçlı, sakin bir semtte oturuyoruz.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-aanklager",
+    "text": "Savcı uzun bir hapis cezası istiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bezwaar",
+    "text": "Bu yeni plana bir itirazım var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-aanklagen",
+    "text": "Kadın şirkete dava açmak istiyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vonnis",
+    "text": "Adam yarın mahkeme salonunda hükmü duyacak.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-opsporen",
+    "text": "Polis hırsızın izini bulamıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stempel",
+    "text": "Bu formda belediyenin damgası var.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-minderjarige",
+    "text": "Reşit olmayan biri alkol satın alamaz.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-inbraak",
+    "text": "Evimize hırsız girdikten sonra polis geldi.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "verb-uitschrijven",
+    "text": "Belediyedeki kaydımı sildirmek istiyorum.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-jurist",
+    "text": "Bir hukukçu bana sözleşmeyi açıklıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-opzettelijk",
+    "text": "Kaza değildi, bunu kasıtlı yaptı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-registratie",
+    "text": "Arabanızın tescili bir hafta sürer.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rechtspraak",
+    "text": "Bu ülkede yargı adildir.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-strafblad",
+    "text": "Bu iş için sabıka kaydın olmamalı.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-oplichter",
+    "text": "Dolandırıcı büyükannemden çok para istedi.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rechtszaal",
+    "text": "Savcı mahkeme salonuna giriyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-inbreken",
+    "text": "Bir hırsız bugün evimize zorla girmek istedi.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-misdadiger",
+    "text": "Polis tehlikeli bir suçluyu arıyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-voorziening",
+    "text": "Kütüphane mahallede önemli bir hizmettir.",
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-wijkagent",
+    "text": "Mahalle polisi mahallemizdeki insanlarla sık sık konuşuyor.",
+    "reviewed": true,
+    "review_source": "roundtrip"
   }
 ]

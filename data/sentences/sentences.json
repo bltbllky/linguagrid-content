@@ -2883,5 +2883,1685 @@
     ],
     "reviewed": true,
     "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-matras",
+    "nl": "Ik slaap slecht op dit harde matras.",
+    "form": "matras",
+    "distractors": [
+      "stopcontact",
+      "flatgebouw",
+      "vastgoed"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-huiseigenaar",
+    "nl": "De huiseigenaar vraagt een hogere huur.",
+    "form": "huiseigenaar",
+    "distractors": [
+      "schimmel",
+      "emmer",
+      "brievenbus"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-herrie",
+    "nl": "De buren maken elke nacht veel herrie.",
+    "form": "herrie",
+    "distractors": [
+      "schimmel",
+      "isolatie",
+      "ventilatie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-koopwoning",
+    "nl": "Zij willen een koopwoning, geen huurwoning.",
+    "form": "koopwoning",
+    "distractors": [
+      "wachtlijst",
+      "brievenbus",
+      "baksteen"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-stopcontact",
+    "nl": "De stekker past niet in dit stopcontact.",
+    "form": "stopcontact",
+    "distractors": [
+      "matras",
+      "flatgebouw",
+      "onderhoud"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aandoening",
+    "nl": "Zij heeft een aandoening aan haar hart.",
+    "form": "aandoening",
+    "distractors": [
+      "ambulance",
+      "psycholoog",
+      "sigaret"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-herstel",
+    "nl": "Na de operatie duurt het herstel lang.",
+    "form": "herstel",
+    "distractors": [
+      "gehoor",
+      "gebit",
+      "hulpmiddel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-bevallen",
+    "nl": "Zij gaat volgende maand in het ziekenhuis bevallen.",
+    "form": "bevallen",
+    "distractors": [
+      "niezen",
+      "zweten",
+      "ademen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-gewonde",
+    "nl": "De ambulance brengt de gewonde naar het ziekenhuis.",
+    "form": "gewonde",
+    "distractors": [
+      "bloeddruk",
+      "geneeskunde",
+      "levensstijl"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-geheugen",
+    "nl": "Ik vergeet veel, ik heb een slecht geheugen.",
+    "form": "geheugen",
+    "distractors": [
+      "litteken",
+      "letsel",
+      "trauma"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ambulance",
+    "nl": "De ambulance rijdt snel naar het ziekenhuis.",
+    "form": "ambulance",
+    "distractors": [
+      "wang",
+      "vitamine",
+      "hoest"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-gehoor",
+    "nl": "Opa praat hard, want zijn gehoor is slecht.",
+    "form": "gehoor",
+    "distractors": [
+      "dieet",
+      "gebit",
+      "litteken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verpleeghuis",
+    "nl": "Mijn oma woont nu in een verpleeghuis.",
+    "form": "verpleeghuis",
+    "distractors": [
+      "hulpmiddel",
+      "litteken",
+      "dieet"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bewustzijn",
+    "nl": "Na een uur kwam hij weer bij bewustzijn.",
+    "form": "bewustzijn",
+    "distractors": [
+      "herstel",
+      "overgewicht",
+      "letsel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-zuurstof",
+    "nl": "Zonder zuurstof kunnen mensen niet leven.",
+    "form": "zuurstof",
+    "distractors": [
+      "vermoeidheid",
+      "hoest",
+      "verkoudheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-ademen",
+    "nl": "Door mijn neus kan ik moeilijk ademen.",
+    "form": "ademen",
+    "distractors": [
+      "zweten",
+      "bevallen",
+      "inbreken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-wang",
+    "nl": "Zij geeft haar oma een kus op de wang.",
+    "form": "wang",
+    "distractors": [
+      "nier",
+      "darm",
+      "spier"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-besmettelijk",
+    "nl": "Deze ziekte is erg besmettelijk, blijf thuis.",
+    "form": "besmettelijk",
+    "distractors": [
+      "doof",
+      "dronken",
+      "stijf"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-breuk",
+    "nl": "De arts ziet een breuk in mijn arm.",
+    "form": "breuk",
+    "distractors": [
+      "nier",
+      "hoest",
+      "kliniek"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bacterie",
+    "nl": "Deze bacterie maakt veel mensen ziek.",
+    "form": "bacterie",
+    "distractors": [
+      "heup",
+      "elleboog",
+      "rolstoel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hulpdienst",
+    "nl": "Bij een ongeluk komt de hulpdienst heel snel.",
+    "form": "hulpdienst",
+    "distractors": [
+      "vitamine",
+      "nagel",
+      "zwangerschap"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dosis",
+    "nl": "Neem elke dag een kleine dosis van dit medicijn.",
+    "form": "dosis",
+    "distractors": [
+      "kliniek",
+      "hartslag",
+      "chirurg"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hals",
+    "nl": "Zij draagt een mooie ketting om haar hals.",
+    "form": "hals",
+    "distractors": [
+      "nagel",
+      "darm",
+      "wang"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vaccinatie",
+    "nl": "Na de vaccinatie deed mijn arm pijn.",
+    "form": "vaccinatie",
+    "distractors": [
+      "levensstijl",
+      "adem",
+      "hygiëne"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-acuut",
+    "nl": "De pijn is acuut, bel nu de arts.",
+    "form": "acuut",
+    "distractors": [
+      "giftig",
+      "doof",
+      "verkouden"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "adj-giftig",
+    "nl": "Eet deze plant niet, want hij is giftig.",
+    "form": "giftig",
+    "distractors": [
+      "bewusteloos",
+      "misselijk",
+      "verslaafd"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-diagnose",
+    "nl": "De arts stelt na een week een diagnose.",
+    "form": "diagnose",
+    "distractors": [
+      "spier",
+      "rolstoel",
+      "verkoudheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-vaccineren",
+    "nl": "De arts gaat vandaag alle kinderen vaccineren.",
+    "form": "vaccineren",
+    "distractors": [
+      "overtreden",
+      "blussen",
+      "zaaien"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vitamine",
+    "nl": "In deze groente zit een belangrijke vitamine.",
+    "form": "vitamine",
+    "distractors": [
+      "psychiater",
+      "ambulance",
+      "elleboog"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hulpverlener",
+    "nl": "De hulpverlener helpt mensen met problemen thuis.",
+    "form": "hulpverlener",
+    "distractors": [
+      "sigaret",
+      "nier",
+      "bloeding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ingreep",
+    "nl": "De chirurg doet morgen een kleine ingreep.",
+    "form": "ingreep",
+    "distractors": [
+      "bacterie",
+      "conditie",
+      "dierenarts"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-infectie",
+    "nl": "Door een infectie heeft hij hoge koorts.",
+    "form": "infectie",
+    "distractors": [
+      "rolstoel",
+      "psycholoog",
+      "hals"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-geneeskunde",
+    "nl": "Mijn zus studeert geneeskunde, zij wordt arts.",
+    "form": "geneeskunde",
+    "distractors": [
+      "zuurstof",
+      "vermoeidheid",
+      "beterschap"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-erfelijk",
+    "nl": "Deze ziekte is erfelijk in onze familie.",
+    "form": "erfelijk",
+    "distractors": [
+      "dronken",
+      "verkouden",
+      "stijf"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-kliniek",
+    "nl": "Zij werkt als arts in een kleine kliniek.",
+    "form": "kliniek",
+    "distractors": [
+      "dosis",
+      "darm",
+      "vitamine"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hulpmiddel",
+    "nl": "Een rolstoel is een handig hulpmiddel.",
+    "form": "hulpmiddel",
+    "distractors": [
+      "gebit",
+      "litteken",
+      "trauma"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-chronisch",
+    "nl": "Deze pijn is chronisch en gaat niet weg.",
+    "form": "chronisch",
+    "distractors": [
+      "dronken",
+      "doof",
+      "verslaafd"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-zwangerschap",
+    "nl": "Tijdens de zwangerschap rookt zij niet.",
+    "form": "zwangerschap",
+    "distractors": [
+      "nagel",
+      "hartslag",
+      "bacterie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-psycholoog",
+    "nl": "Zij praat elke week met een psycholoog.",
+    "form": "psycholoog",
+    "distractors": [
+      "griepprik",
+      "brandwond",
+      "bloeddruk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-levensstijl",
+    "nl": "Sporten hoort bij een gezonde levensstijl.",
+    "form": "levensstijl",
+    "distractors": [
+      "ambulance",
+      "breuk",
+      "sigaret"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-conditie",
+    "nl": "Ik sport veel, dus ik heb een goede conditie.",
+    "form": "conditie",
+    "distractors": [
+      "injectie",
+      "kliniek",
+      "darm"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-sigaret",
+    "nl": "Hij rookt na het eten altijd een sigaret.",
+    "form": "sigaret",
+    "distractors": [
+      "rolstoel",
+      "heup",
+      "diagnose"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-nagel",
+    "nl": "Zij knipt de nagels van haar dochter.",
+    "form": "nagels",
+    "distractors": [
+      "nieren",
+      "spieren",
+      "heupen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dieet",
+    "nl": "De arts zegt dat ik een dieet moet volgen.",
+    "form": "dieet",
+    "distractors": [
+      "gebit",
+      "litteken",
+      "verpleeghuis"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-letsel",
+    "nl": "Bij het ongeluk had hij geen ernstig letsel.",
+    "form": "letsel",
+    "distractors": [
+      "gehoor",
+      "herstel",
+      "geheugen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-therapie",
+    "nl": "Voor mijn knie volg ik een therapie.",
+    "form": "therapie",
+    "distractors": [
+      "bacterie",
+      "wang",
+      "hartslag"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "verb-plassen",
+    "nl": "Het kind moet tijdens de reis vaak plassen.",
+    "form": "plassen",
+    "distractors": [
+      "bevallen",
+      "bloeien",
+      "smelten"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verzorging",
+    "nl": "Mijn opa heeft elke dag verzorging nodig.",
+    "form": "verzorging",
+    "distractors": [
+      "verkoudheid",
+      "vermoeidheid",
+      "hoest"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hoest",
+    "nl": "Ik heb al een week een vervelende hoest.",
+    "form": "hoest",
+    "distractors": [
+      "dosis",
+      "kliniek",
+      "ambulance"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-psychiater",
+    "nl": "De psychiater praat met haar over haar angst.",
+    "form": "psychiater",
+    "distractors": [
+      "injectie",
+      "heup",
+      "vitamine"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-handicap",
+    "nl": "Door zijn handicap kan hij niet lopen.",
+    "form": "handicap",
+    "distractors": [
+      "psychiater",
+      "hygiëne",
+      "vitamine"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-prikken",
+    "nl": "De arts moet even in mijn arm prikken.",
+    "form": "prikken",
+    "distractors": [
+      "ademen",
+      "zweten",
+      "niezen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-lichamelijk",
+    "nl": "Hij doet zwaar lichamelijk werk.",
+    "form": "lichamelijk",
+    "distractors": [
+      "erfelijk",
+      "besmettelijk",
+      "verkouden"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hygiëne",
+    "nl": "Goede hygiëne is belangrijk in een ziekenhuis.",
+    "form": "hygiëne",
+    "distractors": [
+      "diabetes",
+      "verslaving",
+      "verkoudheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-overgewicht",
+    "nl": "Door te veel eten krijg je overgewicht.",
+    "form": "overgewicht",
+    "distractors": [
+      "gehoor",
+      "bewustzijn",
+      "geheugen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-stijf",
+    "nl": "Na het sporten zijn mijn benen stijf.",
+    "form": "stijf",
+    "distractors": [
+      "dronken",
+      "verkouden",
+      "misselijk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rolstoel",
+    "nl": "Na het ongeluk zit hij in een rolstoel.",
+    "form": "rolstoel",
+    "distractors": [
+      "diagnose",
+      "nier",
+      "verkoudheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-adem",
+    "nl": "Na het rennen heb ik geen adem meer.",
+    "form": "adem",
+    "distractors": [
+      "hygiëne",
+      "geneeskunde",
+      "voorlichting"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-voorlichting",
+    "nl": "De school geeft voorlichting over gezond eten.",
+    "form": "voorlichting",
+    "distractors": [
+      "zuurstof",
+      "adem",
+      "bloeddruk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-bewusteloos",
+    "nl": "Hij viel en bleef even bewusteloos liggen.",
+    "form": "bewusteloos",
+    "distractors": [
+      "erfelijk",
+      "chronisch",
+      "giftig"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-darm",
+    "nl": "Het eten gaat van de maag naar de darm.",
+    "form": "darm",
+    "distractors": [
+      "elleboog",
+      "nagel",
+      "wang"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-chirurg",
+    "nl": "De chirurg werkt elke dag in het ziekenhuis.",
+    "form": "chirurg",
+    "distractors": [
+      "zwangerschap",
+      "hals",
+      "sigaret"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-injectie",
+    "nl": "De arts geeft mij een injectie in mijn arm.",
+    "form": "injectie",
+    "distractors": [
+      "levensstijl",
+      "dierenarts",
+      "conditie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verkoudheid",
+    "nl": "Met een verkoudheid blijf ik liever thuis.",
+    "form": "verkoudheid",
+    "distractors": [
+      "chirurg",
+      "nier",
+      "hals"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-nier",
+    "nl": "Hij kreeg een nier van zijn broer.",
+    "form": "nier",
+    "distractors": [
+      "wang",
+      "hals",
+      "spier"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bloeddruk",
+    "nl": "De arts zegt dat mijn bloeddruk te hoog is.",
+    "form": "bloeddruk",
+    "distractors": [
+      "adem",
+      "wang",
+      "verkoudheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verslaving",
+    "nl": "Roken is voor veel mensen een verslaving.",
+    "form": "verslaving",
+    "distractors": [
+      "heup",
+      "ambulance",
+      "dierenarts"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-zweten",
+    "nl": "Bij warm weer begin ik snel te zweten.",
+    "form": "zweten",
+    "distractors": [
+      "bevallen",
+      "inbreken",
+      "plassen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-preventie",
+    "nl": "Goede preventie is belangrijk voor onze gezondheid.",
+    "form": "preventie",
+    "distractors": [
+      "hoest",
+      "diabetes",
+      "verslaving"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-ontsteking",
+    "nl": "Ik heb een ontsteking in mijn oor.",
+    "form": "ontsteking",
+    "distractors": [
+      "psychiater",
+      "levensstijl",
+      "griepprik"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-dronken",
+    "nl": "Na vijf glazen bier was hij dronken.",
+    "form": "dronken",
+    "distractors": [
+      "erfelijk",
+      "chronisch",
+      "besmettelijk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-diabetes",
+    "nl": "Door zijn diabetes eet hij geen suiker.",
+    "form": "diabetes",
+    "distractors": [
+      "geneeskunde",
+      "adem",
+      "beterschap"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dierenarts",
+    "nl": "Onze hond is ziek en moet naar de dierenarts.",
+    "form": "dierenarts",
+    "distractors": [
+      "breuk",
+      "verslaving",
+      "hartslag"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-trauma",
+    "nl": "Het ongeluk was voor haar een groot trauma.",
+    "form": "trauma",
+    "distractors": [
+      "dieet",
+      "gebit",
+      "antibioticum"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ontspanning",
+    "nl": "Voor ontspanning ga ik graag zwemmen.",
+    "form": "ontspanning",
+    "distractors": [
+      "geneeskunde",
+      "adem",
+      "voorlichting"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vermoeidheid",
+    "nl": "Door vermoeidheid maakt hij veel fouten.",
+    "form": "vermoeidheid",
+    "distractors": [
+      "beterschap",
+      "hygiëne",
+      "preventie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-mantelzorger",
+    "nl": "Als mantelzorger helpt zij haar zieke moeder.",
+    "form": "mantelzorger",
+    "distractors": [
+      "bacterie",
+      "rolstoel",
+      "injectie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-psychisch",
+    "nl": "Haar probleem is niet lichamelijk maar psychisch.",
+    "form": "psychisch",
+    "distractors": [
+      "doof",
+      "giftig",
+      "dronken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-litteken",
+    "nl": "Hij heeft een litteken op zijn knie.",
+    "form": "litteken",
+    "distractors": [
+      "gebit",
+      "dieet",
+      "verpleeghuis"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-revalidatie",
+    "nl": "Na de operatie begint zijn revalidatie.",
+    "form": "revalidatie",
+    "distractors": [
+      "dierenarts",
+      "wang",
+      "nagel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-doof",
+    "nl": "Mijn opa is doof en hoort mij niet.",
+    "form": "doof",
+    "distractors": [
+      "chronisch",
+      "verslaafd",
+      "misselijk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hartslag",
+    "nl": "Tijdens het sporten is mijn hartslag hoog.",
+    "form": "hartslag",
+    "distractors": [
+      "darm",
+      "kliniek",
+      "sigaret"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-spoedeisend",
+    "nl": "Dit is spoedeisend, bel nu een ambulance.",
+    "form": "spoedeisend",
+    "distractors": [
+      "erfelijk",
+      "stijf",
+      "verkouden"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-brandwond",
+    "nl": "Ik heb een brandwond van het hete water.",
+    "form": "brandwond",
+    "distractors": [
+      "breuk",
+      "verkoudheid",
+      "vitamine"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-niezen",
+    "nl": "Door de bloemen moet ik vaak niezen.",
+    "form": "niezen",
+    "distractors": [
+      "bevallen",
+      "plassen",
+      "inbreken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-gebit",
+    "nl": "De tandarts zegt dat mijn gebit gezond is.",
+    "form": "gebit",
+    "distractors": [
+      "gehoor",
+      "geheugen",
+      "trauma"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bloeding",
+    "nl": "De arts kan de bloeding snel stoppen.",
+    "form": "bloeding",
+    "distractors": [
+      "spier",
+      "conditie",
+      "psycholoog"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-antibioticum",
+    "nl": "De arts geeft mij een antibioticum voor mijn keel.",
+    "form": "antibioticum",
+    "distractors": [
+      "litteken",
+      "verpleeghuis",
+      "trauma"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-verslaafd",
+    "nl": "Hij is verslaafd aan zijn telefoon.",
+    "form": "verslaafd",
+    "distractors": [
+      "doof",
+      "stijf",
+      "bewusteloos"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-verkouden",
+    "nl": "Ik ben verkouden en mijn neus zit dicht.",
+    "form": "verkouden",
+    "distractors": [
+      "erfelijk",
+      "giftig",
+      "chronisch"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-beterschap",
+    "nl": "Ik wens je veel beterschap met je been.",
+    "form": "beterschap",
+    "distractors": [
+      "hygiëne",
+      "zuurstof",
+      "bloeddruk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-griepprik",
+    "nl": "In de herfst haal ik mijn griepprik.",
+    "form": "griepprik",
+    "distractors": [
+      "breuk",
+      "darm",
+      "bloeddruk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-misselijk",
+    "nl": "Van de bus word ik altijd misselijk.",
+    "form": "misselijk",
+    "distractors": [
+      "besmettelijk",
+      "chronisch",
+      "acuut"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-verstrekken",
+    "nl": "De gemeente moet deze informatie verstrekken.",
+    "form": "verstrekken",
+    "distractors": [
+      "ondervragen",
+      "beroven",
+      "vaccineren"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "adj-onschuldig",
+    "nl": "De jurist zegt dat de man onschuldig is.",
+    "form": "onschuldig",
+    "distractors": [
+      "levenslang",
+      "opzettelijk",
+      "ongeldig"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-misdrijf",
+    "nl": "Een auto stelen is een misdrijf.",
+    "form": "misdrijf",
+    "distractors": [
+      "testament",
+      "stadhuis",
+      "stadsdeel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-levenslang",
+    "nl": "Dit diploma is levenslang geldig.",
+    "form": "levenslang",
+    "distractors": [
+      "onschuldig",
+      "strafbaar",
+      "opzettelijk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-overtreding",
+    "nl": "Door rood rijden is een overtreding.",
+    "form": "overtreding",
+    "distractors": [
+      "aanklacht",
+      "ambassade",
+      "rechtszaal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-diefstal",
+    "nl": "Na de diefstal van mijn fiets was ik boos.",
+    "form": "diefstal",
+    "distractors": [
+      "ambassade",
+      "rechtszaal",
+      "plicht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-goedkeuring",
+    "nl": "Voor deze verbouwing heb je goedkeuring nodig.",
+    "form": "goedkeuring",
+    "distractors": [
+      "rechtspraak",
+      "veroordeling",
+      "verdenking"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-strafbaar",
+    "nl": "Rijden zonder rijbewijs is strafbaar.",
+    "form": "strafbaar",
+    "distractors": [
+      "levenslang",
+      "besmettelijk",
+      "erfelijk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-celstraf",
+    "nl": "De dief krijgt een celstraf van twee jaar.",
+    "form": "celstraf",
+    "distractors": [
+      "ambassade",
+      "wijkagent",
+      "rechtszaal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verdenking",
+    "nl": "De politie heeft een sterke verdenking tegen hem.",
+    "form": "verdenking",
+    "distractors": [
+      "stempel",
+      "minderjarige",
+      "voorziening"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-ondervragen",
+    "nl": "De politie wil de dief morgen ondervragen.",
+    "form": "ondervragen",
+    "distractors": [
+      "verstrekken",
+      "overtreden",
+      "zaaien"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-overvallen",
+    "nl": "Twee mannen wilden de bank overvallen.",
+    "form": "overvallen",
+    "distractors": [
+      "overtreden",
+      "verstrekken",
+      "vaccineren"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-testament",
+    "nl": "Mijn opa schrijft zijn wensen in een testament.",
+    "form": "testament",
+    "distractors": [
+      "strafblad",
+      "bezwaar",
+      "misdrijf"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stadhuis",
+    "nl": "Zij trouwen morgen in het stadhuis.",
+    "form": "stadhuis",
+    "distractors": [
+      "testament",
+      "vonnis",
+      "bezwaar"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-veroordeling",
+    "nl": "Na zijn veroordeling kreeg hij een celstraf.",
+    "form": "veroordeling",
+    "distractors": [
+      "stempel",
+      "voorziening",
+      "wijkagent"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-plicht",
+    "nl": "Belasting betalen is een plicht voor alle mensen.",
+    "form": "plicht",
+    "distractors": [
+      "inbraak",
+      "ambassade",
+      "rechtszaal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-inspectie",
+    "nl": "De inspectie controleert elk jaar onze keuken.",
+    "form": "inspectie",
+    "distractors": [
+      "celstraf",
+      "veroordeling",
+      "plicht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-beroven",
+    "nl": "De dief wilde een toerist beroven.",
+    "form": "beroven",
+    "distractors": [
+      "overtreden",
+      "verstrekken",
+      "uitschrijven"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-overtreden",
+    "nl": "Je mag de regels van de school niet overtreden.",
+    "form": "overtreden",
+    "distractors": [
+      "ondervragen",
+      "beroven",
+      "aanklagen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aanklacht",
+    "nl": "De aanklager leest de aanklacht tegen de man.",
+    "form": "aanklacht",
+    "distractors": [
+      "wijkagent",
+      "inbraak",
+      "voorziening"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-wetsvoorstel",
+    "nl": "Dit wetsvoorstel wordt volgend jaar een wet.",
+    "form": "wetsvoorstel",
+    "distractors": [
+      "stadhuis",
+      "strafblad",
+      "misdrijf"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-legaal",
+    "nl": "Is het legaal om hier te parkeren?",
+    "form": "legaal",
+    "distractors": [
+      "giftig",
+      "levenslang",
+      "opzettelijk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ambassade",
+    "nl": "Voor een visum ga ik naar de ambassade.",
+    "form": "ambassade",
+    "distractors": [
+      "verdenking",
+      "celstraf",
+      "diefstal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aanhouding",
+    "nl": "Na de aanhouding brengt de politie de dief weg.",
+    "form": "aanhouding",
+    "distractors": [
+      "stempel",
+      "plicht",
+      "voorziening"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-dief",
+    "nl": "De dief pakt mijn fiets uit de tuin.",
+    "form": "dief",
+    "distractors": [
+      "stempel",
+      "celstraf",
+      "aanklacht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-overval",
+    "nl": "De overval op de winkel duurde vijf minuten.",
+    "form": "overval",
+    "distractors": [
+      "jurist",
+      "registratie",
+      "plicht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stadsdeel",
+    "nl": "Wij wonen in een rustig stadsdeel met veel bomen.",
+    "form": "stadsdeel",
+    "distractors": [
+      "vonnis",
+      "bezwaar",
+      "strafblad"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-aanklager",
+    "nl": "De aanklager vraagt om een lange celstraf.",
+    "form": "aanklager",
+    "distractors": [
+      "registratie",
+      "goedkeuring",
+      "voorziening"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bezwaar",
+    "nl": "Ik heb een bezwaar tegen dit nieuwe plan.",
+    "form": "bezwaar",
+    "distractors": [
+      "testament",
+      "strafblad",
+      "stadhuis"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-aanklagen",
+    "nl": "De vrouw wil het bedrijf aanklagen.",
+    "form": "aanklagen",
+    "distractors": [
+      "verstrekken",
+      "overtreden",
+      "vaccineren"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vonnis",
+    "nl": "Morgen hoort de man het vonnis in de rechtszaal.",
+    "form": "vonnis",
+    "distractors": [
+      "stadhuis",
+      "stadsdeel",
+      "wetsvoorstel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-opsporen",
+    "nl": "De politie kan de dief niet opsporen.",
+    "form": "opsporen",
+    "distractors": [
+      "overtreden",
+      "verstrekken",
+      "blussen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stempel",
+    "nl": "Op dit formulier staat een stempel van de gemeente.",
+    "form": "stempel",
+    "distractors": [
+      "rechtszaal",
+      "inbraak",
+      "minderjarige"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-minderjarige",
+    "nl": "Een minderjarige mag geen alcohol kopen.",
+    "form": "minderjarige",
+    "distractors": [
+      "stempel",
+      "overtreding",
+      "rechtspraak"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-inbraak",
+    "nl": "Na de inbraak in ons huis kwam de politie.",
+    "form": "inbraak",
+    "distractors": [
+      "ambassade",
+      "jurist",
+      "goedkeuring"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "verb-uitschrijven",
+    "nl": "Ik wil mij bij de gemeente laten uitschrijven.",
+    "form": "uitschrijven",
+    "distractors": [
+      "overtreden",
+      "verstrekken",
+      "zaaien"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-jurist",
+    "nl": "Een jurist legt mij het contract uit.",
+    "form": "jurist",
+    "distractors": [
+      "celstraf",
+      "ambassade",
+      "overtreding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-opzettelijk",
+    "nl": "Het was geen ongeluk, hij deed het opzettelijk.",
+    "form": "opzettelijk",
+    "distractors": [
+      "strafbaar",
+      "ongeldig",
+      "erfelijk"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-registratie",
+    "nl": "De registratie van uw auto duurt een week.",
+    "form": "registratie",
+    "distractors": [
+      "ambassade",
+      "wijkagent",
+      "rechtszaal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rechtspraak",
+    "nl": "In dit land is de rechtspraak eerlijk.",
+    "form": "rechtspraak",
+    "distractors": [
+      "stempel",
+      "inbraak",
+      "diefstal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-strafblad",
+    "nl": "Voor deze baan mag je geen strafblad hebben.",
+    "form": "strafblad",
+    "distractors": [
+      "stadhuis",
+      "stadsdeel",
+      "wetsvoorstel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-oplichter",
+    "nl": "De oplichter vroeg mijn oma om veel geld.",
+    "form": "oplichter",
+    "distractors": [
+      "stempel",
+      "registratie",
+      "plicht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rechtszaal",
+    "nl": "De aanklager komt de rechtszaal binnen.",
+    "form": "rechtszaal",
+    "distractors": [
+      "celstraf",
+      "verdenking",
+      "goedkeuring"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-inbreken",
+    "nl": "Een dief wilde vandaag bij ons inbreken.",
+    "form": "inbreken",
+    "distractors": [
+      "smelten",
+      "bloeien",
+      "afstuderen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-misdadiger",
+    "nl": "De politie zoekt een gevaarlijke misdadiger.",
+    "form": "misdadiger",
+    "distractors": [
+      "verdenking",
+      "goedkeuring",
+      "rechtspraak"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-voorziening",
+    "nl": "Een bibliotheek is een belangrijke voorziening in de wijk.",
+    "form": "voorziening",
+    "distractors": [
+      "celstraf",
+      "aanklacht",
+      "minderjarige"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-wijkagent",
+    "nl": "De wijkagent praat vaak met mensen in onze buurt.",
+    "form": "wijkagent",
+    "distractors": [
+      "diefstal",
+      "veroordeling",
+      "rechtspraak"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
   }
 ]
