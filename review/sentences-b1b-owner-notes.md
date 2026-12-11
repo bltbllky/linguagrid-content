@@ -65,3 +65,12 @@ About 25 to 30 minutes: 13 decision rows, 40 spot-check rows (20 per language) a
   `--from-result review/sentences-b1b-<lang>-result.csv`, as batch 1 did.
 - `export-review` also rewrote the four whole-level blind sheets `review/sentences-b1-*-blind-*.csv`; they were deleted
   again and the owner sheet was renamed to `sentences-b1b-owner.csv` with the `deepl_advisory` column added.
+
+## Owner decisions (2026-12-11)
+Owner 2026-12-11 06:15 via coordinator: "decision lar gayet anlamlı ve uygun görünüyor" (all proposed decisions accepted).
+- Owner sheet: each `decision` holds the finding's suggested text (tr 11, en 2); imported with `import-review`, then
+  `import-roundtrip` accepted tr 129 and en 138.
+- Spot check (seed 20261208): the 20 tr and 20 en ids accepted, 0 errors (tallied).
+- Sensitive skips: the six "similar" skips stay skipped. Touchy words: all kept as written (none dropped).
+- Follow-up outside this task: the word glosses of `stadsdeel` ("ilçe") and `voorziening` ("tesis") may need the same
+  look (`data/translations/tr.json`, not touched here).
