@@ -14,14 +14,14 @@ noun-mode,match,match,OK
 verb-terugbrengen,match,match,OK
 verb-annuleren,match,match,OK
 noun-korting,match,match,OK
-noun-shirt,match,close,OK
+noun-shirt,match,match,OK
 adj-exclusief,match,match,OK
 noun-ontvangst,match,match,OK
 noun-lidmaatschap,match,match,OK
 noun-levering,match,match,OK
 noun-garantie,match,match,OK
 noun-winkelier,match,match,OK
-noun-ketting,match,close,OK
+noun-ketting,match,match,OK
 noun-veiling,match,match,OK
 noun-knoop,match,match,OK
 noun-catalogus,match,match,OK
@@ -100,7 +100,7 @@ verb-bedriegen,match,match,OK
 noun-gastheer,match,match,OK
 noun-grootouder,match,match,OK
 adj-gehuwd,match,match,OK
-noun-kleuter,match,close,OK
+noun-kleuter,match,match,OK
 noun-tweeling,match,match,OK
 verb-plagen,match,match,OK
 verb-verwennen,match,match,OK
@@ -126,7 +126,7 @@ noun-verwarring,match,match,OK
 noun-moed,match,match,OK
 adj-spontaan,match,match,OK
 noun-stilte,match,match,OK
-noun-hekel,match,close,OK
+noun-hekel,close,close,FLAG
 adj-oprecht,match,match,OK
 noun-haat,match,match,OK
 adj-stoer,close,close,FLAG
