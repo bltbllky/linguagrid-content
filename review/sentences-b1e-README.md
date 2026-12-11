@@ -16,8 +16,10 @@ or another pass's output; all four outputs are committed before the compare step
 | en, Dutch pass | `sentences-b1e-en-blind-nl.csv` (`id,dutch`) | English translation of the Dutch sentence | `review/sentences-b1e-en-blind-nl-out.csv` (`id,dutch,en_blind_nl`) |
 | en, pivot pass | `sentences-b1e-en-blind-pivot.csv` (`id,dutch,turkish`) | English text made from the Dutch and Turkish sentence | `review/sentences-b1e-en-blind-pivot-out.csv` (`id,dutch,turkish,en_blind_pivot`) |
 
-**How this batch ran them:** the content-editor run had no tool to start separate agents, so the four passes were
-written in that one run (see `review/sentences-b1e-owner-notes.md`, "Method"). To re-run them independently, give each
+**How this batch ran them:** the writer's run had no tool to start separate agents, so it first wrote the four passes
+itself (commit `b379a79`). On 2026-12-11 the PM re-ran them as four independent Sonnet runs, one sheet each in an empty
+folder, and their outputs replaced the writer's (commit `2ec5e23`) before the compare step was redone by an editor who
+wrote none of the rows (see `review/sentences-b1e-owner-notes.md`, "Method"). To re-run them again, give each
 Sonnet run one sheet in an empty scratch folder with the instruction: "Each row has an id and a Dutch sentence (pivot
 sheets also a sentence in another language). Write one natural translation per row into <Turkish|English>, one sentence,
 keep the row order and the id column, change nothing else, do not look at any other file. Output a CSV with the columns
