@@ -9879,5 +9879,1655 @@
     ],
     "reviewed": true,
     "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-eenzaamheid",
+    "nl": "Eenzaamheid is een groot probleem voor oude mensen.",
+    "form": "eenzaamheid",
+    "distractors": [
+      "opluchting",
+      "eerlijkheid",
+      "gezelligheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-naïef",
+    "nl": "Zij gelooft elk verhaal, zij is erg naïef.",
+    "form": "naïef",
+    "distractors": [
+      "arrogant",
+      "slordig",
+      "gespannen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-fanatiek",
+    "nl": "Hij sport elke dag, hij is heel fanatiek.",
+    "form": "fanatiek",
+    "distractors": [
+      "gerust",
+      "objectief",
+      "tijdig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-verward",
+    "nl": "Na de val was de oude man even verward.",
+    "form": "verward",
+    "distractors": [
+      "charmant",
+      "tolerant",
+      "loyaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mentaliteit",
+    "nl": "Ons team heeft een sterke mentaliteit.",
+    "form": "mentaliteit",
+    "distractors": [
+      "traan",
+      "leugenaar",
+      "nachtmerrie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-optimistisch",
+    "nl": "Zij denkt dat het goed komt, zij is optimistisch.",
+    "form": "optimistisch",
+    "distractors": [
+      "wanhopig",
+      "wreed",
+      "slordig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-dapper",
+    "nl": "Het was dapper om de hond te redden.",
+    "form": "dapper",
+    "distractors": [
+      "wreed",
+      "egoïstisch",
+      "asociaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-medelijden",
+    "nl": "Ik heb medelijden met de hond in de regen.",
+    "form": "medelijden",
+    "distractors": [
+      "wantrouwen",
+      "enthousiasme",
+      "schuldgevoel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-woede",
+    "nl": "Hij gooit van woede het glas op de grond.",
+    "form": "woede",
+    "distractors": [
+      "gezelligheid",
+      "eerlijkheid",
+      "mentaliteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-alert",
+    "nl": "In het verkeer moet je altijd alert zijn.",
+    "form": "alert",
+    "distractors": [
+      "slordig",
+      "wanhopig",
+      "verlegen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-gerust",
+    "nl": "De arts belde, nu ben ik gerust.",
+    "form": "gerust",
+    "distractors": [
+      "fanatiek",
+      "charmant",
+      "slordig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-traan",
+    "nl": "Er loopt een traan over haar wang.",
+    "form": "traan",
+    "distractors": [
+      "leugenaar",
+      "nachtmerrie",
+      "mentaliteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-braaf",
+    "nl": "Ze doen wat de leraar zegt, ze zijn braaf.",
+    "form": "braaf",
+    "distractors": [
+      "brutaal",
+      "egoïstisch",
+      "asociaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-arrogant",
+    "nl": "Hij vindt zijn collega's dom, hij is arrogant.",
+    "form": "arrogant",
+    "distractors": [
+      "loyaal",
+      "tolerant",
+      "braaf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-wanhopig",
+    "nl": "Zij zoekt al weken werk en is nu wanhopig.",
+    "form": "wanhopig",
+    "distractors": [
+      "charmant",
+      "braaf",
+      "sympathiek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-nachtmerrie",
+    "nl": "Ik had een nachtmerrie en kon niet meer slapen.",
+    "form": "nachtmerrie",
+    "distractors": [
+      "opluchting",
+      "eerlijkheid",
+      "mentaliteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ergernis",
+    "nl": "Tot mijn ergernis is de trein weer te laat.",
+    "form": "ergernis",
+    "distractors": [
+      "gezelligheid",
+      "mentaliteit",
+      "eenzaamheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-leugenaar",
+    "nl": "Hij liegt vaak, hij is een leugenaar.",
+    "form": "leugenaar",
+    "distractors": [
+      "traan",
+      "opluchting",
+      "mentaliteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-troosten",
+    "nl": "Zij huilt, dus ik ga haar troosten.",
+    "form": "troosten",
+    "distractors": [
+      "kwetsen",
+      "irriteren",
+      "bewonderen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-wreed",
+    "nl": "Het is wreed om een dier pijn te doen.",
+    "form": "wreed",
+    "distractors": [
+      "sympathiek",
+      "optimistisch",
+      "braaf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schaamte",
+    "nl": "Zijn gezicht werd rood van schaamte.",
+    "form": "schaamte",
+    "distractors": [
+      "opluchting",
+      "gezelligheid",
+      "eenzaamheid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-sympathiek",
+    "nl": "Ze lacht veel en helpt graag, ze is sympathiek.",
+    "form": "sympathiek",
+    "distractors": [
+      "egoïstisch",
+      "arrogant",
+      "asociaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-loyaal",
+    "nl": "Hij blijft altijd bij zijn club, hij is loyaal.",
+    "form": "loyaal",
+    "distractors": [
+      "brutaal",
+      "verward",
+      "onrustig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-asociaal",
+    "nl": "Om middernacht harde muziek draaien is asociaal.",
+    "form": "asociaal",
+    "distractors": [
+      "naïef",
+      "optimistisch",
+      "dapper"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-nuchter",
+    "nl": "Zij blijft altijd rustig, zij is heel nuchter.",
+    "form": "nuchter",
+    "distractors": [
+      "verward",
+      "onrustig",
+      "gespannen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onrustig",
+    "nl": "De baby slaapt slecht en is erg onrustig.",
+    "form": "onrustig",
+    "distractors": [
+      "arrogant",
+      "tolerant",
+      "nuchter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-slordig",
+    "nl": "Zijn tafel ligt vol papier, hij is slordig.",
+    "form": "slordig",
+    "distractors": [
+      "loyaal",
+      "nuchter",
+      "dapper"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-jaloezie",
+    "nl": "Zij kijkt met jaloezie naar mijn nieuwe fiets.",
+    "form": "jaloezie",
+    "distractors": [
+      "opluchting",
+      "eerlijkheid",
+      "mentaliteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-brutaal",
+    "nl": "Hij lacht de leraar uit, dat is brutaal.",
+    "form": "brutaal",
+    "distractors": [
+      "sympathiek",
+      "gerust",
+      "loyaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-verlegen",
+    "nl": "In de klas praat hij niet, hij is verlegen.",
+    "form": "verlegen",
+    "distractors": [
+      "brutaal",
+      "fanatiek",
+      "optimistisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-egoïstisch",
+    "nl": "Zij deelt haar eten niet, zij is egoïstisch.",
+    "form": "egoïstisch",
+    "distractors": [
+      "tolerant",
+      "optimistisch",
+      "dapper"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-terughoudend",
+    "nl": "Over haar familie is zij erg terughoudend.",
+    "form": "terughoudend",
+    "distractors": [
+      "slordig",
+      "alert",
+      "dapper"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verveling",
+    "nl": "Uit verveling kijkt hij elke avond televisie.",
+    "form": "verveling",
+    "distractors": [
+      "opluchting",
+      "eerlijkheid",
+      "mentaliteit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-opluchting",
+    "nl": "Ik ben geslaagd, dat is een grote opluchting.",
+    "form": "opluchting",
+    "distractors": [
+      "ergernis",
+      "schaamte",
+      "nachtmerrie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-hopeloos",
+    "nl": "Ik heb het tien keer geprobeerd, het is hopeloos.",
+    "form": "hopeloos",
+    "distractors": [
+      "sympathiek",
+      "loyaal",
+      "braaf"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schuldgevoel",
+    "nl": "Na de ruzie had hij een groot schuldgevoel.",
+    "form": "schuldgevoel",
+    "distractors": [
+      "enthousiasme",
+      "geduld",
+      "dialect"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-irriteren",
+    "nl": "De muziek van de buren begint mij te irriteren.",
+    "form": "irriteren",
+    "distractors": [
+      "troosten",
+      "bewonderen",
+      "kalmeren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-gespannen",
+    "nl": "Voor het examen is zij altijd erg gespannen.",
+    "form": "gespannen",
+    "distractors": [
+      "loyaal",
+      "charmant",
+      "asociaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gezelligheid",
+    "nl": "Ik houd van de gezelligheid van een volle kroeg.",
+    "form": "gezelligheid",
+    "distractors": [
+      "eenzaamheid",
+      "woede",
+      "schaamte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-tolerant",
+    "nl": "Zij luistert naar elke mening, zij is tolerant.",
+    "form": "tolerant",
+    "distractors": [
+      "arrogant",
+      "brutaal",
+      "fanatiek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-kalmeren",
+    "nl": "Na de schrik moet hij even kalmeren.",
+    "form": "kalmeren",
+    "distractors": [
+      "bewonderen",
+      "kwetsen",
+      "juichen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-eerlijkheid",
+    "nl": "Bedankt voor je eerlijkheid over mijn plan.",
+    "form": "eerlijkheid",
+    "distractors": [
+      "jaloezie",
+      "eenzaamheid",
+      "nachtmerrie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-charmant",
+    "nl": "Hij lacht vriendelijk en is erg charmant.",
+    "form": "charmant",
+    "distractors": [
+      "asociaal",
+      "wreed",
+      "hopeloos"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-noodzaak",
+    "nl": "Een auto is voor mij geen noodzaak.",
+    "form": "noodzaak",
+    "distractors": [
+      "spreker",
+      "mededeling",
+      "uitdrukking"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-toegeven",
+    "nl": "Hij wil zijn fout niet toegeven.",
+    "form": "toegeven",
+    "distractors": [
+      "aanraden",
+      "zeuren",
+      "afraden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dialect",
+    "nl": "Mijn opa spreekt een oud dialect.",
+    "form": "dialect",
+    "distractors": [
+      "compromis",
+      "oordeel",
+      "dilemma"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-zwijgen",
+    "nl": "Tijdens de film moet je zwijgen.",
+    "form": "zwijgen",
+    "distractors": [
+      "kletsen",
+      "zeuren",
+      "schelden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-beledigen",
+    "nl": "Ik wilde je niet beledigen met die grap.",
+    "form": "beledigen",
+    "distractors": [
+      "aanraden",
+      "instemmen",
+      "betwijfelen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mededeling",
+    "nl": "Op het bord hangt een mededeling over de les.",
+    "form": "mededeling",
+    "distractors": [
+      "spreker",
+      "noodzaak",
+      "overtuiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-uitdrukking",
+    "nl": "Wat betekent deze uitdrukking?",
+    "form": "uitdrukking",
+    "distractors": [
+      "noodzaak",
+      "wachttijd",
+      "middernacht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-objectief",
+    "nl": "Een journalist moet altijd objectief zijn.",
+    "form": "objectief",
+    "distractors": [
+      "ironisch",
+      "schandalig",
+      "onacceptabel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-onderscheid",
+    "nl": "Ik zie geen onderscheid tussen deze twee kleuren.",
+    "form": "onderscheid",
+    "distractors": [
+      "compromis",
+      "gebaar",
+      "accent"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-overtuiging",
+    "nl": "Zij verandert haar overtuiging niet.",
+    "form": "overtuiging",
+    "distractors": [
+      "spreker",
+      "noodzaak",
+      "wachttijd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bekritiseren",
+    "nl": "Mijn baas wil altijd mijn werk bekritiseren.",
+    "form": "bekritiseren",
+    "distractors": [
+      "uitdrukken",
+      "uitwisselen",
+      "formuleren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-relevant",
+    "nl": "Deze informatie is niet relevant voor de toets.",
+    "form": "relevant",
+    "distractors": [
+      "ironisch",
+      "oneens",
+      "sceptisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onterecht",
+    "nl": "Hij kreeg een boete, maar die was onterecht.",
+    "form": "onterecht",
+    "distractors": [
+      "sceptisch",
+      "oneens",
+      "gelijktijdig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dialoog",
+    "nl": "De twee landen zoeken een open dialoog.",
+    "form": "dialoog",
+    "distractors": [
+      "spreker",
+      "noodzaak",
+      "middernacht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-oordeel",
+    "nl": "Wat is jouw oordeel over deze film?",
+    "form": "oordeel",
+    "distractors": [
+      "accent",
+      "dialect",
+      "telefoontje"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-spreker",
+    "nl": "De spreker praat al een uur over zijn reis.",
+    "form": "spreker",
+    "distractors": [
+      "noodzaak",
+      "mededeling",
+      "uitdrukking"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aanraden",
+    "nl": "Kun je mij een goed restaurant aanraden?",
+    "form": "aanraden",
+    "distractors": [
+      "formuleren",
+      "betwijfelen",
+      "uitwisselen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-accent",
+    "nl": "Hij spreekt met een sterk accent.",
+    "form": "accent",
+    "distractors": [
+      "compromis",
+      "oordeel",
+      "dilemma"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bewering",
+    "nl": "Ik geloof zijn bewering niet.",
+    "form": "bewering",
+    "distractors": [
+      "spreker",
+      "noodzaak",
+      "dialoog"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-formuleren",
+    "nl": "Het is moeilijk om dit goed te formuleren.",
+    "form": "formuleren",
+    "distractors": [
+      "betwijfelen",
+      "beledigen",
+      "uitwisselen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-suggestie",
+    "nl": "Heb jij een suggestie voor een leuk cadeau?",
+    "form": "suggestie",
+    "distractors": [
+      "bewering",
+      "overtuiging",
+      "spreker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-aanbeveling",
+    "nl": "Op aanbeveling van mijn arts drink ik meer water.",
+    "form": "aanbeveling",
+    "distractors": [
+      "bewering",
+      "dialoog",
+      "overtuiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-compromis",
+    "nl": "Na lang praten vonden we een compromis.",
+    "form": "compromis",
+    "distractors": [
+      "accent",
+      "dialect",
+      "gebaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitdrukken",
+    "nl": "Hij kan zijn gevoel niet goed uitdrukken.",
+    "form": "uitdrukken",
+    "distractors": [
+      "aanraden",
+      "afraden",
+      "instemmen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-overdrijven",
+    "nl": "De vis was niet zo groot, hij overdrijft.",
+    "form": "overdrijft",
+    "distractors": [
+      "zwijgt",
+      "fluistert",
+      "juicht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aanmoedigen",
+    "nl": "Ouders moeten hun kinderen aanmoedigen.",
+    "form": "aanmoedigen",
+    "distractors": [
+      "beledigen",
+      "afraden",
+      "formuleren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-schelden",
+    "nl": "Hij was zo boos dat hij begon te schelden.",
+    "form": "schelden",
+    "distractors": [
+      "fluisteren",
+      "instemmen",
+      "redeneren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-taalgebruik",
+    "nl": "Let op je taalgebruik bij je oma.",
+    "form": "taalgebruik",
+    "distractors": [
+      "compromis",
+      "dilemma",
+      "jaartal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-toelichting",
+    "nl": "De leraar geeft een korte toelichting bij de opdracht.",
+    "form": "toelichting",
+    "distractors": [
+      "poos",
+      "noodzaak",
+      "overtuiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-opinie",
+    "nl": "Zij schrijft haar opinie in de krant.",
+    "form": "opinie",
+    "distractors": [
+      "routine",
+      "dialoog",
+      "middernacht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-ironisch",
+    "nl": "Hij zegt het niet serieus, hij is ironisch.",
+    "form": "ironisch",
+    "distractors": [
+      "objectief",
+      "relevant",
+      "dringend"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-telefonisch",
+    "nl": "U kunt ons ook telefonisch bereiken.",
+    "form": "telefonisch",
+    "distractors": [
+      "ironisch",
+      "relevant",
+      "sceptisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-instemmen",
+    "nl": "De leden willen met het plan instemmen.",
+    "form": "instemmen",
+    "distractors": [
+      "redeneren",
+      "fluisteren",
+      "juichen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitwisselen",
+    "nl": "Laten we onze nummers uitwisselen.",
+    "form": "uitwisselen",
+    "distractors": [
+      "aanraden",
+      "betwijfelen",
+      "overdrijven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-betwijfelen",
+    "nl": "Ik betwijfel of hij op tijd komt.",
+    "form": "betwijfel",
+    "distractors": [
+      "overdrijf",
+      "fluister",
+      "juich"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-telefoontje",
+    "nl": "Ik wacht op een telefoontje van de arts.",
+    "form": "telefoontje",
+    "distractors": [
+      "accent",
+      "dilemma",
+      "tijdperk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-compliment",
+    "nl": "Ze kreeg een compliment over haar nieuwe jas.",
+    "form": "compliment",
+    "distractors": [
+      "dialect",
+      "dilemma",
+      "etmaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-omschrijving",
+    "nl": "Geef een korte omschrijving van je huis.",
+    "form": "omschrijving",
+    "distractors": [
+      "dialoog",
+      "poos",
+      "overtuiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-zeuren",
+    "nl": "Mijn zoon blijft zeuren om een ijsje.",
+    "form": "zeuren",
+    "distractors": [
+      "kletsen",
+      "redeneren",
+      "zwijgen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-schandalig",
+    "nl": "Die hoge prijs is echt schandalig.",
+    "form": "schandalig",
+    "distractors": [
+      "objectief",
+      "gelijktijdig",
+      "sceptisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-redeneren",
+    "nl": "Met een boze klant kun je niet redeneren.",
+    "form": "redeneren",
+    "distractors": [
+      "juichen",
+      "zeilen",
+      "fluisteren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afraden",
+    "nl": "Ik zou je die oude auto afraden.",
+    "form": "afraden",
+    "distractors": [
+      "formuleren",
+      "uitwisselen",
+      "betwijfelen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-oneens",
+    "nl": "Ik ben het oneens met jouw plan.",
+    "form": "oneens",
+    "distractors": [
+      "ironisch",
+      "objectief",
+      "schandalig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gebaar",
+    "nl": "Met een gebaar vraagt hij om stilte.",
+    "form": "gebaar",
+    "distractors": [
+      "accent",
+      "dialect",
+      "jaartal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dilemma",
+    "nl": "Ik moet kiezen, het is een groot dilemma.",
+    "form": "dilemma",
+    "distractors": [
+      "gebaar",
+      "accent",
+      "tijdstip"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-kletsen",
+    "nl": "We zitten in het café te kletsen.",
+    "form": "kletsen",
+    "distractors": [
+      "redeneren",
+      "afraden",
+      "instemmen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onacceptabel",
+    "nl": "Dit gedrag is voor mij onacceptabel.",
+    "form": "onacceptabel",
+    "distractors": [
+      "objectief",
+      "telefonisch",
+      "doordeweeks"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-sceptisch",
+    "nl": "Over dat nieuwe dieet ben ik erg sceptisch.",
+    "form": "sceptisch",
+    "distractors": [
+      "gelijktijdig",
+      "relevant",
+      "schandalig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-fluisteren",
+    "nl": "In de bibliotheek moet je fluisteren.",
+    "form": "fluisteren",
+    "distractors": [
+      "schelden",
+      "juichen",
+      "kletsen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tijdstip",
+    "nl": "Op welk tijdstip begint de film?",
+    "form": "tijdstip",
+    "distractors": [
+      "voornemen",
+      "tijdperk",
+      "kalenderjaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vrijdagavond",
+    "nl": "Op vrijdagavond gaan we vaak uit eten.",
+    "form": "vrijdagavond",
+    "distractors": [
+      "bevestiging",
+      "wachttijd",
+      "volgorde"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tijdperk",
+    "nl": "Wij leven in het tijdperk van de computer.",
+    "form": "tijdperk",
+    "distractors": [
+      "etmaal",
+      "voornemen",
+      "jaartal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-dringend",
+    "nl": "De patiënt heeft dringend hulp nodig.",
+    "form": "dringend",
+    "distractors": [
+      "naïef",
+      "sympathiek",
+      "ironisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zondagavond",
+    "nl": "Op zondagavond is de stad heel stil.",
+    "form": "zondagavond",
+    "distractors": [
+      "volgorde",
+      "planning",
+      "bevestiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-gelijktijdig",
+    "nl": "De twee treinen vertrekken gelijktijdig.",
+    "form": "gelijktijdig",
+    "distractors": [
+      "eenmalig",
+      "verlegen",
+      "sympathiek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-doorbrengen",
+    "nl": "Ik wil meer tijd met mijn kinderen doorbrengen.",
+    "form": "doorbrengen",
+    "distractors": [
+      "afzeggen",
+      "opschieten",
+      "zeilen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-haast",
+    "nl": "Ik kan niet blijven, ik heb haast.",
+    "form": "haast",
+    "distractors": [
+      "volgorde",
+      "bevestiging",
+      "middernacht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afwisselen",
+    "nl": "Ik wil werk en rust afwisselen.",
+    "form": "afwisselen",
+    "distractors": [
+      "afzeggen",
+      "opschieten",
+      "skiën"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-middernacht",
+    "nl": "Om middernacht slapen de kinderen al.",
+    "form": "middernacht",
+    "distractors": [
+      "volgorde",
+      "planning",
+      "bevestiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-tijdig",
+    "nl": "Lever je huiswerk tijdig in.",
+    "form": "tijdig",
+    "distractors": [
+      "eenmalig",
+      "verlegen",
+      "ironisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bevestiging",
+    "nl": "Je krijgt een bevestiging van je bestelling.",
+    "form": "bevestiging",
+    "distractors": [
+      "routine",
+      "poos",
+      "middernacht"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-jaartal",
+    "nl": "Weet jij het jaartal van die foto?",
+    "form": "jaartal",
+    "distractors": [
+      "schema",
+      "voornemen",
+      "etmaal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schema",
+    "nl": "Op het schema staat de les om negen uur.",
+    "form": "schema",
+    "distractors": [
+      "voornemen",
+      "tijdperk",
+      "halfjaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zondagmiddag",
+    "nl": "Op zondagmiddag fietsen we in het park.",
+    "form": "zondagmiddag",
+    "distractors": [
+      "haast",
+      "wachttijd",
+      "planning"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-voornemen",
+    "nl": "Mijn voornemen voor het nieuwe jaar is meer sporten.",
+    "form": "voornemen",
+    "distractors": [
+      "etmaal",
+      "jaartal",
+      "tijdperk"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-namiddag",
+    "nl": "In de namiddag drinken we thee.",
+    "form": "namiddag",
+    "distractors": [
+      "volgorde",
+      "bevestiging",
+      "planning"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-etmaal",
+    "nl": "Een etmaal duurt twee keer twaalf uur.",
+    "form": "etmaal",
+    "distractors": [
+      "halfjaar",
+      "kalenderjaar",
+      "jaartal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-halfjaar",
+    "nl": "Ik woon hier nu een halfjaar.",
+    "form": "halfjaar",
+    "distractors": [
+      "jaartal",
+      "schema",
+      "voornemen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wachttijd",
+    "nl": "De wachttijd bij de arts is een uur.",
+    "form": "wachttijd",
+    "distractors": [
+      "routine",
+      "volgorde",
+      "haast"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afzeggen",
+    "nl": "Ik ben ziek, dus ik moet de afspraak afzeggen.",
+    "form": "afzeggen",
+    "distractors": [
+      "doorbrengen",
+      "afwisselen",
+      "filmen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-poos",
+    "nl": "Na een poos kwam de bus.",
+    "form": "poos",
+    "distractors": [
+      "haast",
+      "volgorde",
+      "bevestiging"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-routine",
+    "nl": "Koffie en de krant horen bij mijn routine.",
+    "form": "routine",
+    "distractors": [
+      "haast",
+      "poos",
+      "wachttijd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-doordeweeks",
+    "nl": "Doordeweeks ga ik vroeg naar bed.",
+    "form": "doordeweeks",
+    "distractors": [
+      "eenmalig",
+      "ironisch",
+      "sympathiek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kalenderjaar",
+    "nl": "Het kalenderjaar loopt van januari tot december.",
+    "form": "kalenderjaar",
+    "distractors": [
+      "etmaal",
+      "halfjaar",
+      "voornemen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-strip",
+    "nl": "Mijn zoon leest graag een strip.",
+    "form": "strip",
+    "distractors": [
+      "atletiek",
+      "sporthal",
+      "tent"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-filmen",
+    "nl": "Ik wil het feest met mijn telefoon filmen.",
+    "form": "filmen",
+    "distractors": [
+      "kamperen",
+      "beklimmen",
+      "beoefenen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rock",
+    "nl": "Mijn vader luistert graag naar oude rock.",
+    "form": "rock",
+    "distractors": [
+      "speeltuin",
+      "atletiek",
+      "schouwburg"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-genre",
+    "nl": "Welk genre film vind jij leuk?",
+    "form": "genre",
+    "distractors": [
+      "gelijkspel",
+      "ritme",
+      "dagboek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-marathon",
+    "nl": "Hij loopt dit jaar een marathon.",
+    "form": "marathon",
+    "distractors": [
+      "melodie",
+      "puzzel",
+      "biografie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-breien",
+    "nl": "Mijn oma wil een trui voor mij breien.",
+    "form": "breien",
+    "distractors": [
+      "zeilen",
+      "skiën",
+      "bijwonen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-toneel",
+    "nl": "Zij speelt al jaren toneel bij een club.",
+    "form": "toneel",
+    "distractors": [
+      "dagboek",
+      "genre",
+      "applaus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-amateur",
+    "nl": "Hij speelt voetbal als amateur, niet voor geld.",
+    "form": "amateur",
+    "distractors": [
+      "gids",
+      "wielrenner",
+      "sponsor"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-inspiratie",
+    "nl": "Zij vindt haar inspiratie in de natuur.",
+    "form": "inspiratie",
+    "distractors": [
+      "entree",
+      "trofee",
+      "sporthal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kroeg",
+    "nl": "Na het werk gaan we naar de kroeg.",
+    "form": "kroeg",
+    "distractors": [
+      "poëzie",
+      "strip",
+      "puzzel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zang",
+    "nl": "Mijn dochter krijgt les in zang en piano.",
+    "form": "zang",
+    "distractors": [
+      "tent",
+      "trofee",
+      "speeltuin"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-sporter",
+    "nl": "Een goede sporter eet gezond en slaapt veel.",
+    "form": "sporter",
+    "distractors": [
+      "entree",
+      "poster",
+      "recensie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-biografie",
+    "nl": "Deze biografie gaat over het leven van een schrijver.",
+    "form": "biografie",
+    "distractors": [
+      "speeltuin",
+      "schouwburg",
+      "sporthal"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-musical",
+    "nl": "De musical heeft veel mooie liederen.",
+    "form": "musical",
+    "distractors": [
+      "atletiek",
+      "speeltuin",
+      "trofee"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-poëzie",
+    "nl": "Hij schrijft poëzie over de liefde.",
+    "form": "poëzie",
+    "distractors": [
+      "atletiek",
+      "sporthal",
+      "entree"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-expositie",
+    "nl": "In het museum is een nieuwe expositie over kunst.",
+    "form": "expositie",
+    "distractors": [
+      "sporthal",
+      "atletiek",
+      "marathon"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-viool",
+    "nl": "Zij speelt al tien jaar viool.",
+    "form": "viool",
+    "distractors": [
+      "trofee",
+      "poster",
+      "tent"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gids",
+    "nl": "Een gids laat ons de oude stad zien.",
+    "form": "gids",
+    "distractors": [
+      "trofee",
+      "entree",
+      "atletiek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wielrenner",
+    "nl": "De wielrenner fietst elke dag honderd kilometer.",
+    "form": "wielrenner",
+    "distractors": [
+      "puzzel",
+      "poster",
+      "speeltuin"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gelijkspel",
+    "nl": "De wedstrijd eindigde in een gelijkspel.",
+    "form": "gelijkspel",
+    "distractors": [
+      "sprookje",
+      "dagboek",
+      "genre"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-recensie",
+    "nl": "De krant geeft de film een goede recensie.",
+    "form": "recensie",
+    "distractors": [
+      "fictie",
+      "speeltuin",
+      "marathon"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-juichen",
+    "nl": "De mensen juichen als hun team scoort.",
+    "form": "juichen",
+    "distractors": [
+      "zeilen",
+      "skiën",
+      "kamperen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hoofdpersoon",
+    "nl": "De hoofdpersoon van deze film is een kind.",
+    "form": "hoofdpersoon",
+    "distractors": [
+      "speeltuin",
+      "schouwburg",
+      "puzzel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-fotograferen",
+    "nl": "Hij wil de vogels in het park fotograferen.",
+    "form": "fotograferen",
+    "distractors": [
+      "beklimmen",
+      "bijwonen",
+      "afzeggen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-beoefenen",
+    "nl": "Welke sport wil je graag beoefenen?",
+    "form": "beoefenen",
+    "distractors": [
+      "breien",
+      "kamperen",
+      "opschieten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-viering",
+    "nl": "Na de bruiloft is er een grote viering.",
+    "form": "viering",
+    "distractors": [
+      "fictie",
+      "puzzel",
+      "atletiek"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-zeilen",
+    "nl": "In de zomer gaan we op het meer zeilen.",
+    "form": "zeilen",
+    "distractors": [
+      "breien",
+      "bijwonen",
+      "afzeggen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-sprookje",
+    "nl": "Mijn moeder leest elke avond een sprookje voor.",
+    "form": "sprookje",
+    "distractors": [
+      "gelijkspel",
+      "ritme",
+      "applaus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-dagboek",
+    "nl": "Elke avond schrijft zij in haar dagboek.",
+    "form": "dagboek",
+    "distractors": [
+      "gelijkspel",
+      "ritme",
+      "applaus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-creativiteit",
+    "nl": "Voor dit werk heb je veel creativiteit nodig.",
+    "form": "creativiteit",
+    "distractors": [
+      "popmuziek",
+      "entree",
+      "schouwburg"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ritme",
+    "nl": "Bij dit lied klappen we op het ritme.",
+    "form": "ritme",
+    "distractors": [
+      "gelijkspel",
+      "dagboek",
+      "sprookje"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bijwonen",
+    "nl": "Ik kan de vergadering morgen niet bijwonen.",
+    "form": "bijwonen",
+    "distractors": [
+      "zeilen",
+      "beklimmen",
+      "kamperen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-komedie",
+    "nl": "We lachen veel om deze komedie.",
+    "form": "komedie",
+    "distractors": [
+      "sporthal",
+      "melodie",
+      "trofee"
+    ],
+    "reviewed": false
   }
 ]
