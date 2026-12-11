@@ -8091,5 +8091,1644 @@
     ],
     "reviewed": true,
     "review_source": "owner"
+  },
+  {
+    "word_id": "verb-scannen",
+    "nl": "Kun je dit formulier scannen en naar mij mailen?",
+    "form": "scannen",
+    "distractors": [
+      "gamen",
+      "streamen",
+      "vastlopen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-computerspel",
+    "nl": "Mijn broer speelt elke avond een computerspel.",
+    "form": "computerspel",
+    "distractors": [
+      "account",
+      "wachtwoord",
+      "beeldscherm"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-cookie",
+    "nl": "Deze website bewaart een cookie op je computer.",
+    "form": "cookie",
+    "distractors": [
+      "koptelefoon",
+      "ontwikkelaar",
+      "tablet"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zoekmachine",
+    "nl": "Met een zoekmachine vind je snel informatie.",
+    "form": "zoekmachine",
+    "distractors": [
+      "koptelefoon",
+      "volger",
+      "stekker"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uploaden",
+    "nl": "Kun je de video morgen uploaden?",
+    "form": "uploaden",
+    "distractors": [
+      "inloggen",
+      "vastlopen",
+      "gamen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-liken",
+    "nl": "Veel mensen liken de foto van mijn hond.",
+    "form": "liken",
+    "distractors": [
+      "gamen",
+      "programmeren",
+      "herstarten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-oplader",
+    "nl": "Ik ben de oplader van mijn telefoon vergeten.",
+    "form": "oplader",
+    "distractors": [
+      "printer",
+      "router",
+      "uitvinding"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vastlopen",
+    "nl": "Mijn oude laptop blijft vastlopen.",
+    "form": "vastlopen",
+    "distractors": [
+      "liken",
+      "googelen",
+      "aanmaken"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-googelen",
+    "nl": "Ik weet dit woord niet, ik ga het googelen.",
+    "form": "googelen",
+    "distractors": [
+      "activeren",
+      "herstarten",
+      "beveiligen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-streamen",
+    "nl": "Wij kunnen thuis een film streamen.",
+    "form": "streamen",
+    "distractors": [
+      "afdrukken",
+      "scannen",
+      "inloggen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-ruilen",
+    "nl": "Deze broek is te klein, kan ik hem ruilen?",
+    "form": "ruilen",
+    "distractors": [
+      "opzeggen",
+      "annuleren",
+      "mengen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mode",
+    "nl": "Deze kleur is nu erg in de mode.",
+    "form": "mode",
+    "distractors": [
+      "wachtrij",
+      "garantie",
+      "balie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-terugbrengen",
+    "nl": "Ik moet de lamp terugbrengen naar de winkel.",
+    "form": "terugbrengen",
+    "distractors": [
+      "afhalen",
+      "annuleren",
+      "opzeggen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-annuleren",
+    "nl": "Ik ben ziek, dus ik moet de afspraak annuleren.",
+    "form": "annuleren",
+    "distractors": [
+      "verzenden",
+      "afhalen",
+      "terugkrijgen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-korting",
+    "nl": "Vandaag krijg je korting op alle schoenen.",
+    "form": "korting",
+    "distractors": [
+      "bezorger",
+      "balie",
+      "postzegel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-shirt",
+    "nl": "Ik draag vandaag een wit shirt.",
+    "form": "shirt",
+    "distractors": [
+      "abonnement",
+      "assortiment",
+      "lidmaatschap"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-exclusief",
+    "nl": "De prijs is exclusief eten en drinken.",
+    "form": "exclusief",
+    "distractors": [
+      "tweedehands",
+      "onbeperkt",
+      "vrijblijvend"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ontvangst",
+    "nl": "Na ontvangst van het pakket betaal je de rekening.",
+    "form": "ontvangst",
+    "distractors": [
+      "mouw",
+      "knoop",
+      "tatoeage"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-lidmaatschap",
+    "nl": "Mijn lidmaatschap van de sportschool kost veel geld.",
+    "form": "lidmaatschap",
+    "distractors": [
+      "karton",
+      "kapsel",
+      "toiletpapier"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-levering",
+    "nl": "De levering van de nieuwe bank duurt twee weken.",
+    "form": "levering",
+    "distractors": [
+      "afzender",
+      "tatoeage",
+      "ketting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-garantie",
+    "nl": "Deze telefoon heeft twee jaar garantie.",
+    "form": "garantie",
+    "distractors": [
+      "mode",
+      "brochure",
+      "veiling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-winkelier",
+    "nl": "De winkelier vraagt of ik hulp nodig heb.",
+    "form": "winkelier",
+    "distractors": [
+      "catalogus",
+      "mand",
+      "knoop"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-ketting",
+    "nl": "Zij draagt een ketting om haar nek.",
+    "form": "ketting",
+    "distractors": [
+      "bouwmarkt",
+      "reservering",
+      "levering"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-veiling",
+    "nl": "Hij koopt oude schilderijen op een veiling.",
+    "form": "veiling",
+    "distractors": [
+      "balie",
+      "mouw",
+      "verpakking"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-knoop",
+    "nl": "Mijn jas mist een knoop.",
+    "form": "knoop",
+    "distractors": [
+      "reservering",
+      "levering",
+      "winkelketen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-catalogus",
+    "nl": "In de catalogus staan alle nieuwe meubels.",
+    "form": "catalogus",
+    "distractors": [
+      "zeep",
+      "mouw",
+      "laars"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verzenden",
+    "nl": "De winkel kan je pakket morgen verzenden.",
+    "form": "verzenden",
+    "distractors": [
+      "opzeggen",
+      "mengen",
+      "vergeven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-zeep",
+    "nl": "Was je handen met water en zeep.",
+    "form": "zeep",
+    "distractors": [
+      "mode",
+      "korting",
+      "garantie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-levensduur",
+    "nl": "Een goede fiets heeft een lange levensduur.",
+    "form": "levensduur",
+    "distractors": [
+      "wachtrij",
+      "mouw",
+      "laars"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-reparatie",
+    "nl": "De reparatie van mijn fiets kost twintig euro.",
+    "form": "reparatie",
+    "distractors": [
+      "mode",
+      "knoop",
+      "tatoeage"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mouw",
+    "nl": "De mouw van mijn trui is te lang.",
+    "form": "mouw",
+    "distractors": [
+      "knoop",
+      "korting",
+      "postzegel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-terugsturen",
+    "nl": "Als de schoenen niet passen, kun je ze terugsturen.",
+    "form": "terugsturen",
+    "distractors": [
+      "opzeggen",
+      "afrekenen",
+      "afhalen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-assortiment",
+    "nl": "Deze winkel heeft een groot assortiment schoenen.",
+    "form": "assortiment",
+    "distractors": [
+      "etiket",
+      "abonnement",
+      "lidmaatschap"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-sieraad",
+    "nl": "Voor haar verjaardag krijgt mijn moeder een mooi sieraad.",
+    "form": "sieraad",
+    "distractors": [
+      "karton",
+      "etiket",
+      "toiletpapier"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-postzegel",
+    "nl": "Je moet een postzegel op de brief plakken.",
+    "form": "postzegel",
+    "distractors": [
+      "mouw",
+      "mand",
+      "veiling"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-voordelig",
+    "nl": "In deze winkel zijn de prijzen voordelig.",
+    "form": "voordelig",
+    "distractors": [
+      "tweedehands",
+      "inbegrepen",
+      "luxueus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-boekhandel",
+    "nl": "Ik koop een woordenboek in de boekhandel.",
+    "form": "boekhandel",
+    "distractors": [
+      "bouwmarkt",
+      "wachtrij",
+      "garantie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afhalen",
+    "nl": "Je bestelling is klaar, je kunt hem nu afhalen.",
+    "form": "afhalen",
+    "distractors": [
+      "opzeggen",
+      "terugsturen",
+      "ruilen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onbeperkt",
+    "nl": "Met dit abonnement kun je onbeperkt bellen.",
+    "form": "onbeperkt",
+    "distractors": [
+      "tweedehands",
+      "luxueus",
+      "inbegrepen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-etiket",
+    "nl": "Op het etiket staat de prijs.",
+    "form": "etiket",
+    "distractors": [
+      "kapsel",
+      "lidmaatschap",
+      "katoen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-balie",
+    "nl": "U krijgt uw sleutel bij de balie.",
+    "form": "balie",
+    "distractors": [
+      "wachtrij",
+      "mouw",
+      "korting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-karton",
+    "nl": "Deze doos is van dik karton.",
+    "form": "karton",
+    "distractors": [
+      "etiket",
+      "parfum",
+      "kapsel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-luxueus",
+    "nl": "Wij slapen in een luxueus hotel.",
+    "form": "luxueus",
+    "distractors": [
+      "tweedehands",
+      "onbeperkt",
+      "inbegrepen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wachtrij",
+    "nl": "Bij de kassa staat een lange wachtrij.",
+    "form": "wachtrij",
+    "distractors": [
+      "ketting",
+      "levensduur",
+      "garantie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-winkelketen",
+    "nl": "Deze winkelketen heeft meer dan honderd winkels.",
+    "form": "winkelketen",
+    "distractors": [
+      "catalogus",
+      "reparatie",
+      "garantie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kapsel",
+    "nl": "De kapper geeft mij een nieuw kapsel.",
+    "form": "kapsel",
+    "distractors": [
+      "etiket",
+      "toiletpapier",
+      "katoen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-inbegrepen",
+    "nl": "Het ontbijt is bij de prijs inbegrepen.",
+    "form": "inbegrepen",
+    "distractors": [
+      "tweedehands",
+      "vrijblijvend",
+      "peperduur"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opsturen",
+    "nl": "Kun je de brief voor mij opsturen?",
+    "form": "opsturen",
+    "distractors": [
+      "annuleren",
+      "opzeggen",
+      "afrekenen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kledingstuk",
+    "nl": "Een jas is een warm kledingstuk.",
+    "form": "kledingstuk",
+    "distractors": [
+      "sieraad",
+      "parfum",
+      "karton"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-terugkrijgen",
+    "nl": "De lamp is kapot, ik wil mijn geld terugkrijgen.",
+    "form": "terugkrijgen",
+    "distractors": [
+      "opzeggen",
+      "annuleren",
+      "afrekenen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-katoen",
+    "nl": "Dit shirt is van katoen.",
+    "form": "katoen",
+    "distractors": [
+      "karton",
+      "parfum",
+      "toiletpapier"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tatoeage",
+    "nl": "Hij heeft een grote tatoeage op zijn arm.",
+    "form": "tatoeage",
+    "distractors": [
+      "postzegel",
+      "korting",
+      "levering"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-peperduur",
+    "nl": "Dit horloge kost duizend euro, het is peperduur.",
+    "form": "peperduur",
+    "distractors": [
+      "onbeperkt",
+      "inbegrepen",
+      "vrijblijvend"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-brochure",
+    "nl": "In deze brochure staat informatie over de reis.",
+    "form": "brochure",
+    "distractors": [
+      "wachtrij",
+      "knoop",
+      "mand"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bouwmarkt",
+    "nl": "Bij de bouwmarkt koop ik verf en hout.",
+    "form": "bouwmarkt",
+    "distractors": [
+      "boekhandel",
+      "wachtrij",
+      "reservering"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-bezorger",
+    "nl": "De bezorger brengt het pakket naar mijn huis.",
+    "form": "bezorger",
+    "distractors": [
+      "catalogus",
+      "wachtrij",
+      "korting"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-toiletpapier",
+    "nl": "In de badkamer is geen toiletpapier meer.",
+    "form": "toiletpapier",
+    "distractors": [
+      "etiket",
+      "lidmaatschap",
+      "assortiment"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-vrijblijvend",
+    "nl": "Je kunt dit product vrijblijvend een week proberen.",
+    "form": "vrijblijvend",
+    "distractors": [
+      "tweedehands",
+      "peperduur",
+      "luxueus"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-parfum",
+    "nl": "Dit parfum ruikt naar bloemen.",
+    "form": "parfum",
+    "distractors": [
+      "abonnement",
+      "lidmaatschap",
+      "etiket"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-reservering",
+    "nl": "Ik heb een reservering voor twee personen.",
+    "form": "reservering",
+    "distractors": [
+      "laars",
+      "postzegel",
+      "mouw"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-afzender",
+    "nl": "Wie is de afzender van dit pakket?",
+    "form": "afzender",
+    "distractors": [
+      "catalogus",
+      "reparatie",
+      "tatoeage"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-mengen",
+    "nl": "Je moet de bloem en de melk goed mengen.",
+    "form": "mengen",
+    "distractors": [
+      "trakteren",
+      "bederven",
+      "smeren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-proeven",
+    "nl": "Wil je deze soep even proeven?",
+    "form": "proeven",
+    "distractors": [
+      "smeren",
+      "bederven",
+      "trakteren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-gevuld",
+    "nl": "Dit brood is gevuld met kaas.",
+    "form": "gevuld",
+    "distractors": [
+      "rauw",
+      "rijp",
+      "bitter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-voeding",
+    "nl": "Gezonde voeding is belangrijk voor kinderen.",
+    "form": "voeding",
+    "distractors": [
+      "mosterd",
+      "borrel",
+      "airfryer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-eiwit",
+    "nl": "In vlees en vis zit veel eiwit.",
+    "form": "eiwit",
+    "distractors": [
+      "graan",
+      "deeg",
+      "kruid"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-graan",
+    "nl": "Brood wordt gemaakt van graan.",
+    "form": "graan",
+    "distractors": [
+      "menu",
+      "deksel",
+      "diner"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-bitter",
+    "nl": "Deze koffie zonder suiker is erg bitter.",
+    "form": "bitter",
+    "distractors": [
+      "rauw",
+      "gevuld",
+      "vegetarisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-plukken",
+    "nl": "In de herfst kun je hier appels plukken.",
+    "form": "plukken",
+    "distractors": [
+      "smeren",
+      "bederven",
+      "trakteren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-menu",
+    "nl": "In het restaurant krijgen wij het menu.",
+    "form": "menu",
+    "distractors": [
+      "deksel",
+      "eiwit",
+      "graan"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-mixen",
+    "nl": "Ik ga de soep in de pan mixen.",
+    "form": "mixen",
+    "distractors": [
+      "smeren",
+      "bederven",
+      "trakteren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mengsel",
+    "nl": "Doe het mengsel in een warme pan.",
+    "form": "mengsel",
+    "distractors": [
+      "menu",
+      "diner",
+      "deksel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-schillen",
+    "nl": "Je moet de aardappels schillen voor het koken.",
+    "form": "schillen",
+    "distractors": [
+      "smeren",
+      "trakteren",
+      "bederven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-pittig",
+    "nl": "Deze soep is pittig, er zit peper in.",
+    "form": "pittig",
+    "distractors": [
+      "rauw",
+      "rijp",
+      "houdbaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-houdbaar",
+    "nl": "Deze melk is tot volgende week houdbaar.",
+    "form": "houdbaar",
+    "distractors": [
+      "rijp",
+      "pittig",
+      "gevuld"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-diner",
+    "nl": "Op zaterdag geven wij een diner voor tien gasten.",
+    "form": "diner",
+    "distractors": [
+      "deksel",
+      "graan",
+      "eiwit"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-saus",
+    "nl": "Wil je saus bij je vlees?",
+    "form": "saus",
+    "distractors": [
+      "zalm",
+      "borrel",
+      "slager"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-mosterd",
+    "nl": "Bij deze worst eet ik graag mosterd.",
+    "form": "mosterd",
+    "distractors": [
+      "voeding",
+      "airfryer",
+      "slager"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-portie",
+    "nl": "Ik wil graag een kleine portie rijst.",
+    "form": "portie",
+    "distractors": [
+      "slager",
+      "borrel",
+      "airfryer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-vegetarisch",
+    "nl": "Mijn zus eet geen vlees, zij is vegetarisch.",
+    "form": "vegetarisch",
+    "distractors": [
+      "rijp",
+      "gevuld",
+      "houdbaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-trakteren",
+    "nl": "Na het examen wil ik mijn vrienden trakteren.",
+    "form": "trakteren",
+    "distractors": [
+      "proeven",
+      "mengen",
+      "mixen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-borrel",
+    "nl": "Na het werk gaan we samen naar de borrel.",
+    "form": "borrel",
+    "distractors": [
+      "pannenkoek",
+      "saus",
+      "portie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kruid",
+    "nl": "Dit kruid geeft de soep een lekkere smaak.",
+    "form": "kruid",
+    "distractors": [
+      "deksel",
+      "menu",
+      "diner"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-rijp",
+    "nl": "Deze banaan is nog niet rijp.",
+    "form": "rijp",
+    "distractors": [
+      "gevuld",
+      "pittig",
+      "vegetarisch"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-airfryer",
+    "nl": "In de airfryer kun je aardappels bakken zonder olie.",
+    "form": "airfryer",
+    "distractors": [
+      "slager",
+      "borrel",
+      "kers"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-deeg",
+    "nl": "Het deeg moet een uur rusten.",
+    "form": "deeg",
+    "distractors": [
+      "graan",
+      "menu",
+      "deksel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-smeren",
+    "nl": "Ik wil boter op mijn brood smeren.",
+    "form": "smeren",
+    "distractors": [
+      "mengen",
+      "mixen",
+      "bederven"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bederven",
+    "nl": "Vis kan snel bederven als het warm is.",
+    "form": "bederven",
+    "distractors": [
+      "mengen",
+      "proeven",
+      "smeren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-ruziën",
+    "nl": "Mijn broer en ik ruziën vaak over de televisie.",
+    "form": "ruziën",
+    "distractors": [
+      "flirten",
+      "daten",
+      "langskomen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-opvoeding",
+    "nl": "De opvoeding van kinderen kost veel tijd.",
+    "form": "opvoeding",
+    "distractors": [
+      "gastheer",
+      "verloofde",
+      "vrijgezel"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-pesten",
+    "nl": "Op school mag je andere kinderen niet pesten.",
+    "form": "pesten",
+    "distractors": [
+      "adopteren",
+      "vergeven",
+      "verwelkomen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opgroeien",
+    "nl": "Kinderen moeten veilig kunnen opgroeien.",
+    "form": "opgroeien",
+    "distractors": [
+      "flirten",
+      "daten",
+      "adopteren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-bevriend",
+    "nl": "Ik ben goed bevriend met mijn collega.",
+    "form": "bevriend",
+    "distractors": [
+      "alleenstaand",
+      "tweedehands",
+      "houdbaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kleinzoon",
+    "nl": "De zoon van mijn zoon is mijn kleinzoon.",
+    "form": "kleinzoon",
+    "distractors": [
+      "schoonzoon",
+      "zwager",
+      "grootouder"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vergeven",
+    "nl": "Ik kan hem niet vergeven wat hij gedaan heeft.",
+    "form": "vergeven",
+    "distractors": [
+      "knuffelen",
+      "verwelkomen",
+      "langskomen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verwelkomen",
+    "nl": "Wij willen de nieuwe buren graag verwelkomen.",
+    "form": "verwelkomen",
+    "distractors": [
+      "adopteren",
+      "daten",
+      "bedriegen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-adopteren",
+    "nl": "Ze kunnen geen kinderen krijgen, dus ze willen adopteren.",
+    "form": "adopteren",
+    "distractors": [
+      "flirten",
+      "ruziën",
+      "opgroeien"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bedriegen",
+    "nl": "Hij zegt niet de waarheid, hij wil mij bedriegen.",
+    "form": "bedriegen",
+    "distractors": [
+      "knuffelen",
+      "verwelkomen",
+      "verwennen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gastheer",
+    "nl": "De gastheer opent de deur voor zijn gasten.",
+    "form": "gastheer",
+    "distractors": [
+      "kennismaking",
+      "opvoeding",
+      "stilte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-grootouder",
+    "nl": "Mijn moeder is nu ook grootouder.",
+    "form": "grootouder",
+    "distractors": [
+      "kleuter",
+      "peuter",
+      "puber"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-gehuwd",
+    "nl": "Hij draagt een ring, want hij is gehuwd.",
+    "form": "gehuwd",
+    "distractors": [
+      "alleenstaand",
+      "bevriend",
+      "houdbaar"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kleuter",
+    "nl": "Mijn dochter is vier, ze is een kleuter.",
+    "form": "kleuter",
+    "distractors": [
+      "puber",
+      "vrijgezel",
+      "verloofde"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-tweeling",
+    "nl": "Die twee jongens zijn een tweeling.",
+    "form": "tweeling",
+    "distractors": [
+      "verloofde",
+      "puber",
+      "gastheer"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-plagen",
+    "nl": "Hij is niet gemeen, hij wil je alleen plagen.",
+    "form": "plagen",
+    "distractors": [
+      "pesten",
+      "bedriegen",
+      "samenwonen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verwennen",
+    "nl": "Opa en oma verwennen de kinderen met speelgoed.",
+    "form": "verwennen",
+    "distractors": [
+      "adopteren",
+      "vergeven",
+      "daten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-knuffelen",
+    "nl": "Ik heb je gemist, ik wil je knuffelen.",
+    "form": "knuffelen",
+    "distractors": [
+      "pesten",
+      "bedriegen",
+      "uitlachen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schoonzoon",
+    "nl": "De man van mijn dochter is mijn schoonzoon.",
+    "form": "schoonzoon",
+    "distractors": [
+      "zwager",
+      "schoonvader",
+      "kleinzoon"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-flirten",
+    "nl": "Hij lacht naar haar, hij wil met haar flirten.",
+    "form": "flirten",
+    "distractors": [
+      "ruziën",
+      "opgroeien",
+      "pesten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-daten",
+    "nl": "Mijn vriend is vrijgezel en wil graag daten.",
+    "form": "daten",
+    "distractors": [
+      "opgroeien",
+      "ruziën",
+      "pesten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schoonvader",
+    "nl": "De vader van mijn man is mijn schoonvader.",
+    "form": "schoonvader",
+    "distractors": [
+      "schoonzoon",
+      "zwager",
+      "kleinzoon"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schoonmoeder",
+    "nl": "De moeder van mijn vrouw is mijn schoonmoeder.",
+    "form": "schoonmoeder",
+    "distractors": [
+      "kleindochter",
+      "zwager",
+      "kleuter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gezinslid",
+    "nl": "Mijn hond is ook een gezinslid.",
+    "form": "gezinslid",
+    "distractors": [
+      "menu",
+      "assortiment",
+      "katoen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-puber",
+    "nl": "Mijn zoon is vijftien, hij is een echte puber.",
+    "form": "puber",
+    "distractors": [
+      "kleuter",
+      "peuter",
+      "grootouder"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-jarige",
+    "nl": "Wij zingen voor de jarige en eten taart.",
+    "form": "jarige",
+    "distractors": [
+      "kennismaking",
+      "opvoeding",
+      "stilte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verloofde",
+    "nl": "Mijn verloofde en ik trouwen volgend jaar.",
+    "form": "verloofde",
+    "distractors": [
+      "grootouder",
+      "kleuter",
+      "schoonvader"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-vrijgezel",
+    "nl": "Mijn broer is nog vrijgezel, hij heeft geen vriendin.",
+    "form": "vrijgezel",
+    "distractors": [
+      "verloofde",
+      "kleuter",
+      "schoonvader"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-kennismaking",
+    "nl": "Na de kennismaking drinken we samen koffie.",
+    "form": "kennismaking",
+    "distractors": [
+      "opvoeding",
+      "tweeling",
+      "peuter"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitlachen",
+    "nl": "Als ik val, mogen jullie mij niet uitlachen.",
+    "form": "uitlachen",
+    "distractors": [
+      "adopteren",
+      "verwelkomen",
+      "daten"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-peuter",
+    "nl": "Mijn peuter van twee jaar slaapt veel.",
+    "form": "peuter",
+    "distractors": [
+      "puber",
+      "vrijgezel",
+      "grootouder"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-discipline",
+    "nl": "Elke dag sporten vraagt veel discipline.",
+    "form": "discipline",
+    "distractors": [
+      "spijt",
+      "verbazing",
+      "schrik"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-zielig",
+    "nl": "Die kleine hond in de regen is zielig.",
+    "form": "zielig",
+    "distractors": [
+      "oprecht",
+      "bescheiden",
+      "tolerant"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-gewoonte",
+    "nl": "Elke ochtend koffie drinken is een gewoonte van mij.",
+    "form": "gewoonte",
+    "distractors": [
+      "schrik",
+      "haat",
+      "verbazing"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-benieuwd",
+    "nl": "Ik ben benieuwd naar je nieuwe huis.",
+    "form": "benieuwd",
+    "distractors": [
+      "zielig",
+      "stoer",
+      "bescheiden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verwarring",
+    "nl": "De nieuwe regels zorgen voor veel verwarring.",
+    "form": "verwarring",
+    "distractors": [
+      "moed",
+      "passie",
+      "fantasie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-moed",
+    "nl": "Het vraagt veel moed om je mening te zeggen.",
+    "form": "moed",
+    "distractors": [
+      "spijt",
+      "verbazing",
+      "stilte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-spontaan",
+    "nl": "Wij gaan spontaan op reis, zonder plan.",
+    "form": "spontaan",
+    "distractors": [
+      "zielig",
+      "vijandig",
+      "geliefd"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-stilte",
+    "nl": "Na zijn vraag was er een lange stilte.",
+    "form": "stilte",
+    "distractors": [
+      "passie",
+      "fantasie",
+      "haat"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hekel",
+    "nl": "Ik heb een hekel aan regen.",
+    "form": "hekel",
+    "distractors": [
+      "passie",
+      "fantasie",
+      "verbazing"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-oprecht",
+    "nl": "Ik geloof hem, zijn spijt is oprecht.",
+    "form": "oprecht",
+    "distractors": [
+      "stoer",
+      "romantisch",
+      "slordig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-haat",
+    "nl": "Hij voelt geen liefde meer, alleen haat.",
+    "form": "haat",
+    "distractors": [
+      "fantasie",
+      "moed",
+      "discipline"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-stoer",
+    "nl": "Op zijn motor ziet hij er heel stoer uit.",
+    "form": "stoer",
+    "distractors": [
+      "benieuwd",
+      "geliefd",
+      "tolerant"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-gemeen",
+    "nl": "Het is gemeen om andere kinderen uit te lachen.",
+    "form": "gemeen",
+    "distractors": [
+      "romantisch",
+      "benieuwd",
+      "bescheiden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-frustratie",
+    "nl": "Na drie uur wachten voel ik veel frustratie.",
+    "form": "frustratie",
+    "distractors": [
+      "passie",
+      "fantasie",
+      "moed"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-romantisch",
+    "nl": "Hij geeft haar rozen, hij is erg romantisch.",
+    "form": "romantisch",
+    "distractors": [
+      "somber",
+      "vijandig",
+      "gemeen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-bescheiden",
+    "nl": "Hij vertelt niet over zijn prijs, hij is bescheiden.",
+    "form": "bescheiden",
+    "distractors": [
+      "romantisch",
+      "benieuwd",
+      "wreed"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-geliefd",
+    "nl": "Deze leraar is erg geliefd bij de leerlingen.",
+    "form": "geliefd",
+    "distractors": [
+      "benieuwd",
+      "somber",
+      "spontaan"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-kwetsen",
+    "nl": "Ik wil je niet kwetsen met mijn woorden.",
+    "form": "kwetsen",
+    "distractors": [
+      "bewonderen",
+      "adopteren",
+      "verwelkomen"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-passie",
+    "nl": "Koken is zijn grote passie.",
+    "form": "passie",
+    "distractors": [
+      "schrik",
+      "verbazing",
+      "stilte"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bewonderen",
+    "nl": "Veel mensen bewonderen hem om zijn moed.",
+    "form": "bewonderen",
+    "distractors": [
+      "troosten",
+      "kalmeren",
+      "irriteren"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-stom",
+    "nl": "Ik ben mijn sleutels vergeten, dat is stom.",
+    "form": "stom",
+    "distractors": [
+      "romantisch",
+      "geliefd",
+      "bescheiden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-wantrouwen",
+    "nl": "Omdat hij vaak liegt, is er veel wantrouwen.",
+    "form": "wantrouwen",
+    "distractors": [
+      "geduld",
+      "enthousiasme",
+      "lidmaatschap"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-verbazing",
+    "nl": "Tot mijn verbazing was de winkel dicht.",
+    "form": "verbazing",
+    "distractors": [
+      "passie",
+      "gewoonte",
+      "moed"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-fantasie",
+    "nl": "Met je fantasie kun je mooie verhalen bedenken.",
+    "form": "fantasie",
+    "distractors": [
+      "stilte",
+      "spijt",
+      "schrik"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-geduld",
+    "nl": "Met kleine kinderen heb je veel geduld nodig.",
+    "form": "geduld",
+    "distractors": [
+      "wantrouwen",
+      "schuldgevoel",
+      "medelijden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-vijandig",
+    "nl": "De sfeer in de vergadering was vijandig.",
+    "form": "vijandig",
+    "distractors": [
+      "geliefd",
+      "stoer",
+      "slordig"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-spijt",
+    "nl": "Ik heb spijt van mijn woorden.",
+    "form": "spijt",
+    "distractors": [
+      "verbazing",
+      "passie",
+      "fantasie"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-enthousiasme",
+    "nl": "De mensen klappen met veel enthousiasme.",
+    "form": "enthousiasme",
+    "distractors": [
+      "wantrouwen",
+      "schuldgevoel",
+      "medelijden"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schrik",
+    "nl": "Ik kreeg een grote schrik van de hond.",
+    "form": "schrik",
+    "distractors": [
+      "passie",
+      "gewoonte",
+      "discipline"
+    ],
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-somber",
+    "nl": "Het weer is grijs en ik voel me somber.",
+    "form": "somber",
+    "distractors": [
+      "bescheiden",
+      "spontaan",
+      "loyaal"
+    ],
+    "reviewed": false
   }
 ]
