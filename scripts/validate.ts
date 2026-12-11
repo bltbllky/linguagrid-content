@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -324,5 +325,16 @@ export function sentenceSourceIssues(root = ROOT): string[] {
     if (!existsSync(join(root, file))) return [];
     const rows: { word_id: string; reviewed?: boolean; review_source?: string }[] = JSON.parse(readFileSync(join(root, file), 'utf8'));
     return rows.filter((r) => r.reviewed && !r.review_source?.trim()).map((r) => `${file}: ${r.word_id} is reviewed without review_source`);
+  });
+}
+
+/** T-555: every file the manifest lists exists and has the listed SHA-256 (ADR-002, ADR-005); the app gets a 404 or a hash error otherwise. */
+export function manifestFileIssues(root = ROOT): string[] {
+  const manifest: Manifest = JSON.parse(readFileSync(join(root, 'manifest.json'), 'utf8'));
+  return manifest.files.flatMap(({ path, sha256 }) => {
+    const file = join(root, path);
+    if (!existsSync(file)) return [`manifest.json: ${path} is missing`];
+    const actual = createHash('sha256').update(readFileSync(file)).digest('hex');
+    return actual === sha256 ? [] : [`manifest.json: ${path} sha256 is ${actual}, manifest says ${sha256}`];
   });
 }

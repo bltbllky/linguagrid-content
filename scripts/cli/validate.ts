@@ -6,7 +6,7 @@ import { lemmaPos, loadFunctionWords } from '../sentence-check.ts';
 import { loadSentenceStage, sentenceStageReport, validateSentenceStage } from '../sentence-stage.ts';
 import { STAGES, loadStage, stageReport, validateStage } from '../stage.ts';
 import type { StageName } from '../stage.ts';
-import { fileSourceIssues, loadContent, sentenceSourceIssues, translationReport, validateContent } from '../validate.ts';
+import { fileSourceIssues, loadContent, manifestFileIssues, sentenceSourceIssues, translationReport, validateContent } from '../validate.ts';
 
 const content = loadContent();
 const stageName = process.argv.includes('--stage') ? process.argv[process.argv.indexOf('--stage') + 1] : undefined;
@@ -50,7 +50,7 @@ if (stageName) {
   console.log(errors.length ? `${errors.length} problem(s)` : `✔ ${stage.name.toUpperCase()} stage is valid`);
   process.exit(errors.length ? 1 : 0);
 }
-const errors = [...fileSourceIssues(), ...sentenceSourceIssues(), ...validateContent(content)];
+const errors = [...manifestFileIssues(), ...fileSourceIssues(), ...sentenceSourceIssues(), ...validateContent(content)];
 for (const e of errors) console.error(`✖ ${e}`);
 if (!errors.length) for (const line of translationReport(content)) console.log(line);
 console.log(errors.length ? `${errors.length} problem(s)` : '✔ content is valid');
