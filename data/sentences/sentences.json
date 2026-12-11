@@ -6291,5 +6291,1805 @@
     ],
     "reviewed": true,
     "review_source": "owner"
+  },
+  {
+    "word_id": "noun-marktaandeel",
+    "nl": "Ons bedrijf heeft een marktaandeel van tien procent.",
+    "form": "marktaandeel",
+    "distractors": [
+      "filiaal",
+      "bankbiljet",
+      "spaargeld"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-staatsschuld",
+    "nl": "Het land betaalt elk jaar rente over de staatsschuld.",
+    "form": "staatsschuld",
+    "distractors": [
+      "marketing",
+      "detailhandel",
+      "zakenman"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-concurreren",
+    "nl": "Kleine winkels kunnen moeilijk met de supermarkt concurreren.",
+    "form": "concurreren",
+    "distractors": [
+      "importeren",
+      "promoten",
+      "uitbetalen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-adverteren",
+    "nl": "Wij adverteren elke week in de krant.",
+    "form": "adverteren",
+    "distractors": [
+      "importeren",
+      "exporteren",
+      "overmaken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-accountant",
+    "nl": "De accountant controleert elk jaar onze boekhouding.",
+    "form": "accountant",
+    "distractors": [
+      "consumptie",
+      "bedrijfstak",
+      "grondstof"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-detailhandel",
+    "nl": "In de detailhandel werk je vaak op zaterdag.",
+    "form": "detailhandel",
+    "distractors": [
+      "koopkracht",
+      "kostprijs",
+      "staatsschuld"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-kostprijs",
+    "nl": "De kostprijs van dit product is twee euro.",
+    "form": "kostprijs",
+    "distractors": [
+      "leverancier",
+      "welvaart",
+      "detailhandel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aanbieder",
+    "nl": "Deze aanbieder levert internet aan onze straat.",
+    "form": "aanbieder",
+    "distractors": [
+      "kostprijs",
+      "welvaart",
+      "consumptie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bedrijfstak",
+    "nl": "De bouw is een grote bedrijfstak in ons land.",
+    "form": "bedrijfstak",
+    "distractors": [
+      "accountant",
+      "zakenman",
+      "kostprijs"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-koopkracht",
+    "nl": "Door de hoge prijzen wordt onze koopkracht kleiner.",
+    "form": "koopkracht",
+    "distractors": [
+      "accountant",
+      "zakenman",
+      "econoom"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-winstgevend",
+    "nl": "Dit bedrijf is winstgevend en verdient veel geld.",
+    "form": "winstgevend",
+    "distractors": [
+      "contant",
+      "netto",
+      "bruto"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-boekhouding",
+    "nl": "Ik doe de boekhouding van mijn eigen winkel.",
+    "form": "boekhouding",
+    "distractors": [
+      "zakenman",
+      "investeerder",
+      "koopkracht"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-helling",
+    "nl": "Wij lopen langzaam de helling van de berg op.",
+    "form": "helling",
+    "distractors": [
+      "woestijn",
+      "wesp",
+      "neerslag"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-uitstoot",
+    "nl": "Elektrische bussen hebben geen uitstoot van gas.",
+    "form": "uitstoot",
+    "distractors": [
+      "neerslag",
+      "oever",
+      "struik"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-oever",
+    "nl": "De boot ligt aan de oever van de rivier.",
+    "form": "oever",
+    "distractors": [
+      "vulkaan",
+      "voorspelling",
+      "bewolking"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rots",
+    "nl": "De kinderen klimmen op een grote rots aan zee.",
+    "form": "rots",
+    "distractors": [
+      "regenbui",
+      "overstroming",
+      "neerslag"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-beek",
+    "nl": "Er zwemmen kleine vissen in de beek.",
+    "form": "beek",
+    "distractors": [
+      "helling",
+      "struik",
+      "windmolen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-container",
+    "nl": "Gooi het oude papier in de blauwe container.",
+    "form": "container",
+    "distractors": [
+      "streek",
+      "opwarming",
+      "wesp"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-streek",
+    "nl": "Deze streek is bekend om haar kaas.",
+    "form": "streek",
+    "distractors": [
+      "orkaan",
+      "wesp",
+      "zeespiegel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-natuurgebied",
+    "nl": "In dit natuurgebied leven veel vogels en andere dieren.",
+    "form": "natuurgebied",
+    "distractors": [
+      "zonnepaneel",
+      "drinkwater",
+      "kenteken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-roos",
+    "nl": "Hij geeft zijn vrouw een rode roos.",
+    "form": "roos",
+    "distractors": [
+      "kerncentrale",
+      "vulkaan",
+      "helling"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-warmte",
+    "nl": "De verwarming geeft veel warmte in de kamer.",
+    "form": "warmte",
+    "distractors": [
+      "neerslag",
+      "modder",
+      "bewolking"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-platteland",
+    "nl": "Opa woont op het platteland, ver van de stad.",
+    "form": "platteland",
+    "distractors": [
+      "zonnepaneel",
+      "drinkwater",
+      "verkeersbord"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-beer",
+    "nl": "In dit bos woont een grote bruine beer.",
+    "form": "beer",
+    "distractors": [
+      "regenbui",
+      "helling",
+      "zeespiegel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-windmolen",
+    "nl": "Een windmolen maakt stroom van de wind.",
+    "form": "windmolen",
+    "distractors": [
+      "oever",
+      "waterval",
+      "vulkaan"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-bloeien",
+    "nl": "In de lente bloeien de bloemen in onze tuin.",
+    "form": "bloeien",
+    "distractors": [
+      "recyclen",
+      "verspillen",
+      "verbruiken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vorst",
+    "nl": "Door de vorst ligt er ijs op het water.",
+    "form": "vorst",
+    "distractors": [
+      "hittegolf",
+      "kikker",
+      "struik"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-kikker",
+    "nl": "De kikker springt in het water van de vijver.",
+    "form": "kikker",
+    "distractors": [
+      "roos",
+      "windmolen",
+      "woestijn"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-teek",
+    "nl": "Er zit een kleine teek op mijn been.",
+    "form": "teek",
+    "distractors": [
+      "woestijn",
+      "waterval",
+      "kerncentrale"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-overstroming",
+    "nl": "Door de overstroming staat onze straat onder water.",
+    "form": "overstroming",
+    "distractors": [
+      "droogte",
+      "struik",
+      "duif"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-zaaien",
+    "nl": "Je moet deze bloemen in de lente zaaien.",
+    "form": "zaaien",
+    "distractors": [
+      "verbruiken",
+      "vervuilen",
+      "verspillen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-neerslag",
+    "nl": "Morgen valt er veel neerslag in het land.",
+    "form": "neerslag",
+    "distractors": [
+      "warmte",
+      "duurzaamheid",
+      "geur"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stikstof",
+    "nl": "Planten gebruiken stikstof uit de grond om te groeien.",
+    "form": "stikstof",
+    "distractors": [
+      "geur",
+      "bewolking",
+      "duurzaamheid"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-oogsten",
+    "nl": "In de herfst oogsten de boeren hun appels.",
+    "form": "oogsten",
+    "distractors": [
+      "vervuilen",
+      "recyclen",
+      "hergebruiken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-struik",
+    "nl": "Deze struik krijgt in de lente witte bloemen.",
+    "form": "struik",
+    "distractors": [
+      "kikker",
+      "duif",
+      "wesp"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-verbruiken",
+    "nl": "Oude koelkasten verbruiken veel stroom.",
+    "form": "verbruiken",
+    "distractors": [
+      "oogsten",
+      "bevriezen",
+      "recyclen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-aardbeving",
+    "nl": "Bij een aardbeving beweegt de grond onder je voeten.",
+    "form": "aardbeving",
+    "distractors": [
+      "hittegolf",
+      "regenbui",
+      "voorspelling"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-woestijn",
+    "nl": "In de woestijn is het erg warm en droog.",
+    "form": "woestijn",
+    "distractors": [
+      "regenbui",
+      "zeespiegel",
+      "waterval"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-weiland",
+    "nl": "De paarden van de boer staan in het weiland.",
+    "form": "weiland",
+    "distractors": [
+      "zonnepaneel",
+      "drinkwater",
+      "verkeersbord"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-bevriezen",
+    "nl": "In de winter kan het water buiten bevriezen.",
+    "form": "bevriezen",
+    "distractors": [
+      "verspillen",
+      "hergebruiken",
+      "inzamelen"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-vlinder",
+    "nl": "Een gele vlinder vliegt van bloem naar bloem.",
+    "form": "vlinder",
+    "distractors": [
+      "kikker",
+      "schildpad",
+      "geit"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-schildpad",
+    "nl": "Een schildpad loopt langzaam en kan heel oud worden.",
+    "form": "schildpad",
+    "distractors": [
+      "wesp",
+      "vlinder",
+      "orkaan"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vulkaan",
+    "nl": "Uit de vulkaan komt rook en vuur.",
+    "form": "vulkaan",
+    "distractors": [
+      "waterval",
+      "woestijn",
+      "zeespiegel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-zeespiegel",
+    "nl": "Ons dorp ligt twee meter onder de zeespiegel.",
+    "form": "zeespiegel",
+    "distractors": [
+      "opwarming",
+      "duurzaamheid",
+      "kikker"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-vervuilen",
+    "nl": "Oude fabrieken vervuilen de lucht in de stad.",
+    "form": "vervuilen",
+    "distractors": [
+      "oogsten",
+      "bevriezen",
+      "zaaien"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-orkaan",
+    "nl": "Een orkaan is een storm met heel harde wind.",
+    "form": "orkaan",
+    "distractors": [
+      "aardbeving",
+      "hittegolf",
+      "droogte"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-duurzaamheid",
+    "nl": "Duurzaamheid betekent goed zorgen voor de aarde.",
+    "form": "duurzaamheid",
+    "distractors": [
+      "vervuiling",
+      "neerslag",
+      "uitstoot"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-opwarming",
+    "nl": "Door de opwarming van de aarde smelt het ijs.",
+    "form": "opwarming",
+    "distractors": [
+      "vorst",
+      "oever",
+      "schildpad"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-duif",
+    "nl": "Een grijze duif vliegt naar het dak.",
+    "form": "duif",
+    "distractors": [
+      "geit",
+      "schildpad",
+      "kikker"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-hergebruiken",
+    "nl": "Deze glazen fles kun je vaak hergebruiken.",
+    "form": "hergebruiken",
+    "distractors": [
+      "oogsten",
+      "bloeien",
+      "verspillen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-voorspelling",
+    "nl": "De voorspelling zegt dat het morgen gaat regenen.",
+    "form": "voorspelling",
+    "distractors": [
+      "beer",
+      "container",
+      "teek"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-drinkwater",
+    "nl": "Uit de kraan komt schoon drinkwater.",
+    "form": "drinkwater",
+    "distractors": [
+      "weiland",
+      "platteland",
+      "graan"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-kerncentrale",
+    "nl": "De kerncentrale levert stroom aan veel huizen.",
+    "form": "kerncentrale",
+    "distractors": [
+      "mier",
+      "oever",
+      "voorspelling"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hittegolf",
+    "nl": "Tijdens de hittegolf was het elke dag erg warm.",
+    "form": "hittegolf",
+    "distractors": [
+      "vorst",
+      "mier",
+      "container"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-vervuiling",
+    "nl": "Plastic in de zee is ook vervuiling.",
+    "form": "vervuiling",
+    "distractors": [
+      "duurzaamheid",
+      "warmte",
+      "stikstof"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-waterval",
+    "nl": "Bij een waterval valt het water van een rots.",
+    "form": "waterval",
+    "distractors": [
+      "vulkaan",
+      "windmolen",
+      "tijger"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-mier",
+    "nl": "Een mier is heel klein en kan veel dragen.",
+    "form": "mier",
+    "distractors": [
+      "beer",
+      "tijger",
+      "geit"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-tijger",
+    "nl": "Een tijger is een groot dier dat vlees eet.",
+    "form": "tijger",
+    "distractors": [
+      "geit",
+      "mier",
+      "duif"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-inzamelen",
+    "nl": "Wij gaan zaterdag oud papier inzamelen in de buurt.",
+    "form": "inzamelen",
+    "distractors": [
+      "bevriezen",
+      "afkoelen",
+      "vervuilen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-geit",
+    "nl": "Deze kaas is van de melk van een geit.",
+    "form": "geit",
+    "distractors": [
+      "duif",
+      "teek",
+      "mier"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-afkoelen",
+    "nl": "Laat de soep even afkoelen voor je eet.",
+    "form": "afkoelen",
+    "distractors": [
+      "inzamelen",
+      "recyclen",
+      "vervuilen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-verspillen",
+    "nl": "Je moet geen eten verspillen, eet je bord leeg.",
+    "form": "verspillen",
+    "distractors": [
+      "remmen",
+      "zaaien",
+      "tanken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bewolking",
+    "nl": "Door de bewolking zien wij de zon niet.",
+    "form": "bewolking",
+    "distractors": [
+      "teek",
+      "streek",
+      "mier"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-wesp",
+    "nl": "Een wesp is geel en zwart en kan prikken.",
+    "form": "wesp",
+    "distractors": [
+      "beer",
+      "schildpad",
+      "geit"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-recyclen",
+    "nl": "De fabriek kan oud plastic recyclen tot nieuwe flessen.",
+    "form": "recyclen",
+    "distractors": [
+      "bevriezen",
+      "oogsten",
+      "verspillen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-zadel",
+    "nl": "Het zadel van deze fiets zit niet lekker.",
+    "form": "zadel",
+    "distractors": [
+      "visum",
+      "verblijf",
+      "metrostation"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-spoorweg",
+    "nl": "De trein rijdt over de spoorweg naar de stad.",
+    "form": "spoorweg",
+    "distractors": [
+      "helm",
+      "gordel",
+      "landing"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-kruising",
+    "nl": "Op deze kruising komen vier straten samen.",
+    "form": "kruising",
+    "distractors": [
+      "zitplaats",
+      "veerboot",
+      "terugreis"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-helikopter",
+    "nl": "De helikopter vliegt laag boven de stad.",
+    "form": "helikopter",
+    "distractors": [
+      "truck",
+      "veerboot",
+      "brommer"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-botsing",
+    "nl": "Door de botsing is mijn auto kapot.",
+    "form": "botsing",
+    "distractors": [
+      "plattegrond",
+      "luchtvaart",
+      "zitplaats"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-botsen",
+    "nl": "Pas op, anders botsen wij tegen die boom.",
+    "form": "botsen",
+    "distractors": [
+      "tanken",
+      "verdwalen",
+      "overnachten"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-motorfiets",
+    "nl": "Hij rijdt op zijn motorfiets naar zijn werk.",
+    "form": "motorfiets",
+    "distractors": [
+      "gordel",
+      "plattegrond",
+      "laadpaal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-zitplaats",
+    "nl": "In deze bus is geen zitplaats meer vrij.",
+    "form": "zitplaats",
+    "distractors": [
+      "rotonde",
+      "afrit",
+      "veerboot"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-voorrang",
+    "nl": "Verkeer van rechts heeft hier voorrang.",
+    "form": "voorrang",
+    "distractors": [
+      "diesel",
+      "drukte",
+      "luchtvaart"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-remmen",
+    "nl": "Voor een rood licht moet je op tijd remmen.",
+    "form": "remmen",
+    "distractors": [
+      "leasen",
+      "overnachten",
+      "verdwalen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-landing",
+    "nl": "Het vliegtuig maakt een veilige landing op de luchthaven.",
+    "form": "landing",
+    "distractors": [
+      "rijstrook",
+      "laadpaal",
+      "voetganger"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-diesel",
+    "nl": "Deze oude auto rijdt nog op diesel.",
+    "form": "diesel",
+    "distractors": [
+      "voorrang",
+      "drukte",
+      "luchtvaart"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verblijf",
+    "nl": "Wij wensen u een fijn verblijf in ons hotel.",
+    "form": "verblijf",
+    "distractors": [
+      "kenteken",
+      "zadel",
+      "wiel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-drukte",
+    "nl": "Door de drukte op de weg ben ik laat.",
+    "form": "drukte",
+    "distractors": [
+      "luchtvaart",
+      "zitplaats",
+      "plattegrond"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-helm",
+    "nl": "Op een scooter moet je een helm dragen.",
+    "form": "helm",
+    "distractors": [
+      "veerboot",
+      "rotonde",
+      "afrit"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-inhalen",
+    "nl": "De bus wil de langzame truck inhalen.",
+    "form": "inhalen",
+    "distractors": [
+      "overnachten",
+      "verdwalen",
+      "opstijgen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-fietspad",
+    "nl": "Je moet hier op het fietspad rijden.",
+    "form": "fietspad",
+    "distractors": [
+      "kenteken",
+      "visum",
+      "verblijf"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rijstrook",
+    "nl": "Deze rijstrook is alleen voor bussen.",
+    "form": "rijstrook",
+    "distractors": [
+      "helm",
+      "landing",
+      "rugzak"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-luchtvaart",
+    "nl": "Mijn broer werkt als piloot in de luchtvaart.",
+    "form": "luchtvaart",
+    "distractors": [
+      "voorrang",
+      "diesel",
+      "plattegrond"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-mobiliteit",
+    "nl": "Goede bussen zijn belangrijk voor de mobiliteit van ouderen.",
+    "form": "mobiliteit",
+    "distractors": [
+      "diesel",
+      "luchtvaart",
+      "landing"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-truck",
+    "nl": "De truck brengt elke dag groente naar de supermarkt.",
+    "form": "truck",
+    "distractors": [
+      "afrit",
+      "kruising",
+      "gordel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-voetganger",
+    "nl": "Een voetganger loopt en heeft geen fiets of auto.",
+    "form": "voetganger",
+    "distractors": [
+      "rotonde",
+      "laadpaal",
+      "gordel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-kenteken",
+    "nl": "De politie schrijft het kenteken van de auto op.",
+    "form": "kenteken",
+    "distractors": [
+      "wiel",
+      "zadel",
+      "fietspad"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stadscentrum",
+    "nl": "In het stadscentrum zijn veel winkels en mensen.",
+    "form": "stadscentrum",
+    "distractors": [
+      "visum",
+      "zadel",
+      "wiel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-scooter",
+    "nl": "Met mijn scooter ben ik snel in de stad.",
+    "form": "scooter",
+    "distractors": [
+      "gordel",
+      "zitplaats",
+      "laadpaal"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-metrostation",
+    "nl": "De metro stopt bij elk metrostation in de stad.",
+    "form": "metrostation",
+    "distractors": [
+      "visum",
+      "zadel",
+      "kenteken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rotonde",
+    "nl": "Op de rotonde ga je links, naar de snelweg.",
+    "form": "rotonde",
+    "distractors": [
+      "zitplaats",
+      "helm",
+      "luchtvaart"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-afrit",
+    "nl": "Neem de volgende afrit van de snelweg.",
+    "form": "afrit",
+    "distractors": [
+      "rugzak",
+      "gordel",
+      "voetganger"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-plattegrond",
+    "nl": "Op deze plattegrond staan alle straten van de stad.",
+    "form": "plattegrond",
+    "distractors": [
+      "bumper",
+      "zitplaats",
+      "landing"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-accommodatie",
+    "nl": "Wij zoeken een goedkope accommodatie met ontbijt.",
+    "form": "accommodatie",
+    "distractors": [
+      "rotonde",
+      "kruising",
+      "rijstrook"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-caravan",
+    "nl": "Onze auto trekt de caravan naar de camping.",
+    "form": "caravan",
+    "distractors": [
+      "rotonde",
+      "veerboot",
+      "helikopter"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-overnachten",
+    "nl": "Wij overnachten dit weekend in een klein hotel.",
+    "form": "overnachten",
+    "distractors": [
+      "tanken",
+      "remmen",
+      "leasen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-laadpaal",
+    "nl": "Bij deze laadpaal kun je je auto opladen.",
+    "form": "laadpaal",
+    "distractors": [
+      "helm",
+      "plattegrond",
+      "terugweg"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-camper",
+    "nl": "In onze camper kunnen wij slapen, koken en rijden.",
+    "form": "camper",
+    "distractors": [
+      "laadpaal",
+      "brommer",
+      "helikopter"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-opstijgen",
+    "nl": "Het vliegtuig gaat over tien minuten opstijgen.",
+    "form": "opstijgen",
+    "distractors": [
+      "overnachten",
+      "leasen",
+      "verdwalen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-terugweg",
+    "nl": "Op de terugweg naar huis gaan wij tanken.",
+    "form": "terugweg",
+    "distractors": [
+      "bumper",
+      "accommodatie",
+      "botsing"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-gordel",
+    "nl": "Doe in de auto altijd je gordel om.",
+    "form": "gordel",
+    "distractors": [
+      "caravan",
+      "spoorweg",
+      "omweg"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-verdwalen",
+    "nl": "Zonder kaart kun je in dit bos verdwalen.",
+    "form": "verdwalen",
+    "distractors": [
+      "tanken",
+      "leasen",
+      "opstijgen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-tankstation",
+    "nl": "Bij het tankstation koop ik benzine en koffie.",
+    "form": "tankstation",
+    "distractors": [
+      "fietspad",
+      "verblijf",
+      "wiel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-veerboot",
+    "nl": "De veerboot brengt ons over zee naar het eiland.",
+    "form": "veerboot",
+    "distractors": [
+      "kruising",
+      "bumper",
+      "rugzak"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-rugzak",
+    "nl": "Hij draagt zijn laptop in een rugzak naar school.",
+    "form": "rugzak",
+    "distractors": [
+      "omweg",
+      "kruising",
+      "terugreis"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-omweg",
+    "nl": "Door het ongeluk moeten wij een omweg maken.",
+    "form": "omweg",
+    "distractors": [
+      "voetganger",
+      "botsing",
+      "accommodatie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-bumper",
+    "nl": "De bumper van mijn auto is kapot.",
+    "form": "bumper",
+    "distractors": [
+      "omweg",
+      "terugweg",
+      "spoorweg"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-leasen",
+    "nl": "Bij mijn werk kan ik een auto leasen.",
+    "form": "leasen",
+    "distractors": [
+      "oversteken",
+      "opstijgen",
+      "instappen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-verkeersbord",
+    "nl": "Op het verkeersbord staat hoe snel je mag rijden.",
+    "form": "verkeersbord",
+    "distractors": [
+      "zadel",
+      "wiel",
+      "verblijf"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-brommer",
+    "nl": "Hij rijdt op een brommer zonder helm.",
+    "form": "brommer",
+    "distractors": [
+      "caravan",
+      "veerboot",
+      "accommodatie"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-terugreis",
+    "nl": "De terugreis met de trein duurde vijf uur.",
+    "form": "terugreis",
+    "distractors": [
+      "bumper",
+      "scooter",
+      "truck"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-apparatuur",
+    "nl": "De apparatuur in dit ziekenhuis is erg duur.",
+    "form": "apparatuur",
+    "distractors": [
+      "hacker",
+      "volger",
+      "zoekmachine"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-opstarten",
+    "nl": "Mijn oude laptop wil niet meer opstarten.",
+    "form": "opstarten",
+    "distractors": [
+      "uitvinden",
+      "liken",
+      "aanmaken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-downloaden",
+    "nl": "Je kunt deze app gratis downloaden.",
+    "form": "downloaden",
+    "distractors": [
+      "opladen",
+      "afdrukken",
+      "vastlopen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-laden",
+    "nl": "Deze website heeft veel tijd nodig om te laden.",
+    "form": "laden",
+    "distractors": [
+      "gamen",
+      "liken",
+      "klikken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-ontwikkelaar",
+    "nl": "De ontwikkelaar bouwt een nieuwe app voor de bank.",
+    "form": "ontwikkelaar",
+    "distractors": [
+      "storing",
+      "koptelefoon",
+      "accu"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-kabel",
+    "nl": "Je hebt een lange kabel nodig voor de televisie.",
+    "form": "kabel",
+    "distractors": [
+      "storing",
+      "database",
+      "zoekmachine"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-volger",
+    "nl": "Zij heeft een nieuwe volger op haar account.",
+    "form": "volger",
+    "distractors": [
+      "router",
+      "accu",
+      "kabel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-gamen",
+    "nl": "Mijn zoon wil elke avond met zijn vrienden gamen.",
+    "form": "gamen",
+    "distractors": [
+      "uitvinden",
+      "aanmaken",
+      "vastlopen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-klikken",
+    "nl": "Je moet op de groene knop klikken.",
+    "form": "klikken",
+    "distractors": [
+      "gamen",
+      "crashen",
+      "streamen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-chip",
+    "nl": "In elke telefoon zit een kleine chip.",
+    "form": "chip",
+    "distractors": [
+      "ontwikkelaar",
+      "volger",
+      "provider"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-accu",
+    "nl": "De accu van mijn elektrische fiets is leeg.",
+    "form": "accu",
+    "distractors": [
+      "browser",
+      "cookie",
+      "zoekmachine"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-activeren",
+    "nl": "Je moet de nieuwe kaart activeren voor je betaalt.",
+    "form": "activeren",
+    "distractors": [
+      "streamen",
+      "inloggen",
+      "crashen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-beveiliging",
+    "nl": "Een goed wachtwoord is belangrijk voor de beveiliging.",
+    "form": "beveiliging",
+    "distractors": [
+      "accu",
+      "koptelefoon",
+      "uitvinding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-beveiligen",
+    "nl": "Je moet je laptop goed beveiligen tegen een hacker.",
+    "form": "beveiligen",
+    "distractors": [
+      "opladen",
+      "afdrukken",
+      "liken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-crashen",
+    "nl": "Als ik dit programma open, gaat mijn laptop crashen.",
+    "form": "crashen",
+    "distractors": [
+      "googelen",
+      "liken",
+      "uitvinden"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-uitvinding",
+    "nl": "Het wiel is een heel oude uitvinding.",
+    "form": "uitvinding",
+    "distractors": [
+      "storing",
+      "handleiding",
+      "provider"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-opladen",
+    "nl": "Ik moet mijn telefoon elke nacht opladen.",
+    "form": "opladen",
+    "distractors": [
+      "afdrukken",
+      "uitvinden",
+      "inloggen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-kopiëren",
+    "nl": "Je mag de tekst van een ander niet kopiëren.",
+    "form": "kopiëren",
+    "distractors": [
+      "opladen",
+      "herstarten",
+      "inloggen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-storing",
+    "nl": "Door een storing werkt het internet vandaag niet.",
+    "form": "storing",
+    "distractors": [
+      "volger",
+      "koptelefoon",
+      "handleiding"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
+  },
+  {
+    "word_id": "noun-microfoon",
+    "nl": "Spreek in de microfoon, dan horen wij je goed.",
+    "form": "microfoon",
+    "distractors": [
+      "router",
+      "handleiding",
+      "accu"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-uitvinden",
+    "nl": "Hij wil een auto uitvinden die kan vliegen.",
+    "form": "uitvinden",
+    "distractors": [
+      "inloggen",
+      "klikken",
+      "streamen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-database",
+    "nl": "Alle namen van onze klanten staan in een database.",
+    "form": "database",
+    "distractors": [
+      "storing",
+      "router",
+      "accu"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-toetsenbord",
+    "nl": "Ik typ op het toetsenbord van mijn laptop.",
+    "form": "toetsenbord",
+    "distractors": [
+      "account",
+      "wachtwoord",
+      "computerspel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-wachtwoord",
+    "nl": "Ik ben het wachtwoord van mijn mail vergeten.",
+    "form": "wachtwoord",
+    "distractors": [
+      "toetsenbord",
+      "beeldscherm",
+      "computerspel"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-aanmaken",
+    "nl": "Voor deze app moet je een account aanmaken.",
+    "form": "aanmaken",
+    "distractors": [
+      "opladen",
+      "afdrukken",
+      "streamen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-draadloos",
+    "nl": "Mijn nieuwe koptelefoon is draadloos, zonder kabel.",
+    "form": "draadloos",
+    "distractors": [
+      "virtueel",
+      "schriftelijk",
+      "ondiep"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-hacker",
+    "nl": "Een hacker wil mijn wachtwoord stelen.",
+    "form": "hacker",
+    "distractors": [
+      "router",
+      "handleiding",
+      "uitvinding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "adj-virtueel",
+    "nl": "Op deze website kun je een virtueel museum bezoeken.",
+    "form": "virtueel",
+    "distractors": [
+      "draadloos",
+      "mondeling",
+      "contant"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-browser",
+    "nl": "Open de website in een andere browser.",
+    "form": "browser",
+    "distractors": [
+      "accu",
+      "microfoon",
+      "hacker"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-herstarten",
+    "nl": "Als de computer vastloopt, moet je hem herstarten.",
+    "form": "herstarten",
+    "distractors": [
+      "liken",
+      "uitvinden",
+      "afdrukken"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-filter",
+    "nl": "Met deze filter zie je alleen goedkope hotels.",
+    "form": "filter",
+    "distractors": [
+      "koptelefoon",
+      "microfoon",
+      "oplader"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-stekker",
+    "nl": "Doe de stekker van de lamp in het stopcontact.",
+    "form": "stekker",
+    "distractors": [
+      "database",
+      "browser",
+      "zoekmachine"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-afdrukken",
+    "nl": "Ik wil dit document afdrukken op papier.",
+    "form": "afdrukken",
+    "distractors": [
+      "opstarten",
+      "opladen",
+      "crashen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "verb-programmeren",
+    "nl": "Zij wil leren programmeren om een app te maken.",
+    "form": "programmeren",
+    "distractors": [
+      "crashen",
+      "vastlopen",
+      "opladen"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-beeldscherm",
+    "nl": "Deze film is mooier op een groot beeldscherm.",
+    "form": "beeldscherm",
+    "distractors": [
+      "toetsenbord",
+      "account",
+      "wachtwoord"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-elektronica",
+    "nl": "De elektronica van deze oude radio is kapot.",
+    "form": "elektronica",
+    "distractors": [
+      "cookie",
+      "hacker",
+      "provider"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-provider",
+    "nl": "Ik bel mijn provider omdat het internet niet werkt.",
+    "form": "provider",
+    "distractors": [
+      "chip",
+      "filter",
+      "uitvinding"
+    ],
+    "reviewed": true,
+    "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-wifi",
+    "nl": "Wat is het wachtwoord van de wifi?",
+    "form": "wifi",
+    "distractors": [
+      "filter",
+      "handleiding",
+      "uitvinding"
+    ],
+    "reviewed": true,
+    "review_source": "owner"
   }
 ]
