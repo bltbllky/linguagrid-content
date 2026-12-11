@@ -248,3 +248,74 @@ None left. Open questions are in the list below.
 3. Accept the cloze-false rate (about 5%) and the sensitive-word policy.
 4. Bulk size: about 50 s per row for writing and fixing, so 1164 words are about 16 hours of agent time; the PM sets the split (T-483 and T-484).
 5. The independent distractor fit check ran (see above); nothing is open on it.
+
+## T-483a: B1 batch 1 (150 words)
+
+Date 2026-12-04. 150 rows, all `reviewed: false`, with tr and en texts in `data/sentences/translations/{tr,en}.json` (also `reviewed: false`, no `review_source`). The blind passes, the DeepL reading and the independent distractor fit check have not run yet.
+
+Order for the next batches: the B1 words of `data/words-own.json` in file order (grouped by category), with the 100 pilot ids skipped. Batch 1 is the first 150 of that list: `noun-doelstelling` to `noun-flatgebouw` (66 work-career, 35 money-banking, 49 housing-contracts). Batch 2 continues with `noun-matras`, `noun-huiseigenaar` and the rest of housing-contracts, then the following category.
+
+| Measure | Value |
+|---|---|
+| Rows | 150: 92 de-nouns, 19 het-nouns, 26 verbs, 13 adjectives (the categories are verb-heavy in housing and noun-heavy in work, so this differs from the B1 list proportion) |
+| Token check, first pass | 114 of 150 (76%); the 36 rejects were all unknown tokens or length (`per`, `stijgt`, `allemaal`, `eerst`, `werktijden`, `hele`, `gebied`, `verslag`, `zaak`, `repareren`, `Nederlands`, `volgens`, `overheid`, `buurman`, `schade`, `pin`, `tas`, `vanuit`, `prachtig`, `zelf`, `af`, `iemand`, `steekt`, `helaas`, `plank`, `vanavond`, `allebei`, `lawaai`, `gezin`, `onduidelijk`, `loon` above level, 3 rows too long) |
+| After one rewrite | 150 of 150; none needed a second rewrite, none is left for a human |
+| Function-word list | none of `tijdens`, `anders`, `even`, `eens`, `soms`, `binnen`, `meer` was needed, so no row waits for the parallel list update |
+| Length | 5 to 9 tokens, at most 52 characters |
+| `cloze: false` | 0 rows written; the independent fit check may add some (intransitive verbs `presteren`, `meewerken`, `vergaderen`, `doorzetten`, `bezuinigen` have only intransitive distractors) |
+| Sensitive words | none of the 150 is on the list (`moordenaar`, `tumor`, `diarree`, `schietpartij`, `ontvoering`, `depressief` belong to later categories). `staking`, `werkloosheid`, `werkloze`, `bijstand`, `brandweerman`, `schimmel` were written with neutral sentences |
+| `sentence-check` / `validate --stage sentences` | 250 of 250 pass / valid (100 pilot + 150) |
+
+Distractor policy (owner decisions 2026-12-04): B1 words only, same part of speech and article, at most 7 uses per word. Verbs with an object have transitive distractors that cannot take that object (`maaien`, `schillen`, `schroeven`, `plukken`, `boren`, `verven`, `vegen`, `isoleren`); adjectives are mixed from weather, shape, taste and other fields (`bewolkt`, `schuin`, `vochtig`, `glad`, `steil`, `zoet`, `rauw`, `bitter`, `pittig`, `draadloos`, `gevuld`, `doof`).
+
+Deviations the fit check should look at:
+1. The same field alone cannot give 450 clean distractors under the 7-use cap. Abstract work and money nouns (`bonus`, `deadline`, `premie`, `toeslag`, ...) are used as distractors for concrete, place and person targets, and the reverse: concrete or person nouns (`hamer`, `ladder`, `kantine`, `helm`, `zalm`, `monteur`, ...) for abstract targets. About 40 distractors are B1 nouns of other fields (`helm`, `kabel`, `stekker`, `zalm`, `rots`, `viool`, ...). They are wrong by meaning but easy to spot.
+2. Frames that take almost any object ("betalen", "krijgen", "pakken") were avoided where possible; the likeliest weak rows are `noun-bijstand`, `noun-premie`, `noun-donatie`, `noun-polis` (abstract finance nouns as distractors for each other).
+3. Some distractors were swapped by script when a word reached 7 uses; the swap picks the least used word of the same type, not by reading the frame. Rows where the writer's own list was replaced are the first to check: `noun-organisator`, `noun-klus`, `noun-tolk`, `noun-secretaresse`, `noun-schuur`, `noun-warmtepomp`, `noun-airco`, `noun-woningbouw`, `noun-huisvesting`, `noun-ventilatie`.
+4. The data model has no field for "no suitable sentence"; none was needed in this batch.
+
+### T-483a — independent fit check
+
+Date 2026-12-04. Second reader (content-editor, did not write the rows). All 150 rows read in their sentence frame (450 distractors) with the Dutch sentence, the tr and en texts and the article of every noun distractor. FIT = the sentence is sensible with the distractor; WEAK = grammar or a likely reading gives the answer away (a count noun after "veel" or without an article, a person where the frame is a thing, a possessable object where anything can be given); OK = neither.
+
+| Result | Distractors |
+|---|---|
+| FIT | 19 |
+| WEAK | 38 |
+| OK | 393 |
+| Wrong article or form (noun distractors, target articles) | 0 (all 450 distractors keep the target's article; the 150 target articles match the word list) |
+| Sentences changed | 2 (`noun-leiderschap` frame, `noun-krediet` naturalness) |
+| Translations changed | 5 (tr: leiderschap, krediet, deskundig, haalbaar, beleggen; en: leiderschap, krediet) |
+| `cloze: false` added | 0 (every frame had a clean set after replacement) |
+
+All 57 FIT and WEAK distractors were replaced (27 rows changed, 25 with new distractors only). No word is over 7 uses; `sentence-check` passes 250 of 250, `validate --stage sentences` is valid, `reviewed` stays `false`. The 12 rows the writer listed as risky are all among the OK or changed rows below; the writer's script-swapped rows `noun-schuur`, `noun-warmtepomp`, `noun-airco`, `noun-ventilatie`, `noun-tolk`, `noun-secretaresse` were read first: only `noun-ventilatie` needed a change.
+
+FIT (19): `noun-leiderschap` tapijt, aardgas, gereedschap ("een cursus over ..." takes any topic); `noun-financiering` fotograaf, monteur ("De monteur van het project is nog niet klaar"); `noun-erfenis` donatie ("een grote donatie van haar oom"); `verb-monteren` verven ("de nieuwe kast verven"); `verb-opknappen` verven; `verb-isoleren` vegen ("het dak vegen"); `verb-boren` verven; `noun-belegging` fotograaf ("Een goede fotograaf levert geld op"); `noun-woningmarkt` tent ("De tent is druk"); `noun-woonruimte` hypotheek ("te klein voor ons"); `noun-huisvesting` schuur; `noun-woningbouw` aannemer ("De aannemer in onze stad groeit"); `noun-toeslag` helm, rugzak ("een rugzak van de gemeente"); `noun-donatie` ketting, mand (a possession can be donated).
+
+WEAK (38): 19 grammar giveaways, where the target is an abstract mass noun and the distractors are count nouns that cannot stand there: `noun-waardering` and `noun-expertise` ("veel" + singular count noun), `noun-feedback` ("graag" + bare count noun), `noun-rijkdom` (sentence-initial bare noun), `noun-baksteen` ("van rode ..." material slot), `noun-ventilatie` (bare noun after "Goede"), `noun-bankrekening` werkloosheid ("een nieuwe werkloosheid"). The other 19: persons or firms where an object is wanted (`noun-huisvesting` technicus, secretaresse; `noun-woningbouw` notaris, bewaker; `noun-ventilator` brandweerman, fotograaf make noise; `noun-woonruimte` wachtlijst; `noun-financiering` kraan; `noun-belegging` roos, microfoon), plausible readings (`noun-conferentie` werkplaats "begint om negen uur"; `noun-medewerking` erfenis; `noun-donatie` zeep; `noun-toeslag` laars), and verbs that nearly fit the object (`verb-inschatten` tillen "de kosten niet tillen"; `verb-boren` isoleren; `verb-opknappen` vegen; `verb-maaien` verven, vegen).
+
+Replacements, by pattern:
+1. Mass-noun slots (waardering, expertise, feedback, rijkdom, baksteen, ventilatie) now use mass nouns of the same article that are absurd there: `saus`, `voeding`, `modder`, `uitstoot`, `droogte`, `zeep`, `mosterd`, `warmte`, `vorst`. `noun-leiderschap` got a new frame, "Onze baas heeft veel leiderschap." (the old "cursus over" frame took any het noun), with het mass nouns `katoen`, `karton`, `aardgas`.
+2. Person, firm and object slots use words that cannot play the role: nature (`rots`, `beek`, `vijver`, `vlinder`, `geit`, `tijger`, `schildpad`, `roos`, `kers`) and cables and gadgets (`stekker`, `kabel`, `oplader`, `printer`, `microfoon`, `poster`). Persons (`notaris`, `secretaresse`, `bewaker`) only where the frame wants a thing ("De ... is te klein voor ons").
+3. Transitive verb frames use five new B1 verbs that are absurd with the object: `breien`, `oogsten`, `zaaien`, `kopiëren`, and `plukken` (already in the pool). They take pressure off the capped `verven`, `vegen`, `boren`, `schroeven`, `maaien`.
+4. The writer's note on 40 borrowed other-field distractors holds: they are mostly OK because they do not fit the gap. Where a borrowed word fitted (the cases above), it was swapped; no row keeps a borrowed noun that fits.
+
+Sentence fixes (2):
+- `noun-leiderschap`: "Hij volgt een cursus over leiderschap." to "Onze baas heeft veel leiderschap." (frame fix, see above). tr "Patronumuzun çok liderliği var.", en "Our boss has a lot of leadership."
+- `noun-krediet`: "Bij de bank neem ik een krediet." to "Ik heb een krediet bij de bank." ("een krediet nemen" is not the usual collocation). tr "Bankada bir kredim var.", en "I have a loan from the bank."
+
+Translation fixes (3, sentence unchanged):
+- `adj-deskundig` tr "Tamircimiz konusunda çok uzman." (the word gloss "konusunda uzman" was pasted into the sentence, no object) to "Tamircimiz çok uzman."
+- `adj-haalbaar` tr "yapılabilir değil" (unnatural) to "Bu plan bizim için uygulanabilir değil."
+- `verb-beleggen` tr "Parasını akıllıca yatırmak istiyor." ("yatırmak" is "to deposit") to "Parasıyla akıllıca yatırım yapmak istiyor."
+
+Checked and left (style or list level, not changed): `noun-werkvloer` tr "çalışma ortamı" and `noun-vergoeding` tr "tazminat" follow the stored word glosses (tazminat is damages; "geri ödeme" would suit a travel refund better, an owner question for the word list); `noun-expertise` "expertise met geld" is a little stiff but correct; `noun-bijlage` "in de bijlage van de brief" is fine (a letter's "bijlage bij" is also used); `noun-onderdak` could drop "een" (both are correct); `noun-nieuwbouw` distractors (kabel, stekker, printer) are things one buys, but "liever ... dan een oud huis" makes them absurd; `noun-vacature` hamer, ladder, kraan could be advertised in a newspaper but not as "interessante"; `noun-comfort` aardgas, gereedschap, alarm are mass nouns after "veel" and absurd for a hotel; kept.
+
+Changed rows (27): noun-waardering, noun-conferentie, noun-leiderschap, noun-medewerking, verb-inschatten, noun-expertise, noun-feedback, noun-financiering, noun-rijkdom, noun-erfenis, noun-toeslag, noun-donatie, noun-krediet, noun-bankrekening, noun-belegging, verb-isoleren, noun-baksteen, verb-monteren, noun-ventilatie, verb-opknappen, noun-huisvesting, verb-boren, noun-woningbouw, noun-woningmarkt, verb-maaien, noun-ventilator, noun-woonruimte. Translation-only rows: adj-deskundig, adj-haalbaar, verb-beleggen. The writer's blind sheets `review/sentences-b1a-{tr,en}-blind-{nl,pivot}.csv` still hold the old Dutch and English sentences of `noun-leiderschap` and `noun-krediet` (the other 148 rows are unchanged there); regenerate the four sheets, or those two rows, before the blind passes run.
+
+Patterns for the next batches:
+1. Mass or abstract targets ("veel X", "graag X", a bare noun at the start) need mass-noun distractors; count nouns give the answer away. Write the frame so an article is present or use mass distractors from the start.
+2. "Een cursus over ...", "van het project", "van de gemeente", "in onze stad groeit" accept almost any noun; avoid these frames or use `cloze: false`.
+3. Person and firm nouns as distractors for a thing frame are risky in "X maakt herrie", "X groeit", "X is te klein". Use nature or gadget nouns.
+4. Transitive verbs: the capped verbs (`verven`, `vegen`, `boren`, `schroeven`, `maaien`, `plukken`, `vouwen`, `schillen`) now carry 7 uses; the next batches need a fresh pool (`breien`, `oogsten`, `zaaien`, `kopiëren`, `blussen`, `smeren`, `proeven`, `scheren`) and must check "verven" and "vegen" against building and garden objects, where they fit.
+5. Time: about 25 minutes for 150 rows (read plus 27 row edits).
