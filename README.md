@@ -34,7 +34,7 @@ The tooling's language list is `REVIEW_LANGUAGES` in `scripts/languages.ts` (`tr
    rows (for Turkish also on the annotation when the article check matched). The owner decides the remaining rows in the
    review sheet: `npm run import-review review/a1.csv` applies them with `review_source: "owner"` (`--reviewer` for a
    named reviewer). A round trip never overwrites a human decision. Only the owner merges a PR that marks content reviewed.
-4. `npm run validate` checks the files and prints the coverage per language and level (reviewed / total).
+4. `npm run validate` checks the files, checks that every file `manifest.json` lists exists with the listed SHA-256, and prints the coverage per language and level (reviewed / total).
 
 Spot check (ADR-019): per language and sheet, `npm run spot-check -- draw --lang tr --seed <YYYYMMDD> --result <result.csv>
 [--exclude <owner-sheet.csv,...>]` draws 20 round-trip-accepted words (seed recorded) plus 30 for an extension, 5 of the 20 from

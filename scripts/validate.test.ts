@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { describe, it } from 'node:test';
 
 import { CARDINALS } from './b1-pool.ts';
 import { partialEnglish, validContent } from './fixtures/valid.ts';
-import { NT2LEX_RETIRED, fileSourceIssues, loadContent, sentenceSourceIssues, translationReport, validateContent, withLegacyTurkish, wordId } from './validate.ts';
+import { NT2LEX_RETIRED, fileSourceIssues, loadContent, manifestFileIssues, sentenceSourceIssues, translationReport, validateContent, withLegacyTurkish, wordId } from './validate.ts';
 
 describe('validateContent', () => {
   it('accepts valid content', () => {
@@ -414,6 +415,55 @@ describe('sentenceSourceIssues (T-382)', () => {
 
   it('holds for the repository data', () => {
     assert.deepEqual(sentenceSourceIssues(), []);
+  });
+});
+
+function root(files: Record<string, string>, manifestFiles: { path: string; sha256: string }[]): string {
+  const dir = mkdtempSync(join(tmpdir(), 'lg-manifest-'));
+  const manifest = { content_version: 2, min_app_version: { ios: '0.1.0', android: '0.1.0' }, files: manifestFiles };
+  writeFileSync(join(dir, 'manifest.json'), JSON.stringify(manifest));
+  for (const [path, body] of Object.entries(files)) {
+    mkdirSync(dirname(join(dir, path)), { recursive: true });
+    writeFileSync(join(dir, path), body);
+  }
+  return dir;
+}
+
+const sha256 = (body: string) => createHash('sha256').update(body).digest('hex');
+
+describe('manifestFileIssues (T-555)', () => {
+  it('accepts a listed file whose SHA-256 matches', () => {
+    const body = '[]';
+    const dir = root({ 'release/2/words.json': body }, [{ path: 'release/2/words.json', sha256: sha256(body) }]);
+    assert.deepEqual(manifestFileIssues(dir), []);
+  });
+
+  it('reports a listed file that is missing', () => {
+    const dir = root({}, [{ path: 'release/2/words.json', sha256: sha256('[]') }]);
+    assert.deepEqual(manifestFileIssues(dir), ['manifest.json: release/2/words.json is missing']);
+  });
+
+  it('reports a listed file whose SHA-256 differs', () => {
+    const dir = root({ 'release/2/words.json': '[]' }, [{ path: 'release/2/words.json', sha256: sha256('[1]') }]);
+    assert.deepEqual(manifestFileIssues(dir), [
+      `manifest.json: release/2/words.json sha256 is ${sha256('[]')}, manifest says ${sha256('[1]')}`,
+    ]);
+  });
+
+  it('reports only the missing file when the first of two is fine', () => {
+    const dir = root({ 'release/2/words.json': '[]' }, [
+      { path: 'release/2/words.json', sha256: sha256('[]') },
+      { path: 'release/2/words-b.json', sha256: sha256('[2]') },
+    ]);
+    assert.deepEqual(manifestFileIssues(dir), ['manifest.json: release/2/words-b.json is missing']);
+  });
+
+  it('accepts a manifest that lists no files', () => {
+    assert.deepEqual(manifestFileIssues(root({}, [])), []);
+  });
+
+  it('holds for the repository data', () => {
+    assert.deepEqual(manifestFileIssues(), []);
   });
 });
 
