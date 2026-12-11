@@ -8165,7 +8165,7 @@
     "distractors": [
       "printer",
       "router",
-      "uitvinding"
+      "tablet"
     ],
     "reviewed": false
   },
@@ -8182,7 +8182,7 @@
   },
   {
     "word_id": "verb-googelen",
-    "nl": "Ik weet dit woord niet, ik ga het googelen.",
+    "nl": "Ik begrijp dit woord niet, ik ga het googelen.",
     "form": "googelen",
     "distractors": [
       "activeren",
@@ -8208,7 +8208,7 @@
     "form": "ruilen",
     "distractors": [
       "opzeggen",
-      "annuleren",
+      "proeven",
       "mengen"
     ],
     "reviewed": false
@@ -8274,8 +8274,8 @@
     "form": "exclusief",
     "distractors": [
       "tweedehands",
-      "onbeperkt",
-      "vrijblijvend"
+      "luxueus",
+      "zelfgemaakt"
     ],
     "reviewed": false
   },
@@ -8405,7 +8405,7 @@
     "nl": "Een goede fiets heeft een lange levensduur.",
     "form": "levensduur",
     "distractors": [
-      "wachtrij",
+      "brochure",
       "mouw",
       "laars"
     ],
@@ -8570,7 +8570,7 @@
     "nl": "Bij de kassa staat een lange wachtrij.",
     "form": "wachtrij",
     "distractors": [
-      "ketting",
+      "reparatie",
       "levensduur",
       "garantie"
     ],
@@ -8868,7 +8868,7 @@
     "form": "mixen",
     "distractors": [
       "smeren",
-      "bederven",
+      "annuleren",
       "trakteren"
     ],
     "reviewed": false
@@ -8879,7 +8879,7 @@
     "form": "mengsel",
     "distractors": [
       "menu",
-      "diner",
+      "etiket",
       "deksel"
     ],
     "reviewed": false
@@ -8933,7 +8933,7 @@
     "nl": "Wil je saus bij je vlees?",
     "form": "saus",
     "distractors": [
-      "zalm",
+      "voeding",
       "borrel",
       "slager"
     ],
@@ -9067,7 +9067,7 @@
     "distractors": [
       "flirten",
       "daten",
-      "langskomen"
+      "knuffelen"
     ],
     "reviewed": false
   },
@@ -9099,7 +9099,7 @@
     "form": "opgroeien",
     "distractors": [
       "flirten",
-      "daten",
+      "verwelkomen",
       "adopteren"
     ],
     "reviewed": false
@@ -9161,7 +9161,7 @@
   },
   {
     "word_id": "verb-bedriegen",
-    "nl": "Hij zegt niet de waarheid, hij wil mij bedriegen.",
+    "nl": "Hij vertelt niet de waarheid, hij wil mij bedriegen.",
     "form": "bedriegen",
     "distractors": [
       "knuffelen",
@@ -9275,7 +9275,7 @@
     "form": "flirten",
     "distractors": [
       "ruziën",
-      "opgroeien",
+      "vergeven",
       "pesten"
     ],
     "reviewed": false
@@ -9568,7 +9568,7 @@
   },
   {
     "word_id": "adj-bescheiden",
-    "nl": "Hij vertelt niet over zijn prijs, hij is bescheiden.",
+    "nl": "Hij praat niet over zijn prijs, hij is bescheiden.",
     "form": "bescheiden",
     "distractors": [
       "romantisch",
@@ -9583,8 +9583,8 @@
     "form": "geliefd",
     "distractors": [
       "benieuwd",
-      "somber",
-      "spontaan"
+      "romantisch",
+      "loyaal"
     ],
     "reviewed": false
   },
