@@ -5296,5 +5296,825 @@
     "text": "Bu komediye çok gülüyoruz.",
     "reviewed": true,
     "review_source": "roundtrip"
+  },
+  {
+    "word_id": "noun-trofee",
+    "text": "Finalden sonra kazanan bir kupa alıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-gokken",
+    "text": "Parasıyla kumar oynamak istemiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-danser",
+    "text": "Dansçı müziğin ritmine göre hareket ediyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-poster",
+    "text": "Duvarda büyük bir poster asılı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-entree",
+    "text": "Müzenin giriş ücreti on avro.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-skiën",
+    "text": "Kışın dağlarda kayak yapmaya gidiyoruz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-fotografie",
+    "text": "Yeni fotoğraf makinesiyle bir fotoğrafçılık kursuna gidiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-sporthal",
+    "text": "Yağmur yağınca kapalı spor salonunda spor yapıyoruz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-atletiek",
+    "text": "Kız kardeşim atletizm yapıyor ve çok hızlı koşuyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-applaus",
+    "text": "Konserden sonra büyük bir alkış kopuyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-speelfilm",
+    "text": "Cumartesi uzun bir sinema filmi izliyoruz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-sponsor",
+    "text": "Banka kulübümüzün sponsoru.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-rondleiding",
+    "text": "Rehber bize müzeyi gezdiriyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-basketbal",
+    "text": "Uzun boylu ve basketbol oynamayı seviyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-puzzel",
+    "text": "Dedem pazar günleri gazetedeki bulmacayı çözüyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-fictie",
+    "text": "Bu film kurgu, gerçekte olmadı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-schouwburg",
+    "text": "Tiyatroda bir müzikale gidiyoruz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-hockey",
+    "text": "Sahada kulübüyle hokey oynuyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "noun-popmuziek",
+    "text": "Radyoda çok pop müzik çalıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-kamperen",
+    "text": "Yazın çadırla kampa gidiyoruz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-stabiel",
+    "text": "Ekmeğin fiyatı yıllardır sabit kalıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-bereikbaar",
+    "text": "İstasyona otobüsle kolayca ulaşılıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-buitengewoon",
+    "text": "Olağanüstü güzel şarkı söylüyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-permanent",
+    "text": "Şirketten kalıcı bir sözleşme alıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-realistisch",
+    "text": "Planın iyi ama gerçekçi mi?",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-neutraal",
+    "text": "Bir gazeteci her zaman tarafsız kalmalı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-nauwkeurig",
+    "text": "Bu işte çok titiz ölçmen gerekiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-mild",
+    "text": "Bu yıl kış ılıman, hiç don olmuyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-kunstmatig",
+    "text": "Bu çiçekler gerçek değil, yapay.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-volkomen",
+    "text": "Tamamen haklısın, benim hatam.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-grof",
+    "text": "Bu plajdaki kum iri taneli.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onnodig",
+    "text": "O uzun toplantı gerçekten gereksizdi.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-dramatisch",
+    "text": "Küçük sorunlar konusunda hep çok dramatik davranıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-ongelooflijk",
+    "text": "Çocukların ne kadar hızlı büyüdüğü inanılmaz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-fris",
+    "text": "Yağmurdan sonra dışarıda hava çok temiz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-identiek",
+    "text": "Bu iki fotoğraf aynı, hiç fark göremiyorum.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-drastisch",
+    "text": "Hayatını radikal biçimde değiştirmek istiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-glad",
+    "text": "Dikkat, buz yüzünden yol kaygan.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-vochtig",
+    "text": "Yağmurdan sonra çimen hâlâ nemli.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-strikt",
+    "text": "Bu okulda kurallar çok katı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-kaal",
+    "text": "Dedemin hiç saçı kalmadı, kel.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-verrassend",
+    "text": "Kardeşimin hediyesi şaşırtıcıydı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-netjes",
+    "text": "Odası her zaman derli toplu.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-steil",
+    "text": "Bu yokuş bisikletim için fazla dik.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-cruciaal",
+    "text": "Bu ders sınav için çok kritik.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-comfortabel",
+    "text": "Bu kanepe çok rahat.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-passend",
+    "text": "Annen için uygun bir hediye seç.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-slap",
+    "text": "Bu çay fazla açık.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-verborgen",
+    "text": "Anahtar bir taşın altında gizli.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-spectaculair",
+    "text": "Şehirdeki havai fişekler göz alıcıydı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-knap",
+    "text": "Kız kardeşim o oyuncuyu çok yakışıklı buluyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-privé",
+    "text": "Günlüğüm özel, okuma.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onzichtbaar",
+    "text": "Hava görünmezdir ama onu hissedebilirsin.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-ondiep",
+    "text": "Burada su sığ, çocuklar ayakta durabilir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-ouderwets",
+    "text": "Babaannemin mutfağı çok eski moda.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-intens",
+    "text": "Bugünkü antrenman çok yoğundu.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-gaaf",
+    "text": "Yeni bisikletin gerçekten süper.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-eindeloos",
+    "text": "Kasadaki kuyruk bitmek bilmiyordu.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-soepel",
+    "text": "Bir dansçının çok kıvrak olması gerekir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-vlot",
+    "text": "Trenle yolculuk çok sorunsuz geçti.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-compact",
+    "text": "Bu fotoğraf makinesi küçük ve kompakt.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-heftig",
+    "text": "O fırtına çok şiddetliydi.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-ongewoon",
+    "text": "Burada mayısta kar yağması çok alışılmadık.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-transparant",
+    "text": "Yeni ofisin duvarları şeffaf camdan.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-abstract",
+    "text": "Bu tabloyu anlamıyorum, fazla soyut.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-levendig",
+    "text": "Şehir merkezi cumartesileri çok canlı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-afgelegen",
+    "text": "Dağlarda ücra bir köyde yaşıyorlar.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-tragisch",
+    "text": "Filmin hikâyesi trajik.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-krap",
+    "text": "Dairemiz dört kişi için sıkışık.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-kleurrijk",
+    "text": "Bahçemizdeki çiçekler çok renkli.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-waardeloos",
+    "text": "Eski telefonum artık değersiz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-verzorgd",
+    "text": "Her zaman bakımlı görünüyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-consequent",
+    "text": "Anne babalar kurallar konusunda tutarlı olmalı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-vaag",
+    "text": "Cevabı çok belirsizdi.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-ongeschikt",
+    "text": "Bu film çocuklar için uygun değil.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-matig",
+    "text": "Bu restoranın yemekleri vasat.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-schaars",
+    "text": "Yazın burada su kıt.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-alledaags",
+    "text": "Bizim için bisiklete binmek çok gündelik bir şey.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-overdreven",
+    "text": "Habere tepkisi abartılıydı.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-zinvol",
+    "text": "Bu işi çok anlamlı buluyorum.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onveilig",
+    "text": "Karanlıkta bu park güvensiz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-koel",
+    "text": "Göldeki su hâlâ serin.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-elegant",
+    "text": "Yeni elbisesi çok zarif.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-boeiend",
+    "text": "Dedemin hikâyesi her zaman sürükleyici.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-voorspelbaar",
+    "text": "Film sıkıcı ve tahmin edilebilirdi.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-informeel",
+    "text": "Arkadaşlarla resmî olmayan bir dille konuşuyorum.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-onbelangrijk",
+    "text": "O önemsiz, boş ver.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-ongevaarlijk",
+    "text": "Bu köpek uysal ve zararsız.",
+    "reviewed": false
+  },
+  {
+    "word_id": "adj-schattig",
+    "text": "O küçük bebek çok şirin.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vernielen",
+    "text": "Sert bir fırtına çatıyı tahrip edebilir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-falen",
+    "text": "Sınavda başarısız olmaktan korkuyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-betrappen",
+    "text": "Polis hırsızı suçüstü yakalamaya çalışıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-splitsen",
+    "text": "Yemekten sonra hesabı bölüşüyoruz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-voortzetten",
+    "text": "Aradan sonra toplantıyı sürdürmek istiyoruz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitzetten",
+    "text": "Radyoyu biraz kapatır mısın?",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitdelen",
+    "text": "Öğretmen sınıfta kurabiye dağıtacak.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verraden",
+    "text": "İyi bir arkadaş bir sırrı ele vermez.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-slepen",
+    "text": "Ağır bavulu arabaya sürüklüyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-doorgeven",
+    "text": "Bana tuzu uzatır mısın?",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vasthouden",
+    "text": "Yolun yanında köpeği sıkıca tutmalısın.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verschuiven",
+    "text": "Dolabı sola kaydırır mısın?",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-profiteren",
+    "text": "Yazın güzel havadan yararlanıyoruz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bewaken",
+    "text": "Bir köpek evi iyi koruyabilir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-tikken",
+    "text": "Bizi çağırmak için cama hafifçe vuruyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-schudden",
+    "text": "Şişeyi iyice sallaman gerekiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vertragen",
+    "text": "Kar trafiği yavaşlatabilir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verwarren",
+    "text": "Birçok kişi bu iki kelimeyi birbirine karıştırıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-tegenhouden",
+    "text": "Bu duvar suyu engellemeli.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-onderbreken",
+    "text": "Öğretmenin sözünü kesmemelisin.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-achtervolgen",
+    "text": "Polis hırsızın arabasını kovalıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-knippen",
+    "text": "Kuaför saçımı kesecek.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-checken",
+    "text": "Mesajlarını hızlıca kontrol etmek istiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-schoppen",
+    "text": "Topu kaleye tekmeliyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-opzoeken",
+    "text": "Bu kelimeye sözlükte bakmam gerekiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-terechtkomen",
+    "text": "Top nasıl çatıya düşebildi?",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-neerleggen",
+    "text": "Ceketini buraya bırakabilirsin.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bijten",
+    "text": "Dikkat, o köpek ısırabilir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-verkleinen",
+    "text": "Telefonumdaki fotoğrafı küçültmek istiyorum.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-loslaten",
+    "text": "Elini bırakmak istemiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-zwaaien",
+    "text": "Vedalaşırken elini sallıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-volhouden",
+    "text": "Zor ama dayanmalısın.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-bijhouden",
+    "text": "Kilosunu her hafta takip etmek istiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afmaken",
+    "text": "Bugün ödevimi bitirmem gerekiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-overwinnen",
+    "text": "Su korkusunu yenmek istiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-weghalen",
+    "text": "O eski bisikleti koridordan kaldırır mısın?",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitzoeken",
+    "text": "Bu makinenin nasıl çalıştığını araştırıp bulacağım.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitvallen",
+    "text": "Öğretmen hastaysa ders iptal olabilir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitzien",
+    "text": "Mutfak ileride nasıl görünecek?",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-riskeren",
+    "text": "İşini riske atmak istemiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-rondlopen",
+    "text": "Parkta bir saat dolaşacağız.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-blussen",
+    "text": "İtfaiye yangını hızla söndürmeli.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-stapelen",
+    "text": "Tabakları masanın üstüne üst üste koyuyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-tegenkomen",
+    "text": "Süpermarkette sık sık komşulara rastlayabilirsiniz.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-omkeren",
+    "text": "Üç dakika sonra krepi ters çevirmen gerekiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-tillen",
+    "text": "Bu kutu kaldırmak için çok ağır.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-gillen",
+    "text": "Çocuklar havuzda sevinçten çığlık atıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-overslaan",
+    "text": "Bugün kahvaltıyı atlayacağım.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-glijden",
+    "text": "Çocuklar buzda çok hızlı kayıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitkiezen",
+    "text": "Mağazada bir hediye seçebilirsin.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-omvallen",
+    "text": "Dikkat, lamba devrilebilir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitpakken",
+    "text": "Yeni evde bütün kutuları açmamız gerekiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-fluiten",
+    "text": "Güzel bir melodiyi ıslıkla çalıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-spoelen",
+    "text": "Sebzeleri iyice durulaman gerekiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-stinken",
+    "text": "Spordan sonra çoraplarım kötü kokuyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aanraken",
+    "text": "Müzedeki tablolara dokunmamalısın.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-scheren",
+    "text": "Babam her sabah sakalını tıraş ediyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aansteken",
+    "text": "Yemekte bir mum yakmak istiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-weglopen",
+    "text": "Kapıyı kapat, yoksa köpek kaçıp gidebilir.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitkijken",
+    "text": "Karşıdan karşıya geçerken çok dikkatli olmalısın.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-sorteren",
+    "text": "Çoraplarını renklerine göre tasnif etmek istiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-afpakken",
+    "text": "Kardeşim hep oyuncaklarımı elimden almak istiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-leunen",
+    "text": "Uzun yürüyüşten sonra duvara yaslanıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-weggeven",
+    "text": "Eski oyuncaklarını bedavaya vermek istiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-aarzelen",
+    "text": "Cevap vermeden önce bir an tereddüt ediyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitlenen",
+    "text": "Bisikletini bana ödünç verir misin?",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vastzitten",
+    "text": "Kar yüzünden otobüs sıkışıp kalıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vouwen",
+    "text": "Kâğıttan bir uçak katlıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-knikken",
+    "text": "Hiç konuşmuyor ama evet anlamında başını sallıyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-meevallen",
+    "text": "Umarım sınav beklediğimden iyi geçer.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-losmaken",
+    "text": "Bu düğümü benim için çözer misin?",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-struikelen",
+    "text": "Bir taşa takılıp tökezliyor ve düşüyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-uitproberen",
+    "text": "Mağazada bisikleti deneyip görebilirsin.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-vastmaken",
+    "text": "Bisikletini bir kilitle sabitlemen gerekiyor.",
+    "reviewed": false
+  },
+  {
+    "word_id": "verb-tegenvallen",
+    "text": "Umarım tatil beklediğimden kötü geçmez.",
+    "reviewed": false
   }
 ]
