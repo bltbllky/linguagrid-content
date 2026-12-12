@@ -104,3 +104,16 @@ them**, as the owner ruled for batches 4 and 5 on 2026-12-11.
 ## Owner time
 About 18 minutes: 6 decision rows (about 4), 40 spot-check rows (20 per language, about 12) and the four questions
 (about 2).
+
+## Owner decisions (2026-12-12)
+Owner 2026-12-12 06:40 via coordinator: "1- Onay" (the PM's recommendation for batch 6 accepted; the other items of that
+answer are handled outside this task).
+- Owner sheet: `decision` = the `recommended` text for the 5 tr rows (`fanatiek` "çok tutkulu", `beledigen`
+  "gücendirmek", `uitwisselen` "paylaşalım", `zang` "şan ve piyano dersi", `juichen` "sevinç çığlıkları atıyor") and `OK`
+  for `asociaal` (stored text kept); imported with `import-review` (tr: ok 1, corrected 5, pending 0; en: no rows), then
+  `import-roundtrip` accepted tr 144 and en 150 (human rows overwritten: 0).
+- Spot check (seed 20261211): the 20 tr and 20 en ids accepted, 0 errors (tallied).
+- (a) No sensitive skip. (b) All 9 touchy words kept as written. (c) No `cloze: false`. (d) The same-kind distractor sets
+  stay as the fit check left them.
+- Follow-up outside this task: the word glosses of `fanatiek`, `beledigen` and `juichen` in `data/translations/tr.json`
+  may need the same look (not touched here).
