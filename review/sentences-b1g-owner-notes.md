@@ -112,3 +112,15 @@ at least 59 of them must pass to reach the floor.
 ## Owner time
 About 15 minutes: 4 decision rows (about 3), 40 spot-check rows (20 per language, about 10) and the four questions
 (about 2).
+
+## Owner decisions (2026-12-12)
+Owner 2026-12-12 11:40 via coordinator: "Onay" (the PM's recommendation for batch 7 accepted).
+- Owner sheet: `decision` = the `recommended` text for 3 rows (tr `soepel` "kıvrak" -> "esnek"; en `profiteren` "benefit
+  from" -> "take advantage of"; en `losmaken` "loosen" -> "undo") and `OK` for en `vastzitten` (stored text kept);
+  imported with `import-review` (tr: ok 0, corrected 1, pending 0; en: ok 1, corrected 2, pending 0), then
+  `import-roundtrip` accepted tr 163 and en 161 (human rows overwritten: 0).
+- Spot check (seed 20261212): the 20 tr and 20 en ids accepted, 0 errors (tallied).
+- (a) No sensitive skip. (b) All 7 touchy words kept as written. (c) No `cloze: false`. (d) The same-kind distractor sets
+  stay as the fit check left them.
+- Follow-up outside this task: the word glosses of `soepel` (tr) and `losmaken` (en) in `data/translations/` may need the
+  same look (not touched here). B1 stays below the 95% release floor until the pilot rows are done (T-563).
