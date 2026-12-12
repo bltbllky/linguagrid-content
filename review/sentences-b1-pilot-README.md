@@ -9,6 +9,8 @@ Sheets (exported by the writer on 2026-12-12, 100 ids, `noun-mand` to `adj-eenma
 line, item order = the first 100 rows of `data/sentences/sentences.json`). Regenerate with
 `npm run export-review -- --stage sentences --batch b1-pilot --ids review/sentences-b1-pilot-ids.txt --only blind b1`.
 Writer's notes (rewritten pilot rows, word senses, translation choices): `review/sentences-b1-pilot-writer-notes.md`.
+Re-exported by the second editor on 2026-12-12 after the fit check (`noun-regenbui` rewritten, tr `noun-spier` and
+`verb-tanken` reworded; `review/sentences-b1-pilot-fit-check.md`); the blind passes run on these final sheets.
 
 ## The pilot ids (the rows of `sentences.json` with no tr and no en entry before this branch)
 59 nouns (46 de, 13 het), 24 verbs, 17 adjectives; 5 rows are `cloze: false` (marked *).
