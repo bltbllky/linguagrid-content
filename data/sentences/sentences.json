@@ -28,7 +28,7 @@
     "distractors": [
       "pan",
       "zomer",
-      "kast"
+      "reclame"
     ],
     "reviewed": false
   },
@@ -155,7 +155,7 @@
   },
   {
     "word_id": "noun-regenbui",
-    "nl": "Op weg kreeg ik een korte regenbui.",
+    "nl": "Op weg naar huis kreeg ik een korte regenbui.",
     "form": "regenbui",
     "distractors": [
       "spiegel",
@@ -188,12 +188,12 @@
   },
   {
     "word_id": "noun-kers",
-    "nl": "In de zomer eet ik graag een kers.",
-    "form": "kers",
+    "nl": "In de zomer eet ik graag kersen.",
+    "form": "kersen",
     "distractors": [
-      "stoel",
-      "fles",
-      "deur"
+      "stoelen",
+      "flessen",
+      "deuren"
     ],
     "reviewed": false
   },
@@ -562,7 +562,7 @@
   },
   {
     "word_id": "noun-deksel",
-    "nl": "Doe het deksel op de fles.",
+    "nl": "Doe het deksel op de pan.",
     "form": "deksel",
     "distractors": [
       "water",
@@ -837,7 +837,7 @@
   },
   {
     "word_id": "verb-tanken",
-    "nl": "Ik moet de auto nog vol tanken.",
+    "nl": "Ik moet vandaag nog benzine tanken.",
     "form": "tanken",
     "distractors": [
       "roepen",

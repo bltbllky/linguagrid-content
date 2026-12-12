@@ -1,0 +1,2 @@
+id,dutch,field,current,suggestion,reason,severity
+noun-emmer,Ik vul de emmer met warm water.,text,Kovayı ılık suyla dolduruyorum.,Kovayı sıcak suyla dolduruyorum.,"Pivot reader and Dutch reader both wrote ""sıcak su""; neither kept ""ılık"". Dutch ""warm water"" (tap water for cleaning) is warm to hot; ""ılık"" is lukewarm, which the list itself gives as the tr gloss of adj-lauw (B2), while adj-warm is glossed ""sıcak"". Both en readers matched ""warm water"". Only the adjective changes; the frame and the target ""kova"" stay.",unsure
