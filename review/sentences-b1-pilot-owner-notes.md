@@ -117,3 +117,15 @@ pass, all 100 pass: **1,147 of 1,164 (98.5%)**. The remaining 17 are the sensiti
 ## Owner time
 About 10 minutes: 2 decision rows (about 1), 40 spot-check rows (20 per language, about 8) and the four questions (about
 1).
+
+## Owner decisions (2026-12-12)
+Owner 2026-12-12 22:15 via coordinator: "Onay" (the PM's recommendation for the pilot rows accepted).
+- Owner sheet: `decision` = the `recommended` text for tr `emmer` ("ılık su" -> "Kovayı sıcak suyla dolduruyorum.") and
+  `OK` for en `discussiëren` (stored text kept); imported with `import-review` (tr: ok 0, corrected 1, pending 0; en: ok 1,
+  corrected 0, pending 0), then `import-roundtrip` accepted tr 99 and en 99 (human rows overwritten: 0).
+- Spot check (seed 20261212): the 20 tr and 20 en ids accepted, 0 errors (tallied).
+- (a) No sensitive skip. (b) The 3 touchy words (`inbreker`, `buitenlander`, `activist`) kept as written. (c) The 5 rows
+  stay `cloze: false`. (d) The distractors stay as the fit check left them.
+- Result: all 100 pilot rows reviewed in tr and en; stage tr 1147/1147 and en 1147/1147 reviewed. `buildRelease` in
+  memory with the stage promoted (no real release): B1 sentences 1,147 of 1,164 (98.5%), above the 95% floor, no
+  "Sentences: B1 left out" line. No row outside the pilot ids changed.
