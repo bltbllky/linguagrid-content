@@ -9,7 +9,7 @@ No owner review and no native Dutch read has happened yet (T-542, step 0 of the 
 | `stories-a2.json` | 10 Dutch stories for A2, written by Claude in the content-editor role (2026-12-13). Every row `reviewed: false`. |
 | `approved-names.json` | The names the stories use. All are `proposed`; a name moves to `approved` only by the owner's sheet. |
 | `pilot-findings.md` | Coverage per story, the gaps resolved by hand, the words the lists lack, the check runner (appendix). |
-| `translations/` | Not written yet: Turkish and English sentence translations come in a later step (no Ukrainian sentence text, decision 5). |
+| `translations/tr.json`, `translations/en.json` | Turkish and English sentence translations, written by Claude in the content-editor role (2026-12-13) with the earlier sentences of the story in view. Rows `{ story_id, n, text, reviewed: false }`; blind passes pending (`review/stories-a2-README-blind.md`). No Ukrainian sentence text (decision 5). |
 
 ## Shape (pilot only; the release shape is decided by a later ADR)
 `stories-a2.json` is an array of
