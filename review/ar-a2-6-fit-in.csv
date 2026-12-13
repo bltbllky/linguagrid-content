@@ -1,0 +1,164 @@
+id,dutch,pos,category,ar,fit,note
+adj-eng,eng,adj,a2-feelings,مُخِيف,FIT,
+adj-actief,actief,adj,a2-describing,نَشِيط,FIT,
+adj-enorm,enorm,adj,a2-describing,ضَخْم,FIT,
+noun-hoogte,hoogte,noun,a2-describing,اِرْتِفَاع,FIT,
+adj-breed,breed,adj,a2-describing,عَرِيض,FIT,
+adj-vlak,vlak,adj,a2-describing,مُسَطَّح,FIT,
+noun-midden,midden,noun,a2-describing,وَسَط,FIT,
+noun-kant,kant,noun,a2-describing,جَانِب,FIT,
+adj-gemiddeld,gemiddeld,adj,a2-describing,مُتَوَسِّط,FIT,
+adj-gelijk,gelijk,adj,a2-describing,مُتَسَاوٍ,FIT,
+noun-verschil,verschil,noun,a2-describing,فَرْق,FIT,
+adj-serieus,serieus,adj,a2-describing,جَادّ,FIT,
+noun-gevaar,gevaar,noun,a2-describing,خَطَر,FIT,
+adj-los,los,adj,a2-describing,سَائِب,WEAK,"loose has several senses (not tight, not tied); سَائِب is ""loose, unattached"""
+adj-dubbel,dubbel,adj,a2-describing,مُضَاعَف,FIT,
+adj-onbekend,onbekend,adj,a2-describing,مَجْهُول,FIT,
+adj-streng,streng,adj,a2-describing,صَارِم,FIT,
+adj-redelijk,redelijk,adj,a2-describing,مَعْقُول,FIT,
+adj-automatisch,automatisch,adj,a2-describing,أُوتُومَاتِيكِيّ,FIT,
+adj-stevig,stevig,adj,a2-describing,مَتِين,FIT,
+adj-uniek,uniek,adj,a2-describing,فَرِيد,FIT,
+adj-typisch,typisch,adj,a2-describing,نَمُوذَجِيّ,WEAK,typical (characteristic) vs model; no single exact MSA adjective
+adj-slim,slim,adj,a2-describing,ذَكِيّ,FIT,
+adj-zwak,zwak,adj,a2-describing,ضَعِيف,FIT,
+adj-dom,dom,adj,a2-describing,غَبِيّ,FIT,
+adj-vierkant,vierkant,adj,a2-describing,مُرَبَّع,FIT,
+adj-logisch,logisch,adj,a2-describing,مَنْطِقِيّ,FIT,
+adj-praktisch,praktisch,adj,a2-describing,نَفْعِيّ,WEAK,"practical: عَمَلِيّ is handig's text, so نَفْعِيّ (useful, utilitarian) is the nearest free adjective"
+adj-helder,helder,adj,a2-describing,صَافٍ,FIT,
+adj-smal,smal,adj,a2-describing,ضَيِّق,FIT,
+noun-streep,streep,noun,a2-describing,خَطّ,FIT,
+adj-vals,vals,adj,a2-describing,مُزَيَّف,FIT,
+adj-apart,apart,adj,a2-describing,مُنْفَصِل,FIT,
+adj-beroemd,beroemd,adj,a2-describing,مَشْهُور,FIT,
+adj-toevallig,toevallig,adj,a2-describing,بِالصُّدْفَة,WEAK,adverbial phrase for an adjective (by chance)
+adj-voorzichtig,voorzichtig,adj,a2-describing,مُحْتَاط,FIT,حَذِر is a vowel-only twin of waarschuwen حَذَّرَ; مُحْتَاط is cautious
+adj-kwijt,kwijt,adj,a2-describing,مَفْقُود,FIT,
+adj-betrouwbaar,betrouwbaar,adj,a2-describing,مَوْثُوق,FIT,
+adj-uitstekend,uitstekend,adj,a2-describing,مُمْتَاز,FIT,
+adj-creatief,creatief,adj,a2-describing,مُبْدِع,FIT,
+adj-scherp,scherp,adj,a2-describing,حَادّ,FIT,
+noun-achterkant,achterkant,noun,a2-describing,خَلْف,WEAK,"a preposition-like noun (back, behind) for the rear side"
+noun-breedte,breedte,noun,a2-describing,عَرْض,FIT,"عَرْض is the owner-note text; a vowel-only twin of symptoom عَرَض (two nouns, far apart in meaning; kept)"
+adj-verstandig,verstandig,adj,a2-describing,عَاقِل,FIT,
+adj-agressief,agressief,adj,a2-describing,عَدَوَانِيّ,FIT,
+noun-onderkant,onderkant,noun,a2-describing,أَسْفَل,WEAK,bottom side; also an adverb (below)
+adj-stiekem,stiekem,adj,a2-describing,بِسِرِّيَّة,WEAK,adverbial phrase (secretly); owner decision a1a2 A10 puts the sense on secretly
+adj-belachelijk,belachelijk,adj,a2-describing,سَخِيف,FIT,
+noun-voorkant,voorkant,noun,a2-describing,وَاجِهَة,FIT,
+noun-bovenkant,bovenkant,noun,a2-describing,أَعْلَى,WEAK,top side; also an adverb (above)
+adj-lui,lui,adj,a2-describing,كَسُول,FIT,
+noun-buitenkant,buitenkant,noun,a2-describing,خَارِج,WEAK,outside; also an adverb (outside)
+noun-binnenkant,binnenkant,noun,a2-describing,دَاخِل,WEAK,inside; also an adverb (inside)
+noun-cirkel,cirkel,noun,a2-describing,دَائِرَة,FIT,
+adj-keurig,keurig,adj,a2-describing,مُرَتَّب,FIT,
+verb-noemen,noemen,verb,a2-communication,سَمَّى,FIT,
+verb-opnemen,opnemen,verb,a2-communication,أَجَابَ الْمُكَالَمَة,WEAK,phone sense only (en: to answer the phone); not the record sense
+verb-tonen,tonen,verb,a2-communication,أَظْهَرَ,FIT,
+noun-contact,contact,noun,a2-communication,اِتِّصَال,FIT,
+noun-mening,mening,noun,a2-communication,رَأْي,FIT,
+verb-wijzen,wijzen,verb,a2-communication,أَشَارَ,FIT,
+verb-weigeren,weigeren,verb,a2-communication,رَفَضَ,FIT,
+verb-klinken,klinken,verb,a2-communication,بَدَا لِلسَّمْع,WEAK,to sound (seem to the ear); no one-word MSA verb
+noun-link,link,noun,a2-communication,رَابِط,FIT,
+noun-app,app,noun,a2-communication,تَطْبِيق,FIT,
+verb-spellen,spellen,verb,a2-communication,هَجَّى,FIT,
+noun-nieuws,nieuws,noun,a2-communication,أَخْبَار,FIT,
+verb-waarschuwen,waarschuwen,verb,a2-communication,حَذَّرَ,FIT,
+noun-uitspraak,uitspraak,noun,a2-communication,طَرِيقَةُ نُطْق,FIT,نُطْق is a vowel-only twin of uitspreken نَطَقَ
+noun-geheim,geheim,noun,a2-communication,سِرّ,FIT,
+verb-verbieden,verbieden,verb,a2-communication,حَظَرَ,FIT,
+verb-wensen,wensen,verb,a2-communication,تَمَنَّى,FIT,
+verb-appen,appen,verb,a2-communication,رَاسَلَ عَبْرَ تَطْبِيق,WEAK,phrase; no one-word MSA verb for to text via an app
+verb-accepteren,accepteren,verb,a2-communication,قَبِلَ,FIT,
+noun-letter,letter,noun,a2-communication,حَرْف,FIT,
+noun-onzin,onzin,noun,a2-communication,هُرَاء,FIT,
+noun-excuus,excuus,noun,a2-communication,اِعْتِذَار,FIT,
+noun-scherm,scherm,noun,a2-communication,شَاشَة,FIT,
+noun-tip,tip,noun,a2-communication,نَصِيحَةٌ سَرِيعَة,FIT,"advies has نَصِيحَة, so tip (advice) is a quick piece of advice"
+noun-grap,grap,noun,a2-communication,نُكْتَة,FIT,
+verb-internetten,internetten,verb,a2-communication,تَصَفَّحَ الْإِنْتَرْنِت,WEAK,phrase (browse the internet) for to go online
+noun-opmerking,opmerking,noun,a2-communication,مُلَاحَظَة,FIT,
+verb-negeren,negeren,verb,a2-communication,تَجَاهَلَ,FIT,
+noun-wens,wens,noun,a2-communication,أُمْنِيَّة,FIT,
+noun-belofte,belofte,noun,a2-communication,عَهْد,FIT,وَعْد is a vowel-only twin of beloven وَعَدَ; عَهْد is a pledge
+verb-posten,posten,verb,a2-communication,نَشَرَ عَبْرَ الْإِنْتَرْنِت,WEAK,phrase; bare نَشَرَ is publish or spread
+verb-verzinnen,verzinnen,verb,a2-communication,اِخْتَلَقَ,FIT,
+verb-updaten,updaten,verb,a2-communication,حَدَّثَ الْبَرْنَامَج,WEAK,phrase (update the program); bare حَدَّثَ is a vowel-only twin of gebeuren حَدَثَ
+verb-eindigen,eindigen,verb,a2-daily-verbs,اِنْتَهَى,FIT,
+verb-verwachten,verwachten,verb,a2-daily-verbs,تَوَقَّعَ,FIT,
+verb-vervangen,vervangen,verb,a2-daily-verbs,اِسْتَبْدَلَ,FIT,
+verb-ontdekken,ontdekken,verb,a2-daily-verbs,اِكْتَشَفَ,FIT,
+verb-redden,redden,verb,a2-daily-verbs,أَنْقَذَ,FIT,
+verb-beschermen,beschermen,verb,a2-daily-verbs,صَانَ,FIT,"حَمَى is a vowel-only twin of koorts حُمَّى; صَانَ is to protect, preserve"
+verb-merken,merken,verb,a2-daily-verbs,لَاحَظَ,FIT,
+verb-bekijken,bekijken,verb,a2-daily-verbs,تَفَحَّصَ,WEAK,to look at closely (tr incelemek); not casual looking
+verb-verdelen,verdelen,verb,a2-daily-verbs,وَزَّعَ,FIT,a deviation from the PM note (قَسَّمَ): that text is a vowel-only twin of afdeling قِسْم; وَزَّعَ is bölüştürmek
+verb-vergelijken,vergelijken,verb,a2-daily-verbs,قَارَنَ,FIT,
+noun-stap,stap,noun,a2-city-transport,خُطْوَة,FIT,
+verb-bedenken,bedenken,verb,a2-daily-verbs,اِبْتَكَرَ,FIT,
+verb-kloppen,kloppen,verb,a2-daily-verbs,طَرَقَ الْبَاب,WEAK,only the knock sense; the be-correct sense of kloppen is not covered (en: to knock)
+verb-stelen,stelen,verb,a2-daily-verbs,سَرَقَ,FIT,
+verb-vechten,vechten,verb,a2-daily-verbs,قَاتَلَ,FIT,
+verb-verplaatsen,verplaatsen,verb,a2-daily-verbs,نَقَلَ,FIT,
+verb-ontsnappen,ontsnappen,verb,a2-daily-verbs,هَرَبَ,FIT,
+verb-herkennen,herkennen,verb,a2-daily-verbs,تَعَرَّفَ عَلَى,FIT,
+verb-grijpen,grijpen,verb,a2-daily-verbs,قَبَضَ عَلَى,FIT,
+verb-doorgaan,doorgaan,verb,a2-daily-verbs,وَاصَلَ,FIT,duren has اِسْتَمَرَّ
+verb-vullen,vullen,verb,a2-daily-verbs,مَلَأَ,FIT,
+verb-toevoegen,toevoegen,verb,a2-daily-verbs,أَضَافَ,FIT,
+verb-oppakken,oppakken,verb,a2-daily-verbs,رَفَعَ مِنَ الْأَرْض,FIT,
+verb-trappen,trappen,verb,a2-daily-verbs,رَكَلَ,FIT,
+verb-vangen,vangen,verb,a2-daily-verbs,أَمْسَكَ بِ,FIT,
+verb-schuiven,schuiven,verb,a2-daily-verbs,زَحْزَحَ,FIT,
+verb-opgeven,opgeven,verb,a2-daily-verbs,تَخَلَّى عَنْ,FIT,
+verb-meemaken,meemaken,verb,a2-daily-verbs,عَاشَ تَجْرِبَة,WEAK,phrase (live an experience)
+verb-nadenken,nadenken,verb,a2-daily-verbs,تَأَمَّلَ,FIT,
+verb-afzetten,afzetten,verb,a2-daily-verbs,أَوْصَلَ بِالسَّيَّارَة,FIT,
+verb-mislukken,mislukken,verb,a2-daily-verbs,فَشِلَ,FIT,
+verb-duwen,duwen,verb,a2-daily-verbs,دَفَعَ إِلَى الْأَمَام,WEAK,"betalen has دَفَعَ, so push is a phrase (push forward)"
+verb-letten,letten,verb,a2-daily-verbs,اِنْتَبَهَ,FIT,
+verb-ruiken,ruiken,verb,a2-daily-verbs,شَمَّ,FIT,
+verb-kruipen,kruipen,verb,a2-daily-verbs,زَحَفَ,FIT,
+verb-stoten,stoten,verb,a2-daily-verbs,اِصْطَدَمَ بِ,WEAK,bump into; stoten is also to hit or push
+verb-gieten,gieten,verb,a2-daily-verbs,سَكَبَ,FIT,
+verb-afgeven,afgeven,verb,a2-daily-verbs,سَلَّمَ,FIT,
+verb-opblazen,opblazen,verb,a2-daily-verbs,نَفَخَ,WEAK,"inflate (tr şişirmek), not explode"
+noun-eeuw,eeuw,noun,a2-time,قَرْن,FIT,
+adj-volgend,volgend,adj,a2-time,تَالٍ,FIT,
+adj-jaarlijks,jaarlijks,adj,a2-time,سَنَوِيّ,FIT,
+adj-regelmatig,regelmatig,adj,a2-time,مُنْتَظِم,FIT,
+noun-verleden,verleden,noun,a2-time,مَاضٍ,FIT,
+verb-uitstellen,uitstellen,verb,a2-time,أَجَّلَ,FIT,
+adj-wekelijks,wekelijks,adj,a2-time,أُسْبُوعِيّ,FIT,
+noun-koelkast,koelkast,noun,a2-home,ثَلَّاجَة,FIT,
+noun-douche,douche,noun,a2-home,دُشّ,FIT,
+noun-wekker,wekker,noun,a2-home,مُنَبِّه,FIT,
+noun-huisnummer,huisnummer,noun,a2-services,رَقْمُ مَنْزِل,FIT,
+noun-postcode,postcode,noun,a2-services,رَمْزٌ بَرِيدِيّ,FIT,
+noun-kapper,kapper,noun,a2-services,حَلَّاق,FIT,
+noun-tandarts,tandarts,noun,a2-health,طَبِيبُ أَسْنَان,FIT,
+noun-bladzijde,bladzijde,noun,a2-work-study,صَفْحَةُ كِتَاب,FIT,"pagina has صَفْحَة, so bladzijde is the page of a book"
+noun-laptop,laptop,noun,a2-work-study,حَاسُوبٌ مَحْمُول,FIT,
+noun-dierentuin,dierentuin,noun,a2-free-time,حَدِيقَةُ حَيَوَان,FIT,
+noun-achternaam,achternaam,noun,a2-people,اِسْمُ عَائِلَة,FIT,
+noun-voornaam,voornaam,noun,a2-people,اِسْمٌ أَوَّل,FIT,
+noun-kleinkind,kleinkind,noun,a2-people,حَفِيد,FIT,
+noun-banaan,banaan,noun,a2-food,مَوْز,FIT,
+noun-peer,peer,noun,a2-food,كُمَّثْرَى,FIT,
+noun-broodje,broodje,noun,a2-food,رَغِيفٌ صَغِير,WEAK,tr says sandviç; the bread roll sense is a small loaf here
+noun-tomaat,tomaat,noun,a2-food,طَمَاطِم,FIT,
+noun-koekje,koekje,noun,a2-food,كَعْكَةٌ صَغِيرَة,WEAK,"koek has بِسْكُوِيت, so the small cake is a phrase (small cake)"
+noun-trui,trui,noun,a2-clothes,كَنْزَة,WEAK,vest has سُتْرَةٌ صُوفِيَّة; كَنْزَة is the jumper word but regional
+noun-hoed,hoed,noun,a2-clothes,قُبَّعَة,FIT,
+noun-schaap,schaap,noun,a2-nature-weather,خَرُوف,FIT,
+noun-varken,varken,noun,a2-nature-weather,خِنْزِير,FIT,
+noun-olifant,olifant,noun,a2-nature-weather,فِيل,FIT,
+noun-eend,eend,noun,a2-nature-weather,بَطَّة,FIT,
+verb-binnenkomen,binnenkomen,verb,a2-daily-verbs,دَخَلَ إِلَى,WEAK,دَخَلَ إِلَى with a bare preposition to stay clear of inkomen دَخْل; bare دَخَلَ would be a vowel-only twin
+verb-thuisblijven,thuisblijven,verb,a2-daily-verbs,بَقِيَ فِي الْبَيْت,FIT,
+verb-weggooien,weggooien,verb,a2-daily-verbs,رَمَى فِي الْقُمَامَة,FIT,
+adj-vriendelijk,vriendelijk,adj,a2-feelings,بَشُوش,FIT,"aardig has وَدُود; بَشُوش is smiling, cheerful (tr güler yüzlü)"
+adj-vervelend,vervelend,adj,a2-feelings,مُزْعِج,FIT,
