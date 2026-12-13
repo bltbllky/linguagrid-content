@@ -206,6 +206,15 @@ For the independent read to judge: `kant` ("side", here the edge of the pool), `
 | Agent minutes per story (writer) | about 9 (about 90 minutes for 10, tooling included) |
 | Owner minutes per story | pending |
 
+## Staged and unreleased (checked 2026-12-13)
+- `npm run typecheck` clean; `npm test` 503 tests, 503 pass (no script or test changed); `npm run validate` "content is
+  valid", "audio is valid". No script reads `data/stories/` (`grep` of `scripts/`).
+- `npm run release` was **not** run: it has no dry-run flag and writes `release/` and `manifest.json`. Instead
+  `.cache/release-dry.ts` called `buildRelease` with the CLI's own inputs (`loadContent()`, `loadLiveSentences`,
+  `RELEASE_MINIMUMS`) in memory and wrote nothing: release 8 would hold `words.json`, `annotations.json`,
+  `categories.json`, `translations-{tr,en,uk}.json`, `sentences.json`, `sentence-translations-{tr,en}.json`, and no story
+  file or story text. `manifest.json` and `release/` are unchanged on this branch.
+
 ## Appendix: the check runner (repeatable)
 Run on content commit `6f7cefb` (`origin/main`) plus this branch's story files, 2026-12-13. The files lived in the
 git-ignored `.cache/` of the worktree (not in `scripts/`, card rule). To repeat: `npm ci`, `npm run b1-pool -- --fetch`,
