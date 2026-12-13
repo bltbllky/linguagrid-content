@@ -2448,6 +2448,831 @@
       "text": "تِسْعَةَ عَشَر",
       "reviewed": true,
       "review_source": "owner"
+    },
+    {
+      "word_id": "noun-behandeling",
+      "text": "عِلَاج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vloer",
+      "text": "أَرْضِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kelder",
+      "text": "قَبْو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plafond",
+      "text": "سَقْفُ غُرْفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bad",
+      "text": "حَوْضُ اِسْتِحْمَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lift",
+      "text": "مِصْعَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slaapkamer",
+      "text": "غُرْفَةُ نَوْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zolder",
+      "text": "عُلِّيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opruimen",
+      "text": "رَتَّبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huur",
+      "text": "إِيجَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oven",
+      "text": "فُرْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verwarmen",
+      "text": "سَخَّنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kist",
+      "text": "صُنْدُوقٌ كَبِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meubel",
+      "text": "قِطْعَةُ أَثَاث",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bak",
+      "text": "وِعَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woonkamer",
+      "text": "غُرْفَةُ مَعِيشَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-makelaar",
+      "text": "سِمْسَارُ عَقَارَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kam",
+      "text": "مُشْط",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-poetsen",
+      "text": "نَظَّفَ أَسْنَانَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deken",
+      "text": "بَطَّانِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-douchen",
+      "text": "اِسْتَحَمَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haard",
+      "text": "مَوْقِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-badkamer",
+      "text": "حَمَّام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gordijn",
+      "text": "سِتَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-logeren",
+      "text": "بَاتَ كَضَيْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verwarming",
+      "text": "تَدْفِئَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schoonmaken",
+      "text": "نَظَّفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handdoek",
+      "text": "مِنْشَفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kachel",
+      "text": "مِدْفَأَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-thee",
+      "text": "شَاي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-suiker",
+      "text": "سُكَّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ijs",
+      "text": "جَلِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pasta",
+      "text": "مَعْكَرُونَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aardappel",
+      "text": "بَطَاطِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zout",
+      "text": "مِلْح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-druif",
+      "text": "عِنَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ingrediënt",
+      "text": "مُكَوِّن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ham",
+      "text": "جَامْبُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kool",
+      "text": "كُرُنْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boon",
+      "text": "فَاصُولْيَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maaltijd",
+      "text": "وَجْبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-soep",
+      "text": "شُورْبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fruit",
+      "text": "فَاكِهَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-melk",
+      "text": "حَلِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-worst",
+      "text": "نَقَانِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koek",
+      "text": "بِسْكُوِيت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taart",
+      "text": "كَعْكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pizza",
+      "text": "بِيتْزَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boter",
+      "text": "زُبْدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kopje",
+      "text": "فِنْجَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-champagne",
+      "text": "شَمْبَانْيَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-honing",
+      "text": "عَسَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijst",
+      "text": "أُرْز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-biet",
+      "text": "شَمَنْدَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-room",
+      "text": "قِشْدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-witlof",
+      "text": "هِنْدِبَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sla",
+      "text": "خَسّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hamburger",
+      "text": "هَمْبُرْغَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lunch",
+      "text": "غَدَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sap",
+      "text": "عَصِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boterham",
+      "text": "شَرِيحَةُ خُبْز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vork",
+      "text": "شَوْكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haring",
+      "text": "رَنْجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mossel",
+      "text": "بَلَحُ الْبَحْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schotel",
+      "text": "صَحْنُ فِنْجَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lepel",
+      "text": "مِلْعَقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontbijten",
+      "text": "تَنَاوَلَ الْفُطُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-peper",
+      "text": "فُلْفُل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-garnaal",
+      "text": "رُوبْيَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-slikken",
+      "text": "بَلَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koorts",
+      "text": "حُمَّى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bijwerking",
+      "text": "أَثَرٌ جَانِبِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stress",
+      "text": "تَوَتُّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hoesten",
+      "text": "سَعَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-baard",
+      "text": "لِحْيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maag",
+      "text": "مَعِدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-apotheker",
+      "text": "صَيْدَلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-apotheek",
+      "text": "صَيْدَلِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kaak",
+      "text": "فَكّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-braken",
+      "text": "تَقَيَّأَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorhoofd",
+      "text": "جَبْهَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spugen",
+      "text": "بَصَقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongezond",
+      "text": "غَيْر صِحِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdpijn",
+      "text": "صُدَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-honger",
+      "text": "جُوع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pink",
+      "text": "خِنْصَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afvallen",
+      "text": "خَسِرَ وَزْنًا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kin",
+      "text": "ذَقَن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verpleger",
+      "text": "مُمَرِّض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wond",
+      "text": "جُرْح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hiel",
+      "text": "كَعْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ademhaling",
+      "text": "تَنَفُّس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wenkbrauw",
+      "text": "حَاجِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lever",
+      "text": "كَبِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderarm",
+      "text": "سَاعِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-punt",
+      "text": "نُقْطَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bedrijf",
+      "text": "شَرِكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regel",
+      "text": "قَاعِدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geschiedenis",
+      "text": "مَادَّةُ التَّارِيخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tekst",
+      "text": "نَصّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cijfer",
+      "text": "دَرَجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-universiteit",
+      "text": "جَامِعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorbeeld",
+      "text": "مِثَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-project",
+      "text": "مَشْرُوع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plan",
+      "text": "خُطَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fout",
+      "text": "خَطَأ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-student",
+      "text": "طَالِبٌ جَامِعِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-medewerker",
+      "text": "مُوَظَّف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opdracht",
+      "text": "مُهِمَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-studie",
+      "text": "دِرَاسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdienen",
+      "text": "كَسَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-directeur",
+      "text": "مُدِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-test",
+      "text": "اِخْتِبَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ervaring",
+      "text": "خِبْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leerling",
+      "text": "تِلْمِيذ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-slagen",
+      "text": "نَجَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-personeel",
+      "text": "طَاقَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opleiding",
+      "text": "تَدْرِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-baan",
+      "text": "وَظِيفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beroep",
+      "text": "مِهْنَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-studeren",
+      "text": "دَرَسَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afdeling",
+      "text": "قِسْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ondernemer",
+      "text": "رَائِدُ أَعْمَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderwijs",
+      "text": "تَعْلِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fabriek",
+      "text": "مَصْنَع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kantoor",
+      "text": "مَكْتَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oplossen",
+      "text": "حَلَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-collega",
+      "text": "زَمِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pensioen",
+      "text": "تَقَاعُد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werkgever",
+      "text": "صَاحِبُ عَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-papier",
+      "text": "وَرَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-baas",
+      "text": "رَئِيس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vergadering",
+      "text": "اِجْتِمَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inkomen",
+      "text": "دَخْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herhalen",
+      "text": "كَرَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontslaan",
+      "text": "فَصَلَ مِنَ الْعَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-manager",
+      "text": "مَسْؤُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrijwilliger",
+      "text": "مُتَطَوِّع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-salaris",
+      "text": "رَاتِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vak",
+      "text": "مَادَّةٌ دِرَاسِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-basisschool",
+      "text": "مَدْرَسَةٌ اِبْتِدَائِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oefenen",
+      "text": "تَدَرَّبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-chauffeur",
+      "text": "سَائِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdstuk",
+      "text": "فَصْلُ كِتَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cursus",
+      "text": "دَوْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kok",
+      "text": "طَبَّاخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pauze",
+      "text": "اِسْتِرَاحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stage",
+      "text": "تَدْرِيبٌ عَمَلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pen",
+      "text": "قَلَمٌ جَافّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wiskunde",
+      "text": "رِيَاضِيَّات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werkdag",
+      "text": "يَوْمُ عَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schrift",
+      "text": "دَفْتَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werkplek",
+      "text": "مَكَانُ عَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-map",
+      "text": "مِلَفّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woordenboek",
+      "text": "قَامُوس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-natuurkunde",
+      "text": "فِيزِيَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-printen",
+      "text": "طَبَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huiswerk",
+      "text": "وَاجِبٌ مَنْزِلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-solliciteren",
+      "text": "تَقَدَّمَ لِوَظِيفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-potlood",
+      "text": "قَلَمُ رَصَاص",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schoolplein",
+      "text": "سَاحَةُ الْمَدْرَسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gemeente",
+      "text": "بَلَدِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-politie",
+      "text": "شُرْطَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dienst",
+      "text": "خِدْمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bank",
+      "text": "أَرِيكَة",
+      "reviewed": false
     }
   ],
   "categories": [
@@ -2510,6 +3335,70 @@
     {
       "category_id": "a1-clothes",
       "title": "الْمَلَابِس"
+    },
+    {
+      "category_id": "a2-home",
+      "title": "الْبَيْتُ وَالْمَعِيشَة"
+    },
+    {
+      "category_id": "a2-food",
+      "title": "الْمَطْبَخُ وَالطَّعَام"
+    },
+    {
+      "category_id": "a2-health",
+      "title": "الصِّحَّةُ وَالْجِسْم"
+    },
+    {
+      "category_id": "a2-work-study",
+      "title": "الْعَمَلُ وَالدِّرَاسَة"
+    },
+    {
+      "category_id": "a2-services",
+      "title": "الْأُمُورُ الرَّسْمِيَّةُ وَالْخَدَمَات"
+    },
+    {
+      "category_id": "a2-city-transport",
+      "title": "الْمَدِينَةُ وَالنَّقْل"
+    },
+    {
+      "category_id": "a2-shopping",
+      "title": "التَّسَوُّقُ وَالنُّقُود"
+    },
+    {
+      "category_id": "a2-clothes",
+      "title": "الْمَلَابِسُ وَالْإِكْسَسْوَارَات"
+    },
+    {
+      "category_id": "a2-people",
+      "title": "النَّاسُ وَالْعَلَاقَات"
+    },
+    {
+      "category_id": "a2-free-time",
+      "title": "وَقْتُ الْفَرَاغِ وَالثَّقَافَة"
+    },
+    {
+      "category_id": "a2-nature-weather",
+      "title": "الطَّبِيعَةُ وَالْأَحْوَالُ الْجَوِّيَّة"
+    },
+    {
+      "category_id": "a2-feelings",
+      "title": "الْمَشَاعِرُ وَالشَّخْصِيَّة"
+    },
+    {
+      "category_id": "a2-describing",
+      "title": "التَّوْصِيف"
+    },
+    {
+      "category_id": "a2-communication",
+      "title": "الِاتِّصَال"
+    },
+    {
+      "category_id": "a2-daily-verbs",
+      "title": "أَفْعَالٌ شَائِعَة"
+    },
+    {
+      "category_id": "a2-time",
+      "title": "الزَّمَن"
     }
   ]
 }
