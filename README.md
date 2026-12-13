@@ -30,6 +30,7 @@ The tooling's language list is `REVIEW_LANGUAGES` in `scripts/languages.ts` (`tr
    --result <result.csv> --findings <findings.csv> --deepl review/mt-check/<date>-rows.csv [--other-findings <findings.csv>]
    [--hold id,id] [--dry-run]` adds the columns `deepl` and `deepl_same` to the result sheet, appends "Released: three readers
    agree (ADR-019)." to the released findings (a released row is re-evaluated on a rerun and goes back to `owner` if the readings no longer agree), and prints the held rows by reason and the released ids for the owner sheet.
+   The PM runs `npm run validate-blind-pass -- --input <sheet-in.csv> --output <sheet-out.csv> [--answers col,col] [--all-quoted]` on every returned blind sheet before `three-readers`; it checks header, ids and order, field counts (an unquoted comma), unchanged input columns and empty answers (T-575).
 3. `npm run import-roundtrip -- [--lang en] <sheet>` sets `reviewed: true` with `review_source: "roundtrip"` on the `OK`
    rows (for Turkish also on the annotation when the article check matched). The owner decides the remaining rows in the
    review sheet: `npm run import-review review/a1.csv` applies them with `review_source: "owner"` (`--reviewer` for a
