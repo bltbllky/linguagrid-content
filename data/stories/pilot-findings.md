@@ -201,7 +201,7 @@ For the independent read to judge: `kant` ("side", here the edge of the pool), `
 | Writer's rewrites for hint fit and naturalness | a2-01: 2, a2-02: 1, a2-03: 1, a2-04: 2, a2-05: 0, a2-06: 3, a2-07: 2, a2-08: 3, a2-09: 3, a2-10: 0 |
 | Glossed extras | 1 (`Nederlands`, a2-04) |
 | Independent-read findings per story | 34 in all (`review/stories-a2-read.md`): a2-01 5, a2-02 4, a2-03 6, a2-04 4, a2-05 3, a2-06 2, a2-07 3, a2-08 2, a2-09 4, a2-10 1; 10 fixed (11 sentences, 7 stories), 12 owner hint questions, 9 for the native reader, 3 translation notes; verdicts 3 OK, 7 FIX, 0 REWRITE |
-| Flagged translations per language | pending (next step) |
+| Flagged translations per language | tr 4 of 148, en 3 of 148, on 5 sentences (compare step, `review/stories-a2-{tr,en}-result.csv`; 0 wrong, 5 unsure, 2 style; DeepL not read); owner sheet `review/stories-a2-owner.md` |
 | Native-read errors per 100 sentences; stories marked unnatural | pending (the owner's reader) |
 | Agent minutes per story (writer) | about 9 (about 90 minutes for 10, tooling included) |
 | Owner minutes per story | pending |
