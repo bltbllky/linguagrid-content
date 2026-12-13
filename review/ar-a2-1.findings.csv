@@ -1,17 +1,21 @@
 id,dutch,field,current,suggestion,reason,severity
-noun-ham,ham,ar,جَامْبُون,,Loanword; MSA has no short single word for ham,unsure
-noun-mossel,mossel,ar,بَلَحُ الْبَحْر,,Phrase; the common Arabic name for mussel,unsure
-noun-schotel,schotel,ar,صَحْنُ فِنْجَان,,Phrase (saucer); no single word,unsure
-noun-bad,bad,ar,حَوْضُ اِسْتِحْمَام,,Phrase for bath (tub); single loan word بَانْيُو is informal,unsure
-noun-personeel,personeel,ar,طَاقَم,,Collective staff; close to medewerker (مُوَظَّف) in the same category,unsure
-noun-manager,manager,ar,مَسْؤُول,,"Wider than manager (""person in charge""); مُدِير is taken by directeur",unsure
-noun-opleiding,opleiding,ar,تَدْرِيب,,"en ""training""; Dutch opleiding is also a course of education; close to noun-stage and verb-oefenen",unsure
-noun-student,student,ar,طَالِب جَامِعِيّ,,"Added ""university"" to keep apart from leerling تِلْمِيذ",style
-noun-ijs,ijs,ar,جَلِيد,,"Prompt en ""ice"" (nature category); ice cream sense not covered, as in en",unsure
-verb-logeren,logeren,ar,بَاتَ كَضَيْف,,"Phrase ""stayed overnight as a guest""; no single verb",unsure
-verb-poetsen,poetsen,ar,نَظَّفَ أَسْنَانَهُ,,"Prompt en is ""to brush (teeth)"", so the Arabic carries the object",unsure
-verb-afvallen,afvallen,ar,خَسِرَ وَزْنَهُ,,"Phrase ""lost his weight""",unsure
-verb-ontslaan,ontslaan,ar,فَصَلَ مِنَ الْعَمَل,,"Phrase; bare فَصَلَ means ""separated""",unsure
-verb-printen,printen,ar,طَبَعَ,,"Also ""to print/publish"" in general; fine for print",style
-noun-les / verb-studeren,les,ar,دَرْس / دَرَسَ,,"Vowel-only twin (same root), warning from validate; kept",style
-verb-helpen / noun-onderarm,helpen,ar,سَاعَدَ / سَاعِد,,"Vowel-only twin (same root), warning from validate; kept",style
+noun-pen,pen,arabic,قَلَم جَاف,قَلَم جَافّ,"Applied in this PR: the shadda was missing on جَاف; ""dry"" (ballpoint) is جَافّ, root ج ف ف (second editor WRONG; the pivot read ""ballpoint pen"")",wrong
+noun-kin,kin,arabic,ذَقْن,ذَقَن,Applied in this PR: ذَقْن is not a dictionary form (ذَقَن or ذِقْن); the second editor and the blind Dutch writer both wrote ذَقَن,unsure
+noun-map,map,arabic,مُجَلَّد,مِلَفّ,"Applied in this PR: مُجَلَّد first reads ""bound volume""; the second editor and the blind Dutch writer both wrote مِلَفّ (folder, tr dosya)",unsure
+verb-afvallen,afvallen,arabic,خَسِرَ وَزْنَهُ,خَسِرَ وَزْنًا,"Applied in this PR: خَسِرَ وَزْنَهُ reads ""lost his (whole) weight""; the second editor (خَسِرَ وَزْنًا) and the blind Dutch writer (فَقَدَ وَزْنًا) both use the indefinite object",unsure
+adj-ongezond,ongezond,arabic,غَيْر صِحِّيّ,غَيْرُ صِحِّيّ,"غَيْر is the first term of an idafa; every other A2 idafa marks it (غُرْفَةُ نَوْم, قِطْعَةُ أَثَاث). Second editor only; the blind Dutch writer marks no idafa vowels, so it is no second reading. Not applied",unsure
+noun-koek,koek,arabic,بِسْكُوِيت,بَسْكَوِيت,"Second editor: the dictionary vowelling is بَسْكَوِيت; بِسْكُوِيت follows the spoken ""biskwīt"". The blind Dutch writer wrote كَعْكَة (cake, which is taart). One reader only; not applied",unsure
+verb-logeren,logeren,arabic,بَاتَ كَضَيْف,بَاتَ ضَيْفًا,"Second editor: بَاتَ كَضَيْف (""stayed like a guest"") is awkward; بَاتَ ضَيْفًا is the idiomatic form. The blind Dutch writer wrote bare بَاتَ. Not applied",unsure
+noun-manager,manager,arabic,مَسْؤُول,مُدِيرُ قِسْم,"مَسْؤُول reads ""official / person in charge"" (pivot: ""person in charge"", close); the blind Dutch writer wrote مُدِير, which is directeur. Second editor suggests مُدِيرُ قِسْم (department manager). Not applied",unsure
+noun-personeel,personeel,arabic,طَاقَم,طَاقَمُ الْعَمَل,"طَاقَم alone reads ""crew / set"" (second editor); the pivot read ""staff""; the blind Dutch writer wrote مُوَظَّفُون (employees). Readers differ on the fix; not applied",unsure
+noun-ijs,ijs,arabic,جَلِيد,جَلِيد,"Blind Dutch mismatch: the blind writer took the ice-cream sense (بُوظَة). en ""ice"", category a2-nature-weather; the pivot and the second editor confirm ice",unsure
+noun-bank,bank,arabic,أَرِيكَة,أَرِيكَة,"Blind Dutch mismatch: the blind writer took the money bank (مَصْرِف). en ""couch"", category a2-home; the pivot read ""sofa""",unsure
+noun-cijfer,cijfer,arabic,دَرَجَة,دَرَجَة,"Blind Dutch mismatch: the blind writer took ""digit"" (رَقْم). en ""mark"", tr ""not (puan)"", category a2-work-study; the pivot read ""grade""",unsure
+noun-kist,kist,arabic,صُنْدُوق كَبِير,صُنْدُوقٌ كَبِير,"Noun-adjective phrase without the case vowel on the first word; A1 writes it (عُطْلَةٌ رَسْمِيَّة, حَدِيقَةٌ عَامَّة) and the A2 writing rule says the first word keeps its case vowel. Optional, one batch-wide choice; meaning confirmed by both blind passes",style
+noun-bijwerking,bijwerking,arabic,أَثَر جَانِبِيّ,أَثَرٌ جَانِبِيّ,"Noun-adjective phrase without the case vowel on the first word; A1 writes it (عُطْلَةٌ رَسْمِيَّة, حَدِيقَةٌ عَامَّة) and the A2 writing rule says the first word keeps its case vowel. Optional, one batch-wide choice; meaning confirmed by both blind passes",style
+noun-student,student,arabic,طَالِب جَامِعِيّ,طَالِبٌ جَامِعِيّ,"Noun-adjective phrase without the case vowel on the first word; A1 writes it (عُطْلَةٌ رَسْمِيَّة, حَدِيقَةٌ عَامَّة) and the A2 writing rule says the first word keeps its case vowel. Optional, one batch-wide choice; meaning confirmed by both blind passes",style
+noun-vak,vak,arabic,مَادَّة دِرَاسِيَّة,مَادَّةٌ دِرَاسِيَّة,"Noun-adjective phrase without the case vowel on the first word; A1 writes it (عُطْلَةٌ رَسْمِيَّة, حَدِيقَةٌ عَامَّة) and the A2 writing rule says the first word keeps its case vowel. Optional, one batch-wide choice; meaning confirmed by both blind passes",style
+noun-basisschool,basisschool,arabic,مَدْرَسَة اِبْتِدَائِيَّة,مَدْرَسَةٌ اِبْتِدَائِيَّة,"Noun-adjective phrase without the case vowel on the first word; A1 writes it (عُطْلَةٌ رَسْمِيَّة, حَدِيقَةٌ عَامَّة) and the A2 writing rule says the first word keeps its case vowel. Optional, one batch-wide choice; meaning confirmed by both blind passes",style
+noun-stage,stage,arabic,تَدْرِيب عَمَلِيّ,تَدْرِيبٌ عَمَلِيّ,"Noun-adjective phrase without the case vowel on the first word; A1 writes it (عُطْلَةٌ رَسْمِيَّة, حَدِيقَةٌ عَامَّة) and the A2 writing rule says the first word keeps its case vowel. Optional, one batch-wide choice; meaning confirmed by both blind passes",style
+noun-pen,pen,arabic,قَلَم جَافّ,قَلَمٌ جَافّ,"Noun-adjective phrase without the case vowel on the first word; A1 writes it (عُطْلَةٌ رَسْمِيَّة, حَدِيقَةٌ عَامَّة) and the A2 writing rule says the first word keeps its case vowel. Optional, one batch-wide choice; meaning confirmed by both blind passes",style
+noun-huiswerk,huiswerk,arabic,وَاجِب مَنْزِلِيّ,وَاجِبٌ مَنْزِلِيّ,"Noun-adjective phrase without the case vowel on the first word; A1 writes it (عُطْلَةٌ رَسْمِيَّة, حَدِيقَةٌ عَامَّة) and the A2 writing rule says the first word keeps its case vowel. Optional, one batch-wide choice; meaning confirmed by both blind passes",style
