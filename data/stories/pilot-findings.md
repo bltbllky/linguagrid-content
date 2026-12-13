@@ -1,0 +1,392 @@
+# T-542 pilot findings: 10 A2 stories (writer's part)
+
+**Unreviewed drafts, not released, not for reuse** (see `README.md`). Writer: Claude (content-editor role), 2026-12-13.
+Built on content `origin/main` `6f7cefb`. This file holds the writer's step only: the stories, the token check and the gaps
+resolved by hand. The independent read, the tr and en translations with the blind passes and DeepL, the owner sheet and
+the native read are later steps by other agents (independent method, as for the sentence batches).
+
+## Coverage per story
+Token check run on 2026-12-13 with the rules of the sentence stage and the OpenTaal step **on** (`.cache/b1/wordlist.txt`,
+409,488 forms, sha256 `12e5fb5e3c73…6cd`, fetched with `npm run b1-pool -- --fetch`). Class (a) is checked against the
+**stored** `word_id`: the token must be the lemma of that id, or a rule-based or listed irregular form of that lemma and
+part of speech that is also in OpenTaal (for a split separable verb, particle + token must be such a form). The A1 and A2
+columns count class (a) tokens by the level of their id. "Known share" = (function + A1 + A2 + names) / tokens.
+
+| Story | Theme | Tokens | Function | A1 | A2 | Names | Glossed extras | Unknown | Known share |
+|---|---|---|---|---|---|---|---|---|---|
+| a2-01 | a2-home | 124 | 69 | 31 | 16 | 8 | 0 (0.0%) | 0 | 100.0% |
+| a2-02 | a2-food | 130 | 68 | 41 | 19 | 2 | 0 (0.0%) | 0 | 100.0% |
+| a2-03 | a2-work-study | 119 | 65 | 25 | 24 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-04 | a2-services | 120 | 70 | 18 | 28 | 3 | 1 (0.8%) | 0 | 99.2% |
+| a2-05 | a2-city-transport | 115 | 67 | 26 | 15 | 7 | 0 (0.0%) | 0 | 100.0% |
+| a2-06 | a2-shopping | 123 | 65 | 35 | 18 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-07 | a2-free-time | 121 | 67 | 32 | 17 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-08 | a2-nature-weather | 123 | 62 | 27 | 30 | 4 | 0 (0.0%) | 0 | 100.0% |
+| a2-09 | a2-people | 123 | 62 | 36 | 21 | 4 | 0 (0.0%) | 0 | 100.0% |
+| a2-10 | a2-time | 121 | 69 | 31 | 15 | 6 | 0 (0.0%) | 0 | 100.0% |
+
+All ten: 1,219 tokens (664 function, 302 A1, 203 A2, 49 names, 1 glossed extra = 0.08%), 0 unknown. Ten different A2
+themes. 148 sentences, at most 12 tokens each (pilot rule). Every row `reviewed: false`.
+
+**Ukrainian (decision 5).** For each of the 10 stories, every class (a) token's `word_id` has a `uk` word hint in
+`data/translations/uk.json` (the runner fails on a missing hint in tr, en or uk), and the one glossed extra (a2-04,
+`Nederlands`) has a `uk` gloss. No Ukrainian sentence text exists. The `uk` word hints are still `reader_checked: false`.
+
+## Known gaps resolved by hand (criterion 4)
+### Split separable verbs, homographs as the sentence stage reads them, glossed extras and names
+One row per token where the sentence stage alone would not give the stored id (it says "unknown" or another lemma), and
+one per name and extra. The right column is what today's check says with no stored id (live + staged words, OpenTaal on).
+
+
+| Story | Sentence | Token | Gap | Writer's resolution | Sentence stage alone says |
+|---|---|---|---|---|---|
+| a2-01 | 1 | Sara | name | name (proposed list) | unknown |
+| a2-01 | 1 | Ahmed | name | name (proposed list) | unknown |
+| a2-01 | 1 | Utrecht | name | name (proposed list) | unknown |
+| a2-01 | 7 | ruimen … op | split separable verb | verb-opruimen | unknown |
+| a2-01 | 8 | Sara | name | name (proposed list) | unknown |
+| a2-01 | 9 | Sara | name | name (proposed list) | unknown |
+| a2-01 | 10 | Ahmed | name | name (proposed list) | unknown |
+| a2-01 | 10 | richt … in | split separable verb | verb-inrichten | unknown |
+| a2-01 | 14 | Sara | name | name (proposed list) | unknown |
+| a2-01 | 14 | Ahmed | name | name (proposed list) | unknown |
+| a2-02 | 1 | Fatima | name | name (proposed list) | unknown |
+| a2-02 | 14 | Fatima | name | name (proposed list) | unknown |
+| a2-03 | 1 | Mehmet | name | name (proposed list) | unknown |
+| a2-03 | 1 | Rotterdam | name | name (proposed list) | unknown |
+| a2-03 | 5 | heet | homograph or other lemma | verb-heten | A1 heet |
+| a2-03 | 5 | Ingrid | name | name (proposed list) | unknown |
+| a2-03 | 6 | Ingrid | name | name (proposed list) | unknown |
+| a2-03 | 9 | Mehmet | name | name (proposed list) | unknown |
+| a2-03 | 13 | legt … uit | split separable verb | verb-uitleggen | A2 legen |
+| a2-04 | 1 | Olena | name | name (proposed list) | unknown |
+| a2-04 | 1 | Nederland | name | name (proposed list) | unknown |
+| a2-04 | 7 | Olena | name | name (proposed list) | unknown |
+| a2-04 | 7 | vult … in | split separable verb | verb-invullen | A2 vullen |
+| a2-04 | 14 | Nederlands | glossed extra | extra (Dutch (the language)) | unknown |
+| a2-05 | 1 | Tom | name | name (proposed list) | unknown |
+| a2-05 | 1 | Amsterdam | name | name (proposed list) | unknown |
+| a2-05 | 1 | Utrecht | name | name (proposed list) | unknown |
+| a2-05 | 6 | Tom | name | name (proposed list) | unknown |
+| a2-05 | 9 | Tom | name | name (proposed list) | unknown |
+| a2-05 | 10 | Amsterdam | name | name (proposed list) | unknown |
+| a2-05 | 14 | Tom | name | name (proposed list) | unknown |
+| a2-06 | 1 | Anna | name | name (proposed list) | unknown |
+| a2-06 | 4 | Anna | name | name (proposed list) | unknown |
+| a2-06 | 8 | Anna | name | name (proposed list) | unknown |
+| a2-06 | 10 | Anna | name | name (proposed list) | unknown |
+| a2-06 | 15 | Anna | name | name (proposed list) | unknown |
+| a2-07 | 1 | Daan | name | name (proposed list) | unknown |
+| a2-07 | 4 | Daan | name | name (proposed list) | unknown |
+| a2-07 | 8 | Daan | name | name (proposed list) | unknown |
+| a2-07 | 13 | Daan | name | name (proposed list) | unknown |
+| a2-07 | 15 | Daan | name | name (proposed list) | unknown |
+| a2-08 | 1 | Lisa | name | name (proposed list) | unknown |
+| a2-08 | 1 | Pieter | name | name (proposed list) | unknown |
+| a2-08 | 5 | Pieter | name | name (proposed list) | unknown |
+| a2-08 | 7 | Lisa | name | name (proposed list) | unknown |
+| a2-09 | 1 | Yusuf | name | name (proposed list) | unknown |
+| a2-09 | 2 | nodigt … uit | split separable verb | verb-uitnodigen | unknown |
+| a2-09 | 8 | Yusuf | name | name (proposed list) | unknown |
+| a2-09 | 13 | Yusuf | name | name (proposed list) | unknown |
+| a2-09 | 14 | Yusuf | name | name (proposed list) | unknown |
+| a2-10 | 1 | Emma | name | name (proposed list) | unknown |
+| a2-10 | 8 | Noor | name | name (proposed list) | unknown |
+| a2-10 | 9 | Noor | name | name (proposed list) | unknown |
+| a2-10 | 10 | Emma | name | name (proposed list) | unknown |
+| a2-10 | 13 | Noor | name | name (proposed list) | unknown |
+| a2-10 | 13 | blijft … thuis | split separable verb | verb-thuisblijven | A2 blijven |
+| a2-10 | 15 | Emma | name | name (proposed list) | unknown |
+
+**Split separable verbs: 6** (`opruimen`, `inrichten`, `uitleggen`, `invullen`, `uitnodigen`, `thuisblijven`). Three
+pass today's check **for the wrong reason** through the bare verb: "legt … uit" as `legen` (to empty), "vult … in" as
+`vullen`, "blijft … thuis" as `blijven`. The other three are unknown to it. In the first build the writer's own aid also
+gave `legt`, `vult` and `blijft` the bare verb's id; a particle check caught them and they were set by hand.
+
+**Particle check, false alarms (writer's decision: a preposition or another verb's particle; stored id kept):**
+- a2-02 s9 "komt in de keuken en ruikt **aan** de pan": `aan` goes with `ruiken aan`, not `aankomen`; id `verb-komen`.
+- a2-05 s3 "staat hij … **op** het perron": a preposition; id `verb-staan`, not `opstaan`.
+- a2-09 s2 "geeft een feest … en nodigt zijn buren **uit**": `uit` is the particle of `nodigt` (`uitnodigen`); `geeft` stays `verb-geven`, not `uitgeven`.
+
+**Homographs.** One token where the sentence stage alone picks another lemma besides the split verbs: "heet" (a2-03 s5)
+is `verb-heten`, not the adjective `heet` (hot). In the list below the spelling rules allow more than one A1/A2 word; each
+stored id was set by hand from the sentence (for example "laat" in a2-05 s12 is `adj-laat`, late; "regent" is
+`verb-regenen`, not `rennen`; "koekje" is `noun-koekje`, not `koek`).
+
+- a2-01 5 "trap" = noun-trap (rules also allow verb-trappen)
+- a2-02 8 "koken" = verb-koken (rules also allow noun-kok)
+- a2-02 11 "zit" = verb-zitten (rules also allow verb-zien)
+- a2-02 15 "Volgende" = adj-volgend (rules also allow verb-volgen)
+- a2-02 15 "koken" = verb-koken (rules also allow noun-kok)
+- a2-03 3 "fiets" = noun-fiets (rules also allow verb-fietsen)
+- a2-03 5 "heet" = verb-heten (rules also allow adj-heet)
+- a2-03 9 "werk" = noun-werk (rules also allow verb-werken)
+- a2-03 10 "vragen" = verb-vragen (rules also allow noun-vraag)
+- a2-03 13 "legt" = verb-uitleggen (rules also allow verb-legen)
+- a2-04 7 "vult" = verb-invullen (rules also allow verb-vullen)
+- a2-04 15 "drukke" = adj-druk (rules also allow verb-drukken)
+- a2-05 12 "laat" = adj-laat (rules also allow verb-laten)
+- a2-06 8 "duur" = adj-duur (rules also allow verb-duren)
+- a2-06 9 "winkel" = noun-winkel (rules also allow verb-winkelen)
+- a2-07 5 "druk" = adj-druk (rules also allow verb-drukken)
+- a2-07 5 "regent" = verb-regenen (rules also allow verb-rennen)
+- a2-07 11 "broodje" = noun-broodje (rules also allow noun-brood)
+- a2-07 12 "koekje" = noun-koekje (rules also allow noun-koek)
+- a2-07 14 "fiets" = noun-fiets (rules also allow verb-fietsen)
+- a2-08 7 "regen" = noun-regen (rules also allow verb-regenen, verb-rennen)
+- a2-08 9 "regenen" = verb-regenen (rules also allow noun-regen)
+- a2-08 13 "regen" = noun-regen (rules also allow verb-regenen, verb-rennen)
+- a2-09 2 "feest" = noun-feest (rules also allow verb-feesten)
+- a2-09 9 "plant" = noun-plant (rules also allow verb-planten)
+- a2-09 11 "spelen" = verb-spelen (rules also allow noun-spel)
+- a2-09 14 "feest" = noun-feest (rules also allow verb-feesten)
+- a2-10 2 "winkel" = noun-winkel (rules also allow verb-winkelen)
+- a2-10 5 "bezoek" = noun-bezoek (rules also allow verb-bezoeken)
+- a2-10 13 "blijft" = verb-thuisblijven (rules also allow verb-blijven)
+- a2-10 14 "dansen" = verb-dansen (rules also allow noun-dans)
+
+**Compounds.** Every compound in the text is itself a live A1/A2 lemma with its own id and hint: `woonkamer`,
+`slaapkamer`, `werkplek`, `warenhuis`, `zwembad`, `regenboog`, `woordenboek`, `postcode`, `tandarts`, `handdoek`,
+`verjaardag`, `overstappen`, `thuisblijven` and the weekday names. None is passed as its parts. Compounds that are no
+lemma were written out of the drafts: `buurman`, `vrijdagavond`, `zwemles`, `gemeentehuis`, `bankpas`, `wachtkamer`.
+
+**Names.** 18 proposed (14 first names, 4 place names: `Nederland`, `Utrecht`, `Amsterdam`, `Rotterdam`), all under
+`proposed` in `approved-names.json`; none counts as approved until the owner's sheet. `Nederlands` (the language) is not a
+name and is the one glossed extra.
+
+## Hints that would mislead: rewritten before the check was final
+The stored id fixes the hint a learner sees, so the writer read every content token against its English hint and rewrote
+the sentence where the hint would mislead in context (13 sentences): `boodschappen` (hint "message", sense "groceries"),
+`houdt van` ("to hold", sense "to love"), `laat … zien` ("to let", sense "to show"), `zit goed` ("to sit", sense "fits"),
+`staan` for objects (tr "ayakta durmak"), `past een jas` ("to fit", sense "to try on"), `ijsje` (would take `ijs`: "ice",
+"лід"), `eten` as a noun ("to eat", sense "food"), `staat op het contract`, `er staat een regenboog`.
+For the independent read to judge: `kant` ("side", here the edge of the pool), `plaats` ("place", here room in a train),
+`uur` ("hour", also in "om acht uur"), `het zwemmen` (a verb used as a noun), `neef` (cousin or nephew), `agenda`
+("diary"), `woning` ("house", the home is a flat with stairs and a lift), `programma` (a computer program).
+
+## Words the stories wanted but the lists lack (proposals; the owner decides, nothing is added)
+| Word | Wanted for | Proposal |
+|---|---|---|
+| `boek` (het) | library, presents | word, A1 (missing at every level: a gap worth fixing on its own) |
+| `kennen` | "haar zus kent een winkel" | word, A1 |
+| `Nederlands` | learning the language | word, A1 (a glossed extra now) |
+| `eerst`, `daarna`, `later`, `eindelijk` | story order | function words (time adverbs) |
+| `toch`, `pas`, `net`, `bijna` | narration | function words |
+| `zich` | reflexive verbs (`zich inschrijven`) | function word |
+| `iets`, `niets`, `iemand`, `niemand`, `iedereen`, `alles` | everyday pronouns | function words |
+| `mee`, `terug`, `af`, `toe` | particles of split separable verbs (`meenemen`, `toevoegen`) | function words |
+| `eerste`, `tweede`, `derde`, `laatste` | "de eerste werkdag", floors | function words (ordinals; `laatste` would pass as `laat` with the wrong hint) |
+| `sinds` | "woont sinds een maand" | function word |
+| `hele` | "de hele avond" | function word form (only `heel` is listed) |
+| `'s avonds`, `'s ochtends` | time of day | function words (fixed phrases) |
+| `tas`, `beetje`, `mouw`, `korting`, `ruilen`, `tevreden`, `schijnen` | shopping, weather | words, A2, or they stay glosses |
+
+## Gaps of today's check seen while writing (input for the story-stage developer task)
+1. Split separable verbs pass through the bare verb (above). A story stage needs a particle rule and the stored id.
+2. Plural `-s` after a stressed ending is not derived: `cadeaus`, `tickets` fail although both are correct.
+3. Diminutive plurals in `-jes` are not derived: `lampjes`, `kaartjes` fail.
+4. Strong pasts missing from `irregular-forms.json` (`keek`, `zei`, `hing`) fail, so the stories are mostly in the present
+   and the perfect; a story stage needs more irregular forms, or the stories stay in those tenses.
+5. The rules allow many false lemma matches (`regent` → `rennen`, `wind` → `winnen`, `zit` → `zien`): harmless for the
+   level, but proof that ids cannot be guessed at run time.
+6. Prepositions look like particles (`komt … aan de pan`): a particle rule must hand ambiguous cases to a person.
+7. Story punctuation: the runner strips `. ? ! , :` at token ends; the stories use only `.` and `,`.
+
+## Figures for the go/stop (writer's part; later steps fill the rest)
+| Figure | Value |
+|---|---|
+| Stories, sentences, tokens | 10, 148, 1,219 |
+| First build of the token check | 1 unknown token (`toch`), 1 sentence over 12 tokens, 3 split stems unknown to the rules, 30 tokens with more than one rule-based reading (set by hand), 3 split verbs given the bare verb's id |
+| Rewrites after a failed check (at most 2 per story) | a2-01: 1 (length), a2-05: 1 (`toch`), others 0; no story listed for a human |
+| Writer's rewrites for hint fit and naturalness | a2-01: 2, a2-02: 1, a2-03: 1, a2-04: 2, a2-05: 0, a2-06: 3, a2-07: 2, a2-08: 3, a2-09: 3, a2-10: 0 |
+| Glossed extras | 1 (`Nederlands`, a2-04) |
+| Independent-read findings per story | pending (next step) |
+| Flagged translations per language | pending (next step) |
+| Native-read errors per 100 sentences; stories marked unnatural | pending (the owner's reader) |
+| Agent minutes per story (writer) | about 9 (about 90 minutes for 10, tooling included) |
+| Owner minutes per story | pending |
+
+## Appendix: the check runner (repeatable)
+Run on content commit `6f7cefb` (`origin/main`) plus this branch's story files, 2026-12-13. The files lived in the
+git-ignored `.cache/` of the worktree (not in `scripts/`, card rule). To repeat: `npm ci`, `npm run b1-pool -- --fetch`,
+save the two files below as `.cache/story-lib.ts` and `.cache/story-check.ts`, then `npx tsx .cache/story-check.ts`
+(exit 0, "No errors: every token is class (a), (b), (c) or (d)."). The writer's aid that turned the source text and the
+hand-set ids into the story file is not needed to repeat the check: the check reads only the stored ids.
+
+`.cache/story-lib.ts`:
+```ts
+// T-542 scratch helpers (not committed to scripts/; text copied into data/stories/pilot-findings.md, appendix).
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+import { lemmaCandidates, loadIrregularForms, makeInflected } from '../scripts/inflection.ts';
+import { lemmaPos, loadFunctionWords, makeLevelOf } from '../scripts/sentence-check.ts';
+import { STAGES, loadStage } from '../scripts/stage.ts';
+import type { StageName } from '../scripts/stage.ts';
+import { loadContent } from '../scripts/validate.ts';
+import type { Word } from '../scripts/validate.ts';
+
+export const root = join(import.meta.dirname, '..');
+const read = (f: string) => JSON.parse(readFileSync(join(root, f), 'utf8'));
+
+/** Story tokens: split on spaces, strip sentence punctuation (. ? ! , :) at the ends; apostrophes and hyphens stay. */
+export const storyTokens = (nl: string) =>
+  nl.normalize('NFC').split(/\s+/).filter(Boolean).map((t) => t.replace(/^[„“"]+/, '').replace(/[.?!,:;”"]+$/, ''));
+
+export const own: Word[] = read('data/words-own.json');
+export const ownById = new Map(own.map((w) => [w.id, w]));
+export const lowLevel = own.filter((w) => w.cefr === 'A1' || w.cefr === 'A2');
+export const functionWords = loadFunctionWords();
+export const irregular = loadIrregularForms();
+export const openTaal = new Set(
+  readFileSync(join(root, '.cache', 'b1', 'wordlist.txt'), 'utf8').split('\n').map((l) => l.trim().normalize('NFC').toLowerCase()),
+);
+export const annotations = new Map<string, { article?: string | null }>(
+  (read('data/annotations.json') as { word_id: string; article?: string | null }[]).map((a) => [a.word_id, a]),
+);
+export const hints = Object.fromEntries(
+  ['tr', 'en', 'uk'].map((l) => [l, new Map((read(`data/translations/${l}.json`).words as { word_id: string; text: string }[]).map((r) => [r.word_id, r.text]))]),
+) as Record<'tr' | 'en' | 'uk', Map<string, string>>;
+
+/** Strict form check bound to one stored word: the lemma itself, or (in OpenTaal) a rule-based or listed irregular form of that lemma and part of speech. */
+export function isFormOf(token: string, w: Word): boolean {
+  const t = token.normalize('NFC').toLowerCase().replace(/’/g, "'");
+  const lemma = w.lemma_nl.normalize('NFC').toLowerCase();
+  if (t === lemma) return true;
+  if (!openTaal.has(t)) return false;
+  return lemmaCandidates(t)[w.pos].includes(lemma) || irregular.get(t) === lemma;
+}
+
+/** A split separable verb: particle + token is a form of the stored verb, and the particle is another token of the sentence. */
+export function splitParticle(token: string, w: Word, sentence: string[]): string | null {
+  if (w.pos !== 'verb') return null;
+  const lemma = w.lemma_nl.toLowerCase();
+  for (const p of sentence.map((s) => s.toLowerCase())) {
+    if (p !== token.toLowerCase() && lemma.startsWith(p) && p.length >= 2 && isFormOf(p + token.toLowerCase(), w)) return p;
+  }
+  return null;
+}
+
+/** Candidate A1/A2 words for a token, by the strict check. */
+export const candidates = (token: string) => lowLevel.filter((w) => isFormOf(token, w));
+
+/** What today's sentence check (`checkSentence` token loop, live + staged words, OpenTaal on) would say, unbound to any id. */
+const live = loadContent();
+const staged = (Object.keys(STAGES) as StageName[]).flatMap((n) => loadStage(n).words);
+const allWords = [...live.words, ...staged];
+const levelOf = makeLevelOf(allWords);
+const inflected = makeInflected(openTaal, lemmaPos(allWords), irregular);
+export function sentenceStageSays(token: string): string {
+  const t = token.normalize('NFC').toLowerCase().replace(/’/g, "'");
+  if (functionWords.has(t)) return 'function';
+  const direct = levelOf(t);
+  if (direct) return `${direct} ${t}`;
+  const lemma = inflected(t);
+  const lv = lemma ? levelOf(lemma) : null;
+  return lv ? `${lv} ${lemma}` : 'unknown';
+}
+```
+
+`.cache/story-check.ts`:
+```ts
+// T-542 scratch runner: checks data/stories/stories-a2.json token by token (vocabulary rule, decision 4) and prints the
+// coverage table and the hand-resolved gaps as markdown. Not committed to scripts/ (card: "How the rule is checked today").
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+import { annotations, candidates, functionWords, hints, isFormOf, openTaal, ownById, root, sentenceStageSays, splitParticle, storyTokens } from './story-lib.ts';
+
+type Tok = { t: string; kind: 'word' | 'function' | 'name' | 'extra'; word_id?: string; gloss?: { tr: string; en: string; uk: string } };
+type Story = { id: string; level: string; theme: string; title_nl: string; reviewed: boolean; sentences: { n: number; nl: string; tokens: Tok[] }[] };
+const stories: Story[] = JSON.parse(readFileSync(join(root, 'data', 'stories', 'stories-a2.json'), 'utf8'));
+const namesFile = JSON.parse(readFileSync(join(root, 'data', 'stories', 'approved-names.json'), 'utf8'));
+const names = new Set<string>([...namesFile.proposed, ...namesFile.approved].map((n: { name: string }) => n.name));
+const themes = new Set((JSON.parse(readFileSync(join(root, 'data', 'categories.json'), 'utf8')) as { id: string }[]).map((c) => c.id));
+console.error(`OpenTaal wordlist: ${openTaal.size} forms`);
+
+const errors: string[] = [];
+const rows: string[] = [];
+const gaps: string[] = [];
+const homographs: string[] = [];
+const particles: string[] = [];
+let firstPassDiffs = 0;
+const seenThemes = new Set<string>();
+for (const s of stories) {
+  const err = (m: string) => errors.push(`${s.id}: ${m}`);
+  if (s.level !== 'A2' || s.reviewed !== false) err('level must be A2 and reviewed false');
+  if (!themes.has(s.theme) || seenThemes.has(s.theme)) err(`theme ${s.theme} unknown or used twice`);
+  seenThemes.add(s.theme);
+  const c = { tokens: 0, fn: 0, a1: 0, a2: 0, name: 0, extra: 0, unknown: 0 };
+  for (const sen of s.sentences) {
+    const surface = storyTokens(sen.nl);
+    if (surface.join(' ') !== sen.tokens.map((x) => x.t).join(' ')) err(`${sen.n}: tokens do not match the sentence text`);
+    if (sen.tokens.length > 12) err(`${sen.n}: ${sen.tokens.length} tokens (pilot rule: at most 12)`);
+    sen.tokens.forEach((tok, i) => {
+      c.tokens += 1;
+      const low = tok.t.toLowerCase();
+      const where = `${sen.n}.${i} "${tok.t}"`;
+      const stage = sentenceStageSays(tok.t);
+      if (tok.kind === 'function') {
+        if (!functionWords.has(low)) { c.unknown += 1; err(`${where}: not a function word`); } else c.fn += 1;
+        return;
+      }
+      if (tok.kind === 'name') {
+        if (!names.has(tok.t)) { c.unknown += 1; err(`${where}: not in approved-names.json`); } else c.name += 1;
+        gaps.push(`| ${s.id} | ${sen.n} | ${tok.t} | name | name (proposed list) | ${stage} |`);
+        return;
+      }
+      if (tok.kind === 'extra') {
+        const g = tok.gloss;
+        if (!g?.tr || !g.en || !g.uk) err(`${where}: extra without tr/en/uk gloss`);
+        c.extra += 1;
+        gaps.push(`| ${s.id} | ${sen.n} | ${tok.t} | glossed extra | extra (${g?.en}) | ${stage} |`);
+        return;
+      }
+      const w = tok.word_id ? ownById.get(tok.word_id) : undefined;
+      if (!w || (w.cefr !== 'A1' && w.cefr !== 'A2')) { c.unknown += 1; err(`${where}: word_id ${tok.word_id} is not a live A1/A2 word`); return; }
+      const particle = isFormOf(tok.t, w) ? null : splitParticle(tok.t, w, surface);
+      if (!isFormOf(tok.t, w) && !particle) { c.unknown += 1; err(`${where}: not a form of ${w.id}`); return; }
+      for (const l of ['tr', 'en', 'uk'] as const) if (!hints[l].get(w.id)) err(`${where}: ${w.id} has no ${l} hint`);
+      if (w.cefr === 'A1') c.a1 += 1; else c.a2 += 1;
+      // de/het: a noun in lemma form right after (or one adjective after) "de"/"het" must match the annotation
+      const art = annotations.get(w.id)?.article;
+      const prev = sen.tokens[i - 1]?.t.toLowerCase();
+      const prev2 = sen.tokens[i - 2]?.t.toLowerCase();
+      const a = prev === 'de' || prev === 'het' ? prev : sen.tokens[i - 1]?.kind === 'word' && (prev2 === 'de' || prev2 === 'het') ? prev2 : undefined;
+      if (w.pos === 'noun' && art && a && low === w.lemma_nl.toLowerCase() && a !== art) err(`${where}: article ${a}, annotation ${art}`);
+      // trap: a verb form whose particle stands later in the sentence ("legt ... uit") must not keep the bare verb's id
+      if (!particle && w.pos === 'verb') {
+        for (const p of surface.slice(i + 1).map((x) => x.toLowerCase())) {
+          const sep = candidates(p + low).filter((x) => x.pos === 'verb' && x.lemma_nl.startsWith(p));
+          if (sep.length) particles.push(`${s.id} ${where}: "${p}" later in the sentence makes it ${sep.map((x) => x.id).join('/')}, stored ${w.id}`);
+        }
+      }
+      const others = candidates(tok.t).filter((x) => x.id !== w.id);
+      if (others.length) homographs.push(`${s.id} ${sen.n} "${tok.t}" = ${w.id} (rules also allow ${others.map((x) => x.id).join(', ')})`);
+      const stageLemma = stage.split(' ')[1];
+      const kind = particle ? 'split separable verb' : stage === 'unknown' ? 'unknown to the sentence stage' : stageLemma !== w.lemma_nl.toLowerCase() ? 'homograph or other lemma' : null;
+      if (kind) {
+        firstPassDiffs += 1;
+        gaps.push(`| ${s.id} | ${sen.n} | ${tok.t}${particle ? ` … ${particle}` : ''} | ${kind} | ${w.id} | ${stage} |`);
+      }
+      if (w.lemma_nl.toLowerCase() !== low && /^[a-z]+$/.test(w.lemma_nl) && w.pos === 'noun' && low.length > w.lemma_nl.length + 4) gaps.push(`| ${s.id} | ${sen.n} | ${tok.t} | check: long form | ${w.id} | ${stage} |`);
+    });
+  }
+  const limit = c.tokens >= 100 ? 2 : 1;
+  if (c.tokens < 90 || c.tokens > 130) err(`${c.tokens} tokens (90 to 130)`);
+  if (c.extra > limit) err(`${c.extra} glossed extras (limit ${limit})`);
+  const known = c.fn + c.a1 + c.a2 + c.name;
+  rows.push(`| ${s.id} | ${s.theme} | ${c.tokens} | ${c.fn} | ${c.a1} | ${c.a2} | ${c.name} | ${c.extra} (${((100 * c.extra) / c.tokens).toFixed(1)}%) | ${c.unknown} | ${((100 * known) / c.tokens).toFixed(1)}% |`);
+}
+console.log('| Story | Theme | Tokens | Function | A1 | A2 | Names | Glossed extras | Unknown | Known share |');
+console.log('|---|---|---|---|---|---|---|---|---|---|');
+rows.forEach((r) => console.log(r));
+console.log('\n| Story | Sentence | Token | Gap | Writer\'s resolution | Sentence stage alone says |');
+console.log('|---|---|---|---|---|---|');
+gaps.forEach((g) => console.log(g));
+console.log(`\nParticle check (a later token that could be the particle of a separable verb; the writer decides):\n${particles.map((h) => `- ${h}`).join('\n')}`);
+console.log(`\nHomographs (the spelling rules allow more than one A1/A2 word; the stored id is the writer's):\n${homographs.map((h) => `- ${h}`).join('\n')}`);
+console.log(`\nTokens where the stored id differs from the sentence stage alone: ${firstPassDiffs}`);
+console.log(errors.length ? `\nERRORS (${errors.length}):\n${errors.join('\n')}` : '\nNo errors: every token is class (a), (b), (c) or (d).');
+process.exit(errors.length ? 1 : 0);
+```
