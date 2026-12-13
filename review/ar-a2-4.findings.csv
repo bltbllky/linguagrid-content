@@ -1,19 +1,7 @@
 id,dutch,field,current,suggestion,reason,severity
-verb-houden,houden,arabic,أَمْسَكَ,أَمْسَكَ,"houden is also ""to keep"" and ""to like""; the hold-in-hand sense is chosen (en: to hold); pakken is the grab sense",unsure
-verb-laten,laten,arabic,تَرَكَ,تَرَكَ,"auxiliary Dutch verb (""to let / to leave""); تَرَكَ covers let and leave, not the causative laten",unsure
-verb-delen,delen,arabic,اِقْتَسَمَ,اِقْتَسَمَ,اِقْتَسَمَ is share out (divide); شَارَكَ reads take part and is kept for a later deel- word,unsure
-verb-pakken,pakken,arabic,قَبَضَ عَلَى,قَبَضَ عَلَى,"""grab"": قَبَضَ عَلَى (seize, grasp) is stronger than ""take""; أَخَذَ is nemen",unsure
-verb-lukken,lukken,arabic,تَوَفَّقَ,تَوَفَّقَ,"""to succeed"" in the it-works-out sense; تَوَفَّقَ is near slagen نَجَحَ, which is the exam sense",unsure
-verb-regelen,regelen,arabic,دَبَّرَ,دَبَّرَ,"""arrange / sort out"" (owner C32); دَبَّرَ also reads ""to manage, to plot""",unsure
-verb-terugkomen,terugkomen,arabic,عَادَ,عَادَ,"عَادَ (come back) and teruggaan رَجَعَ are near synonyms, kept apart by the text only",unsure
-verb-teruggaan,teruggaan,arabic,رَجَعَ,رَجَعَ,"رَجَعَ (go back) and terugkomen عَادَ are near synonyms, kept apart by the text only",unsure
-noun-geluid,geluid,arabic,صَوْتٌ مَسْمُوع,صَوْتٌ مَسْمُوع,"صَوْت is stem (voice); the qualifier ""audible sound"" keeps them apart but reads heavy",unsure
-noun-spul,spul,arabic,أَغْرَاض,أَغْرَاض,"plural collective ""belongings, things""; the Dutch word is a singular mass noun",unsure
-noun-pot,pot,arabic,بَرْطَمَان,بَرْطَمَان,"بَرْطَمَان is the common word for jar; dictionary vowelling to be checked, a rarer word at A2",unsure
-verb-koelen,koelen,arabic,خَفَّضَ حَرَارَتَهُ,خَفَّضَ حَرَارَتَهُ,"بَرَّدَ is a vowel-only twin of kou بَرْد (cold), so the phrase ""lowered its temperature"" is used; reads wider than ""to cool""",unsure
-verb-testen,testen,arabic,جَرَّبَ,جَرَّبَ,"""to test (try out)"": جَرَّبَ also reads ""to try""; proberen is حَاوَلَ",unsure
-adj-ernstig,ernstig,arabic,شَدِيد,شَدِيد,"""serious (grave)"": خَطِير is gevaarlijk; شَدِيد reads severe; وَخِيم (grave) is rarer",unsure
-adj-levend,levend,arabic,عَلَى قَيْدِ الْحَيَاة,عَلَى قَيْدِ الْحَيَاة,"one-word حَيّ is the exact text of buurt; the phrase ""alive, in life"" is used instead",unsure
-noun-taak,taak,arabic,وَاجِب,وَاجِب,"""task (duty)"": وَاجِب is also homework (huiswerk) and duty; مُهِمَّة is opdracht",unsure
-noun-rapport,rapport,arabic,كَشْفُ دَرَجَات,كَشْفُ دَرَجَات,"school report: كَشْفُ دَرَجَات is ""grade statement""; no single everyday word",unsure
-noun-meester,meester,arabic,مُعَلِّمٌ اِبْتِدَائِيّ,مُعَلِّمٌ اِبْتِدَائِيّ,"qualifier ""primary teacher""; مُعَلِّم is leraar",unsure
+verb-likken,likken,arabic,لَعِقَ,لَعِقَ,"Applied in this PR, was لَعَقَ: the dictionary form is لَعِقَ يَلْعَقُ (Lisan al-Arab, Hans Wehr la'iqa a); the blind Dutch writer's imperfect يَلْعَقُ fits it; pivot read ""lick""",wrong
+verb-pakken,pakken,arabic,اِلْتَقَطَ,اِلْتَقَطَ,"Applied in this PR, was قَبَضَ عَلَى (pivot read ""seize""; first reads seize/arrest); writer WEAK and second editor WEAK with this fix; fits the owner's calm take/grab sense (2026-10-17 A8, tr eline almak); أَخَذَ is nemen. oppakken (A2, to pick up, not yet written) must then get another text, e.g. رَفَعَ مِنَ الْأَرْض; alternative for pakken: تَنَاوَلَ (took, reached for)",unsure
+verb-lukken,lukken,arabic,تَمَكَّنَ مِنْ,تَمَكَّنَ مِنْ,"Applied in this PR, was تَوَفَّقَ (rare, formal; can be misread as تَوَافَقَ agree); writer WEAK and second editor WEAK with this fix (""managed to""); نَجَحَ is slagen and اِسْتَطَاعَ is kunnen, so no shared text",unsure
+noun-pot,pot,arabic,مَرْطَبَان,مَرْطَبَان,"Applied in this PR, was بَرْطَمَان (spoken Egyptian/Levantine form); writer WEAK (vowelling unsure) and second editor WEAK with the MSA form مَرْطَبَان (jar); blind Dutch wrote the wider وِعَاء",unsure
+verb-herstellen,herstellen,arabic,أَصْلَحَ,أَصْلَحَ (keep),"Blind Dutch يَتَعَافَى (recover) took the other sense: mismatch. The owner set en to ""to repair"" (core A4, tr onarmak); the pivot read ""repair""; second editor FIT; genezen covers recover",unsure
+verb-teruggaan,teruggaan,arabic,رَجَعَ,"رَجَعَ (keep), or رَجَعَ إِلَى هُنَاك","Writer and second editor WEAK: رَجَعَ and terugkomen عَادَ are both ""return"" in MSA, both in a2-daily-verbs. Both blind readers split them the same way (pivot ""go back""/""return""; blind Dutch يَرْجِعُ/يَعُودُ), so the pair is readable; the second editor's phrase is heavy",unsure
