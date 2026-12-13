@@ -1436,7 +1436,7 @@
       },
       {
         "n": 9,
-        "nl": "Ze lacht en zwemt snel naar de kant.",
+        "nl": "Ze lacht en zwemt snel naar haar vader.",
         "tokens": [
           { "t": "Ze", "kind": "function" },
           { "t": "lacht", "kind": "word", "word_id": "verb-lachen" },
@@ -1444,8 +1444,8 @@
           { "t": "zwemt", "kind": "word", "word_id": "verb-zwemmen" },
           { "t": "snel", "kind": "word", "word_id": "adj-snel" },
           { "t": "naar", "kind": "function" },
-          { "t": "de", "kind": "function" },
-          { "t": "kant", "kind": "word", "word_id": "noun-kant" }
+          { "t": "haar", "kind": "function" },
+          { "t": "vader", "kind": "word", "word_id": "noun-vader" }
         ]
       },
       {
