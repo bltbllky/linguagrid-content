@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, it } from 'node:test';
 
-import { loadIrregularForms, makeInflected, tokenize } from './inflection.ts';
+import { lemmaCandidates, loadIrregularForms, makeInflected, tokenize } from './inflection.ts';
 import type { Pos } from './validate.ts';
 
 const LEMMAS = new Map<string, Set<Pos>>();
@@ -109,5 +109,28 @@ describe('irregular forms (T-376)', () => {
     }
     assert.equal(list.get('ging'), 'gaan');
     assert.equal(list.get('steden'), 'stad');
+  });
+});
+
+describe('story-only noun rules (T-569)', () => {
+  it('gap 2: a plain -s plural after any stem resolves in story mode only', () => {
+    for (const [form, lemma] of [['cadeaus', 'cadeau'], ['tickets', 'ticket'], ['taxi’s', 'taxi'], ["foto's", 'foto']]) {
+      assert.ok(lemmaCandidates(form, { story: true }).noun.includes(lemma), form);
+    }
+    assert.ok(!lemmaCandidates('cadeaus').noun.includes('cadeau'));
+    assert.ok(!lemmaCandidates('tickets').noun.includes('ticket'));
+  });
+  it('gap 3: -jes plurals resolve to the diminutive', () => {
+    assert.ok(lemmaCandidates('lampjes', { story: true }).noun.includes('lampje'));
+    assert.ok(lemmaCandidates('kaartjes', { story: true }).noun.includes('kaartje'));
+  });
+  it('the sentence-stage rules are unchanged: default candidates equal the candidates without the option', () => {
+    for (const t of ['cadeaus', 'lampjes', 'huizen', 'tickets', 'wandelt']) assert.deepEqual(lemmaCandidates(t), lemmaCandidates(t, {}));
+  });
+  it('gap 4: the strong pasts are listed', () => {
+    const list = loadIrregularForms();
+    assert.equal(list.get('keek'), 'kijken');
+    assert.equal(list.get('zei'), 'zeggen');
+    assert.equal(list.get('hing'), 'hangen');
   });
 });

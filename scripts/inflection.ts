@@ -59,8 +59,16 @@ function infinitives(stem: string): string[] {
   return out;
 }
 
-/** Every lemma a surface form could have by the spelling rules, per part of speech; the caller keeps those that are words of that part of speech. */
-export function lemmaCandidates(token: string): Record<Pos, string[]> {
+const PARTICIPLE_HEADS = new Set(['aan', 'af', 'be', 'bij', 'door', 'er', 'her', 'in', 'mee', 'na', 'om', 'ont', 'onder', 'op', 'over', 'terug', 'thuis', 'toe', 'uit', 'ver', 'voor', 'weg']);
+
+/**
+ * Every lemma a surface form could have by the spelling rules, per part of speech; the caller keeps those that are words of that part of speech.
+ * `story` (T-569) is for the story check only: it adds noun rules (a plain -s plural after any stem: cadeaus, tickets; -jes -> -je)
+ * and is stricter about verbs (ge- only as a participle prefix, no stem of one consonant and i, u or o), which drops false
+ * matches such as regent -> rennen and zit -> zien.
+ * The sentence stage never sets it, so its results do not change.
+ */
+export function lemmaCandidates(token: string, opts: { story?: boolean } = {}): Record<Pos, string[]> {
   const out: Record<Pos, Set<string>> = { noun: new Set(), adj: new Set(), verb: new Set() };
   const base = (pos: 'noun' | 'adj', stem: string) => baseVariants(stem).forEach((b) => out[pos].add(b));
   const strip = (suffix: string) => (token.length > suffix.length + 1 && token.endsWith(suffix) ? token.slice(0, -suffix.length) : null);
@@ -72,6 +80,12 @@ export function lemmaCandidates(token: string): Record<Pos, string[]> {
   }
   const plural = strip('s');
   if (plural !== null && /(el|er|em|en|aar|e)$/.test(plural)) base('noun', plural);
+  if (opts.story) {
+    const any = strip('s');
+    if (any !== null) base('noun', any);
+    const je = strip('jes');
+    if (je !== null) out.noun.add(je + 'je');
+  }
   const heden = strip('heden');
   if (heden !== null) out.noun.add(heden + 'heid');
 
@@ -88,12 +102,18 @@ export function lemmaCandidates(token: string): Record<Pos, string[]> {
     if (s !== null) stems.add(s);
   }
   for (const s of [...stems, token]) {
-    for (let at = s.indexOf('ge'); at >= 0; at = s.indexOf('ge', at + 1)) stems.add(s.slice(0, at) + s.slice(at + 2));
+    for (let at = s.indexOf('ge'); at >= 0; at = s.indexOf('ge', at + 1)) {
+      // Story mode: ge- is a participle prefix, so it stands first or after a prefix or particle (regent is not re+ge+nt).
+      if (!opts.story || at === 0 || PARTICIPLE_HEADS.has(s.slice(0, at))) stems.add(s.slice(0, at) + s.slice(at + 2));
+    }
   }
   for (const s of [...stems]) {
     if (/[td]$/.test(s) && s.length > 2) stems.add(s.slice(0, -1));
   }
-  stems.forEach((stem) => infinitives(stem).forEach((b) => out.verb.add(b)));
+  stems.forEach((stem) => {
+    if (opts.story && /^[^aeiou][iuo]$/.test(stem)) return; // no Dutch stem is a consonant and one i, u or o (zit is not zi+en)
+    infinitives(stem).forEach((b) => out.verb.add(b));
+  });
   for (const s of stems) if (s.endsWith('en')) out.verb.add(s); // strong participle: gelezen -> lezen
   return { noun: [...out.noun], adj: [...out.adj], verb: [...out.verb] };
 }
