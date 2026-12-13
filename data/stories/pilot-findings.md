@@ -14,18 +14,19 @@ columns count class (a) tokens by the level of their id. "Known share" = (functi
 
 | Story | Theme | Tokens | Function | A1 | A2 | Names | Glossed extras | Unknown | Known share |
 |---|---|---|---|---|---|---|---|---|---|
-| a2-01 | a2-home | 124 | 69 | 31 | 16 | 8 | 0 (0.0%) | 0 | 100.0% |
+| a2-01 | a2-home | 124 | 70 | 31 | 16 | 7 | 0 (0.0%) | 0 | 100.0% |
 | a2-02 | a2-food | 130 | 68 | 41 | 19 | 2 | 0 (0.0%) | 0 | 100.0% |
-| a2-03 | a2-work-study | 119 | 65 | 25 | 24 | 5 | 0 (0.0%) | 0 | 100.0% |
-| a2-04 | a2-services | 120 | 70 | 18 | 28 | 3 | 1 (0.8%) | 0 | 99.2% |
+| a2-03 | a2-work-study | 119 | 65 | 26 | 23 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-04 | a2-services | 122 | 71 | 18 | 29 | 3 | 1 (0.8%) | 0 | 99.2% |
 | a2-05 | a2-city-transport | 115 | 67 | 26 | 15 | 7 | 0 (0.0%) | 0 | 100.0% |
-| a2-06 | a2-shopping | 123 | 65 | 35 | 18 | 5 | 0 (0.0%) | 0 | 100.0% |
-| a2-07 | a2-free-time | 121 | 67 | 32 | 17 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-06 | a2-shopping | 123 | 66 | 34 | 18 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-07 | a2-free-time | 121 | 67 | 33 | 16 | 5 | 0 (0.0%) | 0 | 100.0% |
 | a2-08 | a2-nature-weather | 123 | 62 | 27 | 30 | 4 | 0 (0.0%) | 0 | 100.0% |
-| a2-09 | a2-people | 123 | 62 | 36 | 21 | 4 | 0 (0.0%) | 0 | 100.0% |
+| a2-09 | a2-people | 121 | 61 | 35 | 21 | 4 | 0 (0.0%) | 0 | 100.0% |
 | a2-10 | a2-time | 121 | 69 | 31 | 15 | 6 | 0 (0.0%) | 0 | 100.0% |
 
-All ten: 1,219 tokens (664 function, 302 A1, 203 A2, 49 names, 1 glossed extra = 0.08%), 0 unknown. Ten different A2
+All ten: 1,219 tokens (666 function, 302 A1, 202 A2, 48 names, 1 glossed extra = 0.08%), 0 unknown. (Table re-run
+after the independent read's fixes, 2026-12-13; see `review/stories-a2-read.md`.) Ten different A2
 themes. 148 sentences, at most 12 tokens each (pilot rule). Every row `reviewed: false`.
 
 **Ukrainian (decision 5).** For each of the 10 stories, every class (a) token's `word_id` has a `uk` word hint in
@@ -44,7 +45,6 @@ one per name and extra. The right column is what today's check says with no stor
 | a2-01 | 1 | Ahmed | name | name (proposed list) | unknown |
 | a2-01 | 1 | Utrecht | name | name (proposed list) | unknown |
 | a2-01 | 7 | ruimen … op | split separable verb | verb-opruimen | unknown |
-| a2-01 | 8 | Sara | name | name (proposed list) | unknown |
 | a2-01 | 9 | Sara | name | name (proposed list) | unknown |
 | a2-01 | 10 | Ahmed | name | name (proposed list) | unknown |
 | a2-01 | 10 | richt … in | split separable verb | verb-inrichten | unknown |
@@ -200,7 +200,7 @@ For the independent read to judge: `kant` ("side", here the edge of the pool), `
 | Rewrites after a failed check (at most 2 per story) | a2-01: 1 (length), a2-05: 1 (`toch`), others 0; no story listed for a human |
 | Writer's rewrites for hint fit and naturalness | a2-01: 2, a2-02: 1, a2-03: 1, a2-04: 2, a2-05: 0, a2-06: 3, a2-07: 2, a2-08: 3, a2-09: 3, a2-10: 0 |
 | Glossed extras | 1 (`Nederlands`, a2-04) |
-| Independent-read findings per story | pending (next step) |
+| Independent-read findings per story | 34 in all (`review/stories-a2-read.md`): a2-01 5, a2-02 4, a2-03 6, a2-04 4, a2-05 3, a2-06 2, a2-07 3, a2-08 2, a2-09 4, a2-10 1; 10 fixed (11 sentences, 7 stories), 12 owner hint questions, 9 for the native reader, 3 translation notes; verdicts 3 OK, 7 FIX, 0 REWRITE |
 | Flagged translations per language | pending (next step) |
 | Native-read errors per 100 sentences; stories marked unnatural | pending (the owner's reader) |
 | Agent minutes per story (writer) | about 9 (about 90 minutes for 10, tooling included) |
