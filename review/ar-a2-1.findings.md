@@ -110,3 +110,19 @@ owner sheet above is the review sheet.
 ## How long the owner needs
 12 owner rows, each a yes/no from English (about 10 minutes), plus the 20-word native read (about 20 minutes, 30 more only
 after one error). The style pattern is one yes/no.
+
+## Style pattern settled (PM decision, 2026-12-13)
+The PM followed the A1 precedent and the writing rule: the first word of a noun-adjective phrase carries the case vowel (tanwin damma). Applied to `data/translations/ar.json`, `reviewed` left `false`:
+
+| id | old | new |
+|---|---|---|
+| noun-kist | صُنْدُوق كَبِير | صُنْدُوقٌ كَبِير |
+| noun-bijwerking | أَثَر جَانِبِيّ | أَثَرٌ جَانِبِيّ |
+| noun-student | طَالِب جَامِعِيّ | طَالِبٌ جَامِعِيّ |
+| noun-vak | مَادَّة دِرَاسِيَّة | مَادَّةٌ دِرَاسِيَّة |
+| noun-basisschool | مَدْرَسَة اِبْتِدَائِيَّة | مَدْرَسَةٌ اِبْتِدَائِيَّة |
+| noun-stage | تَدْرِيب عَمَلِيّ | تَدْرِيبٌ عَمَلِيّ |
+| noun-pen | قَلَم جَافّ | قَلَمٌ جَافّ |
+| noun-huiswerk | وَاجِب مَنْزِلِيّ | وَاجِبٌ مَنْزِلِيّ |
+
+The 8 style findings are settled (their rows in `ar-a2-1.findings.csv` now show the applied text). Later batches write the case vowel on the first word. Owner rows untouched. `pen` keeps its shadda (`جَافّ`).
