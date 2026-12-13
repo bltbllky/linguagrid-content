@@ -1,15 +1,21 @@
 id,dutch,field,current,suggestion,reason,severity
-noun-advocaat,advocaat,ar,مُحَامِي,مُحَامٍ,"defective noun: citation form مُحَامٍ has tanween, pausal مُحَامِي used",unsure
-verb-inschrijven,inschrijven,ar,سَجَّلَ اِسْمَهُ,,"""registered his name"" is wider than enrol; اِلْتَحَقَ بِ is the alternative but needs a complement",unsure
-verb-bereiken,bereiken,ar,بَلَغَ,وَصَلَ إِلَى,"""to reach"" a place or a goal; بَلَغَ is literary, وَصَلَ is taken by aankomen",unsure
-noun-grens,grens,ar,حُدُود,خَطُّ الْحُدُود,Arabic says the border in the plural; no common singular,unsure
-noun-wijk,wijk,ar,مِنْطَقَةٌ سَكَنِيَّة,,"buurt already has حَيّ, so a longer phrase keeps them apart; ""residential area"" is narrower than district",unsure
-noun-tram,tram,ar,تْرَام,,"loanword, vowel marks follow the common reading",unsure
-noun-douane,douane,ar,جَمَارِك,,plural-only in Arabic,unsure
-noun-bagage,bagage,ar,أَمْتِعَة,مَتَاع,plural of مَتَاع; Arabic uses the plural for luggage,unsure
-noun-procent,procent,ar,فِي الْمِئَة,نِسْبَةٌ مِئَوِيَّة,"a preposition phrase, not a noun",unsure
-verb-leveren,leveren,ar,أَوْصَلَ,سَلَّمَ,"""took (goods) to""; سَلَّمَ is ""handed over""",unsure
-noun-kassa,kassa,ar,نُقْطَةُ الدَّفْع,كَاشِير,descriptive; the loanword كَاشِير is the spoken word,unsure
-noun-nicht,nicht,ar,اِبْنَةُ الْعَمّ,اِبْنَةُ عَمّ,paternal-uncle side only; the maternal side has other words,unsure
-noun-geliefde,geliefde,ar,حَبِيب,حَبِيبَة,masculine form for a Dutch common-gender word,unsure
-verb-uitgaan,uitgaan,ar,خَرَجَ لِلتَّرْفِيه,,"""went out for fun""; a wide Dutch verb",unsure
+noun-advocaat,advocaat,arabic,مُحَامٍ,مُحَامٍ,"Applied in this PR, was مُحَامِي: an indefinite defective noun is written with tanwin kasra (A1 precedent duur غَالٍ); writer WEAK, second editor WEAK and the blind Dutch writer all wrote مُحَامٍ",wrong
+noun-club,club,arabic,نَادٍ,نَادٍ,"Applied in this PR, was نَادِي: same rule as advocaat (A1 غَالٍ); second editor WEAK and the blind Dutch writer both wrote نَادٍ",wrong
+noun-tram,tram,arabic,تِرَام,تِرَام,"Applied in this PR, was تْرَام: an Arabic word cannot start with sukun; dictionaries vowel it تِرَام (second editor WEAK, writer WEAK)",wrong
+noun-formulier,formulier,arabic,اِسْتِمَارَة,اِسْتِمَارَة,"Applied in this PR, was نَمُوذَج (also ""model, sample""; pivot read ""form, model""); the second editor and the blind Dutch writer both wrote اِسْتِمَارَة",unsure
+verb-invullen,invullen,arabic,مَلَأَ اِسْتِمَارَة,مَلَأَ اِسْتِمَارَة,"Applied in this PR, was مَلَأَ نَمُوذَجًا: follows the formulier fix (the second editor's suggestion) and the A1 pause form of a final object (قَادَ سَيَّارَة)",unsure
+verb-verlaten,verlaten,arabic,غَادَرَ,غَادَرَ,"Applied in this PR, was تَرَكَ (first reads ""leave behind, abandon""); the second editor and the blind Dutch writer both wrote غَادَرَ, which matches vertrek مُغَادَرَة",unsure
+verb-overstappen,overstappen,arabic,بَدَّلَ وَسِيلَةَ النَّقْل,بَدَّلَ وَسِيلَةَ النَّقْل,"Applied in this PR, was بَدَّلَ الْقِطَارَ (trains only; Dutch also bus and tram); the second editor and the blind Dutch writer both wrote بَدَّلَ وَسِيلَة النَّقْل",unsure
+verb-schaken,schaken,arabic,لَعِبَ الشِّطْرَنْج,لَعِبَ الشِّطْرَنْج,"Applied in this PR, was لَعِبَ الشَّطْرَنْج: dictionary vowelling is الشِّطْرَنْج; the second editor and the blind Dutch writer both wrote it",unsure
+noun-nicht,nicht,arabic,اِبْنَةُ عَمٍّ أَوْ أَخ,اِبْنَةُ عَمٍّ أَوْ أَخ,"Applied in this PR, was اِبْنَةُ الْعَمّ (paternal cousin only, definite); writer WEAK and second editor WEAK; the fix mirrors A1 neef اِبْنُ عَمٍّ أَوْ أَخ (en cousin, tr kuzen, yeğen)",unsure
+noun-keuze,keuze,arabic,خِيَار,اِخْتِيَار,"Second editor only: خِيَار is also cucumber with the same vowels; the pivot read ""choice, option"" and the blind Dutch writer wrote خِيَار, so not applied",unsure
+verb-lenen,lenen,arabic,اِسْتَعَارَ,اِقْتَرَضَ,"Second editor only: the category is a2-shopping and borrowing money is اِقْتَرَضَ; اِسْتَعَارَ is borrowing an object; pivot and blind Dutch agree with ours, so not applied",unsure
+noun-hemd,hemd,arabic,فَانِلَّة,قَمِيصٌ دَاخِلِيّ,"Second editor: فَانِلَّة is colloquial; the blind Dutch writer wrote bare قَمِيص (shirt); readers differ on the fix, so not applied",unsure
+noun-halte,halte,arabic,مَوْقِف,مَوْقِفُ حَافِلَة,"Bare مَوْقِف also reads car park or attitude; second editor مَوْقِفُ حَافِلَة, blind Dutch مَحَطَّة (that is station); readers differ on the fix, so not applied",unsure
+noun-dijk,dijk,arabic,سَدّ,سَدٌّ تُرَابِيّ,"The pivot read ""dam"" (en dyke); second editor: a dyke is an earth embankment; the blind Dutch writer also wrote سَدّ, so not applied",unsure
+verb-bereiken,bereiken,arabic,بَلَغَ,وَصَلَ إِلَى,"Writer WEAK (بَلَغَ is literary) and the blind Dutch writer wrote وَصَلَ إِلَى; the second editor kept بَلَغَ (FIT) and the pivot read ""reach""; not applied (aankomen is وَصَلَ)",unsure
+noun-boodschap,boodschap,arabic,رِسَالَة,رِسَالَة (keep); category question,"Blind Dutch مُشْتَرَيَات (groceries) and second editor WRONG (a2-shopping) agree on the shopping sense, but the owner fixed the sense as message on 2026-10-17 (B17, ""No Mesaj""; en message, tr mesaj); not applied. Open: the category a2-shopping does not fit message; bericht (later batch) will need another Arabic text",unsure
+noun-lucht,lucht,arabic,سَمَاء,سَمَاء (keep),"Blind Dutch هَوَاء (air) took the other sense; en is sky (tr gökyüzü, hava); the pivot read ""sky""",unsure
+noun-schort,schort,article,het,het (keep),The blind Dutch writer guessed de; Wiktionary gives schort as feminine or neuter (de and het both correct); stored het kept,unsure
+verb-fietsen,fietsen,arabic,رَكِبَ دَرَّاجَة,رَكِبَ دَرَّاجَة,"Applied in this PR, was رَكِبَ دَرَّاجَةً: PM style call, a final object takes the pause form as in A1 قَادَ سَيَّارَة",style
+verb-vissen,vissen,arabic,صَادَ السَّمَك,صَادَ السَّمَك,"Applied in this PR, was صَادَ السَّمَكَ: PM style call, a final object takes the pause form as in A1 قَادَ سَيَّارَة",style
