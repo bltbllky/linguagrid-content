@@ -1837,15 +1837,13 @@
       },
       {
         "n": 6,
-        "nl": "Zijn zus hangt vlaggen in de bomen.",
+        "nl": "In de bomen hangen vlaggen.",
         "tokens": [
-          { "t": "Zijn", "kind": "function" },
-          { "t": "zus", "kind": "word", "word_id": "noun-zus" },
-          { "t": "hangt", "kind": "word", "word_id": "verb-hangen" },
-          { "t": "vlaggen", "kind": "word", "word_id": "noun-vlag" },
-          { "t": "in", "kind": "function" },
+          { "t": "In", "kind": "function" },
           { "t": "de", "kind": "function" },
-          { "t": "bomen", "kind": "word", "word_id": "noun-boom" }
+          { "t": "bomen", "kind": "word", "word_id": "noun-boom" },
+          { "t": "hangen", "kind": "word", "word_id": "verb-hangen" },
+          { "t": "vlaggen", "kind": "word", "word_id": "noun-vlag" }
         ]
       },
       {
