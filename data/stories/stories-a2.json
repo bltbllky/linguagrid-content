@@ -255,7 +255,7 @@
       },
       {
         "n": 3,
-        "nl": "In de supermarkt koopt ze tomaten, aardappelen en groente.",
+        "nl": "In de supermarkt koopt ze tomaten, aardappelen en wortels.",
         "tokens": [
           { "t": "In", "kind": "function" },
           { "t": "de", "kind": "function" },
@@ -265,7 +265,7 @@
           { "t": "tomaten", "kind": "word", "word_id": "noun-tomaat" },
           { "t": "aardappelen", "kind": "word", "word_id": "noun-aardappel" },
           { "t": "en", "kind": "function" },
-          { "t": "groente", "kind": "word", "word_id": "noun-groente" }
+          { "t": "wortels", "kind": "word", "word_id": "noun-wortel" }
         ]
       },
       {
@@ -317,14 +317,14 @@
       },
       {
         "n": 7,
-        "nl": "Ze gebruikt ook zout en peper.",
+        "nl": "Ze gebruikt ook peper en zout.",
         "tokens": [
           { "t": "Ze", "kind": "function" },
           { "t": "gebruikt", "kind": "word", "word_id": "verb-gebruiken" },
           { "t": "ook", "kind": "function" },
-          { "t": "zout", "kind": "word", "word_id": "noun-zout" },
+          { "t": "peper", "kind": "word", "word_id": "noun-peper" },
           { "t": "en", "kind": "function" },
-          { "t": "peper", "kind": "word", "word_id": "noun-peper" }
+          { "t": "zout", "kind": "word", "word_id": "noun-zout" }
         ]
       },
       {
