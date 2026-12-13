@@ -399,3 +399,73 @@ console.log(`\nTokens where the stored id differs from the sentence stage alone:
 console.log(errors.length ? `\nERRORS (${errors.length}):\n${errors.join('\n')}` : '\nNo errors: every token is class (a), (b), (c) or (d).');
 process.exit(errors.length ? 1 : 0);
 ```
+
+## Batch 2 (a2-11 to a2-20): writer's part, 2026-12-13
+Ten more stories on the same branch line (PR depends on #168). Written by Claude in the content-editor role; the
+checker is `npm run story-check` (T-569, merged from `origin/main`), OpenTaal step on. Every row `reviewed: false`;
+blind passes, independent read and owner sheet are not done yet (the PM runs them). `tr` and `en` sentence texts are
+written (295 rows each, 147 new); no Ukrainian sentence text.
+
+**Themes.** The pilot used 10 of the 16 A2 categories. Only 6 A2 categories are left (`a2-health`, `a2-clothes`,
+`a2-feelings`, `a2-describing`, `a2-communication`, `a2-daily-verbs`), so the other 4 stories use the A1 categories
+`a1-school-work`, `a1-nature`, `a1-city-travel`, `a1-body-health` (no theme repeated, none used twice). The owner may
+prefer another way to reach 20 distinct themes.
+
+| Story | Theme | Title |
+|---|---|---|
+| a2-11 | a2-health | Een week thuis |
+| a2-12 | a2-clothes | Kleren voor de winter |
+| a2-13 | a2-feelings | Een verrassing |
+| a2-14 | a2-describing | Mijn opa |
+| a2-15 | a2-communication | Een bericht |
+| a2-16 | a2-daily-verbs | Een gewone ochtend |
+| a2-17 | a1-school-work | De cursus |
+| a2-18 | a1-nature | Op de boerderij |
+| a2-19 | a1-city-travel | Een dag aan zee |
+| a2-20 | a1-body-health | Sporten in het park |
+
+### Coverage (output of `npm run story-check`)
+| Story | Tokens | Function | A1 | A2 | Names | Glossed extras | Unknown | Known share |
+| a2-11 | 109 | 66 | 33 | 8 | 2 | 0 (0.0%) | 0 | 100.0% |
+| a2-12 | 109 | 60 | 29 | 18 | 2 | 0 (0.0%) | 0 | 100.0% |
+| a2-13 | 106 | 61 | 28 | 14 | 3 | 0 (0.0%) | 0 | 100.0% |
+| a2-14 | 108 | 65 | 31 | 12 | 0 | 0 (0.0%) | 0 | 100.0% |
+| a2-15 | 103 | 55 | 33 | 10 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-16 | 122 | 66 | 41 | 13 | 2 | 0 (0.0%) | 0 | 100.0% |
+| a2-17 | 91 | 44 | 30 | 11 | 6 | 0 (0.0%) | 0 | 100.0% |
+| a2-18 | 107 | 52 | 30 | 23 | 2 | 0 (0.0%) | 0 | 100.0% |
+| a2-19 | 115 | 60 | 36 | 13 | 6 | 0 (0.0%) | 0 | 100.0% |
+| a2-20 | 107 | 57 | 37 | 10 | 3 | 0 (0.0%) | 0 | 100.0% |
+
+Whole file: All: 2296 tokens (1252 function, 630 A1, 334 A2, 79 names, 1 glossed extras), 0 unknown
+
+Batch 2 alone: 1,077 tokens in 147 sentences, 0 unknown, 0 glossed extras. Names reuse the pilot's proposed list (no new
+name; `approved-names.json` only lists the new story ids).
+
+### Gaps resolved by hand (batch 2)
+- Split separable verbs, ids set by hand: a2-11 s4 "blijft ... thuis" = verb-thuisblijven; a2-16 s1 "staat ... op" =
+  verb-opstaan; a2-17 s7 "legt ... uit" = verb-uitleggen and s8 "werken ... samen" = verb-samenwerken; a2-19 s7 "komt
+  ... aan" = verb-aankomen. Not split: a2-19 s3 "staat ... op perron vier" is verb-staan (preposition; the checker lists it
+  "for a person", same as a2-05 s3).
+- Homographs set by hand (the rules also allow another word): werken/werk (verb-werken a2-11 s4 and s12, a2-15 s6, a2-17 s8;
+  noun-werk a2-11 s14, a2-16 s10), heet (verb-heten), les (noun-les, not lezen), bel (noun-bel), bezoek (verb-bezoeken),
+  stad (noun-stad, not staan), winkel (noun-winkel), duur (adj-duur), druk (adj-druk), vroeg (adj-vroeg, not vragen), sport
+  and sporten (verb-sporten), rust (verb-rusten), rusten (verb-rusten), douche (noun-douche), Volgende (adj-volgend), broodje
+  (noun-broodje), regenen (verb-regenen), slapen (verb-slapen), bellen (verb-bellen).
+- A wrong id would still pass the checker when it is a form of the stored word: the writer re-read every content token
+  against its English hint (list below) and caught one such case (a2-11 s14 "werk" first came out as verb-werken).
+
+### Hints that would mislead: rewritten before the check was final
+`weer` (hint "weather", sense "again": a2-11 s14 and a2-20 s13), `draagt` (hint "to carry", sense "to wear": a2-12 s14,
+a2-14 s4), `doet pijn` (hint "to do": a2-11 s3, a2-20 s5, now `heeft pijn`), `ver weg` (weg = "road": a2-13 s3),
+`gaat de bel` (a2-13 s5, now `hoort ze de bel`), `koeien` (not derived by the checker: now singular `koe`), `oren` (not
+derived: now `mond`), `bank` (hint "bank", sense park bench: story rewritten to `gras`), `blij` and `nieuws` (not in the lists).
+For the independent read to judge: `lief` (hint "sweet", sense "gentle"/"kind": a2-14 s10, a2-18 s9), `vindt ... mooi/
+moeilijk` (hint "to find", sense "to think": a2-12 s8, a2-17 s11, a2-18 s15), `plaatsen` ("place", here seats: a2-19 s4),
+`pakt` ("to grab", sense "takes": a2-16 s7, a2-18 s11), `gaat het regenen` (hint "to go"), `hoeft` ("to need to", sense
+"does not have to": a2-11 s12), `uur` in "om zeven uur", `huisarts`/`arts` (two words for doctor in a2-11), `neemt een douche`,
+`staat` for a train at a platform.
+
+### Words the batch wanted but the lists lack (same proposals as the pilot table)
+`eerst`, `daarna`, `toch`, `weer` (adverb), `blij`, `beetje`, `iemand`, `niemand`, `iedereen`, `alles`, `tas`, `mouw`,
+`koeien` and `oren` (irregular plurals, checker rule), `foto's` style apostrophe plurals (avoided).
