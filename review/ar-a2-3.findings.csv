@@ -1,16 +1,10 @@
 id,dutch,field,current,suggestion,reason,severity
-adj-alleen,alleen,arabic,بِمُفْرَدِهِ,,"Dutch adjective; Arabic is the adverbial phrase ""by himself""",unsure
-adj-lief,lief,arabic,طَيِّب,,"""sweet/dear"" is wide; طَيِّب is kind-hearted, leuk already takes لَطِيف",unsure
-verb-missen,missen,arabic,اِشْتَاقَ إِلَى,,"missen is also ""to miss (a bus)""; the longing sense is chosen",unsure
-adj-gezellig,gezellig,arabic,حَمِيمِيّ,,cosy has no one-word MSA equivalent; حَمِيمِيّ is intimate or warm,unsure
-adj-eigen,eigen,arabic,خَاصّ,,"""own"" as an adjective; خَاصّ is also private",unsure
-adj-juist,juist,arabic,صَائِب,,"صَائِب (right, sound) kept apart from waar صَحِيح",unsure
-adj-druk,druk,arabic,مُزْدَحِم,,busy as in crowded (street); Dutch also covers a full schedule,unsure
-adj-hard,hard,arabic,صُلْب,,صُلْب is hard (solid); loud or harsh senses are not covered,unsure
-adj-kapot,kapot,arabic,مُعَطَّل,,مُعَطَّل is out of order; torn or smashed things are not covered,unsure
-adj-aardig,aardig,arabic,وَدُود,,وَدُود (friendly) as the kind sense; near lief,unsure
-adj-dun,dun,arabic,رَفِيع,,رَفِيع is thin (object); dik سَمِين is a person,unsure
-noun-informatie,informatie,arabic,مَعْلُومَات,,plural in Arabic,unsure
-noun-brief,brief,arabic,خِطَاب,,خِطَاب is also speech; رِسَالَة is taken by boodschap,unsure
-verb-voorstellen,voorstellen,arabic,قَدَّمَ نَفْسَهُ,,"reflexive introduce, also covers ""propose"" in Dutch",unsure
-adj-welkom,welkom,arabic,مُرَحَّبٌ بِهِ,,"passive participle phrase ""welcomed"", not the greeting",unsure
+verb-hopen,hopen,arabic,أَمَلَ,أَمَلَ,"Applied in this PR, was أَمِلَ: the dictionary form of the verb is أَمَلَ يَأْمُلُ (Hans Wehr amala u; Lisan al-Arab); second editor WEAK with this fix; pivot read ""to hope""",wrong
+adj-nerveus,nerveus,arabic,مُتَوَتِّر,مُتَوَتِّر,"Applied in this PR, was عَصَبِيّ (first reads ""irritable, short-tempered""); the second editor and the blind Dutch writer both wrote مُتَوَتِّر; fits the owner's tr sense gergin (2026-10-17 A18). gespannen (B1, en tense) must then get another text",unsure
+adj-bekend,bekend,arabic,مَعْرُوف,مَعْرُوف,"Applied in this PR, was مَشْهُور (pivot read ""famous"", the en of beroemd, A2); the second editor and the blind Dutch writer both wrote مَعْرُوف; مَشْهُور stays free for beroemd",unsure
+verb-reageren,reageren,arabic,رَدَّ عَلَى,رَدَّ عَلَى,"Applied in this PR, was تَفَاعَلَ (first reads ""to interact""); second editor رَدَّ عَلَى and the blind Dutch writer رَدَّ agree on respond; antwoorden keeps أَجَابَ, so no shared text",unsure
+adj-eigen,eigen,arabic,خَاصٌّ بِهِ,خَاصٌّ بِهِ,"Applied in this PR, was خَاصّ (first reads ""private, special"", near bijzonder مُمَيَّز); writer WEAK and second editor WEAK, both with خَاصٌّ بِهِ (""belonging to him""); pivot and blind Dutch kept bare خَاصّ",unsure
+noun-geluk,geluk,arabic,حَظّ,حَظّ (keep),"Blind Dutch سَعَادَة (happiness) took the other sense: mismatch. en is luck; tr şans, mutluluk has both; uk щастя is happiness; the pivot read ""luck""; pech سُوءُ الْحَظّ is the pair",unsure
+noun-duin,duin,article,het,het (keep),"The blind Dutch writer guessed de; stored het; the owner accepted both on 2026-10-17 (A17, ""het or de? both accepted"")",unsure
+adj-lief,lief,arabic,طَيِّب,"طَيِّب (keep), or حُلْو","Writer WEAK; pivot read ""kind"", which is the en of aardig (وَدُود): a confusable pair; the blind Dutch writer wrote لَطِيف, the exact text of leuk, so not available; حُلْو (sweet, cute) is nearer tr sevimli and uk милий but is informal; second editor FIT",unsure
+noun-pech,pech,category,a2-city-transport,a2-city-transport (keep),"Second editor: en and ar say ""bad luck"" but the category is city-transport (breakdown sense, as the A2 sentence ""Ik heb pech met mijn auto""). The category and en are already reviewed; the Arabic follows en",unsure
