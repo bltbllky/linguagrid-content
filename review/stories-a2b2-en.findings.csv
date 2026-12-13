@@ -1,0 +1,10 @@
+id,dutch,field,current,suggestion,reason,severity
+a2-13-11,Dan komt er nog een vriendin met bloemen.,text,"Then a friend comes too, with flowers.",Then another friend comes with flowers.,"Both en readers wrote ""another friend""; stored ""a friend comes too"" shifts ""nog een"" (another) to ""also"".",unsure
+a2-18-03,Op het veld lopen een koe en een paard.,text,In the field there is a cow and a horse.,A cow and a horse are walking in the field.,"Stored ""there is a cow and a horse"" drops the verb-lopen word (hint ""to walk""). Both readers wrote ""walking"".",unsure
+a2-19-15,Daan slaapt en Anna kijkt naar haar foto.,text,Daan sleeps and Anna looks at her photos.,Daan sleeps and Anna looks at her photo.,"Dutch ""haar foto"" is singular; stored ""photos"" is plural (the en pivot pass copied the plural from the Turkish).",wrong
+a2-20-04,"Hij loopt langzaam, want zijn benen zijn moe.",text,"He runs slowly, because his legs are tired.","He walks slowly, because his legs are tired.","Sense of verb-lopen (hint ""to walk""); stored ""runs"" matches only through the context of ""hardlopen"". Same decision as tr.",unsure
+a2-11-10,"Het is een griep, zegt de arts.",text,"It is flu, says the doctor.","It is the flu, says the doctor.","""It is flu"" reads odd; both readers wrote ""the flu"".",style
+a2-12-11,Fatima betaalt aan de kassa.,text,Fatima pays at the till.,Fatima pays at the checkout.,"Same word (noun-kassa, hint ""checkout"") is ""checkout"" in a2-02-04 and a2-06; stored ""till"" here. Consistency (rule 4).",style
+a2-11-06,De huisarts heeft om twee uur tijd.,text,The family doctor has time at two o'clock.,(keep),"Both readers dropped ""family"" (huisarts after ""arts""); stored keeps the hint ""family doctor"". Close/close, decided OK.",style
+a2-16-12,Om twaalf uur heeft hij pauze en eet hij een broodje.,text,At twelve o'clock he has a break and eats a bread roll.,(keep),"noun-broodje: both readers wrote ""sandwich""; stored ""bread roll"" is the hint and the pilot choice (a2-07-11). Close/close, decided OK. Same in a2-19-12.",style
+a2-19-12,Ze eten een broodje met kaas.,text,They eat a bread roll with cheese.,(keep),See a2-16-12.,style
