@@ -3,12 +3,12 @@
     "id": "a2-01",
     "level": "A2",
     "theme": "a2-home",
-    "title_nl": "Een nieuwe woning",
+    "title_nl": "Een nieuw appartement",
     "reviewed": false,
     "sentences": [
       {
         "n": 1,
-        "nl": "Sara en Ahmed verhuizen deze week naar een nieuwe woning in Utrecht.",
+        "nl": "Sara en Ahmed verhuizen deze week naar een nieuw appartement in Utrecht.",
         "tokens": [
           { "t": "Sara", "kind": "name" },
           { "t": "en", "kind": "function" },
@@ -18,18 +18,18 @@
           { "t": "week", "kind": "word", "word_id": "noun-week" },
           { "t": "naar", "kind": "function" },
           { "t": "een", "kind": "function" },
-          { "t": "nieuwe", "kind": "word", "word_id": "adj-nieuw" },
-          { "t": "woning", "kind": "word", "word_id": "noun-woning" },
+          { "t": "nieuw", "kind": "word", "word_id": "adj-nieuw" },
+          { "t": "appartement", "kind": "word", "word_id": "noun-appartement" },
           { "t": "in", "kind": "function" },
           { "t": "Utrecht", "kind": "name" }
         ]
       },
       {
         "n": 2,
-        "nl": "De woning heeft een woonkamer, een keuken en twee slaapkamers.",
+        "nl": "Het appartement heeft een woonkamer, een keuken en twee slaapkamers.",
         "tokens": [
-          { "t": "De", "kind": "function" },
-          { "t": "woning", "kind": "word", "word_id": "noun-woning" },
+          { "t": "Het", "kind": "function" },
+          { "t": "appartement", "kind": "word", "word_id": "noun-appartement" },
           { "t": "heeft", "kind": "function" },
           { "t": "een", "kind": "function" },
           { "t": "woonkamer", "kind": "word", "word_id": "noun-woonkamer" },
@@ -110,13 +110,13 @@
       },
       {
         "n": 8,
-        "nl": "In de woonkamer hangt Sara nieuwe gordijnen.",
+        "nl": "In de woonkamer hangen nu nieuwe gordijnen.",
         "tokens": [
           { "t": "In", "kind": "function" },
           { "t": "de", "kind": "function" },
           { "t": "woonkamer", "kind": "word", "word_id": "noun-woonkamer" },
-          { "t": "hangt", "kind": "word", "word_id": "verb-hangen" },
-          { "t": "Sara", "kind": "name" },
+          { "t": "hangen", "kind": "word", "word_id": "verb-hangen" },
+          { "t": "nu", "kind": "function" },
           { "t": "nieuwe", "kind": "word", "word_id": "adj-nieuw" },
           { "t": "gordijnen", "kind": "word", "word_id": "noun-gordijn" }
         ]
