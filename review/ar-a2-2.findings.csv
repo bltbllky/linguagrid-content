@@ -1,0 +1,15 @@
+id,dutch,field,current,suggestion,reason,severity
+noun-advocaat,advocaat,ar,مُحَامِي,مُحَامٍ,"defective noun: citation form مُحَامٍ has tanween, pausal مُحَامِي used",unsure
+verb-inschrijven,inschrijven,ar,سَجَّلَ اِسْمَهُ,,"""registered his name"" is wider than enrol; اِلْتَحَقَ بِ is the alternative but needs a complement",unsure
+verb-bereiken,bereiken,ar,بَلَغَ,وَصَلَ إِلَى,"""to reach"" a place or a goal; بَلَغَ is literary, وَصَلَ is taken by aankomen",unsure
+noun-grens,grens,ar,حُدُود,خَطُّ الْحُدُود,Arabic says the border in the plural; no common singular,unsure
+noun-wijk,wijk,ar,مِنْطَقَةٌ سَكَنِيَّة,,"buurt already has حَيّ, so a longer phrase keeps them apart; ""residential area"" is narrower than district",unsure
+noun-tram,tram,ar,تْرَام,,"loanword, vowel marks follow the common reading",unsure
+noun-douane,douane,ar,جَمَارِك,,plural-only in Arabic,unsure
+noun-bagage,bagage,ar,أَمْتِعَة,مَتَاع,plural of مَتَاع; Arabic uses the plural for luggage,unsure
+noun-procent,procent,ar,فِي الْمِئَة,نِسْبَةٌ مِئَوِيَّة,"a preposition phrase, not a noun",unsure
+verb-leveren,leveren,ar,أَوْصَلَ,سَلَّمَ,"""took (goods) to""; سَلَّمَ is ""handed over""",unsure
+noun-kassa,kassa,ar,نُقْطَةُ الدَّفْع,كَاشِير,descriptive; the loanword كَاشِير is the spoken word,unsure
+noun-nicht,nicht,ar,اِبْنَةُ الْعَمّ,اِبْنَةُ عَمّ,paternal-uncle side only; the maternal side has other words,unsure
+noun-geliefde,geliefde,ar,حَبِيب,حَبِيبَة,masculine form for a Dutch common-gender word,unsure
+verb-uitgaan,uitgaan,ar,خَرَجَ لِلتَّرْفِيه,,"""went out for fun""; a wide Dutch verb",unsure
