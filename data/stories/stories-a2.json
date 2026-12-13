@@ -1174,7 +1174,7 @@
       },
       {
         "n": 6,
-        "nl": "Die jas past goed, en hij is lekker warm.",
+        "nl": "Die jas past goed, en hij is heel warm.",
         "tokens": [
           { "t": "Die", "kind": "function" },
           { "t": "jas", "kind": "word", "word_id": "noun-jas" },
@@ -1183,7 +1183,7 @@
           { "t": "en", "kind": "function" },
           { "t": "hij", "kind": "function" },
           { "t": "is", "kind": "function" },
-          { "t": "lekker", "kind": "word", "word_id": "adj-lekker" },
+          { "t": "heel", "kind": "function" },
           { "t": "warm", "kind": "word", "word_id": "adj-warm" }
         ]
       },
