@@ -621,13 +621,13 @@
       },
       {
         "n": 13,
-        "nl": "Een collega legt het programma rustig uit.",
+        "nl": "Een collega legt het werk rustig uit.",
         "tokens": [
           { "t": "Een", "kind": "function" },
           { "t": "collega", "kind": "word", "word_id": "noun-collega" },
           { "t": "legt", "kind": "word", "word_id": "verb-uitleggen" },
           { "t": "het", "kind": "function" },
-          { "t": "programma", "kind": "word", "word_id": "noun-programma" },
+          { "t": "werk", "kind": "word", "word_id": "noun-werk" },
           { "t": "rustig", "kind": "word", "word_id": "adj-rustig" },
           { "t": "uit", "kind": "function" }
         ]
@@ -648,13 +648,13 @@
       },
       {
         "n": 15,
-        "nl": "Thuis vertelt hij zijn vrouw over de nieuwe collega's.",
+        "nl": "Thuis vertelt hij zijn familie over de nieuwe collega's.",
         "tokens": [
           { "t": "Thuis", "kind": "function" },
           { "t": "vertelt", "kind": "word", "word_id": "verb-vertellen" },
           { "t": "hij", "kind": "function" },
           { "t": "zijn", "kind": "function" },
-          { "t": "vrouw", "kind": "word", "word_id": "noun-vrouw" },
+          { "t": "familie", "kind": "word", "word_id": "noun-familie" },
           { "t": "over", "kind": "function" },
           { "t": "de", "kind": "function" },
           { "t": "nieuwe", "kind": "word", "word_id": "adj-nieuw" },
