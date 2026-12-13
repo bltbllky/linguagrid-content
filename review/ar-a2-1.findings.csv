@@ -1,0 +1,17 @@
+id,dutch,field,current,suggestion,reason,severity
+noun-ham,ham,ar,جَامْبُون,,Loanword; MSA has no short single word for ham,unsure
+noun-mossel,mossel,ar,بَلَحُ الْبَحْر,,Phrase; the common Arabic name for mussel,unsure
+noun-schotel,schotel,ar,صَحْنُ فِنْجَان,,Phrase (saucer); no single word,unsure
+noun-bad,bad,ar,حَوْضُ اِسْتِحْمَام,,Phrase for bath (tub); single loan word بَانْيُو is informal,unsure
+noun-personeel,personeel,ar,طَاقَم,,Collective staff; close to medewerker (مُوَظَّف) in the same category,unsure
+noun-manager,manager,ar,مَسْؤُول,,"Wider than manager (""person in charge""); مُدِير is taken by directeur",unsure
+noun-opleiding,opleiding,ar,تَدْرِيب,,"en ""training""; Dutch opleiding is also a course of education; close to noun-stage and verb-oefenen",unsure
+noun-student,student,ar,طَالِب جَامِعِيّ,,"Added ""university"" to keep apart from leerling تِلْمِيذ",style
+noun-ijs,ijs,ar,جَلِيد,,"Prompt en ""ice"" (nature category); ice cream sense not covered, as in en",unsure
+verb-logeren,logeren,ar,بَاتَ كَضَيْف,,"Phrase ""stayed overnight as a guest""; no single verb",unsure
+verb-poetsen,poetsen,ar,نَظَّفَ أَسْنَانَهُ,,"Prompt en is ""to brush (teeth)"", so the Arabic carries the object",unsure
+verb-afvallen,afvallen,ar,خَسِرَ وَزْنَهُ,,"Phrase ""lost his weight""",unsure
+verb-ontslaan,ontslaan,ar,فَصَلَ مِنَ الْعَمَل,,"Phrase; bare فَصَلَ means ""separated""",unsure
+verb-printen,printen,ar,طَبَعَ,,"Also ""to print/publish"" in general; fine for print",style
+noun-les / verb-studeren,les,ar,دَرْس / دَرَسَ,,"Vowel-only twin (same root), warning from validate; kept",style
+verb-helpen / noun-onderarm,helpen,ar,سَاعَدَ / سَاعِد,,"Vowel-only twin (same root), warning from validate; kept",style
