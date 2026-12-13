@@ -2195,5 +2195,2054 @@
         ]
       }
     ]
+  },
+  {
+    "id": "a2-11",
+    "level": "A2",
+    "theme": "a2-health",
+    "title_nl": "Een week thuis",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Pieter wordt vandaag wakker met veel hoofdpijn.",
+        "tokens": [
+          { "t": "Pieter", "kind": "name" },
+          { "t": "wordt", "kind": "word", "word_id": "verb-worden" },
+          { "t": "vandaag", "kind": "function" },
+          { "t": "wakker", "kind": "word", "word_id": "adj-wakker" },
+          { "t": "met", "kind": "function" },
+          { "t": "veel", "kind": "function" },
+          { "t": "hoofdpijn", "kind": "word", "word_id": "noun-hoofdpijn" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Hij heeft ook koorts en hij is erg moe.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "ook", "kind": "function" },
+          { "t": "koorts", "kind": "word", "word_id": "noun-koorts" },
+          { "t": "en", "kind": "function" },
+          { "t": "hij", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "erg", "kind": "function" },
+          { "t": "moe", "kind": "word", "word_id": "adj-moe" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "Hij heeft pijn in zijn keel.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "pijn", "kind": "word", "word_id": "noun-pijn" },
+          { "t": "in", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "keel", "kind": "word", "word_id": "noun-keel" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "Hij kan niet werken en blijft thuis.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "kan", "kind": "function" },
+          { "t": "niet", "kind": "function" },
+          { "t": "werken", "kind": "word", "word_id": "verb-werken" },
+          { "t": "en", "kind": "function" },
+          { "t": "blijft", "kind": "word", "word_id": "verb-thuisblijven" },
+          { "t": "thuis", "kind": "function" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "Hij belt zijn baas en de huisarts.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "belt", "kind": "word", "word_id": "verb-bellen" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "baas", "kind": "word", "word_id": "noun-baas" },
+          { "t": "en", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "huisarts", "kind": "word", "word_id": "noun-huisarts" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "De huisarts heeft om twee uur tijd.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "huisarts", "kind": "word", "word_id": "noun-huisarts" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "om", "kind": "function" },
+          { "t": "twee", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "tijd", "kind": "word", "word_id": "noun-tijd" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Zijn vrouw brengt hem met de auto.",
+        "tokens": [
+          { "t": "Zijn", "kind": "function" },
+          { "t": "vrouw", "kind": "word", "word_id": "noun-vrouw" },
+          { "t": "brengt", "kind": "word", "word_id": "verb-brengen" },
+          { "t": "hem", "kind": "function" },
+          { "t": "met", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "auto", "kind": "word", "word_id": "noun-auto" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Hij wacht tien minuten bij de deur.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "wacht", "kind": "word", "word_id": "verb-wachten" },
+          { "t": "tien", "kind": "function" },
+          { "t": "minuten", "kind": "word", "word_id": "noun-minuut" },
+          { "t": "bij", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "deur", "kind": "word", "word_id": "noun-deur" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "De arts kijkt in zijn keel en in zijn mond.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "arts", "kind": "word", "word_id": "noun-arts" },
+          { "t": "kijkt", "kind": "word", "word_id": "verb-kijken" },
+          { "t": "in", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "keel", "kind": "word", "word_id": "noun-keel" },
+          { "t": "en", "kind": "function" },
+          { "t": "in", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "mond", "kind": "word", "word_id": "noun-mond" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Het is een griep, zegt de arts.",
+        "tokens": [
+          { "t": "Het", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "griep", "kind": "word", "word_id": "noun-griep" },
+          { "t": "zegt", "kind": "word", "word_id": "verb-zeggen" },
+          { "t": "de", "kind": "function" },
+          { "t": "arts", "kind": "word", "word_id": "noun-arts" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Pieter moet veel water drinken en veel rusten.",
+        "tokens": [
+          { "t": "Pieter", "kind": "name" },
+          { "t": "moet", "kind": "function" },
+          { "t": "veel", "kind": "function" },
+          { "t": "water", "kind": "word", "word_id": "noun-water" },
+          { "t": "drinken", "kind": "word", "word_id": "verb-drinken" },
+          { "t": "en", "kind": "function" },
+          { "t": "veel", "kind": "function" },
+          { "t": "rusten", "kind": "word", "word_id": "verb-rusten" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "Hij hoeft een week niet te werken.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "hoeft", "kind": "word", "word_id": "verb-hoeven" },
+          { "t": "een", "kind": "function" },
+          { "t": "week", "kind": "word", "word_id": "noun-week" },
+          { "t": "niet", "kind": "function" },
+          { "t": "te", "kind": "function" },
+          { "t": "werken", "kind": "word", "word_id": "verb-werken" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Thuis slaapt hij veel en eet hij soep.",
+        "tokens": [
+          { "t": "Thuis", "kind": "function" },
+          { "t": "slaapt", "kind": "word", "word_id": "verb-slapen" },
+          { "t": "hij", "kind": "function" },
+          { "t": "veel", "kind": "function" },
+          { "t": "en", "kind": "function" },
+          { "t": "eet", "kind": "word", "word_id": "verb-eten" },
+          { "t": "hij", "kind": "function" },
+          { "t": "soep", "kind": "word", "word_id": "noun-soep" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "Na een week is hij gezond en gaat hij naar zijn werk.",
+        "tokens": [
+          { "t": "Na", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "week", "kind": "word", "word_id": "noun-week" },
+          { "t": "is", "kind": "function" },
+          { "t": "hij", "kind": "function" },
+          { "t": "gezond", "kind": "word", "word_id": "adj-gezond" },
+          { "t": "en", "kind": "function" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "hij", "kind": "function" },
+          { "t": "naar", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "werk", "kind": "word", "word_id": "noun-werk" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-12",
+    "level": "A2",
+    "theme": "a2-clothes",
+    "title_nl": "Kleren voor de winter",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Het wordt koud en Fatima gaat met haar zoon naar de winkel.",
+        "tokens": [
+          { "t": "Het", "kind": "function" },
+          { "t": "wordt", "kind": "word", "word_id": "verb-worden" },
+          { "t": "koud", "kind": "word", "word_id": "adj-koud" },
+          { "t": "en", "kind": "function" },
+          { "t": "Fatima", "kind": "name" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "met", "kind": "function" },
+          { "t": "haar", "kind": "function" },
+          { "t": "zoon", "kind": "word", "word_id": "noun-zoon" },
+          { "t": "naar", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "winkel", "kind": "word", "word_id": "noun-winkel" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Zijn jas is te klein.",
+        "tokens": [
+          { "t": "Zijn", "kind": "function" },
+          { "t": "jas", "kind": "word", "word_id": "noun-jas" },
+          { "t": "is", "kind": "function" },
+          { "t": "te", "kind": "function" },
+          { "t": "klein", "kind": "word", "word_id": "adj-klein" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "Ze zoeken ook een muts, een sjaal en handschoenen.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "zoeken", "kind": "word", "word_id": "verb-zoeken" },
+          { "t": "ook", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "muts", "kind": "word", "word_id": "noun-muts" },
+          { "t": "een", "kind": "function" },
+          { "t": "sjaal", "kind": "word", "word_id": "noun-sjaal" },
+          { "t": "en", "kind": "function" },
+          { "t": "handschoenen", "kind": "word", "word_id": "noun-handschoen" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "De verkoper helpt hen.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "verkoper", "kind": "word", "word_id": "noun-verkoper" },
+          { "t": "helpt", "kind": "word", "word_id": "verb-helpen" },
+          { "t": "hen", "kind": "function" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "De jas is blauw en past goed.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "jas", "kind": "word", "word_id": "noun-jas" },
+          { "t": "is", "kind": "function" },
+          { "t": "blauw", "kind": "word", "word_id": "adj-blauw" },
+          { "t": "en", "kind": "function" },
+          { "t": "past", "kind": "word", "word_id": "verb-passen" },
+          { "t": "goed", "kind": "word", "word_id": "adj-goed" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Hij is warm en niet duur.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "warm", "kind": "word", "word_id": "adj-warm" },
+          { "t": "en", "kind": "function" },
+          { "t": "niet", "kind": "function" },
+          { "t": "duur", "kind": "word", "word_id": "adj-duur" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Dan kijkt de jongen naar de sjaal.",
+        "tokens": [
+          { "t": "Dan", "kind": "function" },
+          { "t": "kijkt", "kind": "word", "word_id": "verb-kijken" },
+          { "t": "de", "kind": "function" },
+          { "t": "jongen", "kind": "word", "word_id": "noun-jongen" },
+          { "t": "naar", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "sjaal", "kind": "word", "word_id": "noun-sjaal" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Hij vindt de rode sjaal mooi.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "vindt", "kind": "word", "word_id": "verb-vinden" },
+          { "t": "de", "kind": "function" },
+          { "t": "rode", "kind": "word", "word_id": "adj-rood" },
+          { "t": "sjaal", "kind": "word", "word_id": "noun-sjaal" },
+          { "t": "mooi", "kind": "word", "word_id": "adj-mooi" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "De muts is van wol en ook rood.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "muts", "kind": "word", "word_id": "noun-muts" },
+          { "t": "is", "kind": "function" },
+          { "t": "van", "kind": "function" },
+          { "t": "wol", "kind": "word", "word_id": "noun-wol" },
+          { "t": "en", "kind": "function" },
+          { "t": "ook", "kind": "function" },
+          { "t": "rood", "kind": "word", "word_id": "adj-rood" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "De handschoenen zijn zwart en kosten tien euro.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "handschoenen", "kind": "word", "word_id": "noun-handschoen" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "zwart", "kind": "word", "word_id": "adj-zwart" },
+          { "t": "en", "kind": "function" },
+          { "t": "kosten", "kind": "word", "word_id": "verb-kosten" },
+          { "t": "tien", "kind": "function" },
+          { "t": "euro", "kind": "word", "word_id": "noun-euro" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Fatima betaalt aan de kassa.",
+        "tokens": [
+          { "t": "Fatima", "kind": "name" },
+          { "t": "betaalt", "kind": "word", "word_id": "verb-betalen" },
+          { "t": "aan", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "kassa", "kind": "word", "word_id": "noun-kassa" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "De verkoper geeft haar de bon.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "verkoper", "kind": "word", "word_id": "noun-verkoper" },
+          { "t": "geeft", "kind": "word", "word_id": "verb-geven" },
+          { "t": "haar", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "bon", "kind": "word", "word_id": "noun-bon" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Buiten regent het niet, maar het is erg koud.",
+        "tokens": [
+          { "t": "Buiten", "kind": "function" },
+          { "t": "regent", "kind": "word", "word_id": "verb-regenen" },
+          { "t": "het", "kind": "function" },
+          { "t": "niet", "kind": "function" },
+          { "t": "maar", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "erg", "kind": "function" },
+          { "t": "koud", "kind": "word", "word_id": "adj-koud" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "De jongen gaat met zijn nieuwe muts en sjaal naar huis.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "jongen", "kind": "word", "word_id": "noun-jongen" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "met", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "nieuwe", "kind": "word", "word_id": "adj-nieuw" },
+          { "t": "muts", "kind": "word", "word_id": "noun-muts" },
+          { "t": "en", "kind": "function" },
+          { "t": "sjaal", "kind": "word", "word_id": "noun-sjaal" },
+          { "t": "naar", "kind": "function" },
+          { "t": "huis", "kind": "word", "word_id": "noun-huis" }
+        ]
+      },
+      {
+        "n": 15,
+        "nl": "Nu heeft hij het niet koud.",
+        "tokens": [
+          { "t": "Nu", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "hij", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "niet", "kind": "function" },
+          { "t": "koud", "kind": "word", "word_id": "adj-koud" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-13",
+    "level": "A2",
+    "theme": "a2-feelings",
+    "title_nl": "Een verrassing",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Lisa woont al een maand alleen in de stad.",
+        "tokens": [
+          { "t": "Lisa", "kind": "name" },
+          { "t": "woont", "kind": "word", "word_id": "verb-wonen" },
+          { "t": "al", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "maand", "kind": "word", "word_id": "noun-maand" },
+          { "t": "alleen", "kind": "word", "word_id": "adj-alleen" },
+          { "t": "in", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "stad", "kind": "word", "word_id": "noun-stad" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Ze is soms eenzaam en erg verdrietig.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "soms", "kind": "function" },
+          { "t": "eenzaam", "kind": "word", "word_id": "adj-eenzaam" },
+          { "t": "en", "kind": "function" },
+          { "t": "erg", "kind": "function" },
+          { "t": "verdrietig", "kind": "word", "word_id": "adj-verdrietig" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "Haar familie woont in een ander land.",
+        "tokens": [
+          { "t": "Haar", "kind": "function" },
+          { "t": "familie", "kind": "word", "word_id": "noun-familie" },
+          { "t": "woont", "kind": "word", "word_id": "verb-wonen" },
+          { "t": "in", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "ander", "kind": "word", "word_id": "adj-ander" },
+          { "t": "land", "kind": "word", "word_id": "noun-land" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "Vandaag is het haar verjaardag, maar ze heeft geen plan.",
+        "tokens": [
+          { "t": "Vandaag", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "haar", "kind": "function" },
+          { "t": "verjaardag", "kind": "word", "word_id": "noun-verjaardag" },
+          { "t": "maar", "kind": "function" },
+          { "t": "ze", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "geen", "kind": "function" },
+          { "t": "plan", "kind": "word", "word_id": "noun-plan" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "Om vier uur hoort ze de bel.",
+        "tokens": [
+          { "t": "Om", "kind": "function" },
+          { "t": "vier", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "hoort", "kind": "word", "word_id": "verb-horen" },
+          { "t": "ze", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "bel", "kind": "word", "word_id": "noun-bel" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Ze opent de deur.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "opent", "kind": "word", "word_id": "verb-openen" },
+          { "t": "de", "kind": "function" },
+          { "t": "deur", "kind": "word", "word_id": "noun-deur" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Daar staan twee buren met een grote taart.",
+        "tokens": [
+          { "t": "Daar", "kind": "function" },
+          { "t": "staan", "kind": "word", "word_id": "verb-staan" },
+          { "t": "twee", "kind": "function" },
+          { "t": "buren", "kind": "word", "word_id": "noun-buur" },
+          { "t": "met", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "grote", "kind": "word", "word_id": "adj-groot" },
+          { "t": "taart", "kind": "word", "word_id": "noun-taart" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Lisa is verbaasd en weet niet wat ze moet zeggen.",
+        "tokens": [
+          { "t": "Lisa", "kind": "name" },
+          { "t": "is", "kind": "function" },
+          { "t": "verbaasd", "kind": "word", "word_id": "adj-verbaasd" },
+          { "t": "en", "kind": "function" },
+          { "t": "weet", "kind": "word", "word_id": "verb-weten" },
+          { "t": "niet", "kind": "function" },
+          { "t": "wat", "kind": "function" },
+          { "t": "ze", "kind": "function" },
+          { "t": "moet", "kind": "function" },
+          { "t": "zeggen", "kind": "word", "word_id": "verb-zeggen" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "De buren zingen een lied voor haar.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "buren", "kind": "word", "word_id": "noun-buur" },
+          { "t": "zingen", "kind": "word", "word_id": "verb-zingen" },
+          { "t": "een", "kind": "function" },
+          { "t": "lied", "kind": "word", "word_id": "noun-lied" },
+          { "t": "voor", "kind": "function" },
+          { "t": "haar", "kind": "function" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Ze huilt, maar ze is gelukkig.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "huilt", "kind": "word", "word_id": "verb-huilen" },
+          { "t": "maar", "kind": "function" },
+          { "t": "ze", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "gelukkig", "kind": "word", "word_id": "adj-gelukkig" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Dan komt er nog een vriendin met bloemen.",
+        "tokens": [
+          { "t": "Dan", "kind": "function" },
+          { "t": "komt", "kind": "word", "word_id": "verb-komen" },
+          { "t": "er", "kind": "function" },
+          { "t": "nog", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "vriendin", "kind": "word", "word_id": "noun-vriendin" },
+          { "t": "met", "kind": "function" },
+          { "t": "bloemen", "kind": "word", "word_id": "noun-bloem" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "Ze drinken koffie en eten taart.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "drinken", "kind": "word", "word_id": "verb-drinken" },
+          { "t": "koffie", "kind": "word", "word_id": "noun-koffie" },
+          { "t": "en", "kind": "function" },
+          { "t": "eten", "kind": "word", "word_id": "verb-eten" },
+          { "t": "taart", "kind": "word", "word_id": "noun-taart" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Lisa is niet meer eenzaam.",
+        "tokens": [
+          { "t": "Lisa", "kind": "name" },
+          { "t": "is", "kind": "function" },
+          { "t": "niet", "kind": "function" },
+          { "t": "meer", "kind": "function" },
+          { "t": "eenzaam", "kind": "word", "word_id": "adj-eenzaam" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "Ze bedankt de buren en de vriendin.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "bedankt", "kind": "word", "word_id": "verb-bedanken" },
+          { "t": "de", "kind": "function" },
+          { "t": "buren", "kind": "word", "word_id": "noun-buur" },
+          { "t": "en", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "vriendin", "kind": "word", "word_id": "noun-vriendin" }
+        ]
+      },
+      {
+        "n": 15,
+        "nl": "Dit is een mooie verjaardag.",
+        "tokens": [
+          { "t": "Dit", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "mooie", "kind": "word", "word_id": "adj-mooi" },
+          { "t": "verjaardag", "kind": "word", "word_id": "noun-verjaardag" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-14",
+    "level": "A2",
+    "theme": "a2-describing",
+    "title_nl": "Mijn opa",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Mijn opa is een lange man.",
+        "tokens": [
+          { "t": "Mijn", "kind": "function" },
+          { "t": "opa", "kind": "word", "word_id": "noun-opa" },
+          { "t": "is", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "lange", "kind": "word", "word_id": "adj-lang" },
+          { "t": "man", "kind": "word", "word_id": "noun-man" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Hij is tachtig jaar oud.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "tachtig", "kind": "function" },
+          { "t": "jaar", "kind": "word", "word_id": "noun-jaar" },
+          { "t": "oud", "kind": "word", "word_id": "adj-oud" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "Hij heeft grijs haar en een witte baard.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "grijs", "kind": "word", "word_id": "adj-grijs" },
+          { "t": "haar", "kind": "function" },
+          { "t": "en", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "witte", "kind": "word", "word_id": "adj-wit" },
+          { "t": "baard", "kind": "word", "word_id": "noun-baard" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "Zijn ogen zijn blauw en hij heeft een bril.",
+        "tokens": [
+          { "t": "Zijn", "kind": "function" },
+          { "t": "ogen", "kind": "word", "word_id": "noun-oog" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "blauw", "kind": "word", "word_id": "adj-blauw" },
+          { "t": "en", "kind": "function" },
+          { "t": "hij", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "bril", "kind": "word", "word_id": "noun-bril" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "Mijn opa is erg vriendelijk en grappig.",
+        "tokens": [
+          { "t": "Mijn", "kind": "function" },
+          { "t": "opa", "kind": "word", "word_id": "noun-opa" },
+          { "t": "is", "kind": "function" },
+          { "t": "erg", "kind": "function" },
+          { "t": "vriendelijk", "kind": "word", "word_id": "adj-vriendelijk" },
+          { "t": "en", "kind": "function" },
+          { "t": "grappig", "kind": "word", "word_id": "adj-grappig" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Hij vertelt veel verhalen over zijn jeugd.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "vertelt", "kind": "word", "word_id": "verb-vertellen" },
+          { "t": "veel", "kind": "function" },
+          { "t": "verhalen", "kind": "word", "word_id": "noun-verhaal" },
+          { "t": "over", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "jeugd", "kind": "word", "word_id": "noun-jeugd" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Zijn huis is klein, maar gezellig.",
+        "tokens": [
+          { "t": "Zijn", "kind": "function" },
+          { "t": "huis", "kind": "word", "word_id": "noun-huis" },
+          { "t": "is", "kind": "function" },
+          { "t": "klein", "kind": "word", "word_id": "adj-klein" },
+          { "t": "maar", "kind": "function" },
+          { "t": "gezellig", "kind": "word", "word_id": "adj-gezellig" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Er is een grote tuin met veel bloemen.",
+        "tokens": [
+          { "t": "Er", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "grote", "kind": "word", "word_id": "adj-groot" },
+          { "t": "tuin", "kind": "word", "word_id": "noun-tuin" },
+          { "t": "met", "kind": "function" },
+          { "t": "veel", "kind": "function" },
+          { "t": "bloemen", "kind": "word", "word_id": "noun-bloem" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "Mijn opa loopt langzaam, want hij is niet jong.",
+        "tokens": [
+          { "t": "Mijn", "kind": "function" },
+          { "t": "opa", "kind": "word", "word_id": "noun-opa" },
+          { "t": "loopt", "kind": "word", "word_id": "verb-lopen" },
+          { "t": "langzaam", "kind": "word", "word_id": "adj-langzaam" },
+          { "t": "want", "kind": "function" },
+          { "t": "hij", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "niet", "kind": "function" },
+          { "t": "jong", "kind": "word", "word_id": "adj-jong" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Hij is soms moe, maar altijd lief.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "soms", "kind": "function" },
+          { "t": "moe", "kind": "word", "word_id": "adj-moe" },
+          { "t": "maar", "kind": "function" },
+          { "t": "altijd", "kind": "function" },
+          { "t": "lief", "kind": "word", "word_id": "adj-lief" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Ik bezoek hem elke zondag.",
+        "tokens": [
+          { "t": "Ik", "kind": "function" },
+          { "t": "bezoek", "kind": "word", "word_id": "verb-bezoeken" },
+          { "t": "hem", "kind": "function" },
+          { "t": "elke", "kind": "function" },
+          { "t": "zondag", "kind": "word", "word_id": "noun-zondag" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "We drinken thee en eten koekjes.",
+        "tokens": [
+          { "t": "We", "kind": "function" },
+          { "t": "drinken", "kind": "word", "word_id": "verb-drinken" },
+          { "t": "thee", "kind": "word", "word_id": "noun-thee" },
+          { "t": "en", "kind": "function" },
+          { "t": "eten", "kind": "word", "word_id": "verb-eten" },
+          { "t": "koekjes", "kind": "word", "word_id": "noun-koekje" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Hij is geen rijke man, maar hij is gelukkig.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "geen", "kind": "function" },
+          { "t": "rijke", "kind": "word", "word_id": "adj-rijk" },
+          { "t": "man", "kind": "word", "word_id": "noun-man" },
+          { "t": "maar", "kind": "function" },
+          { "t": "hij", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "gelukkig", "kind": "word", "word_id": "adj-gelukkig" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "Ik vind mijn opa heel leuk.",
+        "tokens": [
+          { "t": "Ik", "kind": "function" },
+          { "t": "vind", "kind": "word", "word_id": "verb-vinden" },
+          { "t": "mijn", "kind": "function" },
+          { "t": "opa", "kind": "word", "word_id": "noun-opa" },
+          { "t": "heel", "kind": "function" },
+          { "t": "leuk", "kind": "word", "word_id": "adj-leuk" }
+        ]
+      },
+      {
+        "n": 15,
+        "nl": "Ik hoop dat ik ook zo gelukkig ben als hij.",
+        "tokens": [
+          { "t": "Ik", "kind": "function" },
+          { "t": "hoop", "kind": "word", "word_id": "verb-hopen" },
+          { "t": "dat", "kind": "function" },
+          { "t": "ik", "kind": "function" },
+          { "t": "ook", "kind": "function" },
+          { "t": "zo", "kind": "function" },
+          { "t": "gelukkig", "kind": "word", "word_id": "adj-gelukkig" },
+          { "t": "ben", "kind": "function" },
+          { "t": "als", "kind": "function" },
+          { "t": "hij", "kind": "function" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-15",
+    "level": "A2",
+    "theme": "a2-communication",
+    "title_nl": "Een bericht",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Noor is niet thuis en wil haar vriendin bellen.",
+        "tokens": [
+          { "t": "Noor", "kind": "name" },
+          { "t": "is", "kind": "function" },
+          { "t": "niet", "kind": "function" },
+          { "t": "thuis", "kind": "function" },
+          { "t": "en", "kind": "function" },
+          { "t": "wil", "kind": "function" },
+          { "t": "haar", "kind": "function" },
+          { "t": "vriendin", "kind": "word", "word_id": "noun-vriendin" },
+          { "t": "bellen", "kind": "word", "word_id": "verb-bellen" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Maar haar telefoon is kapot.",
+        "tokens": [
+          { "t": "Maar", "kind": "function" },
+          { "t": "haar", "kind": "function" },
+          { "t": "telefoon", "kind": "word", "word_id": "noun-telefoon" },
+          { "t": "is", "kind": "function" },
+          { "t": "kapot", "kind": "word", "word_id": "adj-kapot" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "Dus gebruikt ze de computer en schrijft een bericht.",
+        "tokens": [
+          { "t": "Dus", "kind": "function" },
+          { "t": "gebruikt", "kind": "word", "word_id": "verb-gebruiken" },
+          { "t": "ze", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "computer", "kind": "word", "word_id": "noun-computer" },
+          { "t": "en", "kind": "function" },
+          { "t": "schrijft", "kind": "word", "word_id": "verb-schrijven" },
+          { "t": "een", "kind": "function" },
+          { "t": "bericht", "kind": "word", "word_id": "noun-bericht" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "Ze vraagt of haar vriendin morgen tijd heeft.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "vraagt", "kind": "word", "word_id": "verb-vragen" },
+          { "t": "of", "kind": "function" },
+          { "t": "haar", "kind": "function" },
+          { "t": "vriendin", "kind": "word", "word_id": "noun-vriendin" },
+          { "t": "morgen", "kind": "function" },
+          { "t": "tijd", "kind": "word", "word_id": "noun-tijd" },
+          { "t": "heeft", "kind": "function" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "Haar vriendin antwoordt snel.",
+        "tokens": [
+          { "t": "Haar", "kind": "function" },
+          { "t": "vriendin", "kind": "word", "word_id": "noun-vriendin" },
+          { "t": "antwoordt", "kind": "word", "word_id": "verb-antwoorden" },
+          { "t": "snel", "kind": "word", "word_id": "adj-snel" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Ze heeft morgen geen tijd, want ze moet werken.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "morgen", "kind": "function" },
+          { "t": "geen", "kind": "function" },
+          { "t": "tijd", "kind": "word", "word_id": "noun-tijd" },
+          { "t": "want", "kind": "function" },
+          { "t": "ze", "kind": "function" },
+          { "t": "moet", "kind": "function" },
+          { "t": "werken", "kind": "word", "word_id": "verb-werken" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Ze heeft wel tijd op zaterdag.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "wel", "kind": "function" },
+          { "t": "tijd", "kind": "word", "word_id": "noun-tijd" },
+          { "t": "op", "kind": "function" },
+          { "t": "zaterdag", "kind": "word", "word_id": "noun-zaterdag" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Noor stuurt een nieuw bericht met haar adres.",
+        "tokens": [
+          { "t": "Noor", "kind": "name" },
+          { "t": "stuurt", "kind": "word", "word_id": "verb-sturen" },
+          { "t": "een", "kind": "function" },
+          { "t": "nieuw", "kind": "word", "word_id": "adj-nieuw" },
+          { "t": "bericht", "kind": "word", "word_id": "noun-bericht" },
+          { "t": "met", "kind": "function" },
+          { "t": "haar", "kind": "function" },
+          { "t": "adres", "kind": "word", "word_id": "noun-adres" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "De vriendin bedankt haar en stuurt een foto.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "vriendin", "kind": "word", "word_id": "noun-vriendin" },
+          { "t": "bedankt", "kind": "word", "word_id": "verb-bedanken" },
+          { "t": "haar", "kind": "function" },
+          { "t": "en", "kind": "function" },
+          { "t": "stuurt", "kind": "word", "word_id": "verb-sturen" },
+          { "t": "een", "kind": "function" },
+          { "t": "foto", "kind": "word", "word_id": "noun-foto" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Op de foto zie je een grote taart.",
+        "tokens": [
+          { "t": "Op", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "foto", "kind": "word", "word_id": "noun-foto" },
+          { "t": "zie", "kind": "word", "word_id": "verb-zien" },
+          { "t": "je", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "grote", "kind": "word", "word_id": "adj-groot" },
+          { "t": "taart", "kind": "word", "word_id": "noun-taart" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Die taart is voor Noor.",
+        "tokens": [
+          { "t": "Die", "kind": "function" },
+          { "t": "taart", "kind": "word", "word_id": "noun-taart" },
+          { "t": "is", "kind": "function" },
+          { "t": "voor", "kind": "function" },
+          { "t": "Noor", "kind": "name" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "Noor lacht en is gelukkig.",
+        "tokens": [
+          { "t": "Noor", "kind": "name" },
+          { "t": "lacht", "kind": "word", "word_id": "verb-lachen" },
+          { "t": "en", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "gelukkig", "kind": "word", "word_id": "adj-gelukkig" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Op zaterdag komt haar vriendin met de trein.",
+        "tokens": [
+          { "t": "Op", "kind": "function" },
+          { "t": "zaterdag", "kind": "word", "word_id": "noun-zaterdag" },
+          { "t": "komt", "kind": "word", "word_id": "verb-komen" },
+          { "t": "haar", "kind": "function" },
+          { "t": "vriendin", "kind": "word", "word_id": "noun-vriendin" },
+          { "t": "met", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "trein", "kind": "word", "word_id": "noun-trein" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "Ze praten en luisteren naar muziek.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "praten", "kind": "word", "word_id": "verb-praten" },
+          { "t": "en", "kind": "function" },
+          { "t": "luisteren", "kind": "word", "word_id": "verb-luisteren" },
+          { "t": "naar", "kind": "function" },
+          { "t": "muziek", "kind": "word", "word_id": "noun-muziek" }
+        ]
+      },
+      {
+        "n": 15,
+        "nl": "Noor vindt praten heel leuk.",
+        "tokens": [
+          { "t": "Noor", "kind": "name" },
+          { "t": "vindt", "kind": "word", "word_id": "verb-vinden" },
+          { "t": "praten", "kind": "word", "word_id": "verb-praten" },
+          { "t": "heel", "kind": "function" },
+          { "t": "leuk", "kind": "word", "word_id": "adj-leuk" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-16",
+    "level": "A2",
+    "theme": "a2-daily-verbs",
+    "title_nl": "Een gewone ochtend",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Ahmed staat om zeven uur op.",
+        "tokens": [
+          { "t": "Ahmed", "kind": "name" },
+          { "t": "staat", "kind": "word", "word_id": "verb-opstaan" },
+          { "t": "om", "kind": "function" },
+          { "t": "zeven", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "op", "kind": "function" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Hij gaat naar de badkamer en doucht.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "naar", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "badkamer", "kind": "word", "word_id": "noun-badkamer" },
+          { "t": "en", "kind": "function" },
+          { "t": "doucht", "kind": "word", "word_id": "verb-douchen" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "Hij poetst zijn tanden en wast zijn gezicht.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "poetst", "kind": "word", "word_id": "verb-poetsen" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "tanden", "kind": "word", "word_id": "noun-tand" },
+          { "t": "en", "kind": "function" },
+          { "t": "wast", "kind": "word", "word_id": "verb-wassen" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "gezicht", "kind": "word", "word_id": "noun-gezicht" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "In de keuken ontbijt hij.",
+        "tokens": [
+          { "t": "In", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "keuken", "kind": "word", "word_id": "noun-keuken" },
+          { "t": "ontbijt", "kind": "word", "word_id": "verb-ontbijten" },
+          { "t": "hij", "kind": "function" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "Hij eet twee boterhammen met kaas en drinkt koffie.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "eet", "kind": "word", "word_id": "verb-eten" },
+          { "t": "twee", "kind": "function" },
+          { "t": "boterhammen", "kind": "word", "word_id": "noun-boterham" },
+          { "t": "met", "kind": "function" },
+          { "t": "kaas", "kind": "word", "word_id": "noun-kaas" },
+          { "t": "en", "kind": "function" },
+          { "t": "drinkt", "kind": "word", "word_id": "verb-drinken" },
+          { "t": "koffie", "kind": "word", "word_id": "noun-koffie" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Zijn vrouw drinkt thee en leest de krant.",
+        "tokens": [
+          { "t": "Zijn", "kind": "function" },
+          { "t": "vrouw", "kind": "word", "word_id": "noun-vrouw" },
+          { "t": "drinkt", "kind": "word", "word_id": "verb-drinken" },
+          { "t": "thee", "kind": "word", "word_id": "noun-thee" },
+          { "t": "en", "kind": "function" },
+          { "t": "leest", "kind": "word", "word_id": "verb-lezen" },
+          { "t": "de", "kind": "function" },
+          { "t": "krant", "kind": "word", "word_id": "noun-krant" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Om acht uur pakt Ahmed zijn jas en zijn sleutel.",
+        "tokens": [
+          { "t": "Om", "kind": "function" },
+          { "t": "acht", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "pakt", "kind": "word", "word_id": "verb-pakken" },
+          { "t": "Ahmed", "kind": "name" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "jas", "kind": "word", "word_id": "noun-jas" },
+          { "t": "en", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "sleutel", "kind": "word", "word_id": "noun-sleutel" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Hij sluit de deur en gaat naar de bus.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "sluit", "kind": "word", "word_id": "verb-sluiten" },
+          { "t": "de", "kind": "function" },
+          { "t": "deur", "kind": "word", "word_id": "noun-deur" },
+          { "t": "en", "kind": "function" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "naar", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "bus", "kind": "word", "word_id": "noun-bus" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "In de bus kijkt hij naar zijn telefoon.",
+        "tokens": [
+          { "t": "In", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "bus", "kind": "word", "word_id": "noun-bus" },
+          { "t": "kijkt", "kind": "word", "word_id": "verb-kijken" },
+          { "t": "hij", "kind": "function" },
+          { "t": "naar", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "telefoon", "kind": "word", "word_id": "noun-telefoon" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Op zijn werk begint hij om negen uur.",
+        "tokens": [
+          { "t": "Op", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "werk", "kind": "word", "word_id": "noun-werk" },
+          { "t": "begint", "kind": "word", "word_id": "verb-beginnen" },
+          { "t": "hij", "kind": "function" },
+          { "t": "om", "kind": "function" },
+          { "t": "negen", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Hij werkt, belt en schrijft veel.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "werkt", "kind": "word", "word_id": "verb-werken" },
+          { "t": "belt", "kind": "word", "word_id": "verb-bellen" },
+          { "t": "en", "kind": "function" },
+          { "t": "schrijft", "kind": "word", "word_id": "verb-schrijven" },
+          { "t": "veel", "kind": "function" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "Om twaalf uur heeft hij pauze en eet hij een broodje.",
+        "tokens": [
+          { "t": "Om", "kind": "function" },
+          { "t": "twaalf", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "hij", "kind": "function" },
+          { "t": "pauze", "kind": "word", "word_id": "noun-pauze" },
+          { "t": "en", "kind": "function" },
+          { "t": "eet", "kind": "word", "word_id": "verb-eten" },
+          { "t": "hij", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "broodje", "kind": "word", "word_id": "noun-broodje" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Om zes uur gaat hij naar huis.",
+        "tokens": [
+          { "t": "Om", "kind": "function" },
+          { "t": "zes", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "hij", "kind": "function" },
+          { "t": "naar", "kind": "function" },
+          { "t": "huis", "kind": "word", "word_id": "noun-huis" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "Thuis helpt hij zijn vrouw in de keuken.",
+        "tokens": [
+          { "t": "Thuis", "kind": "function" },
+          { "t": "helpt", "kind": "word", "word_id": "verb-helpen" },
+          { "t": "hij", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "vrouw", "kind": "word", "word_id": "noun-vrouw" },
+          { "t": "in", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "keuken", "kind": "word", "word_id": "noun-keuken" }
+        ]
+      },
+      {
+        "n": 15,
+        "nl": "Na de maaltijd kijken ze televisie.",
+        "tokens": [
+          { "t": "Na", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "maaltijd", "kind": "word", "word_id": "noun-maaltijd" },
+          { "t": "kijken", "kind": "word", "word_id": "verb-kijken" },
+          { "t": "ze", "kind": "function" },
+          { "t": "televisie", "kind": "word", "word_id": "noun-televisie" }
+        ]
+      },
+      {
+        "n": 16,
+        "nl": "Om tien uur gaan ze slapen.",
+        "tokens": [
+          { "t": "Om", "kind": "function" },
+          { "t": "tien", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "gaan", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "ze", "kind": "function" },
+          { "t": "slapen", "kind": "word", "word_id": "verb-slapen" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-17",
+    "level": "A2",
+    "theme": "a1-school-work",
+    "title_nl": "De cursus",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Yusuf zit in de klas met twaalf mensen.",
+        "tokens": [
+          { "t": "Yusuf", "kind": "name" },
+          { "t": "zit", "kind": "word", "word_id": "verb-zitten" },
+          { "t": "in", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "klas", "kind": "word", "word_id": "noun-klas" },
+          { "t": "met", "kind": "function" },
+          { "t": "twaalf", "kind": "function" },
+          { "t": "mensen", "kind": "word", "word_id": "noun-mens" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Dit is een nieuwe cursus.",
+        "tokens": [
+          { "t": "Dit", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "nieuwe", "kind": "word", "word_id": "adj-nieuw" },
+          { "t": "cursus", "kind": "word", "word_id": "noun-cursus" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "De leraar heet Ingrid.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "leraar", "kind": "word", "word_id": "noun-leraar" },
+          { "t": "heet", "kind": "word", "word_id": "verb-heten" },
+          { "t": "Ingrid", "kind": "name" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "Ze geeft elke leerling een schrift en een pen.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "geeft", "kind": "word", "word_id": "verb-geven" },
+          { "t": "elke", "kind": "function" },
+          { "t": "leerling", "kind": "word", "word_id": "noun-leerling" },
+          { "t": "een", "kind": "function" },
+          { "t": "schrift", "kind": "word", "word_id": "noun-schrift" },
+          { "t": "en", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "pen", "kind": "word", "word_id": "noun-pen" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "Yusuf leest de zin en luistert goed.",
+        "tokens": [
+          { "t": "Yusuf", "kind": "name" },
+          { "t": "leest", "kind": "word", "word_id": "verb-lezen" },
+          { "t": "de", "kind": "function" },
+          { "t": "zin", "kind": "word", "word_id": "noun-zin" },
+          { "t": "en", "kind": "function" },
+          { "t": "luistert", "kind": "word", "word_id": "verb-luisteren" },
+          { "t": "goed", "kind": "word", "word_id": "adj-goed" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Hij zoekt het woord in zijn woordenboek.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "zoekt", "kind": "word", "word_id": "verb-zoeken" },
+          { "t": "het", "kind": "function" },
+          { "t": "woord", "kind": "word", "word_id": "noun-woord" },
+          { "t": "in", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "woordenboek", "kind": "word", "word_id": "noun-woordenboek" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Ingrid legt het woord uit.",
+        "tokens": [
+          { "t": "Ingrid", "kind": "name" },
+          { "t": "legt", "kind": "word", "word_id": "verb-uitleggen" },
+          { "t": "het", "kind": "function" },
+          { "t": "woord", "kind": "word", "word_id": "noun-woord" },
+          { "t": "uit", "kind": "function" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Dan werken ze samen in kleine groepen.",
+        "tokens": [
+          { "t": "Dan", "kind": "function" },
+          { "t": "werken", "kind": "word", "word_id": "verb-samenwerken" },
+          { "t": "ze", "kind": "function" },
+          { "t": "samen", "kind": "function" },
+          { "t": "in", "kind": "function" },
+          { "t": "kleine", "kind": "word", "word_id": "adj-klein" },
+          { "t": "groepen", "kind": "word", "word_id": "noun-groep" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "Yusuf praat met een jonge vrouw.",
+        "tokens": [
+          { "t": "Yusuf", "kind": "name" },
+          { "t": "praat", "kind": "word", "word_id": "verb-praten" },
+          { "t": "met", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "jonge", "kind": "word", "word_id": "adj-jong" },
+          { "t": "vrouw", "kind": "word", "word_id": "noun-vrouw" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Ze zegt dat de les moeilijk is.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "zegt", "kind": "word", "word_id": "verb-zeggen" },
+          { "t": "dat", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "les", "kind": "word", "word_id": "noun-les" },
+          { "t": "moeilijk", "kind": "word", "word_id": "adj-moeilijk" },
+          { "t": "is", "kind": "function" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Yusuf vindt de les ook moeilijk, maar leuk.",
+        "tokens": [
+          { "t": "Yusuf", "kind": "name" },
+          { "t": "vindt", "kind": "word", "word_id": "verb-vinden" },
+          { "t": "de", "kind": "function" },
+          { "t": "les", "kind": "word", "word_id": "noun-les" },
+          { "t": "ook", "kind": "function" },
+          { "t": "moeilijk", "kind": "word", "word_id": "adj-moeilijk" },
+          { "t": "maar", "kind": "function" },
+          { "t": "leuk", "kind": "word", "word_id": "adj-leuk" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "Na de les krijgt hij huiswerk.",
+        "tokens": [
+          { "t": "Na", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "les", "kind": "word", "word_id": "noun-les" },
+          { "t": "krijgt", "kind": "word", "word_id": "verb-krijgen" },
+          { "t": "hij", "kind": "function" },
+          { "t": "huiswerk", "kind": "word", "word_id": "noun-huiswerk" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Hij moet tien woorden leren.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "moet", "kind": "function" },
+          { "t": "tien", "kind": "function" },
+          { "t": "woorden", "kind": "word", "word_id": "noun-woord" },
+          { "t": "leren", "kind": "word", "word_id": "verb-leren" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "Thuis oefent hij elke dag een uur.",
+        "tokens": [
+          { "t": "Thuis", "kind": "function" },
+          { "t": "oefent", "kind": "word", "word_id": "verb-oefenen" },
+          { "t": "hij", "kind": "function" },
+          { "t": "elke", "kind": "function" },
+          { "t": "dag", "kind": "word", "word_id": "noun-dag" },
+          { "t": "een", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-18",
+    "level": "A2",
+    "theme": "a1-nature",
+    "title_nl": "Op de boerderij",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Op zaterdag gaat Emma met haar kinderen naar een boerderij.",
+        "tokens": [
+          { "t": "Op", "kind": "function" },
+          { "t": "zaterdag", "kind": "word", "word_id": "noun-zaterdag" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "Emma", "kind": "name" },
+          { "t": "met", "kind": "function" },
+          { "t": "haar", "kind": "function" },
+          { "t": "kinderen", "kind": "word", "word_id": "noun-kind" },
+          { "t": "naar", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "boerderij", "kind": "word", "word_id": "noun-boerderij" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "De boer is vriendelijk.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "boer", "kind": "word", "word_id": "noun-boer" },
+          { "t": "is", "kind": "function" },
+          { "t": "vriendelijk", "kind": "word", "word_id": "adj-vriendelijk" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "Op het veld lopen een koe en een paard.",
+        "tokens": [
+          { "t": "Op", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "veld", "kind": "word", "word_id": "noun-veld" },
+          { "t": "lopen", "kind": "word", "word_id": "verb-lopen" },
+          { "t": "een", "kind": "function" },
+          { "t": "koe", "kind": "word", "word_id": "noun-koe" },
+          { "t": "en", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "paard", "kind": "word", "word_id": "noun-paard" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "De kinderen zien ook schapen en een hond.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "kinderen", "kind": "word", "word_id": "noun-kind" },
+          { "t": "zien", "kind": "word", "word_id": "verb-zien" },
+          { "t": "ook", "kind": "function" },
+          { "t": "schapen", "kind": "word", "word_id": "noun-schaap" },
+          { "t": "en", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "hond", "kind": "word", "word_id": "noun-hond" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "De boer vertelt over zijn dieren.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "boer", "kind": "word", "word_id": "noun-boer" },
+          { "t": "vertelt", "kind": "word", "word_id": "verb-vertellen" },
+          { "t": "over", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "dieren", "kind": "word", "word_id": "noun-dier" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Elke ochtend geeft de koe veel melk.",
+        "tokens": [
+          { "t": "Elke", "kind": "function" },
+          { "t": "ochtend", "kind": "word", "word_id": "noun-ochtend" },
+          { "t": "geeft", "kind": "word", "word_id": "verb-geven" },
+          { "t": "de", "kind": "function" },
+          { "t": "koe", "kind": "word", "word_id": "noun-koe" },
+          { "t": "veel", "kind": "function" },
+          { "t": "melk", "kind": "word", "word_id": "noun-melk" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "De kinderen kijken naar de kippen.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "kinderen", "kind": "word", "word_id": "noun-kind" },
+          { "t": "kijken", "kind": "word", "word_id": "verb-kijken" },
+          { "t": "naar", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "kippen", "kind": "word", "word_id": "noun-kip" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Een klein meisje is bang voor het paard.",
+        "tokens": [
+          { "t": "Een", "kind": "function" },
+          { "t": "klein", "kind": "word", "word_id": "adj-klein" },
+          { "t": "meisje", "kind": "word", "word_id": "noun-meisje" },
+          { "t": "is", "kind": "function" },
+          { "t": "bang", "kind": "word", "word_id": "adj-bang" },
+          { "t": "voor", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "paard", "kind": "word", "word_id": "noun-paard" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "De boer zegt dat het paard heel lief is.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "boer", "kind": "word", "word_id": "noun-boer" },
+          { "t": "zegt", "kind": "word", "word_id": "verb-zeggen" },
+          { "t": "dat", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "paard", "kind": "word", "word_id": "noun-paard" },
+          { "t": "heel", "kind": "function" },
+          { "t": "lief", "kind": "word", "word_id": "adj-lief" },
+          { "t": "is", "kind": "function" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Emma geeft het paard een appel.",
+        "tokens": [
+          { "t": "Emma", "kind": "name" },
+          { "t": "geeft", "kind": "word", "word_id": "verb-geven" },
+          { "t": "het", "kind": "function" },
+          { "t": "paard", "kind": "word", "word_id": "noun-paard" },
+          { "t": "een", "kind": "function" },
+          { "t": "appel", "kind": "word", "word_id": "noun-appel" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Het meisje lacht en pakt ook een appel.",
+        "tokens": [
+          { "t": "Het", "kind": "function" },
+          { "t": "meisje", "kind": "word", "word_id": "noun-meisje" },
+          { "t": "lacht", "kind": "word", "word_id": "verb-lachen" },
+          { "t": "en", "kind": "function" },
+          { "t": "pakt", "kind": "word", "word_id": "verb-pakken" },
+          { "t": "ook", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "appel", "kind": "word", "word_id": "noun-appel" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "Dan gaat het regenen.",
+        "tokens": [
+          { "t": "Dan", "kind": "function" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "het", "kind": "function" },
+          { "t": "regenen", "kind": "word", "word_id": "verb-regenen" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Ze gaan naar de keuken van de boer.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "gaan", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "naar", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "keuken", "kind": "word", "word_id": "noun-keuken" },
+          { "t": "van", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "boer", "kind": "word", "word_id": "noun-boer" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "Daar drinken ze warme melk en eten koekjes.",
+        "tokens": [
+          { "t": "Daar", "kind": "function" },
+          { "t": "drinken", "kind": "word", "word_id": "verb-drinken" },
+          { "t": "ze", "kind": "function" },
+          { "t": "warme", "kind": "word", "word_id": "adj-warm" },
+          { "t": "melk", "kind": "word", "word_id": "noun-melk" },
+          { "t": "en", "kind": "function" },
+          { "t": "eten", "kind": "word", "word_id": "verb-eten" },
+          { "t": "koekjes", "kind": "word", "word_id": "noun-koekje" }
+        ]
+      },
+      {
+        "n": 15,
+        "nl": "De kinderen vinden de boerderij geweldig.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "kinderen", "kind": "word", "word_id": "noun-kind" },
+          { "t": "vinden", "kind": "word", "word_id": "verb-vinden" },
+          { "t": "de", "kind": "function" },
+          { "t": "boerderij", "kind": "word", "word_id": "noun-boerderij" },
+          { "t": "geweldig", "kind": "word", "word_id": "adj-geweldig" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-19",
+    "level": "A2",
+    "theme": "a1-city-travel",
+    "title_nl": "Een dag aan zee",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Anna en Daan gaan zaterdag met de trein naar de zee.",
+        "tokens": [
+          { "t": "Anna", "kind": "name" },
+          { "t": "en", "kind": "function" },
+          { "t": "Daan", "kind": "name" },
+          { "t": "gaan", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "zaterdag", "kind": "word", "word_id": "noun-zaterdag" },
+          { "t": "met", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "trein", "kind": "word", "word_id": "noun-trein" },
+          { "t": "naar", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "zee", "kind": "word", "word_id": "noun-zee" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Op het station kopen ze twee tickets.",
+        "tokens": [
+          { "t": "Op", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "station", "kind": "word", "word_id": "noun-station" },
+          { "t": "kopen", "kind": "word", "word_id": "verb-kopen" },
+          { "t": "ze", "kind": "function" },
+          { "t": "twee", "kind": "function" },
+          { "t": "tickets", "kind": "word", "word_id": "noun-ticket" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "De trein staat op perron vier.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "trein", "kind": "word", "word_id": "noun-trein" },
+          { "t": "staat", "kind": "word", "word_id": "verb-staan" },
+          { "t": "op", "kind": "function" },
+          { "t": "perron", "kind": "word", "word_id": "noun-perron" },
+          { "t": "vier", "kind": "function" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "Het is druk, maar ze vinden twee plaatsen.",
+        "tokens": [
+          { "t": "Het", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "druk", "kind": "word", "word_id": "adj-druk" },
+          { "t": "maar", "kind": "function" },
+          { "t": "ze", "kind": "function" },
+          { "t": "vinden", "kind": "word", "word_id": "verb-vinden" },
+          { "t": "twee", "kind": "function" },
+          { "t": "plaatsen", "kind": "word", "word_id": "noun-plaats" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "Ze kijken uit het raam.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "kijken", "kind": "word", "word_id": "verb-kijken" },
+          { "t": "uit", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "raam", "kind": "word", "word_id": "noun-raam" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Ze zien dorpen, bossen en grote velden.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "zien", "kind": "word", "word_id": "verb-zien" },
+          { "t": "dorpen", "kind": "word", "word_id": "noun-dorp" },
+          { "t": "bossen", "kind": "word", "word_id": "noun-bos" },
+          { "t": "en", "kind": "function" },
+          { "t": "grote", "kind": "word", "word_id": "adj-groot" },
+          { "t": "velden", "kind": "word", "word_id": "noun-veld" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Na een uur komt de trein aan.",
+        "tokens": [
+          { "t": "Na", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "komt", "kind": "word", "word_id": "verb-aankomen" },
+          { "t": "de", "kind": "function" },
+          { "t": "trein", "kind": "word", "word_id": "noun-trein" },
+          { "t": "aan", "kind": "function" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "Van het station lopen ze naar het strand.",
+        "tokens": [
+          { "t": "Van", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "station", "kind": "word", "word_id": "noun-station" },
+          { "t": "lopen", "kind": "word", "word_id": "verb-lopen" },
+          { "t": "ze", "kind": "function" },
+          { "t": "naar", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "strand", "kind": "word", "word_id": "noun-strand" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "Het is zonnig en warm.",
+        "tokens": [
+          { "t": "Het", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "zonnig", "kind": "word", "word_id": "adj-zonnig" },
+          { "t": "en", "kind": "function" },
+          { "t": "warm", "kind": "word", "word_id": "adj-warm" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Daan zwemt in de zee, maar het water is koud.",
+        "tokens": [
+          { "t": "Daan", "kind": "name" },
+          { "t": "zwemt", "kind": "word", "word_id": "verb-zwemmen" },
+          { "t": "in", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "zee", "kind": "word", "word_id": "noun-zee" },
+          { "t": "maar", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "water", "kind": "word", "word_id": "noun-water" },
+          { "t": "is", "kind": "function" },
+          { "t": "koud", "kind": "word", "word_id": "adj-koud" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Anna zit op het zand en leest een krant.",
+        "tokens": [
+          { "t": "Anna", "kind": "name" },
+          { "t": "zit", "kind": "word", "word_id": "verb-zitten" },
+          { "t": "op", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "zand", "kind": "word", "word_id": "noun-zand" },
+          { "t": "en", "kind": "function" },
+          { "t": "leest", "kind": "word", "word_id": "verb-lezen" },
+          { "t": "een", "kind": "function" },
+          { "t": "krant", "kind": "word", "word_id": "noun-krant" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "Ze eten een broodje met kaas.",
+        "tokens": [
+          { "t": "Ze", "kind": "function" },
+          { "t": "eten", "kind": "word", "word_id": "verb-eten" },
+          { "t": "een", "kind": "function" },
+          { "t": "broodje", "kind": "word", "word_id": "noun-broodje" },
+          { "t": "met", "kind": "function" },
+          { "t": "kaas", "kind": "word", "word_id": "noun-kaas" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Om vijf uur nemen ze de trein naar huis.",
+        "tokens": [
+          { "t": "Om", "kind": "function" },
+          { "t": "vijf", "kind": "function" },
+          { "t": "uur", "kind": "word", "word_id": "noun-uur" },
+          { "t": "nemen", "kind": "word", "word_id": "verb-nemen" },
+          { "t": "ze", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "trein", "kind": "word", "word_id": "noun-trein" },
+          { "t": "naar", "kind": "function" },
+          { "t": "huis", "kind": "word", "word_id": "noun-huis" }
+        ]
+      },
+      {
+        "n": 14,
+        "nl": "In de trein zijn ze moe, maar erg gelukkig.",
+        "tokens": [
+          { "t": "In", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "trein", "kind": "word", "word_id": "noun-trein" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "ze", "kind": "function" },
+          { "t": "moe", "kind": "word", "word_id": "adj-moe" },
+          { "t": "maar", "kind": "function" },
+          { "t": "erg", "kind": "function" },
+          { "t": "gelukkig", "kind": "word", "word_id": "adj-gelukkig" }
+        ]
+      },
+      {
+        "n": 15,
+        "nl": "Daan slaapt en Anna kijkt naar haar foto.",
+        "tokens": [
+          { "t": "Daan", "kind": "name" },
+          { "t": "slaapt", "kind": "word", "word_id": "verb-slapen" },
+          { "t": "en", "kind": "function" },
+          { "t": "Anna", "kind": "name" },
+          { "t": "kijkt", "kind": "word", "word_id": "verb-kijken" },
+          { "t": "naar", "kind": "function" },
+          { "t": "haar", "kind": "function" },
+          { "t": "foto", "kind": "word", "word_id": "noun-foto" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2-20",
+    "level": "A2",
+    "theme": "a1-body-health",
+    "title_nl": "Sporten in het park",
+    "reviewed": false,
+    "sentences": [
+      {
+        "n": 1,
+        "nl": "Tom wil gezond zijn en sport elke week.",
+        "tokens": [
+          { "t": "Tom", "kind": "name" },
+          { "t": "wil", "kind": "function" },
+          { "t": "gezond", "kind": "word", "word_id": "adj-gezond" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "en", "kind": "function" },
+          { "t": "sport", "kind": "word", "word_id": "verb-sporten" },
+          { "t": "elke", "kind": "function" },
+          { "t": "week", "kind": "word", "word_id": "noun-week" }
+        ]
+      },
+      {
+        "n": 2,
+        "nl": "Op zondag gaat hij hardlopen in het park.",
+        "tokens": [
+          { "t": "Op", "kind": "function" },
+          { "t": "zondag", "kind": "word", "word_id": "noun-zondag" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "hij", "kind": "function" },
+          { "t": "hardlopen", "kind": "word", "word_id": "verb-hardlopen" },
+          { "t": "in", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "park", "kind": "word", "word_id": "noun-park" }
+        ]
+      },
+      {
+        "n": 3,
+        "nl": "Het is vroeg en er zijn niet veel mensen.",
+        "tokens": [
+          { "t": "Het", "kind": "function" },
+          { "t": "is", "kind": "function" },
+          { "t": "vroeg", "kind": "word", "word_id": "adj-vroeg" },
+          { "t": "en", "kind": "function" },
+          { "t": "er", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "niet", "kind": "function" },
+          { "t": "veel", "kind": "function" },
+          { "t": "mensen", "kind": "word", "word_id": "noun-mens" }
+        ]
+      },
+      {
+        "n": 4,
+        "nl": "Hij loopt langzaam, want zijn benen zijn moe.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "loopt", "kind": "word", "word_id": "verb-lopen" },
+          { "t": "langzaam", "kind": "word", "word_id": "adj-langzaam" },
+          { "t": "want", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "benen", "kind": "word", "word_id": "noun-been" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "moe", "kind": "word", "word_id": "adj-moe" }
+        ]
+      },
+      {
+        "n": 5,
+        "nl": "Na tien minuten heeft hij pijn in zijn voeten.",
+        "tokens": [
+          { "t": "Na", "kind": "function" },
+          { "t": "tien", "kind": "function" },
+          { "t": "minuten", "kind": "word", "word_id": "noun-minuut" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "hij", "kind": "function" },
+          { "t": "pijn", "kind": "word", "word_id": "noun-pijn" },
+          { "t": "in", "kind": "function" },
+          { "t": "zijn", "kind": "function" },
+          { "t": "voeten", "kind": "word", "word_id": "noun-voet" }
+        ]
+      },
+      {
+        "n": 6,
+        "nl": "Hij stopt en drinkt water uit een fles.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "stopt", "kind": "word", "word_id": "verb-stoppen" },
+          { "t": "en", "kind": "function" },
+          { "t": "drinkt", "kind": "word", "word_id": "verb-drinken" },
+          { "t": "water", "kind": "word", "word_id": "noun-water" },
+          { "t": "uit", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "fles", "kind": "word", "word_id": "noun-fles" }
+        ]
+      },
+      {
+        "n": 7,
+        "nl": "Een oude man zit op het gras.",
+        "tokens": [
+          { "t": "Een", "kind": "function" },
+          { "t": "oude", "kind": "word", "word_id": "adj-oud" },
+          { "t": "man", "kind": "word", "word_id": "noun-man" },
+          { "t": "zit", "kind": "word", "word_id": "verb-zitten" },
+          { "t": "op", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "gras", "kind": "word", "word_id": "noun-gras" }
+        ]
+      },
+      {
+        "n": 8,
+        "nl": "De man zegt dat sporten goed is voor je hart.",
+        "tokens": [
+          { "t": "De", "kind": "function" },
+          { "t": "man", "kind": "word", "word_id": "noun-man" },
+          { "t": "zegt", "kind": "word", "word_id": "verb-zeggen" },
+          { "t": "dat", "kind": "function" },
+          { "t": "sporten", "kind": "word", "word_id": "verb-sporten" },
+          { "t": "goed", "kind": "word", "word_id": "adj-goed" },
+          { "t": "is", "kind": "function" },
+          { "t": "voor", "kind": "function" },
+          { "t": "je", "kind": "function" },
+          { "t": "hart", "kind": "word", "word_id": "noun-hart" }
+        ]
+      },
+      {
+        "n": 9,
+        "nl": "Tom rust even en loopt dan langzaam naar huis.",
+        "tokens": [
+          { "t": "Tom", "kind": "name" },
+          { "t": "rust", "kind": "word", "word_id": "verb-rusten" },
+          { "t": "even", "kind": "function" },
+          { "t": "en", "kind": "function" },
+          { "t": "loopt", "kind": "word", "word_id": "verb-lopen" },
+          { "t": "dan", "kind": "function" },
+          { "t": "langzaam", "kind": "word", "word_id": "adj-langzaam" },
+          { "t": "naar", "kind": "function" },
+          { "t": "huis", "kind": "word", "word_id": "noun-huis" }
+        ]
+      },
+      {
+        "n": 10,
+        "nl": "Thuis neemt hij een douche.",
+        "tokens": [
+          { "t": "Thuis", "kind": "function" },
+          { "t": "neemt", "kind": "word", "word_id": "verb-nemen" },
+          { "t": "hij", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "douche", "kind": "word", "word_id": "noun-douche" }
+        ]
+      },
+      {
+        "n": 11,
+        "nl": "Hij heeft honger en eet fruit met melk.",
+        "tokens": [
+          { "t": "Hij", "kind": "function" },
+          { "t": "heeft", "kind": "function" },
+          { "t": "honger", "kind": "word", "word_id": "noun-honger" },
+          { "t": "en", "kind": "function" },
+          { "t": "eet", "kind": "word", "word_id": "verb-eten" },
+          { "t": "fruit", "kind": "word", "word_id": "noun-fruit" },
+          { "t": "met", "kind": "function" },
+          { "t": "melk", "kind": "word", "word_id": "noun-melk" }
+        ]
+      },
+      {
+        "n": 12,
+        "nl": "Zijn lichaam is moe, maar Tom is gelukkig.",
+        "tokens": [
+          { "t": "Zijn", "kind": "function" },
+          { "t": "lichaam", "kind": "word", "word_id": "noun-lichaam" },
+          { "t": "is", "kind": "function" },
+          { "t": "moe", "kind": "word", "word_id": "adj-moe" },
+          { "t": "maar", "kind": "function" },
+          { "t": "Tom", "kind": "name" },
+          { "t": "is", "kind": "function" },
+          { "t": "gelukkig", "kind": "word", "word_id": "adj-gelukkig" }
+        ]
+      },
+      {
+        "n": 13,
+        "nl": "Volgende week gaat hij met een vriend naar het park.",
+        "tokens": [
+          { "t": "Volgende", "kind": "word", "word_id": "adj-volgend" },
+          { "t": "week", "kind": "word", "word_id": "noun-week" },
+          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
+          { "t": "hij", "kind": "function" },
+          { "t": "met", "kind": "function" },
+          { "t": "een", "kind": "function" },
+          { "t": "vriend", "kind": "word", "word_id": "noun-vriend" },
+          { "t": "naar", "kind": "function" },
+          { "t": "het", "kind": "function" },
+          { "t": "park", "kind": "word", "word_id": "noun-park" }
+        ]
+      }
+    ]
   }
 ]
