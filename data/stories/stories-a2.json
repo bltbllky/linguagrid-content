@@ -826,9 +826,11 @@
       },
       {
         "n": 12,
-        "nl": "Dan gaat ze naar de bibliotheek in het centrum.",
+        "nl": "Na de afspraak gaat ze naar de bibliotheek in het centrum.",
         "tokens": [
-          { "t": "Dan", "kind": "function" },
+          { "t": "Na", "kind": "function" },
+          { "t": "de", "kind": "function" },
+          { "t": "afspraak", "kind": "word", "word_id": "noun-afspraak" },
           { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
           { "t": "ze", "kind": "function" },
           { "t": "naar", "kind": "function" },
