@@ -5,6 +5,8 @@ export interface BlindPassOptions {
   answers?: string[];
   /** Every field of every output line must be quoted (checked on the raw text). */
   allQuoted?: boolean;
+  /** Columns the output adds after the input header; they are the answer columns (no detection by emptiness). */
+  append?: string[];
 }
 
 /** The most problem lines the CLI prints before it only counts the rest. */
@@ -57,13 +59,21 @@ export function validateBlindPass(inputCsv: string, outputCsv: string, options: 
   if (output.length === 0) return ['output sheet is empty'];
   const [inHead, ...inRows] = input;
   const [outHead, ...outRows] = output;
-  if (inHead.join(',') !== outHead.join(',')) {
+  const { append } = options;
+  if (append) {
+    for (const a of append) if (inHead.includes(a)) problems.push(`append column ${a} is already in the input header`);
+    if (problems.length > 0) return problems;
+    if ([...inHead, ...append].join(',') !== outHead.join(',')) {
+      problems.push(`header differs: input "${inHead.join(',')}" plus appended "${append.join(',')}", output "${outHead.join(',')}"`);
+      return problems;
+    }
+  } else if (inHead.join(',') !== outHead.join(',')) {
     problems.push(`header differs: input "${inHead.join(',')}", output "${outHead.join(',')}"`);
     return problems;
   }
   const answers =
-    options.answers ?? inHead.filter((_, c) => inRows.every((r) => (r[c] ?? '') === ''));
-  for (const a of answers) if (!inHead.includes(a)) problems.push(`unknown answer column ${a}`);
+    append ?? options.answers ?? inHead.filter((_, c) => inRows.every((r) => (r[c] ?? '') === ''));
+  for (const a of answers) if (!outHead.includes(a)) problems.push(`unknown answer column ${a}`);
   if (problems.length > 0) return problems;
 
   if (inRows.length !== outRows.length) problems.push(`row count differs: input ${inRows.length}, output ${outRows.length}`);
@@ -91,7 +101,7 @@ export function validateBlindPass(inputCsv: string, outputCsv: string, options: 
   const posAt = inHead.indexOf('pos');
   for (let i = 0; i < n; i++) {
     if (!rowOk[i] || inRows[i][0] !== outRows[i][0]) continue;
-    inHead.forEach((name, c) => {
+    outHead.forEach((name, c) => {
       if (answers.includes(name)) {
         if ((outRows[i][c] ?? '') === '' && !(name === 'article_guess' && posAt >= 0 && outRows[i][posAt] !== 'noun'))
           problems.push(`row ${i + 1}: ${name} empty`);
