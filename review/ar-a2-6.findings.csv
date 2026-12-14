@@ -1,27 +1,21 @@
 id,dutch,field,current,suggestion,reason,severity
-adj-los,los,arabic,سَائِب,سَائِب,"Writer WEAK: loose has several senses (not tight, not tied); سَائِب is ""loose, unattached""",unsure
-adj-typisch,typisch,arabic,نَمُوذَجِيّ,نَمُوذَجِيّ,Writer WEAK: typical (characteristic) vs model; no single exact MSA adjective,unsure
-adj-praktisch,praktisch,arabic,نَفْعِيّ,نَفْعِيّ,"Writer WEAK: practical: عَمَلِيّ is handig's text, so نَفْعِيّ (useful, utilitarian) is the nearest free adjective",unsure
-adj-toevallig,toevallig,arabic,بِالصُّدْفَة,بِالصُّدْفَة,Writer WEAK: adverbial phrase for an adjective (by chance),unsure
-noun-achterkant,achterkant,arabic,خَلْف,خَلْف,"Writer WEAK: a preposition-like noun (back, behind) for the rear side",unsure
-noun-onderkant,onderkant,arabic,أَسْفَل,أَسْفَل,Writer WEAK: bottom side; also an adverb (below),unsure
-adj-stiekem,stiekem,arabic,بِسِرِّيَّة,بِسِرِّيَّة,Writer WEAK: adverbial phrase (secretly); owner decision a1a2 A10 puts the sense on secretly,unsure
-noun-bovenkant,bovenkant,arabic,أَعْلَى,أَعْلَى,Writer WEAK: top side; also an adverb (above),unsure
-noun-buitenkant,buitenkant,arabic,خَارِج,خَارِج,Writer WEAK: outside; also an adverb (outside),unsure
-noun-binnenkant,binnenkant,arabic,دَاخِل,دَاخِل,Writer WEAK: inside; also an adverb (inside),unsure
-verb-opnemen,opnemen,arabic,أَجَابَ الْمُكَالَمَة,أَجَابَ الْمُكَالَمَة,Writer WEAK: phone sense only (en: to answer the phone); not the record sense,unsure
-verb-klinken,klinken,arabic,بَدَا لِلسَّمْع,بَدَا لِلسَّمْع,Writer WEAK: to sound (seem to the ear); no one-word MSA verb,unsure
-verb-appen,appen,arabic,رَاسَلَ عَبْرَ تَطْبِيق,رَاسَلَ عَبْرَ تَطْبِيق,Writer WEAK: phrase; no one-word MSA verb for to text via an app,unsure
-verb-internetten,internetten,arabic,تَصَفَّحَ الْإِنْتَرْنِت,تَصَفَّحَ الْإِنْتَرْنِت,Writer WEAK: phrase (browse the internet) for to go online,unsure
-verb-posten,posten,arabic,نَشَرَ عَبْرَ الْإِنْتَرْنِت,نَشَرَ عَبْرَ الْإِنْتَرْنِت,Writer WEAK: phrase; bare نَشَرَ is publish or spread,unsure
-verb-updaten,updaten,arabic,حَدَّثَ الْبَرْنَامَج,حَدَّثَ الْبَرْنَامَج,Writer WEAK: phrase (update the program); bare حَدَّثَ is a vowel-only twin of gebeuren حَدَثَ,unsure
-verb-bekijken,bekijken,arabic,تَفَحَّصَ,تَفَحَّصَ,Writer WEAK: to look at closely (tr incelemek); not casual looking,unsure
-verb-kloppen,kloppen,arabic,طَرَقَ الْبَاب,طَرَقَ الْبَاب,Writer WEAK: only the knock sense; the be-correct sense of kloppen is not covered (en: to knock),unsure
-verb-meemaken,meemaken,arabic,عَاشَ تَجْرِبَة,عَاشَ تَجْرِبَة,Writer WEAK: phrase (live an experience),unsure
-verb-duwen,duwen,arabic,دَفَعَ إِلَى الْأَمَام,دَفَعَ إِلَى الْأَمَام,"Writer WEAK: betalen has دَفَعَ, so push is a phrase (push forward)",unsure
-verb-stoten,stoten,arabic,اِصْطَدَمَ بِ,اِصْطَدَمَ بِ,Writer WEAK: bump into; stoten is also to hit or push,unsure
-verb-opblazen,opblazen,arabic,نَفَخَ,نَفَخَ,"Writer WEAK: inflate (tr şişirmek), not explode",unsure
-noun-broodje,broodje,arabic,رَغِيفٌ صَغِير,رَغِيفٌ صَغِير,Writer WEAK: tr says sandviç; the bread roll sense is a small loaf here,unsure
-noun-koekje,koekje,arabic,كَعْكَةٌ صَغِيرَة,كَعْكَةٌ صَغِيرَة,"Writer WEAK: koek has بِسْكُوِيت, so the small cake is a phrase (small cake)",unsure
-noun-trui,trui,arabic,كَنْزَة,كَنْزَة,Writer WEAK: vest has سُتْرَةٌ صُوفِيَّة; كَنْزَة is the jumper word but regional,unsure
-verb-binnenkomen,binnenkomen,arabic,دَخَلَ إِلَى,دَخَلَ إِلَى,Writer WEAK: دَخَلَ إِلَى with a bare preposition to stay clear of inkomen دَخْل; bare دَخَلَ would be a vowel-only twin,unsure
+noun-achterkant,achterkant,arabic,جَانِبٌ خَلْفِيّ,جَانِبٌ خَلْفِيّ,"Applied in this PR, was خَلْف: writer WEAK and second editor WRONG with this fix: bare خَلْف reads as the preposition ""behind""; the blind Dutch writer chose the same جَانِب pattern",wrong
+noun-onderkant,onderkant,arabic,جَانِبٌ سُفْلِيّ,جَانِبٌ سُفْلِيّ,"Applied in this PR, was أَسْفَل: writer WEAK and second editor WRONG with this fix: bare أَسْفَل reads as ""below"" or ""lower""; the blind Dutch writer chose the same جَانِب pattern",wrong
+noun-bovenkant,bovenkant,arabic,جَانِبٌ عُلْوِيّ,جَانِبٌ عُلْوِيّ,"Applied in this PR, was أَعْلَى: writer WEAK and second editor WRONG with this fix: bare أَعْلَى reads as ""above"" or the elative ""higher""; the blind Dutch writer chose the same جَانِب pattern",wrong
+noun-buitenkant,buitenkant,arabic,جَانِبٌ خَارِجِيّ,جَانِبٌ خَارِجِيّ,"Applied in this PR, was خَارِج: writer WEAK and second editor WEAK with this fix: indefinite خَارِج reads as ""outside (of)"" and shares its head with buitenland خَارِجُ الْبِلَاد",unsure
+noun-binnenkant,binnenkant,arabic,جَانِبٌ دَاخِلِيّ,جَانِبٌ دَاخِلِيّ,"Applied in this PR, was دَاخِل: writer WEAK and second editor WEAK with this fix: indefinite دَاخِل reads as ""inside (of)""",unsure
+noun-voorkant,voorkant,arabic,جَانِبٌ أَمَامِيّ,جَانِبٌ أَمَامِيّ,"Applied in this PR, was وَاجِهَة: one pattern for the six -kant words: the blind Dutch writer wrote الجَانِب الأَمَامِيّ and the second editor named جَانِبٌ أَمَامِيّ as the pattern form; وَاجِهَة (front, facade) was FIT for both editors",unsure
+adj-praktisch,praktisch,arabic,ذُو طَابَعٍ عَمَلِيّ,ذُو طَابَعٍ عَمَلِيّ,"Applied in this PR, was نَفْعِيّ: writer WEAK and second editor WRONG with this fix: نَفْعِيّ is utilitarian or self-serving, not practical (tr pratik); plain عَمَلِيّ is the exact text of handig",wrong
+adj-los,los,arabic,مُرْتَخٍ,مُرْتَخٍ,"Applied in this PR, was سَائِب: writer WEAK and second editor WEAK with this fix; the blind Dutch writer wrote مَرْخِيّ, the same root: سَائِب is free-roaming or unpackaged; مُرْتَخٍ is slack (tr gevşek), defective tanwin form",unsure
+verb-beschermen,beschermen,arabic,حَمَى مِنَ الْأَذَى,حَمَى مِنَ الْأَذَى,"Applied in this PR, was صَانَ: second editor WEAK with this fix and the blind Dutch writer (bare حَمَى, the vowel-only twin of koorts حُمَّى) agree on the verb: صَانَ is mainly maintain or preserve; the phrase follows your tr korumak (zarardan) (C43)",unsure
+verb-klinken,klinken,arabic,بَدَا عِنْدَ سَمَاعِهِ,بَدَا عِنْدَ سَمَاعِهِ,"Applied in this PR, was بَدَا لِلسَّمْع: writer WEAK and second editor WEAK with this fix: بَدَا لِلسَّمْع is not idiomatic; ""dat klinkt goed"" = it seems so when heard; pronoun suffix keeps its vowel as in inschrijven سَجَّلَ اِسْمَهُ",unsure
+verb-verbieden,verbieden,arabic,مَنَعَ,مَنَعَ,"Applied in this PR, was حَظَرَ: second editor WEAK and the blind Dutch writer agree on مَنَعَ: حَظَرَ is an official ban; A2 verbieden (mijn ouders verbieden het) is مَنَعَ",unsure
+noun-dierentuin,dierentuin,arabic,حَدِيقَةُ الْحَيَوَان,حَدِيقَةُ الْحَيَوَان,"Applied in this PR, was حَدِيقَةُ حَيَوَان: second editor WEAK and the blind Dutch writer (حَدِيقَة الحَيَوَان) agree: the indefinite singular is unusual; the set phrase is definite, as goud مَعْدِنُ الذَّهَب",unsure
+adj-agressief,agressief,arabic,عُدْوَانِيّ,عُدْوَانِيّ,"Applied in this PR, was عَدَوَانِيّ: vowel-mark error: the noun is عُدْوَان (as in Quran 5:2), so the nisba is عُدْوَانِيّ; the blind Dutch writer wrote the same",wrong
+noun-breedte,breedte,arabic,عَرْض,عَرْض,Second editor WEAK اِتِّسَاع: عَرْض is a new vowel-only twin of symptoom عَرَض; both blind readers chose or read width; اِتِّسَاع is less the measure word; recommend keep,unsure
+adj-automatisch,automatisch,arabic,أُوتُومَاتِيكِيّ,أُوتُومَاتِيكِيّ,Second editor WEAK تِلْقَائِيّ (MSA word); the blind Dutch writer wrote أُوتُومَاتِيكِيّ; تِلْقَائِيّ also reads spontaneous; recommend keep,unsure
+verb-vechten,vechten,arabic,قَاتَلَ,تَعَارَكَ,Second editor WEAK تَعَارَكَ: قَاتَلَ is combat; A2 vechten and tr dövüşmek are a fight between people; blind Dutch kept قَاتَلَ; recommend change,unsure
+noun-broodje,broodje,arabic,رَغِيفٌ صَغِير,رَغِيفٌ صَغِير,"Writer WEAK: sense conflict between languages (en bread roll, tr sandviç); blind Dutch سَنْدُوِيتْش follows tr; second editor FIT; the owner picks the sense",unsure
+adj-eng,eng,arabic,مُخِيف,مُخِيف,"Blind Dutch mismatch: ضَيِّق (narrow), the other sense of eng and smal's text; ours follows en scary and tr korkutucu; recommend keep",unsure
+verb-opnemen,opnemen,arabic,أَجَابَ الْمُكَالَمَة,أَجَابَ الْمُكَالَمَة,"Blind Dutch mismatch: سَجَّلَ (record), the other sense; ours follows en and tr (phone); writer WEAK, second editor FIT; recommend keep",unsure
+verb-kloppen,kloppen,arabic,طَرَقَ الْبَاب,طَرَقَ الْبَاب,"Blind Dutch mismatch: صَحَّ (be correct), the other sense; ours follows en to knock; tr has both; writer WEAK, second editor FIT; recommend keep",unsure
