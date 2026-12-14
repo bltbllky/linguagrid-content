@@ -2448,6 +2448,4946 @@
       "text": "تِسْعَةَ عَشَر",
       "reviewed": true,
       "review_source": "owner"
+    },
+    {
+      "word_id": "noun-behandeling",
+      "text": "عِلَاج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vloer",
+      "text": "أَرْضِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kelder",
+      "text": "قَبْو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plafond",
+      "text": "سَقْفُ غُرْفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bad",
+      "text": "حَوْضُ اِسْتِحْمَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lift",
+      "text": "مِصْعَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slaapkamer",
+      "text": "غُرْفَةُ نَوْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zolder",
+      "text": "عُلِّيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opruimen",
+      "text": "رَتَّبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huur",
+      "text": "إِيجَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oven",
+      "text": "فُرْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verwarmen",
+      "text": "سَخَّنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kist",
+      "text": "صُنْدُوقٌ كَبِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meubel",
+      "text": "قِطْعَةُ أَثَاث",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bak",
+      "text": "وِعَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woonkamer",
+      "text": "غُرْفَةُ مَعِيشَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-makelaar",
+      "text": "سِمْسَارُ عَقَارَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kam",
+      "text": "مُشْط",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-poetsen",
+      "text": "نَظَّفَ أَسْنَانَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deken",
+      "text": "بَطَّانِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-douchen",
+      "text": "اِسْتَحَمَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haard",
+      "text": "مَوْقِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-badkamer",
+      "text": "حَمَّام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gordijn",
+      "text": "سِتَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-logeren",
+      "text": "بَاتَ كَضَيْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verwarming",
+      "text": "تَدْفِئَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schoonmaken",
+      "text": "نَظَّفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handdoek",
+      "text": "مِنْشَفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kachel",
+      "text": "مِدْفَأَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-thee",
+      "text": "شَاي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-suiker",
+      "text": "سُكَّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ijs",
+      "text": "جَلِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pasta",
+      "text": "مَعْكَرُونَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aardappel",
+      "text": "بَطَاطِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zout",
+      "text": "مِلْح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-druif",
+      "text": "عِنَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ingrediënt",
+      "text": "مُكَوِّن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ham",
+      "text": "جَامْبُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kool",
+      "text": "كُرُنْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boon",
+      "text": "فَاصُولْيَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maaltijd",
+      "text": "وَجْبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-soep",
+      "text": "شُورْبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fruit",
+      "text": "فَاكِهَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-melk",
+      "text": "حَلِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-worst",
+      "text": "نَقَانِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koek",
+      "text": "بِسْكُوِيت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taart",
+      "text": "كَعْكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pizza",
+      "text": "بِيتْزَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boter",
+      "text": "زُبْدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kopje",
+      "text": "فِنْجَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-champagne",
+      "text": "شَمْبَانْيَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-honing",
+      "text": "عَسَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijst",
+      "text": "أُرْز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-biet",
+      "text": "شَمَنْدَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-room",
+      "text": "قِشْدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-witlof",
+      "text": "هِنْدِبَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sla",
+      "text": "خَسّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hamburger",
+      "text": "هَمْبُرْغَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lunch",
+      "text": "غَدَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sap",
+      "text": "عَصِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boterham",
+      "text": "شَرِيحَةُ خُبْز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vork",
+      "text": "شَوْكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haring",
+      "text": "رَنْجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mossel",
+      "text": "بَلَحُ الْبَحْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schotel",
+      "text": "صَحْنُ فِنْجَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lepel",
+      "text": "مِلْعَقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontbijten",
+      "text": "تَنَاوَلَ الْفُطُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-peper",
+      "text": "فُلْفُل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-garnaal",
+      "text": "رُوبْيَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-slikken",
+      "text": "بَلَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koorts",
+      "text": "حُمَّى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bijwerking",
+      "text": "أَثَرٌ جَانِبِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stress",
+      "text": "تَوَتُّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hoesten",
+      "text": "سَعَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-baard",
+      "text": "لِحْيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maag",
+      "text": "مَعِدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-apotheker",
+      "text": "صَيْدَلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-apotheek",
+      "text": "صَيْدَلِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kaak",
+      "text": "فَكّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-braken",
+      "text": "تَقَيَّأَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorhoofd",
+      "text": "جَبْهَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spugen",
+      "text": "بَصَقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongezond",
+      "text": "غَيْر صِحِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdpijn",
+      "text": "صُدَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-honger",
+      "text": "جُوع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pink",
+      "text": "خِنْصَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afvallen",
+      "text": "خَسِرَ وَزْنًا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kin",
+      "text": "ذَقَن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verpleger",
+      "text": "مُمَرِّض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wond",
+      "text": "جُرْح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hiel",
+      "text": "كَعْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ademhaling",
+      "text": "تَنَفُّس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wenkbrauw",
+      "text": "حَاجِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lever",
+      "text": "كَبِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderarm",
+      "text": "سَاعِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-punt",
+      "text": "نُقْطَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bedrijf",
+      "text": "شَرِكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regel",
+      "text": "قَاعِدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geschiedenis",
+      "text": "مَادَّةُ التَّارِيخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tekst",
+      "text": "نَصّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cijfer",
+      "text": "دَرَجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-universiteit",
+      "text": "جَامِعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorbeeld",
+      "text": "مِثَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-project",
+      "text": "مَشْرُوع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plan",
+      "text": "خُطَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fout",
+      "text": "خَطَأ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-student",
+      "text": "طَالِبٌ جَامِعِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-medewerker",
+      "text": "مُوَظَّف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opdracht",
+      "text": "مُهِمَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-studie",
+      "text": "دِرَاسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdienen",
+      "text": "كَسَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-directeur",
+      "text": "مُدِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-test",
+      "text": "اِخْتِبَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ervaring",
+      "text": "خِبْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leerling",
+      "text": "تِلْمِيذ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-slagen",
+      "text": "نَجَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-personeel",
+      "text": "طَاقَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opleiding",
+      "text": "تَدْرِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-baan",
+      "text": "وَظِيفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beroep",
+      "text": "مِهْنَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-studeren",
+      "text": "دَرَسَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afdeling",
+      "text": "قِسْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ondernemer",
+      "text": "رَائِدُ أَعْمَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderwijs",
+      "text": "تَعْلِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fabriek",
+      "text": "مَصْنَع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kantoor",
+      "text": "مَكْتَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oplossen",
+      "text": "حَلَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-collega",
+      "text": "زَمِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pensioen",
+      "text": "تَقَاعُد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werkgever",
+      "text": "صَاحِبُ عَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-papier",
+      "text": "وَرَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-baas",
+      "text": "رَئِيس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vergadering",
+      "text": "اِجْتِمَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inkomen",
+      "text": "دَخْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herhalen",
+      "text": "كَرَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontslaan",
+      "text": "فَصَلَ مِنَ الْعَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-manager",
+      "text": "مَسْؤُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrijwilliger",
+      "text": "مُتَطَوِّع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-salaris",
+      "text": "رَاتِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vak",
+      "text": "مَادَّةٌ دِرَاسِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-basisschool",
+      "text": "مَدْرَسَةٌ اِبْتِدَائِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oefenen",
+      "text": "تَدَرَّبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-chauffeur",
+      "text": "سَائِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdstuk",
+      "text": "فَصْلُ كِتَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cursus",
+      "text": "دَوْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kok",
+      "text": "طَبَّاخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pauze",
+      "text": "اِسْتِرَاحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stage",
+      "text": "تَدْرِيبٌ عَمَلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pen",
+      "text": "قَلَمٌ جَافّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wiskunde",
+      "text": "رِيَاضِيَّات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werkdag",
+      "text": "يَوْمُ عَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schrift",
+      "text": "دَفْتَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werkplek",
+      "text": "مَكَانُ عَمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-map",
+      "text": "مِلَفّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woordenboek",
+      "text": "قَامُوس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-natuurkunde",
+      "text": "فِيزِيَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-printen",
+      "text": "طَبَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huiswerk",
+      "text": "وَاجِبٌ مَنْزِلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-solliciteren",
+      "text": "تَقَدَّمَ لِوَظِيفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-potlood",
+      "text": "قَلَمُ رَصَاص",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schoolplein",
+      "text": "سَاحَةُ الْمَدْرَسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gemeente",
+      "text": "بَلَدِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-politie",
+      "text": "شُرْطَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dienst",
+      "text": "خِدْمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bank",
+      "text": "أَرِيكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hulp",
+      "text": "مُسَاعَدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-agent",
+      "text": "شُرْطِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-advocaat",
+      "text": "مُحَامٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-belasting",
+      "text": "ضَرِيبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ambtenaar",
+      "text": "مُوَظَّفٌ حُكُومِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bibliotheek",
+      "text": "مَكْتَبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boete",
+      "text": "غَرَامَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pakket",
+      "text": "طَرْد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitkering",
+      "text": "إِعَانَةٌ مَالِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-post",
+      "text": "بَرِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-paspoort",
+      "text": "جَوَازُ سَفَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-invullen",
+      "text": "مَلَأَ اِسْتِمَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woonplaats",
+      "text": "مَكَانُ الْإِقَامَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inschrijven",
+      "text": "سَجَّلَ اِسْمَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handtekening",
+      "text": "تَوْقِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kinderopvang",
+      "text": "رِعَايَةُ الْأَطْفَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-formulier",
+      "text": "اِسْتِمَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-loket",
+      "text": "شُبَّاك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-postkantoor",
+      "text": "مَكْتَبُ الْبَرِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-postbode",
+      "text": "سَاعِي الْبَرِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kerk",
+      "text": "كَنِيسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gebouw",
+      "text": "مَبْنَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dorp",
+      "text": "قَرْيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bereiken",
+      "text": "بَلَغَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verlaten",
+      "text": "غَادَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kilometer",
+      "text": "كِيلُومِتْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-richting",
+      "text": "اِتِّجَاه",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-centrum",
+      "text": "مَرْكَزُ الْمَدِينَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brug",
+      "text": "جِسْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-reizen",
+      "text": "سَافَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vliegtuig",
+      "text": "طَائِرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hotel",
+      "text": "فُنْدُق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buitenland",
+      "text": "خَارِجُ الْبِلَاد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grens",
+      "text": "حُدُود",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kaart",
+      "text": "خَرِيطَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-route",
+      "text": "مَسَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reis",
+      "text": "رِحْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdstad",
+      "text": "عَاصِمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wijk",
+      "text": "مِنْطَقَةٌ سَكَنِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-passagier",
+      "text": "رَاكِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ingang",
+      "text": "مَدْخَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boot",
+      "text": "قَارِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vertrek",
+      "text": "مُغَادَرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-fietsen",
+      "text": "رَكِبَ دَرَّاجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plein",
+      "text": "سَاحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-luchthaven",
+      "text": "مَطَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aankomen",
+      "text": "وَصَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haven",
+      "text": "مِينَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tram",
+      "text": "تِرَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verkeer",
+      "text": "حَرَكَةُ الْمُرُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aankomst",
+      "text": "وُصُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-file",
+      "text": "اِزْدِحَامٌ مُرُورِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gracht",
+      "text": "قَنَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-metro",
+      "text": "مِتْرُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-parkeren",
+      "text": "أَوْقَفَ سَيَّارَتَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-halte",
+      "text": "مَوْقِف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-benzine",
+      "text": "بَنْزِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-garage",
+      "text": "مَرْآب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijbewijs",
+      "text": "رُخْصَةُ قِيَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overstappen",
+      "text": "بَدَّلَ وَسِيلَةَ النَّقْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitgang",
+      "text": "مَخْرَج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koffer",
+      "text": "حَقِيبَةُ سَفَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taxi",
+      "text": "تَاكْسِي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-douane",
+      "text": "جَمَارِك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stoep",
+      "text": "رَصِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitstappen",
+      "text": "نَزَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bagage",
+      "text": "أَمْتِعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoofdstraat",
+      "text": "شَارِعٌ رَئِيسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-procent",
+      "text": "فِي الْمِئَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verkopen",
+      "text": "بَاعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-leveren",
+      "text": "أَوْصَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kosten",
+      "text": "كَلَّفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-product",
+      "text": "مُنْتَج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klant",
+      "text": "زَبُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-keuze",
+      "text": "خِيَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rekening",
+      "text": "فَاتُورَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gratis",
+      "text": "مَجَّانِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitgeven",
+      "text": "أَنْفَقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boodschap",
+      "text": "رِسَالَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-winkelen",
+      "text": "تَسَوَّقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bestellen",
+      "text": "طَلَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zak",
+      "text": "كِيس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reclame",
+      "text": "إِعْلَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sparen",
+      "text": "اِدَّخَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lenen",
+      "text": "اِسْتَعَارَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cent",
+      "text": "سِنْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bakker",
+      "text": "خَبَّاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cadeau",
+      "text": "هَدِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bestelling",
+      "text": "طَلَبِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kassa",
+      "text": "نُقْطَةُ الدَّفْع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verkoper",
+      "text": "بَائِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-portemonnee",
+      "text": "مِحْفَظَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-webwinkel",
+      "text": "مَتْجَرٌ إِلِكْتْرُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-warenhuis",
+      "text": "مَتْجَرٌ مُتَعَدِّدُ الْأَقْسَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uniform",
+      "text": "زِيٌّ مُوَحَّد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handschoen",
+      "text": "قُفَّاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-riem",
+      "text": "حِزَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jas",
+      "text": "مِعْطَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-horloge",
+      "text": "سَاعَةُ يَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jurk",
+      "text": "فُسْتَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schort",
+      "text": "مِئْزَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderbroek",
+      "text": "سِرْوَالٌ دَاخِلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sok",
+      "text": "جَوْرَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wol",
+      "text": "صُوف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muts",
+      "text": "قُبَّعَةٌ صُوفِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hemd",
+      "text": "فَانِلَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vest",
+      "text": "سُتْرَةٌ صُوفِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kraag",
+      "text": "يَاقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-armband",
+      "text": "سِوَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sjaal",
+      "text": "وِشَاح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kous",
+      "text": "جَوْرَبٌ طَوِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bruiloft",
+      "text": "عُرْس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-papa",
+      "text": "بَابَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nicht",
+      "text": "اِبْنَةُ عَمٍّ أَوْ أَخ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-beleefd",
+      "text": "مُهَذَّب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geliefde",
+      "text": "حَبِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bruid",
+      "text": "عَرُوس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huisvrouw",
+      "text": "رَبَّةُ مَنْزِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-winnen",
+      "text": "فَازَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wedstrijd",
+      "text": "مُبَارَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-club",
+      "text": "نَادٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spel",
+      "text": "لُعْبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-museum",
+      "text": "مَتْحَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tekenen",
+      "text": "رَسَمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zingen",
+      "text": "غَنَّى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kunst",
+      "text": "فَنّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-radio",
+      "text": "رَادْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bezoek",
+      "text": "زِيَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-café",
+      "text": "مَقْهَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-feest",
+      "text": "حَفْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sporten",
+      "text": "مَارَسَ الرِّيَاضَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toerist",
+      "text": "سَائِح",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vissen",
+      "text": "صَادَ السَّمَك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-strand",
+      "text": "شَاطِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zwembad",
+      "text": "مَسْبَح",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-dansen",
+      "text": "رَقَصَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verrassing",
+      "text": "مُفَاجَأَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitgaan",
+      "text": "خَرَجَ لِلتَّرْفِيه",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dans",
+      "text": "رَقْصَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-camping",
+      "text": "مُخَيَّم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-reserveren",
+      "text": "حَجَزَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wandeling",
+      "text": "نُزْهَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hobby",
+      "text": "هِوَايَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sportschool",
+      "text": "صَالَةُ رِيَاضَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-speelgoed",
+      "text": "أَلْعَابُ الْأَطْفَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schaatsen",
+      "text": "تَزَلَّجَ عَلَى الْجَلِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tennis",
+      "text": "تِنِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schaken",
+      "text": "لَعِبَ الشِّطْرَنْج",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hardlopen",
+      "text": "رَكَضَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tekenfilm",
+      "text": "فِيلْمٌ كَرْتُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-knutselen",
+      "text": "عَمِلَ أَشْغَالًا يَدَوِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eiland",
+      "text": "جَزِيرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bos",
+      "text": "غَابَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rivier",
+      "text": "نَهْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-noorden",
+      "text": "شَمَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vogel",
+      "text": "طَائِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-natuur",
+      "text": "طَبِيعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-paard",
+      "text": "حِصَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lucht",
+      "text": "سَمَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bloem",
+      "text": "زَهْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-berg",
+      "text": "جَبَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-planten",
+      "text": "زَرَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dijk",
+      "text": "سَدّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plant",
+      "text": "نَبْتَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wind",
+      "text": "رِيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zand",
+      "text": "رَمْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nat",
+      "text": "مُبْتَلّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vriezen",
+      "text": "تَجَمَّدَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-storm",
+      "text": "عَاصِفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gras",
+      "text": "عُشْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koe",
+      "text": "بَقَرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-poes",
+      "text": "قِطَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kou",
+      "text": "بَرْد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-maan",
+      "text": "قَمَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muis",
+      "text": "فَأْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duin",
+      "text": "كَثِيبٌ رَمْلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-waaien",
+      "text": "هَبَّتِ الرِّيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wolk",
+      "text": "سَحَابَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sneeuwen",
+      "text": "تَسَاقَطَ الثَّلْج",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zonnig",
+      "text": "مُشْمِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sneeuw",
+      "text": "ثَلْج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mist",
+      "text": "ضَبَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regen",
+      "text": "مَطَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huisdier",
+      "text": "حَيَوَانٌ أَلِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vos",
+      "text": "ثَعْلَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haas",
+      "text": "أَرْنَبٌ بَرِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-konijn",
+      "text": "أَرْنَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zwaan",
+      "text": "بَجَعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haai",
+      "text": "قِرْش",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gans",
+      "text": "إِوَزَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dolfijn",
+      "text": "دُلْفِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ezel",
+      "text": "حِمَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mug",
+      "text": "بَعُوضَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-paddenstoel",
+      "text": "فُطْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slak",
+      "text": "حَلَزُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-walvis",
+      "text": "حُوت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rook",
+      "text": "دُخَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uil",
+      "text": "بُومَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regenboog",
+      "text": "قَوْسُ قُزَح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-paraplu",
+      "text": "مِظَلَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-alleen",
+      "text": "بِمُفْرَدِهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lief",
+      "text": "طَيِّب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-voelen",
+      "text": "أَحَسَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hopen",
+      "text": "أَمَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-missen",
+      "text": "اِشْتَاقَ إِلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-liefde",
+      "text": "حُبّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-angst",
+      "text": "خَوْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lachen",
+      "text": "ضَحِكَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-trots",
+      "text": "فَخُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geluk",
+      "text": "حَظّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gevoelig",
+      "text": "حَسَّاس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plezier",
+      "text": "مُتْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gezellig",
+      "text": "حَمِيمِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vrolijk",
+      "text": "مَرِح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-droom",
+      "text": "حُلْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vriendschap",
+      "text": "صَدَاقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-huilen",
+      "text": "بَكَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-spannend",
+      "text": "مُشَوِّق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verliefd",
+      "text": "وَاقِعٌ فِي الْحُبّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eenzaam",
+      "text": "وَحِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vervelen",
+      "text": "شَعَرَ بِالْمَلَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verdriet",
+      "text": "حُزْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bezorgd",
+      "text": "قَلِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongelukkig",
+      "text": "غَيْرُ سَعِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dankbaar",
+      "text": "مُمْتَنّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-saai",
+      "text": "مُمِلّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pech",
+      "text": "سُوءُ الْحَظّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-jaloers",
+      "text": "غَيُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontspannen",
+      "text": "اِسْتَرْخَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verdrietig",
+      "text": "حَزِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verbaasd",
+      "text": "مُنْدَهِش",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kus",
+      "text": "قُبْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nieuwsgierig",
+      "text": "فُضُولِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lach",
+      "text": "ضَحْكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nerveus",
+      "text": "مُتَوَتِّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zuchten",
+      "text": "تَنَهَّدَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-echt",
+      "text": "حَقِيقِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-waar",
+      "text": "صَحِيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-mogelijk",
+      "text": "مُمْكِن",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verschillend",
+      "text": "مُخْتَلِف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-nodig",
+      "text": "ضَرُورِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-belangrijk",
+      "text": "مُهِمّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zeker",
+      "text": "مُتَأَكِّد",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eigen",
+      "text": "خَاصٌّ بِهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-duidelijk",
+      "text": "وَاضِح",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-erg",
+      "text": "فَظِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-natuurlijk",
+      "text": "طَبِيعِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bekend",
+      "text": "مَعْرُوف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-juist",
+      "text": "صَائِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zwaar",
+      "text": "ثَقِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vol",
+      "text": "مُمْتَلِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bijzonder",
+      "text": "مُمَيَّز",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vrij",
+      "text": "حُرّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-sterk",
+      "text": "قَوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-open",
+      "text": "مَفْتُوح",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-druk",
+      "text": "مُزْدَحِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-veilig",
+      "text": "آمِن",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-klaar",
+      "text": "جَاهِز",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-hard",
+      "text": "صُلْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stil",
+      "text": "صَامِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-leeg",
+      "text": "فَارِغ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dicht",
+      "text": "مُغْلَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-donker",
+      "text": "مُظْلِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gevaarlijk",
+      "text": "خَطِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rustig",
+      "text": "هَادِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-fijn",
+      "text": "مُمْتِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-interessant",
+      "text": "مُثِيرٌ لِلِاهْتِمَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eerlijk",
+      "text": "صَادِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vreemd",
+      "text": "غَرِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geweldig",
+      "text": "رَائِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-handig",
+      "text": "عَمَلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-kapot",
+      "text": "مُعَطَّل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verkeerd",
+      "text": "خَاطِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-aardig",
+      "text": "وَدُود",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zacht",
+      "text": "نَاعِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-grappig",
+      "text": "مُضْحِك",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-droog",
+      "text": "جَافّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dun",
+      "text": "رَفِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vies",
+      "text": "قَذِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ingewikkeld",
+      "text": "مُعَقَّد",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lelijk",
+      "text": "قَبِيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-probleem",
+      "text": "مُشْكِلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vertellen",
+      "text": "حَكَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beschrijven",
+      "text": "وَصَفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-betekenen",
+      "text": "عَنَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-idee",
+      "text": "فِكْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontvangen",
+      "text": "تَلَقَّى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-sturen",
+      "text": "أَرْسَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-informatie",
+      "text": "مَعْلُومَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verhaal",
+      "text": "قِصَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reden",
+      "text": "سَبَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reactie",
+      "text": "رَدُّ فِعْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-reageren",
+      "text": "رَدَّ عَلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stem",
+      "text": "صَوْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gesprek",
+      "text": "مُحَادَثَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-krant",
+      "text": "جَرِيدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-website",
+      "text": "مَوْقِعٌ إِلِكْتْرُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-advies",
+      "text": "نَصِيحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-discussie",
+      "text": "نِقَاش",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zin",
+      "text": "جُمْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brief",
+      "text": "خِطَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitspreken",
+      "text": "نَطَقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beloven",
+      "text": "وَعَدَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bericht",
+      "text": "رِسَالَةٌ قَصِيرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vertalen",
+      "text": "تَرْجَمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-waarheid",
+      "text": "حَقِيقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-voorstellen",
+      "text": "قَدَّمَ نَفْسَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bespreken",
+      "text": "نَاقَشَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afspreken",
+      "text": "حَدَّدَ مَوْعِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afspraak",
+      "text": "مَوْعِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afscheid",
+      "text": "وَدَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klagen",
+      "text": "اِشْتَكَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-welkom",
+      "text": "مُرَحَّبٌ بِهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-internet",
+      "text": "إِنْتَرْنِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bedanken",
+      "text": "شَكَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitnodigen",
+      "text": "دَعَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-liegen",
+      "text": "كَذَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-informeren",
+      "text": "أَبْلَغَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leugen",
+      "text": "كَذْبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitleggen",
+      "text": "شَرَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ruzie",
+      "text": "شِجَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schreeuwen",
+      "text": "صَرَخَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitnodiging",
+      "text": "دَعْوَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-mailen",
+      "text": "أَرْسَلَ بَرِيدًا إِلِكْتْرُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-feliciteren",
+      "text": "هَنَّأَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-envelop",
+      "text": "ظَرْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-groeten",
+      "text": "حَيَّا",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-chatten",
+      "text": "دَرْدَشَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-moedertaal",
+      "text": "لُغَةٌ أُمّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-worden",
+      "text": "أَصْبَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-blijven",
+      "text": "بَقِيَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-houden",
+      "text": "أَمْسَكَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-laten",
+      "text": "تَرَكَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tellen",
+      "text": "عَدَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gebruiken",
+      "text": "اِسْتَخْدَمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vallen",
+      "text": "سَقَطَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-volgen",
+      "text": "تَبِعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-delen",
+      "text": "اِقْتَسَمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lijken",
+      "text": "أَشْبَهَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-halen",
+      "text": "جَلَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zorgen",
+      "text": "اِهْتَمَّ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gebeuren",
+      "text": "حَدَثَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verliezen",
+      "text": "خَسِرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-proberen",
+      "text": "حَاوَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zetten",
+      "text": "وَضَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verschijnen",
+      "text": "ظَهَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kiezen",
+      "text": "اِخْتَارَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-besluiten",
+      "text": "قَرَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-veranderen",
+      "text": "تَغَيَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-trekken",
+      "text": "سَحَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-slaan",
+      "text": "ضَرَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdwijnen",
+      "text": "اِخْتَفَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-stoppen",
+      "text": "تَوَقَّفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bezoeken",
+      "text": "زَارَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gooien",
+      "text": "رَمَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herstellen",
+      "text": "أَصْلَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-pakken",
+      "text": "اِلْتَقَطَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-lukken",
+      "text": "تَمَكَّنَ مِنْ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vergeten",
+      "text": "نَسِيَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-regelen",
+      "text": "دَبَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-controleren",
+      "text": "تَحَقَّقَ مِنْ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herinneren",
+      "text": "تَذَكَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-meenemen",
+      "text": "أَخَذَ مَعَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbergen",
+      "text": "أَخْفَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-storen",
+      "text": "أَزْعَجَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wennen",
+      "text": "اِعْتَادَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-rennen",
+      "text": "جَرَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-terugkomen",
+      "text": "عَادَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-likken",
+      "text": "لَعِقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opstaan",
+      "text": "نَهَضَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wegleggen",
+      "text": "وَضَعَ جَانِبًا",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-omdraaien",
+      "text": "اِسْتَدَارَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-teruggeven",
+      "text": "أَعَادَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-knijpen",
+      "text": "قَرَصَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wrijven",
+      "text": "فَرَكَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-teruggaan",
+      "text": "رَجَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-thuiskomen",
+      "text": "عَادَ إِلَى الْبَيْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bot",
+      "text": "عَظْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-long",
+      "text": "رِئَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-licht",
+      "text": "ضَوْء",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-elektrisch",
+      "text": "كَهْرَبَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bewaren",
+      "text": "اِحْتَفَظَ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eigenaar",
+      "text": "مَالِك",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-branden",
+      "text": "اِشْتَعَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gang",
+      "text": "مَمَرّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gat",
+      "text": "ثَقْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-energie",
+      "text": "طَاقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slot",
+      "text": "قُفْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-houten",
+      "text": "خَشَبِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-waslijn",
+      "text": "حَبْلُ الْغَسِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geluid",
+      "text": "صَوْتٌ مَسْمُوع",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-legen",
+      "text": "أَفْرَغَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorwerp",
+      "text": "شَيْء",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inrichten",
+      "text": "أَثَّثَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbouwen",
+      "text": "رَمَّمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spul",
+      "text": "أَغْرَاض",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-drogen",
+      "text": "جَفَّفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plastic",
+      "text": "بِلَاسْتِيك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-knop",
+      "text": "زِرّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bel",
+      "text": "جَرَس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stroom",
+      "text": "تَيَّارٌ كَهْرَبَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hal",
+      "text": "رَدْهَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doek",
+      "text": "قِطْعَةُ قُمَاش",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klok",
+      "text": "سَاعَةُ حَائِط",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-metaal",
+      "text": "مَعْدِن",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verhuren",
+      "text": "أَجَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-batterij",
+      "text": "بَطَّارِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gas",
+      "text": "غَاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tegel",
+      "text": "بَلَاطَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-draad",
+      "text": "سِلْك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zaag",
+      "text": "مِنْشَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hek",
+      "text": "سِيَاج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beker",
+      "text": "كُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoes",
+      "text": "غِلَاف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeef",
+      "text": "مِصْفَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bedienen",
+      "text": "خَدَمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-alcohol",
+      "text": "كُحُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vet",
+      "text": "دُهْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pot",
+      "text": "مَرْطَبَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-koelen",
+      "text": "خَفَّضَ حَرَارَتَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dood",
+      "text": "مَيِّت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-virus",
+      "text": "فَيْرُوس",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-testen",
+      "text": "جَرَّبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ernstig",
+      "text": "شَدِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-controle",
+      "text": "فَحْص",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vaccin",
+      "text": "لِقَاح",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-meten",
+      "text": "قَاسَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-behandelen",
+      "text": "عَالَجَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bleek",
+      "text": "شَاحِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gewicht",
+      "text": "وَزْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-operatie",
+      "text": "عَمَلِيَّةٌ جِرَاحِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verzorgen",
+      "text": "اِعْتَنَى بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mondkap",
+      "text": "كِمَامَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-buigen",
+      "text": "اِنْحَنَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-symptoom",
+      "text": "عَرَض",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-levend",
+      "text": "عَلَى قَيْدِ الْحَيَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huisarts",
+      "text": "طَبِيبُ أُسْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-innemen",
+      "text": "تَنَاوَلَ دَوَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-blind",
+      "text": "أَعْمَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opereren",
+      "text": "أَجْرَى عَمَلِيَّةً جِرَاحِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slaap",
+      "text": "نَوْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-pijnlijk",
+      "text": "مُؤْلِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-blessure",
+      "text": "إِصَابَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lip",
+      "text": "شَفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rib",
+      "text": "ضِلْع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pil",
+      "text": "حَبَّةُ دَوَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-organiseren",
+      "text": "نَظَّمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-aanwezig",
+      "text": "حَاضِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lijst",
+      "text": "قَائِمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-tijdelijk",
+      "text": "مُؤَقَّت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-contract",
+      "text": "عَقْد",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-rekenen",
+      "text": "حَسَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbeteren",
+      "text": "حَسَّنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doel",
+      "text": "هَدَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taak",
+      "text": "وَاجِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zakken",
+      "text": "رَسَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zelfstandig",
+      "text": "مُسْتَقِلّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-journalist",
+      "text": "صَحَفِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-machine",
+      "text": "آلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rapport",
+      "text": "كَشْفُ دَرَجَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meester",
+      "text": "مُعَلِّمٌ اِبْتِدَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-typen",
+      "text": "كَتَبَ عَلَى لَوْحَةِ الْمَفَاتِيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-getal",
+      "text": "عَدَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overleggen",
+      "text": "تَشَاوَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-samenwerken",
+      "text": "تَعَاوَنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pagina",
+      "text": "صَفْحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opslaan",
+      "text": "حَفِظَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-som",
+      "text": "مَسْأَلَةٌ حِسَابِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geldig",
+      "text": "سَارِي الْمَفْعُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brand",
+      "text": "حَرِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verplicht",
+      "text": "إِلْزَامِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-document",
+      "text": "وَثِيقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verlengen",
+      "text": "مَدَّدَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-code",
+      "text": "رَمْز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brandweer",
+      "text": "فِرْقَةُ إِطْفَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanvragen",
+      "text": "قَدَّمَ طَلَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plaats",
+      "text": "مَكَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-meter",
+      "text": "مِتْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afstand",
+      "text": "مَسَافَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toren",
+      "text": "بُرْج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schip",
+      "text": "سَفِينَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-motor",
+      "text": "مُحَرِّك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-snelheid",
+      "text": "سُرْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoek",
+      "text": "زَاوِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kanaal",
+      "text": "قَنَاةٌ مِلَاحِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stuur",
+      "text": "عَجَلَةُ قِيَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tunnel",
+      "text": "نَفَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlucht",
+      "text": "رِحْلَةٌ جَوِّيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-snelweg",
+      "text": "طَرِيقٌ سَرِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrachtwagen",
+      "text": "شَاحِنَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bestemming",
+      "text": "وِجْهَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bocht",
+      "text": "مُنْعَطَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dichtbij",
+      "text": "قَرِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vertraging",
+      "text": "تَأْخِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-piloot",
+      "text": "طَيَّار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-perron",
+      "text": "رَصِيفُ مَحَطَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ticket",
+      "text": "تَذْكِرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rit",
+      "text": "رِحْلَةٌ قَصِيرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pijl",
+      "text": "سَهْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kruispunt",
+      "text": "تَقَاطُع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laan",
+      "text": "جَادَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kade",
+      "text": "رَصِيفُ مِينَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rem",
+      "text": "مِكْبَح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-straatnaam",
+      "text": "اِسْمُ شَارِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stuk",
+      "text": "قِطْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-helft",
+      "text": "أَحَدُ النِّصْفَيْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bedrag",
+      "text": "مَبْلَغ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanbieden",
+      "text": "عَرَضَ عَلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-goud",
+      "text": "مَعْدِنُ الذَّهَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-centimeter",
+      "text": "سَنْتِيمِتْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-merk",
+      "text": "عَلَامَةٌ تِجَارِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kilogram",
+      "text": "كِيلُوغْرَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rij",
+      "text": "طَابُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lening",
+      "text": "قَرْض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-millimeter",
+      "text": "مِلِّيمِتْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gram",
+      "text": "غِرَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-liter",
+      "text": "لِتْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-betaling",
+      "text": "عَمَلِيَّةُ دَفْع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zilver",
+      "text": "فِضَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aankoop",
+      "text": "شِرَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-luxe",
+      "text": "تَرَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pond",
+      "text": "رِطْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bon",
+      "text": "إِيصَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-automaat",
+      "text": "آلَةُ بَيْع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pak",
+      "text": "بَدْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlek",
+      "text": "بُقْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-das",
+      "text": "رَبْطَةُ عُنُق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pet",
+      "text": "قُبَّعَةٌ رِيَاضِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-groep",
+      "text": "مَجْمُوعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lengte",
+      "text": "طُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bezoeker",
+      "text": "زَائِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-partner",
+      "text": "شَرِيك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bijnaam",
+      "text": "لَقَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-echtpaar",
+      "text": "زَوْجَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weduwe",
+      "text": "أَرْمَلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tiener",
+      "text": "مُرَاهِق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vieren",
+      "text": "اِحْتَفَلَ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-team",
+      "text": "فَرِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-speler",
+      "text": "لَاعِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-serie",
+      "text": "مُسَلْسَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-programma",
+      "text": "بَرْنَامَج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kasteel",
+      "text": "قَلْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-scoren",
+      "text": "سَجَّلَ هَدَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kampioen",
+      "text": "بَطَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-medaille",
+      "text": "مِيدَالِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-finale",
+      "text": "مُبَارَاةٌ نِهَائِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lied",
+      "text": "أُغْنِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verzamelen",
+      "text": "جَمَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-raden",
+      "text": "خَمَّنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-winnaar",
+      "text": "فَائِز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fan",
+      "text": "مُشَجِّع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-video",
+      "text": "فِيدْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schilderij",
+      "text": "لَوْحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stadion",
+      "text": "اِسْتَاد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-festival",
+      "text": "مِهْرَجَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kunstenaar",
+      "text": "فَنَّان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doelpunt",
+      "text": "هَدَفٌ مُسَجَّل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlag",
+      "text": "عَلَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-acteur",
+      "text": "مُمَثِّل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schilderen",
+      "text": "رَسَمَ بِالْأَلْوَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-concert",
+      "text": "حَفْلَةٌ مُوسِيقِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-klassiek",
+      "text": "كِلَاسِيكِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schrijver",
+      "text": "كَاتِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijdschrift",
+      "text": "مَجَلَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-theater",
+      "text": "مَسْرَح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-roman",
+      "text": "رِوَايَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beurt",
+      "text": "دَوْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-voetballen",
+      "text": "لَعِبَ كُرَةَ الْقَدَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zanger",
+      "text": "مُغَنٍّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trainer",
+      "text": "مُدَرِّب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-training",
+      "text": "تَدْرِيبٌ رِيَاضِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-camera",
+      "text": "كَامِيرَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-duiken",
+      "text": "غَطَسَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-instrument",
+      "text": "آلَةٌ مُوسِيقِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tekening",
+      "text": "رَسْمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gedicht",
+      "text": "قَصِيدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vuurwerk",
+      "text": "أَلْعَابٌ نَارِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-meedoen",
+      "text": "شَارَكَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bal",
+      "text": "كُرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-feesten",
+      "text": "سَهِرَ فِي حَفْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klappen",
+      "text": "صَفَّقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-documentaire",
+      "text": "فِيلْمٌ وَثَائِقِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-muzikant",
+      "text": "مُوسِيقِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-piano",
+      "text": "بِيَانُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gitaar",
+      "text": "غِيتَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kunstwerk",
+      "text": "عَمَلٌ فَنِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zaal",
+      "text": "قَاعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bar",
+      "text": "بَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voetballer",
+      "text": "لَاعِبُ كُرَةِ قَدَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-avontuur",
+      "text": "مُغَامَرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bioscoop",
+      "text": "سِينَمَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klimmen",
+      "text": "تَسَلَّقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-interesse",
+      "text": "اِهْتِمَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tocht",
+      "text": "جَوْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-versieren",
+      "text": "زَيَّنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-attractie",
+      "text": "مَعْلَمٌ سِيَاحِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-circus",
+      "text": "سِيرْك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pop",
+      "text": "دُمْيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drum",
+      "text": "طَبْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-clown",
+      "text": "مُهَرِّج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ballet",
+      "text": "بَالِيه",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-roeien",
+      "text": "جَدَّفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wereld",
+      "text": "عَالَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vuur",
+      "text": "نَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grond",
+      "text": "أَرْض",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wild",
+      "text": "بَرِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-steen",
+      "text": "حَجَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veld",
+      "text": "حَقْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ster",
+      "text": "نَجْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-molen",
+      "text": "طَاحُونَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-blad",
+      "text": "وَرَقَةُ شَجَرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tak",
+      "text": "غُصْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aarde",
+      "text": "كَوْكَبُ الْأَرْض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boerderij",
+      "text": "مَزْرَعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boer",
+      "text": "مُزَارِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hout",
+      "text": "خَشَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-landschap",
+      "text": "مَنْظَرٌ طَبِيعِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hert",
+      "text": "أَيِّل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pad",
+      "text": "دَرْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schaduw",
+      "text": "ظِلّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sloot",
+      "text": "خَنْدَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-temperatuur",
+      "text": "دَرَجَةُ حَرَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-heuvel",
+      "text": "تَلّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leeuw",
+      "text": "أَسَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-staart",
+      "text": "ذَيْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlieg",
+      "text": "ذُبَابَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nest",
+      "text": "عُشّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wolf",
+      "text": "ذِئْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kust",
+      "text": "سَاحِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-golf",
+      "text": "مَوْجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dal",
+      "text": "وَادٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oceaan",
+      "text": "مُحِيط",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slang",
+      "text": "ثُعْبَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rat",
+      "text": "جُرَذ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grot",
+      "text": "كَهْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-insect",
+      "text": "حَشَرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-poot",
+      "text": "قَدَمُ حَيَوَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-polder",
+      "text": "أَرْضٌ مُسْتَصْلَحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aap",
+      "text": "قِرْد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bui",
+      "text": "زَخَّةُ مَطَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ijzer",
+      "text": "حَدِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hitte",
+      "text": "حَرٌّ شَدِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schelp",
+      "text": "صَدَفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-geloven",
+      "text": "صَدَّقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-durven",
+      "text": "تَجَرَّأَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-genieten",
+      "text": "اِسْتَمْتَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gevoel",
+      "text": "شُعُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-twijfelen",
+      "text": "شَكَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herinnering",
+      "text": "ذِكْرَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verrassen",
+      "text": "فَاجَأَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sfeer",
+      "text": "جَوٌّ عَامّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-dromen",
+      "text": "حَلَمَ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-jammer",
+      "text": "مُؤْسِف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onzeker",
+      "text": "غَيْرُ مُتَأَكِّد",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schrikken",
+      "text": "فَزِعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schelen",
+      "text": "اِكْتَرَثَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-emotie",
+      "text": "عَاطِفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-humor",
+      "text": "فُكَاهَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-haten",
+      "text": "كَرِهَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vreselijk",
+      "text": "مُرِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-eng",
+      "text": "مُخِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-actief",
+      "text": "نَشِيط",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-enorm",
+      "text": "ضَخْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoogte",
+      "text": "اِرْتِفَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-breed",
+      "text": "عَرِيض",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vlak",
+      "text": "مُسَطَّح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-midden",
+      "text": "وَسَط",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kant",
+      "text": "جَانِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gemiddeld",
+      "text": "مُتَوَسِّط",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gelijk",
+      "text": "مُتَسَاوٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verschil",
+      "text": "فَرْق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-serieus",
+      "text": "جَادّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gevaar",
+      "text": "خَطَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-los",
+      "text": "مُرْتَخٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dubbel",
+      "text": "مُضَاعَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onbekend",
+      "text": "مَجْهُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-streng",
+      "text": "صَارِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-redelijk",
+      "text": "مَعْقُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-automatisch",
+      "text": "أُوتُومَاتِيكِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stevig",
+      "text": "مَتِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-uniek",
+      "text": "فَرِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-typisch",
+      "text": "نَمُوذَجِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-slim",
+      "text": "ذَكِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zwak",
+      "text": "ضَعِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dom",
+      "text": "غَبِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vierkant",
+      "text": "مُرَبَّع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-logisch",
+      "text": "مَنْطِقِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-praktisch",
+      "text": "ذُو طَابَعٍ عَمَلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-helder",
+      "text": "صَافٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-smal",
+      "text": "ضَيِّق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-streep",
+      "text": "خَطّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vals",
+      "text": "مُزَيَّف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-apart",
+      "text": "مُنْفَصِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-beroemd",
+      "text": "مَشْهُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-toevallig",
+      "text": "بِالصُّدْفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-voorzichtig",
+      "text": "مُحْتَاط",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-kwijt",
+      "text": "مَفْقُود",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-betrouwbaar",
+      "text": "مَوْثُوق",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-uitstekend",
+      "text": "مُمْتَاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-creatief",
+      "text": "مُبْدِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-scherp",
+      "text": "حَادّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-achterkant",
+      "text": "جَانِبٌ خَلْفِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-breedte",
+      "text": "عَرْض",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verstandig",
+      "text": "عَاقِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-agressief",
+      "text": "عُدْوَانِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderkant",
+      "text": "جَانِبٌ سُفْلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stiekem",
+      "text": "بِسِرِّيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-belachelijk",
+      "text": "سَخِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorkant",
+      "text": "جَانِبٌ أَمَامِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bovenkant",
+      "text": "جَانِبٌ عُلْوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lui",
+      "text": "كَسُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-buitenkant",
+      "text": "جَانِبٌ خَارِجِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-binnenkant",
+      "text": "جَانِبٌ دَاخِلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cirkel",
+      "text": "دَائِرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-keurig",
+      "text": "مُرَتَّب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-noemen",
+      "text": "سَمَّى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opnemen",
+      "text": "أَجَابَ الْمُكَالَمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tonen",
+      "text": "أَظْهَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-contact",
+      "text": "اِتِّصَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mening",
+      "text": "رَأْي",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wijzen",
+      "text": "أَشَارَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weigeren",
+      "text": "رَفَضَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klinken",
+      "text": "بَدَا عِنْدَ سَمَاعِهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-link",
+      "text": "رَابِط",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-app",
+      "text": "تَطْبِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spellen",
+      "text": "هَجَّى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nieuws",
+      "text": "أَخْبَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-waarschuwen",
+      "text": "حَذَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitspraak",
+      "text": "طَرِيقَةُ نُطْق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geheim",
+      "text": "سِرّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbieden",
+      "text": "مَنَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-wensen",
+      "text": "تَمَنَّى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-appen",
+      "text": "رَاسَلَ عَبْرَ تَطْبِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-accepteren",
+      "text": "قَبِلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-letter",
+      "text": "حَرْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onzin",
+      "text": "هُرَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-excuus",
+      "text": "اِعْتِذَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-scherm",
+      "text": "شَاشَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tip",
+      "text": "نَصِيحَةٌ سَرِيعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grap",
+      "text": "نُكْتَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-internetten",
+      "text": "تَصَفَّحَ الْإِنْتَرْنِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opmerking",
+      "text": "مُلَاحَظَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-negeren",
+      "text": "تَجَاهَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wens",
+      "text": "أُمْنِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-belofte",
+      "text": "عَهْد",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-posten",
+      "text": "نَشَرَ عَبْرَ الْإِنْتَرْنِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verzinnen",
+      "text": "اِخْتَلَقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-updaten",
+      "text": "حَدَّثَ الْبَرْنَامَج",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-eindigen",
+      "text": "اِنْتَهَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verwachten",
+      "text": "تَوَقَّعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vervangen",
+      "text": "اِسْتَبْدَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontdekken",
+      "text": "اِكْتَشَفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-redden",
+      "text": "أَنْقَذَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beschermen",
+      "text": "حَمَى مِنَ الْأَذَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-merken",
+      "text": "لَاحَظَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bekijken",
+      "text": "تَفَحَّصَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdelen",
+      "text": "وَزَّعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vergelijken",
+      "text": "قَارَنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stap",
+      "text": "خُطْوَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bedenken",
+      "text": "اِبْتَكَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kloppen",
+      "text": "طَرَقَ الْبَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-stelen",
+      "text": "سَرَقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vechten",
+      "text": "قَاتَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verplaatsen",
+      "text": "نَقَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontsnappen",
+      "text": "هَرَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herkennen",
+      "text": "تَعَرَّفَ عَلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-grijpen",
+      "text": "قَبَضَ عَلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doorgaan",
+      "text": "وَاصَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vullen",
+      "text": "مَلَأَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-toevoegen",
+      "text": "أَضَافَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oppakken",
+      "text": "رَفَعَ مِنَ الْأَرْض",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-trappen",
+      "text": "رَكَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vangen",
+      "text": "أَمْسَكَ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schuiven",
+      "text": "زَحْزَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opgeven",
+      "text": "تَخَلَّى عَنْ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-meemaken",
+      "text": "عَاشَ تَجْرِبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-nadenken",
+      "text": "تَأَمَّلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afzetten",
+      "text": "أَوْصَلَ بِالسَّيَّارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-mislukken",
+      "text": "فَشِلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-duwen",
+      "text": "دَفَعَ إِلَى الْأَمَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-letten",
+      "text": "اِنْتَبَهَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ruiken",
+      "text": "شَمَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kruipen",
+      "text": "زَحَفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-stoten",
+      "text": "اِصْطَدَمَ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gieten",
+      "text": "سَكَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afgeven",
+      "text": "سَلَّمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opblazen",
+      "text": "نَفَخَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eeuw",
+      "text": "قَرْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-volgend",
+      "text": "تَالٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-jaarlijks",
+      "text": "سَنَوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-regelmatig",
+      "text": "مُنْتَظِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verleden",
+      "text": "مَاضٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitstellen",
+      "text": "أَجَّلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wekelijks",
+      "text": "أُسْبُوعِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koelkast",
+      "text": "ثَلَّاجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-douche",
+      "text": "دُشّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wekker",
+      "text": "مُنَبِّه",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huisnummer",
+      "text": "رَقْمُ مَنْزِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-postcode",
+      "text": "رَمْزٌ بَرِيدِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kapper",
+      "text": "حَلَّاق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tandarts",
+      "text": "طَبِيبُ أَسْنَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bladzijde",
+      "text": "صَفْحَةُ كِتَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laptop",
+      "text": "حَاسُوبٌ مَحْمُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dierentuin",
+      "text": "حَدِيقَةُ الْحَيَوَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-achternaam",
+      "text": "اِسْمُ عَائِلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voornaam",
+      "text": "اِسْمٌ أَوَّل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kleinkind",
+      "text": "حَفِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-banaan",
+      "text": "مَوْز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-peer",
+      "text": "كُمَّثْرَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-broodje",
+      "text": "رَغِيفٌ صَغِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tomaat",
+      "text": "طَمَاطِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koekje",
+      "text": "كَعْكَةٌ صَغِيرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trui",
+      "text": "كَنْزَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoed",
+      "text": "قُبَّعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schaap",
+      "text": "خَرُوف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-varken",
+      "text": "خِنْزِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-olifant",
+      "text": "فِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eend",
+      "text": "بَطَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-binnenkomen",
+      "text": "دَخَلَ إِلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-thuisblijven",
+      "text": "بَقِيَ فِي الْبَيْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-weggooien",
+      "text": "رَمَى فِي الْقُمَامَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vriendelijk",
+      "text": "بَشُوش",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vervelend",
+      "text": "مُزْعِج",
+      "reviewed": false
     }
   ],
   "categories": [
@@ -2510,6 +7450,70 @@
     {
       "category_id": "a1-clothes",
       "title": "الْمَلَابِس"
+    },
+    {
+      "category_id": "a2-home",
+      "title": "الْبَيْتُ وَالْمَعِيشَة"
+    },
+    {
+      "category_id": "a2-food",
+      "title": "الْمَطْبَخُ وَالطَّعَام"
+    },
+    {
+      "category_id": "a2-health",
+      "title": "الصِّحَّةُ وَالْجِسْم"
+    },
+    {
+      "category_id": "a2-work-study",
+      "title": "الْعَمَلُ وَالدِّرَاسَة"
+    },
+    {
+      "category_id": "a2-services",
+      "title": "الْأُمُورُ الرَّسْمِيَّةُ وَالْخَدَمَات"
+    },
+    {
+      "category_id": "a2-city-transport",
+      "title": "الْمَدِينَةُ وَالنَّقْل"
+    },
+    {
+      "category_id": "a2-shopping",
+      "title": "التَّسَوُّقُ وَالنُّقُود"
+    },
+    {
+      "category_id": "a2-clothes",
+      "title": "الْمَلَابِسُ وَالْإِكْسَسْوَارَات"
+    },
+    {
+      "category_id": "a2-people",
+      "title": "النَّاسُ وَالْعَلَاقَات"
+    },
+    {
+      "category_id": "a2-free-time",
+      "title": "وَقْتُ الْفَرَاغِ وَالثَّقَافَة"
+    },
+    {
+      "category_id": "a2-nature-weather",
+      "title": "الطَّبِيعَةُ وَالْأَحْوَالُ الْجَوِّيَّة"
+    },
+    {
+      "category_id": "a2-feelings",
+      "title": "الْمَشَاعِرُ وَالشَّخْصِيَّة"
+    },
+    {
+      "category_id": "a2-describing",
+      "title": "التَّوْصِيف"
+    },
+    {
+      "category_id": "a2-communication",
+      "title": "الِاتِّصَال"
+    },
+    {
+      "category_id": "a2-daily-verbs",
+      "title": "أَفْعَالٌ شَائِعَة"
+    },
+    {
+      "category_id": "a2-time",
+      "title": "الزَّمَن"
     }
   ]
 }

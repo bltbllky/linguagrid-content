@@ -1,0 +1,21 @@
+id,dutch,field,current,suggestion,reason,severity
+noun-pen,pen,arabic,قَلَم جَاف,قَلَم جَافّ,"Applied in this PR: the shadda was missing on جَاف; ""dry"" (ballpoint) is جَافّ, root ج ف ف (second editor WRONG; the pivot read ""ballpoint pen"")",wrong
+noun-kin,kin,arabic,ذَقْن,ذَقَن,Applied in this PR: ذَقْن is not a dictionary form (ذَقَن or ذِقْن); the second editor and the blind Dutch writer both wrote ذَقَن,unsure
+noun-map,map,arabic,مُجَلَّد,مِلَفّ,"Applied in this PR: مُجَلَّد first reads ""bound volume""; the second editor and the blind Dutch writer both wrote مِلَفّ (folder, tr dosya)",unsure
+verb-afvallen,afvallen,arabic,خَسِرَ وَزْنَهُ,خَسِرَ وَزْنًا,"Applied in this PR: خَسِرَ وَزْنَهُ reads ""lost his (whole) weight""; the second editor (خَسِرَ وَزْنًا) and the blind Dutch writer (فَقَدَ وَزْنًا) both use the indefinite object",unsure
+adj-ongezond,ongezond,arabic,غَيْر صِحِّيّ,غَيْرُ صِحِّيّ,"غَيْر is the first term of an idafa; every other A2 idafa marks it (غُرْفَةُ نَوْم, قِطْعَةُ أَثَاث). Second editor only; the blind Dutch writer marks no idafa vowels, so it is no second reading. Not applied",unsure
+noun-koek,koek,arabic,بِسْكُوِيت,بَسْكَوِيت,"Second editor: the dictionary vowelling is بَسْكَوِيت; بِسْكُوِيت follows the spoken ""biskwīt"". The blind Dutch writer wrote كَعْكَة (cake, which is taart). One reader only; not applied",unsure
+verb-logeren,logeren,arabic,بَاتَ كَضَيْف,بَاتَ ضَيْفًا,"Second editor: بَاتَ كَضَيْف (""stayed like a guest"") is awkward; بَاتَ ضَيْفًا is the idiomatic form. The blind Dutch writer wrote bare بَاتَ. Not applied",unsure
+noun-manager,manager,arabic,مَسْؤُول,مُدِيرُ قِسْم,"مَسْؤُول reads ""official / person in charge"" (pivot: ""person in charge"", close); the blind Dutch writer wrote مُدِير, which is directeur. Second editor suggests مُدِيرُ قِسْم (department manager). Not applied",unsure
+noun-personeel,personeel,arabic,طَاقَم,طَاقَمُ الْعَمَل,"طَاقَم alone reads ""crew / set"" (second editor); the pivot read ""staff""; the blind Dutch writer wrote مُوَظَّفُون (employees). Readers differ on the fix; not applied",unsure
+noun-ijs,ijs,arabic,جَلِيد,جَلِيد,"Blind Dutch mismatch: the blind writer took the ice-cream sense (بُوظَة). en ""ice"", category a2-nature-weather; the pivot and the second editor confirm ice",unsure
+noun-bank,bank,arabic,أَرِيكَة,أَرِيكَة,"Blind Dutch mismatch: the blind writer took the money bank (مَصْرِف). en ""couch"", category a2-home; the pivot read ""sofa""",unsure
+noun-cijfer,cijfer,arabic,دَرَجَة,دَرَجَة,"Blind Dutch mismatch: the blind writer took ""digit"" (رَقْم). en ""mark"", tr ""not (puan)"", category a2-work-study; the pivot read ""grade""",unsure
+noun-kist,kist,arabic,صُنْدُوقٌ كَبِير,صُنْدُوقٌ كَبِير,"Settled by the PM: case vowel written on the first word (A1 precedent); old صُنْدُوق كَبِير, new صُنْدُوقٌ كَبِير",style
+noun-bijwerking,bijwerking,arabic,أَثَرٌ جَانِبِيّ,أَثَرٌ جَانِبِيّ,"Settled by the PM: case vowel written on the first word (A1 precedent); old أَثَر جَانِبِيّ, new أَثَرٌ جَانِبِيّ",style
+noun-student,student,arabic,طَالِبٌ جَامِعِيّ,طَالِبٌ جَامِعِيّ,"Settled by the PM: case vowel written on the first word (A1 precedent); old طَالِب جَامِعِيّ, new طَالِبٌ جَامِعِيّ",style
+noun-vak,vak,arabic,مَادَّةٌ دِرَاسِيَّة,مَادَّةٌ دِرَاسِيَّة,"Settled by the PM: case vowel written on the first word (A1 precedent); old مَادَّة دِرَاسِيَّة, new مَادَّةٌ دِرَاسِيَّة",style
+noun-basisschool,basisschool,arabic,مَدْرَسَةٌ اِبْتِدَائِيَّة,مَدْرَسَةٌ اِبْتِدَائِيَّة,"Settled by the PM: case vowel written on the first word (A1 precedent); old مَدْرَسَة اِبْتِدَائِيَّة, new مَدْرَسَةٌ اِبْتِدَائِيَّة",style
+noun-stage,stage,arabic,تَدْرِيبٌ عَمَلِيّ,تَدْرِيبٌ عَمَلِيّ,"Settled by the PM: case vowel written on the first word (A1 precedent); old تَدْرِيب عَمَلِيّ, new تَدْرِيبٌ عَمَلِيّ",style
+noun-pen,pen,arabic,قَلَمٌ جَافّ,قَلَمٌ جَافّ,"Settled by the PM: case vowel written on the first word (A1 precedent); old قَلَم جَافّ, new قَلَمٌ جَافّ",style
+noun-huiswerk,huiswerk,arabic,وَاجِبٌ مَنْزِلِيّ,وَاجِبٌ مَنْزِلِيّ,"Settled by the PM: case vowel written on the first word (A1 precedent); old وَاجِب مَنْزِلِيّ, new وَاجِبٌ مَنْزِلِيّ",style
