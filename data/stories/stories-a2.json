@@ -7213,16 +7213,16 @@
       },
       {
         "n": 7,
-        "nl": "Ze wil een gesprek met Ahmed op vrijdag.",
+        "nl": "Ze wil op vrijdag een gesprek met Ahmed.",
         "tokens": [
           { "t": "Ze", "kind": "function" },
           { "t": "wil", "kind": "function" },
+          { "t": "op", "kind": "function" },
+          { "t": "vrijdag", "kind": "word", "word_id": "noun-vrijdag" },
           { "t": "een", "kind": "function" },
           { "t": "gesprek", "kind": "word", "word_id": "noun-gesprek" },
           { "t": "met", "kind": "function" },
-          { "t": "Ahmed", "kind": "name" },
-          { "t": "op", "kind": "function" },
-          { "t": "vrijdag", "kind": "word", "word_id": "noun-vrijdag" }
+          { "t": "Ahmed", "kind": "name" }
         ]
       },
       {
