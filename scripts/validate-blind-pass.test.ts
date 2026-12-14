@@ -121,3 +121,70 @@ test('formatProblems prints 20 lines and a count of the rest', () => {
   assert.deepEqual(formatProblems(['a']), ['✖ a']);
   assert.deepEqual(formatProblems([]), []);
 });
+
+const SENT_PAIRS = [
+  ['sentences-b1a-en-blind-nl', 'en_blind_nl'],
+  ['sentences-b1a-en-blind-pivot', 'en_blind_pivot'],
+] as const;
+const STORY_IN = 'id,dutch,context_prev\ns1,Hij wacht.,\ns2,Zij komt.,\ns3,Ze gaan weg.,\n';
+const STORY_OUT = 'id,dutch,context_prev,en_blind\ns1,Hij wacht.,,He waits.\ns2,Zij komt.,,She comes.\ns3,Ze gaan weg.,,They leave.\n';
+
+test('append: the real sentence pairs are valid, and one header problem without it', () => {
+  for (const [name, col] of SENT_PAIRS) {
+    assert.deepEqual(validateBlindPass(review(`${name}.csv`), review(`${name}-out.csv`), { append: [col] }), []);
+    const p = validateBlindPass(review(`${name}.csv`), review(`${name}-out.csv`), {});
+    assert.equal(p.length, 1);
+    assert.match(p[0], /^header differs/);
+  }
+});
+
+test('append: a wrong or swapped header is one header problem naming both lists', () => {
+  const [name] = SENT_PAIRS[0];
+  const out = review(`${name}-out.csv`);
+  const p = validateBlindPass(review(`${name}.csv`), out, { append: ['en_blind_pivot'] });
+  assert.equal(p.length, 1);
+  assert.match(p[0], /^header differs: input "id,dutch" plus appended "en_blind_pivot", output "id,dutch,en_blind_nl"/);
+  const swapped = 'en_blind,id,dutch\nHe waits.,s1,Hij wacht.\n';
+  const q = validateBlindPass('id,dutch\ns1,Hij wacht.\n', swapped, { append: ['en_blind'] });
+  assert.equal(q.length, 1);
+  assert.match(q[0], /^header differs/);
+  const two = validateBlindPass('id,dutch\ns1,x\n', 'id,dutch,a\ns1,x,y\n', { append: ['a', 'b'] });
+  assert.deepEqual(two, ['header differs: input "id,dutch" plus appended "a,b", output "id,dutch,a"']);
+});
+
+test('append: a story sheet with an always-empty context_prev is valid, not without append', () => {
+  assert.deepEqual(validateBlindPass(STORY_IN, STORY_OUT, { append: ['en_blind'] }), []);
+  assert.match(validateBlindPass(STORY_IN, STORY_OUT, {})[0], /^header differs/);
+});
+
+test('append: a changed input column, even an empty one, is reported', () => {
+  const bad = STORY_OUT.replace('s2,Zij komt.,,', 's2,Zij komt.,Eerder,');
+  assert.deepEqual(validateBlindPass(STORY_IN, bad, { append: ['en_blind'] }), ['row 2: column context_prev changed']);
+});
+
+test('append: an empty appended value, and an unquoted comma in it', () => {
+  assert.deepEqual(validateBlindPass(STORY_IN, STORY_OUT.replace('She comes.', ''), { append: ['en_blind'] }), ['row 2: en_blind empty']);
+  const p = validateBlindPass(STORY_IN, STORY_OUT.replace('She comes.', 'She comes, now.'), { append: ['en_blind'] });
+  assert.equal(p.length, 1);
+  assert.match(p[0], /row 2: 5 fields, expected 4/);
+  assert.match(p[0], /s2/);
+  assert.deepEqual(validateBlindPass(STORY_IN, STORY_OUT.replace('She comes.', '"She comes, now."'), { append: ['en_blind'] }), []);
+});
+
+test('append: allQuoted counts fields over the longer header', () => {
+  assert.deepEqual(validateBlindPass(STORY_IN, quoteAll(STORY_OUT), { append: ['en_blind'], allQuoted: true }), []);
+  const p = validateBlindPass(STORY_IN, STORY_OUT, { append: ['en_blind'], allQuoted: true });
+  assert.equal(p[0], 'header: field 1 not quoted');
+  assert.ok(p.includes('header: field 4 not quoted'));
+  assert.ok(p.includes('row 1: field 4 not quoted'));
+});
+
+test('append: a pos column plus an appended column, BOM and CRLF', () => {
+  const inP = 'id,dutch,pos\na,huis,noun\n';
+  assert.deepEqual(validateBlindPass(inP, 'id,dutch,pos,en\na,huis,noun,house\n', { append: ['en'] }), []);
+  assert.deepEqual(validateBlindPass(inP, '﻿id,dutch,pos,en\r\na,huis,noun,house\r\n', { append: ['en'] }), []);
+});
+
+test('append: a name already in the input header is refused', () => {
+  assert.deepEqual(validateBlindPass(STORY_IN, STORY_OUT, { append: ['dutch'] }), ['append column dutch is already in the input header']);
+});
