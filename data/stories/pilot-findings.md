@@ -469,3 +469,74 @@ moeilijk` (hint "to find", sense "to think": a2-12 s8, a2-17 s11, a2-18 s15), `p
 ### Words the batch wanted but the lists lack (same proposals as the pilot table)
 `eerst`, `daarna`, `toch`, `weer` (adverb), `blij`, `beetje`, `iemand`, `niemand`, `iedereen`, `alles`, `tas`, `mouw`,
 `koeien` and `oren` (irregular plurals, checker rule), `foto's` style apostrophe plurals (avoided).
+
+## Batch 3 (a2-21 to a2-30): writer's part, 2026-12-14
+Ten more stories on the batch-2 branch line (PR depends on #171). Written by Claude in the content-editor role; checked with
+`npm run story-check` (T-569), OpenTaal step on. Every row `reviewed: false`. Blind passes, independent read, DeepL and the owner
+sheet are not done (the PM runs them). `tr` and `en` sentence texts are written (144 rows each); no Ukrainian sentence text.
+
+**Themes.** All 16 A2 categories are already used (the pilot used 10; batch 2 used the other six, a2-11 to a2-16). So no A2
+category is free and batch 3 uses ten of the eleven A1 categories that no story uses yet: `a1-people`, `a1-home`, `a1-food`,
+`a1-time`, `a1-free-time`, `a1-daily-verbs`, `a1-feelings`, `a1-describing`, `a1-communication`, `a1-shopping` (left over:
+`a1-clothes`). No theme repeats across the 30 stories. The plots differ from the A2-category stories on a similar topic (a
+market day, not a shop visit; a cupboard to assemble, not a move).
+
+| Story | Theme | Title |
+|---|---|---|
+| a2-21 | a1-people | Een nieuwe buur |
+| a2-22 | a1-home | Een kast voor de slaapkamer |
+| a2-23 | a1-food | Het ontbijt van zondag |
+| a2-24 | a1-time | Vier seizoenen |
+| a2-25 | a1-free-time | Een avond met muziek |
+| a2-26 | a1-daily-verbs | De sleutel |
+| a2-27 | a1-feelings | Ik mis mijn familie |
+| a2-28 | a1-describing | Stad en dorp |
+| a2-29 | a1-communication | Een brief |
+| a2-30 | a1-shopping | Op de markt |
+
+### Coverage (output of `npm run story-check` on this branch)
+| Story | Tokens | Function | A1 | A2 | Names | Glossed extras | Unknown | Known share |
+|---|---|---|---|---|---|---|---|---|
+| a2-21 | 105 | 64 | 29 | 5 | 7 | 0 (0.0%) | 0 | 100.0% |
+| a2-22 | 102 | 54 | 30 | 13 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-23 | 92 | 45 | 33 | 12 | 2 | 0 (0.0%) | 0 | 100.0% |
+| a2-24 | 110 | 70 | 28 | 9 | 3 | 0 (0.0%) | 0 | 100.0% |
+| a2-25 | 99 | 51 | 26 | 17 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-26 | 94 | 54 | 30 | 6 | 4 | 0 (0.0%) | 0 | 100.0% |
+| a2-27 | 99 | 58 | 29 | 11 | 1 | 0 (0.0%) | 0 | 100.0% |
+| a2-28 | 114 | 67 | 33 | 9 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-29 | 100 | 53 | 30 | 12 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-30 | 96 | 52 | 24 | 17 | 3 | 0 (0.0%) | 0 | 100.0% |
+
+Whole file: All: 3307 tokens (1820 function, 922 A1, 445 A2, 119 names, 1 glossed extras), 0 unknown. Batch 3 alone: 1,011
+tokens in 144 sentences, 0 unknown, 0 glossed extras, at most 12 tokens per sentence. No new name: the 18 proposed names are
+reused (only their story lists changed in `approved-names.json`); the cap of 20 is untouched. Every class (a) token's id has
+a tr, en and uk word hint (the checker fails otherwise).
+
+### Gaps resolved by hand (batch 3)
+- Split separable verbs, ids set by hand: a2-23 s12 "ruimen ... op" = verb-opruimen; a2-26 s6 "denkt ... na" = verb-nadenken;
+  a2-27 s10 "nodigt ... uit" = verb-uitnodigen. The checker gave no later-particle warning for batch 3 (the four warnings of
+  the run are the old a2-02, a2-05, a2-09 and a2-19 cases).
+- Homographs set by hand (the rules also allow another word; every occurrence read in its sentence): heet = verb-heten (a2-21
+  s1, s3); werk = noun-werk (a2-22 s6, s8, a2-27 s2, a2-29 s8); broodje = noun-broodje; wind = noun-wind (not winnen);
+  regen = noun-regen; sneeuw = noun-sneeuw; spelen = verb-spelen (not noun spel); Volgende = adj-volgend (a2-25, a2-30);
+  bel = verb-bellen (a2-27 s7); bezoek = noun-bezoek; stad = noun-stad (not staan); druk = adj-druk; winkel = noun-winkel;
+  duur = adj-duur (a2-28, a2-30; not duren); antwoorden = verb-antwoorden (a2-29 s6); leeg = adj-leeg (not legen);
+  regent = verb-regenen (not rennen).
+- Sense check by hand: every stored id was read against its English hint (the checker passes a form of the stored word even
+  when the sense is wrong, the werk verb/noun pitfall of batch 2). Four sentences were rewritten because the hint would
+  mislead: `hard` for volume (a2-25 s5, now "soms moeilijk"), `lucht` = "sky" for air (a2-28 s10, now `tuin`), `blad` = "leaf"
+  for a sheet (a2-29 s7, now "pen en papier"), `zet thee` with "to put" for to make (a2-23 s2, now `maakt`).
+- The batch-2 patterns were avoided: no `gaat het regenen` (only `regent het`), no `lief`, no `staat ... op perron`; `houden
+  van`, `vinden` for "to think", `weer` as "again", `doet pijn` and `boodschappen` were not used either.
+
+### Left for the independent read to judge
+`staat` (a2-26 s1: Tom stands in front of the door, hint "to stand"), `fijn` (hint "lovely", a2-21 s14), `aardig` (hint
+"kind"), `valt er veel regen` (a2-24 s7, hint "to fall"), `ligt er sneeuw` (a2-24 s9), `haalt` (hint "to fetch", a2-22 s2),
+`roept dat` (a2-30 s5), `zaal` (hint "hall", a2-25 s9), `bezoek` in "op bezoek komt" (a2-27 s14), `uur` in "twee uur" and "een
+uur", `mensen` (hint "human being"), "Die geeft hij aan zijn buur" (a2-26 s15: the new key goes to the neighbour), "Welk
+seizoen is jouw seizoen?" (a2-24 s14), and `ontbijt` as a verb ("ontbijt de familie", a2-23 s1).
+
+### Words the batch wanted but the lists lack
+Same proposals as the pilot table: `eerst`, `daarna`, `iets`, `niemand`, `alles`, `ooit`, `bijna`, `vooral`, `liever`,
+`beter`, `kleren`, `tas`, `blij`, `kilo`, `postzegel`, `pannenkoek`, `ei` (the stories use `kilogram`, `broodje`, `appel`).
