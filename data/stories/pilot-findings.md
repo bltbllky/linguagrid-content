@@ -540,3 +540,114 @@ seizoen is jouw seizoen?" (a2-24 s14), and `ontbijt` as a verb ("ontbijt de fami
 ### Words the batch wanted but the lists lack
 Same proposals as the pilot table: `eerst`, `daarna`, `iets`, `niemand`, `alles`, `ooit`, `bijna`, `vooral`, `liever`,
 `beter`, `kleren`, `tas`, `blij`, `kilo`, `postzegel`, `pannenkoek`, `ei` (the stories use `kilogram`, `broodje`, `appel`).
+
+## Batch 4 (a2-31 to a2-40): writer's part, 2026-12-14
+Ten more stories on the batch-3 branch line (PR depends on #184). Written by Claude in the content-editor role; checked with
+`npm run story-check` (T-569), OpenTaal step on. Every row `reviewed: false`. Blind passes, the independent read (fit check),
+DeepL and the owner sheet are not done (the PM runs them). `tr` and `en` sentence texts are written (157 rows each); no
+Ukrainian sentence text. The writer's own FIT/WEAK mark per sentence is in `review/stories-a2b4-writer-fit.csv`.
+
+**Themes.** Only `a1-clothes` was still unused after batch 3, so a2-31 takes it; the other nine reuse an A2 category with a
+topic no earlier story has (a parcel, a tourist, broken heating, a job application, a storm, a museum, a wedding, a
+restaurant, a lost wallet). The pilot rule "each story on a different theme" holds within this batch, not across all 40;
+the owner may prefer another way to count themes.
+
+| Story | Theme | Title |
+|---|---|---|
+| a2-31 | a1-clothes | Een trui met een vlek |
+| a2-32 | a2-services | Een pakket |
+| a2-33 | a2-city-transport | Een toerist op het plein |
+| a2-34 | a2-home | De verwarming |
+| a2-35 | a2-work-study | Een sollicitatie |
+| a2-36 | a2-nature-weather | Een storm |
+| a2-37 | a2-free-time | In het museum |
+| a2-38 | a2-people | Een bruiloft |
+| a2-39 | a2-food | In het restaurant |
+| a2-40 | a2-daily-verbs | De portemonnee |
+
+### Coverage (output of `npm run story-check` on this branch)
+| Story | Tokens | Function | A1 | A2 | Names | Glossed extras | Unknown | Known share |
+|---|---|---|---|---|---|---|---|---|
+| a2-31 | 126 | 68 | 32 | 23 | 3 | 0 (0.0%) | 0 | 100.0% |
+| a2-32 | 127 | 62 | 30 | 25 | 10 | 0 (0.0%) | 0 | 100.0% |
+| a2-33 | 124 | 70 | 21 | 28 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-34 | 116 | 59 | 31 | 22 | 4 | 0 (0.0%) | 0 | 100.0% |
+| a2-35 | 127 | 69 | 24 | 27 | 7 | 0 (0.0%) | 0 | 100.0% |
+| a2-36 | 125 | 69 | 29 | 22 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-37 | 120 | 65 | 24 | 29 | 2 | 0 (0.0%) | 0 | 100.0% |
+| a2-38 | 126 | 67 | 30 | 20 | 9 | 0 (0.0%) | 0 | 100.0% |
+| a2-39 | 122 | 62 | 28 | 26 | 6 | 0 (0.0%) | 0 | 100.0% |
+| a2-40 | 129 | 75 | 28 | 23 | 3 | 0 (0.0%) | 0 | 100.0% |
+
+Whole file: All: 4549 tokens (2486 function, 1199 A1, 690 A2, 173 names, 1 glossed extras), 0 unknown. Batch 4 alone: 1,242
+tokens in 157 sentences, 0 unknown, 0 glossed extras, at most 12 tokens per sentence. No new name: 14 of the 18 proposed names
+are reused (only their story lists changed in `approved-names.json`); the cap of 20 is untouched. Every class (a) token's id
+has a tr, en and uk word hint (the checker fails otherwise).
+
+### A2 pool coverage (why these topics)
+Batches 1 to 3 used 215 of the 988 A2 words (21.8%) and A2 tokens were 13.5% of their running text. Batch 4 aims at the
+under-covered words: 245 A2 tokens (19.7% of its text), 134 distinct A2 words, 86 of them in no earlier story. After batch 4
+the 40 stories use 301 of the 988 A2 words (30.5%).
+
+| A2 category | A2 words | used in a2-01..30 | used after batch 4 |
+|---|---|---|---|
+| a2-city-transport | 75 | 10 | 25 |
+| a2-clothes | 24 | 6 | 10 |
+| a2-communication | 76 | 11 | 17 |
+| a2-daily-verbs | 95 | 19 | 23 |
+| a2-describing | 97 | 15 | 21 |
+| a2-feelings | 55 | 17 | 20 |
+| a2-food | 52 | 21 | 26 |
+| a2-free-time | 97 | 22 | 27 |
+| a2-health | 55 | 6 | 6 |
+| a2-home | 69 | 15 | 25 |
+| a2-nature-weather | 95 | 25 | 32 |
+| a2-people | 19 | 1 | 5 |
+| a2-services | 41 | 12 | 20 |
+| a2-shopping | 42 | 10 | 12 |
+| a2-time | 7 | 1 | 1 |
+| a2-work-study | 89 | 24 | 31 |
+
+Still thin after batch 4: `a2-health` (6 of 55; most of its unused words are body parts and medical terms that the content
+limits on medicine advice make hard to use), `a2-time` (1 of 7), `a2-shopping` and `a2-communication`.
+
+A2 target words used at least twice per story (the pilot proposal is 8 to 12 per story; batch 4 reaches 4 to 7, like the
+earlier batches, because a 90 to 130 token story with mostly A1 support words has room for few repeats): a2-31 trui, vlek,
+droog, waslijn, drogen; a2-32 pakket, postbode, webwinkel, bericht, huisnummer; a2-33 hotel, toerist, brug, gracht, route,
+toren; a2-34 verwarming, eigenaar, deken, draad; a2-35 chauffeur, bedrijf, manager, ervaring, baan, werkdag; a2-36 tak,
+geluid, hek, kapot; a2-37 museum, schilderij, tekenen, kunstenaar, molen, potlood, tekening; a2-38 bruiloft, jurk, bruid,
+dansen; a2-39 pizza, pasta, bestellen, vriendelijk, rekening; a2-40 portemonnee, loket, rijbewijs, chauffeur, passagier.
+
+### Gaps resolved by hand (batch 4)
+- Split separable verbs, ids set by hand: a2-34 s2 "komt ... thuis" = verb-thuiskomen; a2-36 s12 "ruimen ... op" =
+  verb-opruimen; a2-40 s2 "stapt ... uit" = verb-uitstappen. Not split: a2-33 s10 "staat op de hoek" is verb-staan
+  (preposition; the checker lists it "for a person", like a2-05 s3 and a2-19 s3).
+- Homographs set by hand (the checker found two candidates; every occurrence read in its sentence): droog = adj-droog (not
+  drogen); pakket = noun-pakket (not pakken); werk = noun-werk (a2-34, a2-35, a2-40) and werken = verb-werken (a2-32 s3);
+  volgende = adj-volgend; links = adj-links (not link); boten = noun-boot (not bot); staat = verb-staan (not opstaan); slapen =
+  verb-slapen (not slaap); gesprek = noun-gesprek (not spreken); vroeg = adj-vroeg (not vragen); wind = noun-wind (not
+  winnen); winkel = noun-winkel; stad = noun-stad; dansen = verb-dansen (not dans); feest = noun-feest (not feesten); vis =
+  noun-vis (not vissen); kok = noun-kok (not koken); open = adj-open (not openen); duur = adj-duur (not duren); hete and heet
+  = adj-heet (not heten); haar in "in haar haar" = noun-haar (the second one); Laat = adj-laat (not laten).
+- Sense check by hand: every stored id was read against its English hint. Six sentences were rewritten before the check was
+  final because the hint would mislead or the Dutch was weak: `lekker warm` (lekker = "tasty", a2-34, now "warm"), `dikke
+  dekens` (dik = "fat", now "warme dekens"), `ijs` for ice cream (hint "ice", a2-39, now `taart`), `gaat trouwen` (gaan as a
+  future, the batch-2 pattern, a2-38, now `trouwt`), `gelukkig met zijn trui` (a2-31, "blij met" is the usual phrase and blij
+  is not in the lists, now "gaat ... in zijn schone trui naar school"), and the "bedrijf van de bus" plot of a2-40 (now the
+  station counter, `loket`). a2-35 s7 word order fixed ("op vrijdag een gesprek").
+- The earlier patterns were avoided: no `weer` as "again", no `vinden` for "to think", no `doet pijn`, no `lief`, no `draagt`
+  for "to wear", no `zit` for things in a place, no `kaart` for a menu or postcard, no `de was` (was is a function word).
+
+### Writer's FIT/WEAK marks (for the independent read to judge)
+`review/stories-a2b4-writer-fit.csv`: 157 sentences, 149 FIT, 8 WEAK. WEAK means natural Dutch with a hint that may mislead,
+or Dutch a teacher would phrase another way because the usual word is not in the lists: a2-31 s11 (`haalt` = "to fetch"),
+a2-32 s7 (`zet` = "to put" in "handtekening zetten"), a2-32 s9 ("Het bericht zegt:" for "In het bericht staat:"), a2-33 s7
+("naar links" for "linksaf"), a2-33 s10 (`staat` = "to stand" for a building), a2-35 s7 (`gesprek` = "conversation" for a job
+interview), a2-40 s6 and s14 (`zijn` where Dutch says `zitten`). Also for the reader, marked FIT: `vrouw` = "woman" for wife
+(a2-35 s8, a2-36 s2 and s12, as in earlier batches), `hard` in "waait het erg hard", `nicht` = "cousin (female)" (also niece),
+`schrift` = "exercise book" for the girl's notebook, and the one perfect tense of the batch (a2-40 s11, "heeft ... gevonden").
+
+### Words the batch wanted but the lists lack
+Same proposals as the pilot table, plus: `linksaf`, `blij` (again), `zich` (reflexive verbs avoided), `mee` (meenemen,
+meegaan: the particle is not a function word), `terug` (teruggeven, terugkomen split forms), `iets`, `niets`, `iedereen`,
+`boek` (not in the A1 or A2 lists), `menu`, `sollicitatiegesprek`, `vanavond`.
