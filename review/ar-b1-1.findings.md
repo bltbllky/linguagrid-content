@@ -60,3 +60,75 @@ werkvloer), the definite start (1: minimumloon).
 `npm run typecheck` clean; `npm test`: 548 tests, 547 pass, 0 fail, 1 skipped; `npm run validate`: content and audio valid,
 `ar B1: 150 translated, 0 reviewed (0 by round trip) / 1164 words`, `ar B2: 0 translated`, 5 `ar` vowel-only warnings (all
 5 already on `main`, none new). DeepL: not read (`DEEPL_API_KEY` not set; advisory only).
+
+# Compare step (T-616 pilot, 2026-12-15)
+
+**Inputs** (committed in 688ada6 before any comparison; both blind outputs checked by the PM step with
+`npm run validate-blind-pass -- --input <in> --output <out>` (default form, no `--append` needed): `✔ blind sheet is valid
+(150 rows)` each): `review/ar-b1-1-blind-pivot-out.csv` (sonnet), `review/ar-b1-1-blind-nl-out.csv` (sonnet, with
+`article_guess`), `review/ar-b1-1-fit-out.csv` (second editor, opus, writer marks blanked: 129 FIT, 21 WEAK, 0 WRONG).
+**Outputs:** result sheet `review/ar-b1-1-result.csv` (A2 column set), `review/ar-b1-1.findings.csv` (one row per word with
+a `verdict` column: OK / WEAK / WRONG / UNSURE; `severity` is `unsure` for UNSURE, `style` for WEAK, blank for OK), owner
+sheet `review/ar-b1-1-owner.csv`, spot check `review/ar-b1-1-spot-check.csv`.
+**No data change:** by the PM's order for this pilot no `ar.json` text was changed; every fix is a suggestion in the sheets.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 136 match, 14 close, 0 mismatch. Close: zorgvuldig
+  ("precise"), medewerking ("mutual cooperation"), motivatie ("motive"), inschatten ("roughly"), werkvloer ("work
+  environment"), afhandelen ("to complete"), deskundig ("expert"), vergoeden ("to compensate"), isoleren ("to isolate"),
+  ophangen ("on the wall"), verbouwing ("restoration"), isolatie ("thermal"), comfort ("amenities"), opknappen ("to renew").
+  A qualifier that is also in the tr prompt counts as match (inhuren geçici, valuta döviz, factuur resmî, ladder seyyar).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 104 match, 46 close, 0 mismatch. Match includes case
+  endings and tanwin (the blind writer wrote full case endings on every row), ال, number (instructie) and kluis
+  (`خِزْنَة` / `خَزْنَة`, both dictionary forms). Close: 19 rows where ours carries a qualifier and the blind writer wrote the
+  bare word (most of them the qualifiers of new rules 2 and 3), 27 synonyms or near words (doelstelling هَدَف, vergaderen
+  اِجْتَمَعَ, werkvloer مَوْقِعُ الْعَمَل, magazijn مَخْزَن, kantine كَافِيتِيرِيَا, polis بُولِيصَة, verf دِهَان, ...).
+- **Article check** (107 nouns): 0 disagreements between `article_guess` and the stored article.
+- **Close/close rows** (6): medewerking, inschatten, ophangen, isolatie, comfort set `OK` (the qualifier is the one of new
+  rule 2 or 3; both readers read the meaning); werkvloer goes to the owner.
+- **Verdicts (findings sheet):** 136 OK, 8 WEAK, 0 WRONG, 6 UNSURE. Result sheet: 144 `OK`, 6 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b1-1-result.csv --findings
+  review/ar-b1-1.findings.csv --deepl <header-only file> --dry-run`: 0 with a reading, 1 eligible, **0 released**, 6 held
+  (5 class, 1 no reading). Released ids: none.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 117, both WEAK 11, writer only 12, second editor only 10.
+- Both editors WEAK (11): 5 to the owner (doelstelling, zorgvuldig, motivatie, werkvloer, schilder), 6 kept as WEAK
+  (efficiënt, meewerken, medewerking, afhandelen, technicus, opknappen): both blind readers read ours as meant, and three of
+  the second editor's fixes are not usable (afhandelen عَالَجَ is the exact text of behandelen, opknappen رَمَّمَ is verbouwen,
+  meewerken شَارَكَ فِي has the same preposition problem against meedoen شَارَكَ).
+- Second editor only (10): vergaderen to the owner (the blind Dutch writer chose the same fix); deskundig and bruto WEAK;
+  7 OK, because the twin it names is not in the word list or uses another text (vakantie عُطْلَة, discussie نِقَاش; budget,
+  toename, beloning (B2, not written), instrument and materiaal not in the list), or tr supports ours (toeslag ek ödenek,
+  verhoging artış/zam).
+- Writer only (12): all OK; the second editor and both blind readers read them as meant. 9 of them are rule rows (rules 1 to 4).
+
+## Owner rows (`review/ar-b1-1-owner.csv`, 11 lines)
+- **Suggested, not applied (5), each where two independent readers agree:** doelstelling `هَدَفٌ مُحَدَّد`, zorgvuldig `حَرِيص`,
+  motivatie `دَافِعِيَّة`, vergaderen `اِجْتَمَعَ`, werkvloer `مَوْقِعُ الْعَمَل`. Recommendation: change.
+- **Rule questions (6):** the six new rules above, each with the rows it covers and the recommended answer (yes). schilder is
+  answered inside rule 6 (recommended: keep `رَسَّام`; `دَهَّان` if the trade sense is wanted).
+- Not owner rows: the 8 WEAK rows (optional suggestions in the findings sheet).
+
+## Notes for later batches
+- beloning (B2) needs a qualifier against bonus `مُكَافَأَة`; nauwkeurig (B1, later) needs `دَقِيق` (see zorgvuldig).
+- The second editor flags a kasra on a mid-phrase hamzat al-wasl (`عَقَدَ اِجْتِمَاع`, `بِطَاقَةُ اِئْتِمَان`); that is the file's
+  convention since A1 (A2 batch 1 compare step), not a finding.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261215 --result review/ar-b1-1-result.csv`: pool 144 (`OK`
+  rows), 0 released, the tally does not force 50.
+- **Sheet** `review/ar-b1-1-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the
+  blind Dutch Arabic; DeepL not read. Initial 20: bespreking, hamer, huisvesting, sollicitatie, staking, huurwoning,
+  transactie, haalbaar, saldo, krediet, bewaker, schroeven, evalueren, vegen, verhoging, baksteen, werkloosheid, bonus,
+  werkwijze, financiering.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail.
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change, no `ar.json` change in this step;
+`manifest.json`, `release/**` and `src` untouched; `ar` stays excluded.
+
+## How long the owner needs
+11 lines (5 yes/no from English, 6 rule questions): about 8 minutes at the A2 pace (81 rows in about one hour). The 20-word
+native read: about 20 minutes, 30 more only after one error; it needs someone who reads Arabic.
