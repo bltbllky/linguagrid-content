@@ -14,7 +14,7 @@ and the 10-line comparison with A2 batch 1.
 ## Per step
 | step | agent runs | model | wall clock | tokens | result |
 |---|---|---|---|---|---|
-| 1 writer | 1 | strongest (Opus) | 2026-12-15 12:32 to 12:44 CET, about 12 minutes (reading the card and the A2 files included) | not known (the writer agent sees no token count; the PM's session totals, if read, go here) | 150 word rows + 21 category titles written, all `reviewed: false`; writer marks 127 FIT / 23 WEAK (WEAK 15.3 per 100 words) |
+| 1 writer | 1 | strongest (Opus) | 2026-12-15 12:32 to 12:40 CET (`date` at start and end), about 8 minutes (reading the card and the A2 files included) | not known (the writer agent sees no token count; the PM's session totals, if read, go here) | 150 word rows + 21 category titles written, all `reviewed: false`; writer marks 127 FIT / 23 WEAK (WEAK 15.3 per 100 words) |
 | 2 fit check | pending | | | | |
 | 3a blind pivot pass | pending | | | | |
 | 3b blind Dutch pass | pending | | | | |
