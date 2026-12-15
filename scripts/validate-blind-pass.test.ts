@@ -188,3 +188,44 @@ test('append: a pos column plus an appended column, BOM and CRLF', () => {
 test('append: a name already in the input header is refused', () => {
   assert.deepEqual(validateBlindPass(STORY_IN, STORY_OUT, { append: ['dutch'] }), ['append column dutch is already in the input header']);
 });
+
+// T-615: the Dutch-only blind pass gets no context, so its sheet drops the trailing context_prev column.
+const DUTCH_ONLY = 'id,dutch,en_blind\ns1,Hij wacht.,He waits.\ns2,Zij komt.,She comes.\ns3,Ze gaan weg.,They leave.\n';
+const DROPPED_MSG = (out: string): string =>
+  `header differs: input "id,dutch,context_prev" plus appended "en_blind" or without its trailing context_prev, output "${out}"`;
+
+test('append: an output that drops the trailing context_prev is valid, not without append', () => {
+  assert.deepEqual(validateBlindPass(STORY_IN, DUTCH_ONLY, { append: ['en_blind'] }), []);
+  assert.deepEqual(validateBlindPass(STORY_IN, DUTCH_ONLY, {}), ['header differs: input "id,dutch,context_prev", output "id,dutch,en_blind"']);
+});
+
+test('append: other dropped, reordered or extra headers are one header problem with the new message', () => {
+  for (const out of ['id,en_blind', 'id,dutch,en_blind,context_prev', 'id,dutch,context_prev,en_blind,extra']) {
+    assert.deepEqual(validateBlindPass(STORY_IN, `${out}\n`, { append: ['en_blind'] }), [DROPPED_MSG(out)]);
+  }
+});
+
+test('append: a dropped last column that is not context_prev, or a context_prev not last, keeps the T-577 message', () => {
+  assert.deepEqual(validateBlindPass('id,dutch,pos\na,huis,noun\n', 'id,dutch,en\na,huis,house\n', { append: ['en'] }), [
+    'header differs: input "id,dutch,pos" plus appended "en", output "id,dutch,en"',
+  ]);
+  assert.deepEqual(validateBlindPass('id,context_prev,dutch\ns1,,Hij wacht.\n', 'id,dutch,en\ns1,Hij wacht.,He waits.\n', { append: ['en'] }), [
+    'header differs: input "id,context_prev,dutch" plus appended "en", output "id,dutch,en"',
+  ]);
+});
+
+test('append: shape (b) checks changed input, empty appended, ids, order and field counts as shape (a)', () => {
+  const opts = { append: ['en_blind'] };
+  assert.deepEqual(validateBlindPass(STORY_IN, DUTCH_ONLY.replace('Zij komt.', 'Zij komt niet.'), opts), ['row 2: column dutch changed']);
+  assert.deepEqual(validateBlindPass(STORY_IN, DUTCH_ONLY.replace('She comes.', ''), opts), ['row 2: en_blind empty']);
+  assert.deepEqual(validateBlindPass(STORY_IN, 'id,dutch,en_blind\ns1,Hij wacht.,He waits.\ns3,Ze gaan weg.,They leave.\ns2,Zij komt.,She comes.\n', opts), [
+    'row 2: expected s2, found s3',
+    'row 3: expected s3, found s2',
+  ]);
+  const comma = validateBlindPass(STORY_IN, DUTCH_ONLY.replace('She comes.', 'She comes, now.'), opts);
+  assert.equal(comma.length, 1);
+  assert.match(comma[0], /^row 2: 4 fields, expected 3 \(id s2\)/);
+  assert.deepEqual(validateBlindPass(STORY_IN, DUTCH_ONLY.replace('She comes.', '"She comes, now."'), opts), []);
+  assert.deepEqual(validateBlindPass(STORY_IN, quoteAll(DUTCH_ONLY), { ...opts, allQuoted: true }), []);
+  assert.equal(validateBlindPass(STORY_IN, DUTCH_ONLY, { ...opts, allQuoted: true }).length, 12);
+});

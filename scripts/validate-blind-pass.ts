@@ -9,6 +9,9 @@ export interface BlindPassOptions {
   append?: string[];
 }
 
+/** With --append, the output may also drop the input's last column when it is this one (T-615). */
+const DROPPABLE_TRAILING = 'context_prev';
+
 /** The most problem lines the CLI prints before it only counts the rest. */
 export const MAX_PROBLEM_LINES = 20;
 
@@ -63,8 +66,16 @@ export function validateBlindPass(inputCsv: string, outputCsv: string, options: 
   if (append) {
     for (const a of append) if (inHead.includes(a)) problems.push(`append column ${a} is already in the input header`);
     if (problems.length > 0) return problems;
-    if ([...inHead, ...append].join(',') !== outHead.join(',')) {
-      problems.push(`header differs: input "${inHead.join(',')}" plus appended "${append.join(',')}", output "${outHead.join(',')}"`);
+    // T-615: the Dutch-only blind pass gets no context and returns the sheet without the trailing context_prev.
+    const full = [...inHead, ...append].join(',');
+    const dropped = [...inHead.slice(0, -1), ...append].join(',');
+    const trailing = inHead[inHead.length - 1] === DROPPABLE_TRAILING;
+    if (outHead.join(',') !== full && !(trailing && outHead.join(',') === dropped)) {
+      problems.push(
+        trailing
+          ? `header differs: input "${inHead.join(',')}" plus appended "${append.join(',')}" or without its trailing context_prev, output "${outHead.join(',')}"`
+          : `header differs: input "${inHead.join(',')}" plus appended "${append.join(',')}", output "${outHead.join(',')}"`,
+      );
       return problems;
     }
   } else if (inHead.join(',') !== outHead.join(',')) {
