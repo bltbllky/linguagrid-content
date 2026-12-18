@@ -17,6 +17,7 @@
     "validate-blind-pass": "tsx scripts/cli/validate-blind-pass.ts",
     "sentence-check": "tsx scripts/cli/sentence-check.ts",
     "story-check": "tsx scripts/cli/story-check.ts",
+    "ar-slice": "tsx scripts/cli/ar-slice.ts",
     "b1-pool": "tsx scripts/cli/b1-pool.ts",
     "core": "tsx scripts/cli/core.ts",
     "promote-stage": "tsx scripts/cli/promote-stage.ts",
