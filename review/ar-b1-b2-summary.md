@@ -4,7 +4,7 @@ Same role as `review/ar-a2-summary.md`. **Template only: every cell below is emp
 count is invented. The PM fills one row after each batch PR merges (run plan section 2.6); the last row of each owner-sheet group
 updates the totals. Rules 13 to 18 are PROVISIONAL (`review/ar-b1-b2-rules.md`).
 
-State line (fill after each batch): `ar B1: <n> translated, 0 reviewed / 1164; ar B2: <n> translated, 0 reviewed / 1572`
+State line (fill after each batch): `ar B1: <n> translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: <n> translated, 0 reviewed (0 by round trip) / 1572 words`
 (from `npm run validate`). DeepL: not read while `DEEPL_API_KEY` is unset; then `three-readers` releases nothing and every finding
 row goes to the owner (ADR-012, ADR-019).
 

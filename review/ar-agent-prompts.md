@@ -10,24 +10,24 @@ session still has the original text, replace the three blocks and delete this no
 These prompts decide nothing and change no data. Nothing here sets `reviewed`; imports are not run (ADR-012).
 
 ## Independence rules (all three runs)
-- One scratch folder per run, outside the repository (`/tmp/ar-<level>-<k>/fit|blind-pivot|blind-nl/`); copy only that run's input sheet into it.
+- One scratch folder per run, outside the repository (`/tmp/ar-<level>-<k>/fit|blind-pivot|blind-nl/`); copy only that run's input sheet into it, under its short name: `cp review/ar-<level>-<k>-fit-in.csv /tmp/ar-<level>-<k>/fit/fit-in.csv` (likewise `blind-pivot-in.csv` and `blind-nl-in.csv`).
 - Never copy `writer-fit.csv`, `ar.json`, any `findings`, `result` or `owner` file into a folder. The three runs do not see each other.
-- The two blind runs get no English, Turkish or existing Arabic text. The pivot sheet holds our Arabic and no English; the Dutch sheet holds no Arabic.
+- Neither blind run gets English or Turkish; the blind Dutch run gets no Arabic; the pivot run gets only our Arabic.
 - Commit the three validated outputs before any comparison.
 - Models: fit check = strongest model, a different agent from the writer; the two blind runs = sonnet (token-budget section 5); started by the PM.
 
 ## 1. Fit check (second editor)
 Input `review/ar-<level>-<k>-fit-in.csv`, header `id,dutch,pos,category,ar,fit,note`. Output `fit-out.csv`.
 Note: the pilot output `review/ar-b1-1-fit-out.csv` and the A2 outputs use the header `id,editor2_verdict,editor2_fix,editor2_note`
-(the compare step maps them back by id). Either shape passes `npm run validate-blind-pass`; use the one the pilot used unless the PM says otherwise.
+(the compare step maps them back by id). Only the same-header shape passes `npm run validate-blind-pass`; the pilot's editor2 shape does not (it was never validated). Use the same-header shape.
 
 ```
 You are an independent second editor for Arabic prompts of a Dutch vocabulary app. Your only file is fit-in.csv in this folder
 (id,dutch,pos,category,ar,fit,note). You have not seen the writer's notes; do not look for them. For EVERY row read the Arabic
 text against the Dutch word, its part of speech and the category. Write in "fit": FIT if a learner who reads the Arabic gets the
 Dutch word's everyday sense and part of speech; WEAK if the text is a poor, approximate, over-narrow or over-broad gloss, has a
-second common sense, differs in part of speech, is an unneeded phrase, or is too close to another row's text; WRONG if it is a
-different word. For every WEAK or WRONG row write a short reason in "note" and, if you can, a better text. Keep the id, dutch, pos,
+second common sense, differs in part of speech, is an unneeded phrase, or is too close to another row's text, or to the likely gloss of another Dutch word at this or an earlier level; WRONG if it is a
+different word. In "note" write the reason for a WEAK or WRONG row and `-` for a FIT row; never leave a cell empty. When you propose a better text, write the note as `fix: <Arabic> | <reason>`. Keep the id, dutch, pos,
 category and ar columns unchanged and the same row order. Output: fit-out.csv in this folder, CSV with the same header, every field
 containing a comma quoted. Modern Standard Arabic, fully vowelled, is the house style; do not "fix" vowelling conventions.
 ```
@@ -52,7 +52,7 @@ You write Arabic for a Dutch vocabulary app without seeing any existing text. Yo
 vowelled, that best translates the Dutch word with the given part of speech (nouns indefinite without the definite article, verbs
 3rd person masculine singular past, adjectives masculine singular; one short gloss, not a sentence). For every noun also write in
 "article_guess" de or het as you believe it is in Dutch. Keep the other columns unchanged and in the same order. Output:
-blind-nl-out.csv in this folder, same header, every field with a comma quoted, no empty answer.
+blind-nl-out.csv in this folder, same header, every field with a comma quoted, no empty ar_blind_nl; leave article_guess empty for verbs and adjectives.
 ```
 
 ## Validation (PM, in the worktree)
@@ -62,7 +62,7 @@ npm run validate-blind-pass -- --input review/ar-<level>-<k>-blind-pivot-in.csv 
 npm run validate-blind-pass -- --input review/ar-<level>-<k>-blind-nl-in.csv --output /tmp/ar-<level>-<k>/blind-nl/blind-nl-out.csv
 ```
 Each must print `blind sheet is valid (<count> rows)`. On a failure send the same agent the printed problems once; a second failure
-moves the run up one model and is logged.
+moves the run up one model and is logged (fit check: already the strongest; a second failure is logged and the PM rewrites the output request once).
 
 ## Record of use
 Batch 2 (first batch run with this file): copy the three prompt texts as used into `review/ar-b1-2.findings.md` under "Agent
