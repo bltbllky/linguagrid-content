@@ -1,0 +1,95 @@
+# ar B1 and B2: summary of the batches (TEMPLATE, filled after each batch merges)
+
+Same role as `review/ar-a2-summary.md`. **Template only: every cell below is empty on purpose.** Nothing here is a result, and no
+count is invented. The PM fills one row after each batch PR merges (run plan section 2.6); the last row of each owner-sheet group
+updates the totals. Rules 13 to 18 are PROVISIONAL (`review/ar-b1-b2-rules.md`).
+
+State line (fill after each batch): `ar B1: <n> translated, 0 reviewed / 1164; ar B2: <n> translated, 0 reviewed / 1572`
+(from `npm run validate`). DeepL: not read while `DEEPL_API_KEY` is unset; then `three-readers` releases nothing and every finding
+row goes to the owner (ADR-012, ADR-019).
+
+## Counts per batch (one row per batch)
+Batch 1 is the pilot (B1 words 1 to 150, PR #193); its numbers are in `review/ar-b1-1.findings.md` and are not repeated here.
+
+| batch | level | words | ids (first .. last) | fit FIT/WEAK/WRONG | pivot match/close/mismatch | blind Dutch match/close/mismatch | article disagreements | fixes applied | findings wrong/unsure/style | OK | owner rows | rows on provisional rules | PR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | B1 | | | | | | | | | | | | |
+| 3 | B1 | | | | | | | | | | | | |
+| 4 | B1 | | | | | | | | | | | | |
+| 5 | B1 | | | | | | | | | | | | |
+| 6 | B1 | | | | | | | | | | | | |
+| 7 | B1 | | | | | | | | | | | | |
+| 8 | B2 | | | | | | | | | | | | |
+| 9 | B2 | | | | | | | | | | | | |
+| 10 | B2 | | | | | | | | | | | | |
+| 11 | B2 | | | | | | | | | | | | |
+| 12 | B2 | | | | | | | | | | | | |
+| 13 | B2 | | | | | | | | | | | | |
+| 14 | B2 | | | | | | | | | | | | |
+| 15 | B2 | | | | | | | | | | | | |
+| 16 | B2 | | | | | | | | | | | | |
+| 17 | B2 | | | | | | | | | | | | |
+| **all** | | | | | | | | | | | | | |
+
+Column meanings: "fixes applied" = only where two independent readers agree (A2 practice, owner to confirm for B1 and B2);
+"findings" = rows of `ar-<level>-<k>.findings.csv` by severity; "OK" = result rows with verdict OK; "owner rows" = lines of
+`ar-<level>-<k>-owner.csv`; "rows on provisional rules" = rows that apply rule 13 to 18 (counted again in "owner rows" if they are listed there).
+
+Released by `three-readers` (ADR-019): <ids or "none in any batch">. Spot checks: one 20 + 30 sheet per batch
+(`review/ar-<level>-<k>-spot-check.csv`); tally forced 50 in: <batches or "none">.
+
+## Owner sheets (fill when sheets exist)
+`review/ar-<level>-<k>-owner.csv`: <batch>: <rows>, ... Total: <rows>. The owner reads English, never Arabic (ADR-032).
+
+## Rules in force
+Rules 1 to 12 settled (`review/ar-a2-summary.md`). Rules 13 to 18 PROVISIONAL until the owner answers (`review/ar-b1-b2-rules.md`).
+
+## Open questions across batches
+- <sense conflict, rule conflict or earlier-owner-decision clash found in a batch; one line each, with the batch and id>
+
+## Next steps
+1. <what the owner answers, what the PM does next>
+
+---
+
+# Owner priority guide (TEMPLATE, one per owner-sheet group, not per batch)
+
+Copy to `review/ar-<level>-<group>-owner-priority.md` and fill. Modelled on `review/ar-a2-owner-priority.md`. A reading guide only:
+it changes no text, fills no `decision` column and sets no `reviewed` flag. Nothing is imported. "2E" = second editor (fit check);
+"blind NL" = blind Dutch-to-Arabic writer; "pivot" = blind Arabic-to-English reader.
+
+## Title line
+`# ar <level>: owner priority guide (<n> owner rows, batches <a> to <b>)`
+
+## What to answer
+Reply in one message, for example: "Global rules: accept. Tier 2: all accept. Tier 3: accept all recommendations. Tier 1: 1.1 yes, 1.2 no, ...".
+The editor fills the CSV columns and the import files from that.
+
+| Tier | Rows | What it holds | Honest time |
+|---|---|---|---|
+| 1 must read | | a wrong answer changes the meaning, or touches an earlier owner decision | about 50 s a row (A2 pace) |
+| 2 accept unless you object | | applied fixes backed by two independent readers or a dictionary, plus keep rows confirmed by en and the pivot | skim, or 2 min for "all accept" |
+| 3 style, skip for now | | vowel marks, register, article only, category only: no meaning can change | 2 min for "accept all recommendations" |
+| Global rules and open items | | PROVISIONAL rules 13 to 18 until answered, plus any open item | 3 min |
+
+Time figures are the A2 pace and an estimate until the group is measured. Native reads of the 20-word spot checks are separate and
+need someone who reads Arabic (none is named): one error adds 30 words, two errors fail the batch.
+
+## Global rules (ask once)
+- Rules 13 to 18 (PROVISIONAL): one line per rule, answer yes / no / own wording, with the rows that apply it.
+
+## Tier 1: must read
+Answer per number: "yes" takes the proposal, "no" keeps the current text, or name the alternative.
+
+| # | batch | id | Dutch | current Arabic | proposal | evidence | yes means |
+|---|---|---|---|---|---|---|---|
+| 1.1 | | | | | | which readers agree or differ (writer, 2E, pivot, blind NL, DeepL not read) | what changes; what "no" keeps |
+
+Placing rule: a row is Tier 1 when a reading changes the meaning, two readers disagree on sense, the row touches an earlier owner
+decision, or it applies a PROVISIONAL rule that the owner has not yet answered.
+
+## Tier 2: accept unless you object
+Table with the same columns, one line each; say "all accept" or name the numbers you reject.
+
+## Tier 3: style
+Table or short list: vowel marks, register, article only, category only. "Accept all recommendations" covers them.
