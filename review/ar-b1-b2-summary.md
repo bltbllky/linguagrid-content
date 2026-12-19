@@ -14,6 +14,7 @@ After batch 7: `ar B1: 1164 translated, 0 reviewed (0 by round trip) / 1164 word
 After batch 8: `ar B1: 1164 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 157 translated, 0 reviewed (0 by round trip) / 1572 words` (batch 8 findings sheet; 16 B2 category titles added).
 After batch 9: `ar B1: 1164 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 314 translated, 0 reviewed (0 by round trip) / 1572 words` (batch 9 findings sheet).
 After batch 10: `ar B1: 1164 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 471 translated, 0 reviewed (0 by round trip) / 1572 words` (batch 10 findings sheet).
+After batch 11: `ar B1: 1164 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 628 translated, 0 reviewed (0 by round trip) / 1572 words` (batch 11 findings sheet).
 (from `npm run validate`). DeepL: not read while `DEEPL_API_KEY` is unset; then `three-readers` releases nothing and every finding
 row goes to the owner (ADR-012, ADR-019).
 
@@ -31,7 +32,7 @@ Batch 1 is the pilot (B1 words 1 to 150, PR #193); its numbers are in `review/ar
 | 8 | B2 | 157 (100 nouns, 37 verbs, 20 adj) + 16 titles | noun-arbeid .. noun-zorgpremie | 141 / 16 / 0 | 152 / 5 / 0 | 84 / 72 / 1 (draagkracht) | 1 of 100 nouns (portfolio: guess de, stored het; both articles used, kept) | 0 | 0 / 2 / 16 | 155 | 2 | 32 | #218 |
 | 9 | B2 | 157 (93 nouns, 43 verbs, 21 adj) | noun-geldnood .. noun-afschrift | 141 / 16 / 0 | 154 / 3 / 0 | 78 / 78 / 1 (vrijwaren) | 1 of 93 nouns (incasso: guess de, stored het; Woordenlijst m/o, both articles accepted, kept) | 3 (noun-consultatie, verb-verzwaren, noun-oogmerk) | 0 / 6 / 11 | 151 | 6 | 25 | #219 |
 | 10 | B2 | 157 (116 nouns, 12 verbs, 29 adj) | noun-beëdiging .. verb-toedienen | 145 / 12 / 0 | 156 / 1 / 0 | 86 / 70 / 1 (oneigenlijk) | 0 of 116 nouns | 1 (noun-staatsbezoek) | 0 / 2 / 8 | 155 | 2 | 16 | #220 |
-| 11 | B2 | | | | | | | | | | | | |
+| 11 | B2 | 157 (115 nouns, 12 verbs, 30 adj) | adj-organisch .. noun-blauwalg | 147 / 10 / 0 | 154 / 3 / 0 | 101 / 56 / 0 | 2 of 115 nouns (cholesterol, reuma: guess het, stored de; Woordenlijst lists both articles for each, kept) | 0 | 0 / 3 / 4 | 154 | 3 | 21 | #222 |
 | 12 | B2 | | | | | | | | | | | | |
 | 13 | B2 | | | | | | | | | | | | |
 | 14 | B2 | | | | | | | | | | | | |
@@ -45,8 +46,8 @@ Column meanings: "fixes applied" = only where two independent readers agree (A2 
 `ar-<level>-<k>-owner.csv`; "rows on provisional rules" = rows that apply rule 13 to 18 (counted again in "owner rows" if they are listed there).
 
 Released by `three-readers` (ADR-019): none in batch 2 (0 released, 6 held; DeepL not read), none in batch 3 (0 released, 2 held;
-DeepL not read), none in batch 4 (0 released, 4 held; DeepL not read), none in batch 5 (0 released, 3 held; DeepL not read), none in batch 6 (0 released, 5 held; DeepL not read), none in batch 7 (0 released, 3 held; DeepL not read), none in batch 8 (0 released, 2 held; DeepL not read), none in batch 9 (0 released, 6 held; DeepL not read), none in batch 10 (0 released, 2 held; DeepL not read). Spot checks: one 20 + 30 sheet per batch (`review/ar-<level>-<k>-spot-check.csv`); tally forced 50 in: none in
-batch 2 (pool 163, 0 released), none in batch 3 (pool 167, 0 released), none in batch 4 (pool 165, 0 released), none in batch 5 (pool 166, 0 released), none in batch 6 (pool 164, 0 released), none in batch 7 (pool 166, 0 released), none in batch 8 (pool 155, 0 released), none in batch 9 (pool 151, 0 released), none in batch 10 (pool 155, 0 released). Batches 11
+DeepL not read), none in batch 4 (0 released, 4 held; DeepL not read), none in batch 5 (0 released, 3 held; DeepL not read), none in batch 6 (0 released, 5 held; DeepL not read), none in batch 7 (0 released, 3 held; DeepL not read), none in batch 8 (0 released, 2 held; DeepL not read), none in batch 9 (0 released, 6 held; DeepL not read), none in batch 10 (0 released, 2 held; DeepL not read), none in batch 11 (0 released, 3 held; DeepL not read). Spot checks: one 20 + 30 sheet per batch (`review/ar-<level>-<k>-spot-check.csv`); tally forced 50 in: none in
+batch 2 (pool 163, 0 released), none in batch 3 (pool 167, 0 released), none in batch 4 (pool 165, 0 released), none in batch 5 (pool 166, 0 released), none in batch 6 (pool 164, 0 released), none in batch 7 (pool 166, 0 released), none in batch 8 (pool 155, 0 released), none in batch 9 (pool 151, 0 released), none in batch 10 (pool 155, 0 released), none in batch 11 (pool 154, 0 released). Batches 12
 onwards: not yet run.
 Batch 3 extra counts (`review/ar-b1-3.findings.md`): writer marks 151 FIT / 18 WEAK; findings 162 OK, 5 WEAK, 0 WRONG, 2 UNSURE;
 owner sheet 2 rows (soap tier 1, opvang tier 2); `ar.json` fixes 0.
@@ -75,6 +76,11 @@ Batch 10 extra counts (`review/ar-b2-3.findings.md`, sheets `ar-b2-3-*`): writer
 0 WRONG, 2 UNSURE; owner sheet 2 rows, both tier 2 (accept the staatsbezoek fix, keep oneigenlijk); `ar.json` text fixes 1 inside the
 batch (staatsbezoek `زِيَارَةٌ رَسْمِيَّة` -> `زِيَارَةُ دَوْلَة`); rows on rules 13 to 18 and rule 10: 16 distinct (rule 15: 11, rule 18: 7,
 rule 10 only: 3; five rows count under both 15 and 18). State after the merge: ar B1 1164 + B2 471 translated, 0 reviewed.
+Batch 11 extra counts (`review/ar-b2-4.findings.md`, sheets `ar-b2-4-*`): writer marks 132 FIT / 25 WEAK; findings 150 OK, 4 WEAK,
+0 WRONG, 3 UNSURE; owner sheet 3 rows, all tier 2 (bezwijken keep, cholesterol keep `de`, reuma keep `de`); `ar.json` text fixes none;
+articles: all 115 stored articles accepted in the Woordenlijst, 2 guesses differ (cholesterol, reuma; both articles accepted); rows on
+rules 13 to 18 and rule 10: 21 distinct (rule 14: 2, rule 15: 9, rule 16: 2, rule 18: 8, rule 10 only: 4; rows under two rules counted
+once). State after the merge: ar B1 1164 + B2 628 translated, 0 reviewed.
 
 ## Pause 1 answered 2026-12-19 (group G1 closed)
 Owner (relayed by the coordinator, "Onerin gib"): "Kurallar 1-6: evet. Tier 1: hepsi evet. Tier 2: hepsi kabul."
@@ -85,7 +91,7 @@ Owner (relayed by the coordinator, "Onerin gib"): "Kurallar 1-6: evet. Tier 1: h
 - nauwkeurig (needs `دَقِيق`, free now) is not yet written.
 
 ## Owner sheets (fill when sheets exist)
-`review/ar-<level>-<k>-owner.csv`: pilot (batch 1): 11, batch 2: 6. Total: 17 (group G1, closed with batch 2). Group G2: batch 3: 2, batch 4: 4, batch 5: 3. Total: 9 (group G2, batches 3 to 5, closes with batch 5). Group G3: batch 6: 5, batch 7: 3. Total: 8 (group G3, batches 6 and 7, closes with batch 7). Group G4: batch 8: 2 (both tier 2), batch 9: 6 (all tier 2), batch 10: 2 (both tier 2). Total: 10 (group G4, batches 8 to 10, closed with batch 10; its owner priority guide is a separate PR by the business analyst, not written here). The owner reads English, never Arabic (ADR-032).
+`review/ar-<level>-<k>-owner.csv`: pilot (batch 1): 11, batch 2: 6. Total: 17 (group G1, closed with batch 2). Group G2: batch 3: 2, batch 4: 4, batch 5: 3. Total: 9 (group G2, batches 3 to 5, closes with batch 5). Group G3: batch 6: 5, batch 7: 3. Total: 8 (group G3, batches 6 and 7, closes with batch 7). Group G4: batch 8: 2 (both tier 2), batch 9: 6 (all tier 2), batch 10: 2 (both tier 2). Total: 10 (group G4, batches 8 to 10, closed with batch 10; its owner priority guide is a separate PR by the business analyst, not written here). Group G5 (batches 11 to 13): batch 11: 3 (all tier 2: bezwijken keep, cholesterol keep `de`, reuma keep `de`); open until batch 13. The owner reads English, never Arabic (ADR-032).
 Owner priority guide for G1: `review/ar-b1-b2-owner-priority-g1.md` (tier 1: 5, tier 2: 6, tier 3: 0, global rules: 6).
 
 ## Rules in force
