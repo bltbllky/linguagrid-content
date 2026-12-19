@@ -110,3 +110,106 @@ No import, no `reviewed` or `review_source` change, no earlier `ar` row changed;
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`); scratch folders `/tmp/ar-b1-6/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. `validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows); fit check valid (169 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 158 FIT, 11 WEAK (nuchter, slordig, irriteren, kalmeren, afraden, uitwisselen, omschrijving, beoefenen, beklimmen, schema, gokken), 0 WRONG; only the 11 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 6, 2026-12-19)
+
+**Inputs** (committed in 1ddd204 before any comparison; validated by the PM step, see above): `review/ar-b1-6-blind-pivot-out.csv`
+(sonnet), `review/ar-b1-6-blind-nl-out.csv` (sonnet, with `article_guess`; empty for verbs and adjectives), `review/ar-b1-6-fit-out.csv`
+(second editor, strongest model, writer marks blanked: 158 FIT, 11 WEAK, 0 WRONG), writer marks `review/ar-b1-6-writer-fit.csv` (153 FIT,
+16 WEAK). Compare editor: a new agent that wrote neither the batch nor the fit check.
+**Outputs:** result sheet `review/ar-b1-6-result.csv`, `review/ar-b1-6.findings.csv` (one row per word, `verdict` OK / WEAK /
+WRONG / UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet `review/ar-b1-6-owner.csv`, spot check
+`review/ar-b1-6-spot-check.csv`.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 163 match, 6 close, 0 mismatch. Close: asociaal ("inconsiderate of
+  others", between en antisocial and tr görgüsüz), nuchter ("sober-minded"), rooster ("schedule of appointments"), beoefenen ("to
+  practice a hobby"), omschrijving ("written description"), zeuren ("to grumble"). A reading that equals tr counts as match (braaf
+  "obedient" = uslu, brutaal "insolent" = küstah, discussiëren "to discuss" = tartışmak, kletsen "to chatter", toneel "theater",
+  opinie "point of view" = görüş). afraden: the pivot read the old text ("to dissuade" = tr caydırmak).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 108 match, 59 close, 2 mismatch. Match includes case endings and
+  hamza or wasla variants (hopeloos, wachttijd) and a missing governed preposition (toegeven, aanraden, uitdrukken, overdrijven,
+  instemmen, betwijfelen; the bare forms of overdrijven and betwijfelen are a vowel-only twin of volwassene and the text of twijfelen).
+  Close: 26 rows where the blind text is taken by another row (exact text of meten, leuk, bezorgd, storen, nerveus, brief, reclame,
+  mening, ruilen, bespreken, afspraak, wiel, jaar, middag, annuleren, tabel x2, fotograferen, theater, klimmen, glas, etiket;
+  vowel-only twins of geloven, beschrijven, haar, maart), the rest bare heads of our qualified text or synonyms; afraden is close
+  against the old text (the blind text is the applied text). Mismatch: doordeweeks (the blind writer wrote "weekly", the text of
+  wekelijks) and entree (the blind writer took the other sense, "entrance", the text of ingang).
+- **Article check** (94 nouns): 0 disagreements.
+- **Close/close rows** (6): nuchter to the owner; asociaal, rooster, zeuren kept (OK); beoefenen, omschrijving kept (WEAK, a settled
+  rule blocks the readers' text).
+- **Verdicts (findings sheet):** 156 OK, 8 WEAK (slordig, irriteren, kalmeren, uitwisselen, omschrijving, beoefenen, beklimmen,
+  gokken), 0 WRONG, 5 UNSURE (nuchter, afraden, schema, doordeweeks, entree). Result sheet: 164 `OK`, 5 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b1-6-result.csv --findings
+  review/ar-b1-6.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**,
+  5 held (class: nuchter, afraden, schema, doordeweeks, entree). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json` (1 row, `reviewed` left `false`)
+| id | was | now | the two readers |
+|---|---|---|---|
+| verb-afraden | ثَنَى عَنْ | نَصَحَ بِعَدَم | second editor (WEAK: ours is "to dissuade", afraden is "to advise against", the mirror of aanraden نَصَحَ بِ; suggests نَصَحَ بِعَدَم) and the blind Dutch writer (wrote نَصَحَ بِعَدَمِ, the same text before the pause form); the writer marked ours WEAK too (rare verb, ثَنَى alone reads "to fold") |
+
+The text: no other ar row or title shares its letters (exact or vowel-only), NFC, fully vowelled, pause form on the last word (rule 2),
+masculine past verb (rule 8), part of speech and category unchanged; en "to advise against". tr caydırmak ("to dissuade") names
+another aspect of the act, not a wider or narrower sense, so rule 18 does not hold the old text (the writer listed no rule 18 row).
+`npm run validate` after the change: same 5 vowel-only warnings. It stays an owner row ("accept the fix"): the pivot read the old text,
+as neerslag and aanmaken in batch 4.
+
+Considered and **not applied** although two readers agree:
+- irriteren `أَزْعَجَ` (second editor, blind Dutch): exact text of storen (A2), rules 10 and 15.
+- uitwisselen `تَبَادَلَ` (second editor, blind Dutch): exact text of ruilen (A2), rules 10 and 15 (batch 5 note).
+- beklimmen `تَسَلَّقَ` (second editor, blind Dutch): exact text of klimmen (A2), rule 15.
+- beoefenen `مَارَسَ` (second editor, blind Dutch; writer WEAK too): vowel-only twin of maart `مَارِس`, rule 14.
+- omschrijving `وَصْف` (second editor, blind Dutch; writer WEAK too): vowel-only twin of beschrijven `وَصَفَ`, rules 10 and 15.
+  Optional text from the compare editor only: `تَعْرِيف` ("definition", = tr tanım, free).
+- kalmeren `هَدَّأَ` (second editor, blind Dutch; free): en "to calm down" and tr sakinleşmek are both intransitive, as ours `هَدَأَ`
+  (rule 11); the transitive form would leave the en/tr sense. Optional suggestion.
+- nuchter `وَاقِعِيّ` (second editor, blind Dutch; writer WEAK too; free today): it is the plain text of realistisch (B1, later in the
+  list, left free for it by the writer), and en down-to-earth and tr ayık name different senses; a decision, so an owner row.
+- schema `مُخَطَّط` (second editor, blind Dutch; free): closeness to rooster is a decision (PM), and `مُخَطَّط` reads "plan, diagram",
+  away from en schedule and tr program; owner row, recommended keep.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 146, both WEAK 4, writer only 12, second editor only 7.
+- Both WEAK (4): nuchter to the owner; afraden fixed (owner row, accept the fix); beoefenen, omschrijving kept as WEAK (a settled rule
+  blocks the readers' text).
+- Second editor only (7): schema to the owner; slordig, irriteren, kalmeren, uitwisselen, beklimmen, gokken kept as WEAK (one reader,
+  a settled rule, or the en/tr sense). gokken: the second sense "to guess" is `خَمَّنَ`, the text of raden; en, tr and the category name
+  the gambling sense.
+- Writer only (12): all OK (onhandig, asociaal, gespannen, gezelligheid, eerlijkheid, toespraak, onderscheid, tijdig, namiddag, rooster,
+  breien) except doordeweeks (owner row for the blind Dutch mismatch, recommended keep); the second editor and the pivot read them as
+  meant.
+- Sensitive words: kroeg `حَانَة` (tr birahane), gokken `قَامَرَ`, schelden `شَتَمَ` are neutral glosses of neutral words. None is
+  offensive; no owner row.
+
+## Owner rows (`review/ar-b1-6-owner.csv`, 5 lines; tier in the question)
+- **Tier 1, must read (1):** nuchter (recommended keep "level-headed"; or "realistic", then realistisch needs another text).
+- **Tier 2, accept unless he objects (4):** afraden (accept the applied fix "to advise against"), schema (keep "time schedule"),
+  doordeweeks (keep "on workdays"), entree (keep "entrance fee").
+- **Tier 3, skip:** not listed: the 8 WEAK rows (optional suggestions in the findings sheet) and the rule rows listed under "Rows on
+  rules 13 to 18 and rule 10"; settled rules answer them.
+- No priority guide here: it is written once per owner-sheet group (G3 = batches 6 and 7) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b1-6-result.csv`: pool 164 (`OK` rows),
+  0 released, the tally does not force 50.
+- **Sheet** `review/ar-b1-6-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind
+  Dutch Arabic; DeepL not read. Initial 20: egoïstisch, optimistisch, schaamte, uitdrukking, namiddag, sceptisch, wanhopig,
+  gelijktijdig, toelichting, schuldgevoel, uitdrukken, ontevreden, toneel, kalenderjaar, loyaal, danser, tijdig, onderscheid,
+  objectief, redeneren.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches
+- realistisch (B1, later): `وَاقِعِيّ` stays free until the owner answers nuchter; if he takes it for nuchter, realistisch needs
+  another text.
+- Free and named here: `مُخَطَّط`, `خُطَّةٌ زَمَنِيَّة`, `فَوْضَوِيّ`, `غَيْرُ مُرَتَّب`, `تَعْرِيف`, `هَدَّأَ` (only as a change of kalmeren).
+  Taken now: `نَصَحَ بِعَدَم` (afraden).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; in `ar.json` only the afraden text changed;
+`manifest.json`, `release/**`, `scripts/**` and the other translation files untouched; `ar` stays excluded.
+
+## How long the owner needs
+5 lines (1 to read, 4 to accept): about 3 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it
+needs someone who reads Arabic.
