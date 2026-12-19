@@ -87,7 +87,7 @@ adj-bouwvallig,bouwvallig,adj,b2-housing-city,مُتَهَالِك,FIT,dilapidat
 adj-autovrij,autovrij,adj,b2-housing-city,خَالٍ مِنَ السَّيَّارَات,FIT,car-free; defective adjective in tanwin form (rule 6)
 noun-dakkapel,dakkapel,noun,b2-housing-city,نَافِذَةُ سَقْف,WEAK,"(a) no Arabic term for a dormer; ""roof window"" (tr çatı penceresi) also covers a skylight"
 noun-huurcontract,huurcontract,noun,b2-housing-city,عَقْدُ إِيجَار,FIT,"tenancy agreement; contract عَقْد, huur إِيجَار"
-adj-vrijstaand,vrijstaand,adj,b2-housing-city,قَائِمٌ بِذَاتِهِ,WEAK,"(b) detached house; zelfstandig holds bare مُسْتَقِلّ and apart bare مُنْفَصِل; ""standing by itself""; pronoun suffix keeps its vowel"
+adj-vrijstaand,vrijstaand,adj,b2-housing-city,قَائِمٌ بِذَاتِهِ,WEAK,"(b) rule 15: zelfstandig (A2) holds bare مُسْتَقِلّ and apart (A2) bare مُنْفَصِل, the usual words for a detached house; ""standing by itself""; pronoun suffix keeps its vowel"
 noun-woningbrand,woningbrand,noun,b2-housing-city,حَرِيقُ مَنْزِل,FIT,"house fire, as natuurbrand حَرِيقُ غَابَات"
 noun-grachtenpand,grachtenpand,noun,b2-housing-city,مَنْزِلٌ عَلَى قَنَاة,FIT,canal house; gracht holds قَنَاة
 adj-dichtbevolkt,dichtbevolkt,adj,b2-housing-city,كَثِيفُ السُّكَّان,FIT,densely populated; adjective idafa
@@ -125,7 +125,7 @@ noun-busbaan,busbaan,noun,b2-travel-mobility,حَارَةُ الْحَافِلَ
 noun-verkeersader,verkeersader,noun,b2-travel-mobility,شِرْيَانٌ مُرُورِيّ,FIT,"main road, artery (tr ana arter); the metaphor is Arabic usage too"
 adj-begaanbaar,begaanbaar,adj,b2-travel-mobility,صَالِحٌ لِلْمُرُور,FIT,passable (uk прохідний (про дорогу)); leefbaar صَالِحٌ لِلْعَيْش is the same pattern
 noun-stalling,stalling,noun,b2-travel-mobility,مَوْقِفُ دَرَّاجَات,FIT,"bike storage, bike parking (tr bisiklet parkı)"
-verb-versperren,versperren,verb,b2-travel-mobility,سَدَّ الطَّرِيق,FIT,"to block a road (en, tr, uk name the road); bare سَدَّ is a vowel-only twin of dijk سَدّ"
+verb-versperren,versperren,verb,b2-travel-mobility,سَدَّ الطَّرِيق,FIT,"rule 14: bare سَدَّ is a vowel-only twin of dijk سَدّ (A2), so the verb takes its object; en, tr and uk name the road; definite object"
 noun-flitser,flitser,noun,b2-travel-mobility,كَامِيرَا رَصْدِ السُّرْعَة,FIT,speed camera; camera كَامِيرَا
 noun-middenberm,middenberm,noun,b2-travel-mobility,جَزِيرَةٌ وُسْطَى,FIT,central reservation (tr orta refüj); maqsur adjective without tanwin (rule 7)
 noun-afgelasting,afgelasting,noun,b2-travel-mobility,إِلْغَاءُ فَعَالِيَّة,FIT,"calling off an event (en, tr and uk name the event); annulering holds bare إِلْغَاء"
@@ -154,5 +154,5 @@ adj-ongehuwd,ongehuwd,adj,b2-relationships-behaviour,غَيْرُ مُتَزَو
 adj-wereldvreemd,wereldvreemd,adj,b2-relationships-behaviour,بَعِيدٌ عَنِ الْوَاقِع,FIT,unworldly (uk відірваний від життя); adjective phrase
 noun-stiefvader,stiefvader,noun,b2-relationships-behaviour,زَوْجُ الْأُمّ,FIT,"stepfather, the usual term; set phrase (rule 3)"
 adj-geestig,geestig,adj,b2-relationships-behaviour,حَاضِرُ النُّكْتَة,FIT,witty (tr esprili); schattig holds ظَرِيف; grap نُكْتَة; adjective idafa
-verb-omhelzen,omhelzen,verb,b2-relationships-behaviour,حَضَنَ,FIT,"to embrace, hug; knuffelen holds عَانَقَ; omarmen (later, embrace an idea) can take تَبَنَّى"
+verb-omhelzen,omhelzen,verb,b2-relationships-behaviour,حَضَنَ,FIT,"to embrace, hug; knuffelen (B1) holds عَانَقَ (rule 10); omarmen (later, embrace an idea) cannot take bare تَبَنَّى (adopteren); اِحْتَضَنَ is free"
 noun-rolmodel,rolmodel,noun,b2-relationships-behaviour,قُدْوَة,FIT,role model; voorbeeld holds مِثَال
