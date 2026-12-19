@@ -83,3 +83,94 @@ blind Dutch: sonnet, started by the PM.
 `validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows); fit check: the fit sheet keeps its `note` column from the input, so the
 validator was run on a copy whose `note` column was emptied (`--answers fit`): valid (169 rows); 161 FIT, 8 WEAK (bevallen, ademen, therapie, hygiëne,
 gebit, moordenaar, plicht, stadsdeel), 0 WRONG; the 8 WEAK rows are the only rows with a note. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 2, 2026-12-19)
+
+**Inputs** (committed in 45ef10a before any comparison; validated by the PM step, see above): `review/ar-b1-2-blind-pivot-out.csv`
+(sonnet), `review/ar-b1-2-blind-nl-out.csv` (sonnet, with `article_guess`), `review/ar-b1-2-fit-out.csv` (second editor, strongest
+model, writer marks blanked: 161 FIT, 8 WEAK, 0 WRONG), writer marks `review/ar-b1-2-writer-fit.csv` (145 FIT, 24 WEAK).
+Compare editor: a new agent that wrote neither the batch nor the fit check.
+**Outputs:** result sheet `review/ar-b1-2-result.csv` (pilot column set), `review/ar-b1-2.findings.csv` (one row per word,
+`verdict` OK / WEAK / WRONG / UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet
+`review/ar-b1-2-owner.csv`, spot check `review/ar-b1-2-spot-check.csv`.
+**Fix rule (run plan 2.5, batches 2 to 17):** `ar.json` text changed only where two independent readers agree on the defect and
+on the same better text, and that text breaks no settled rule. 1 row changed (below); every other fix is a suggestion.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 157 match, 12 close, 0 mismatch. Close: 8 rows where a
+  qualifier narrows en (ademen "to breathe air", breuk "bone fracture", zwangerschap "pregnancy period", letsel "physical
+  injury", therapie "psychological therapy", trauma "psychological trauma", overtreden "to break the law", voorziening "public
+  facility"), and 4 sense rows (koopwoning "home for purchase", voorlichting "awareness raising", misbruik
+  "misuse", stadsdeel "municipal district"). A qualifier that is also in the tr prompt counts as match (maaien çim, schakelaar
+  elektrik, overval silahlı, prikken iğne).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 124 match, 45 close, 0 mismatch. Match includes case endings,
+  hamzat al-wasl marks, ال, number (darm مِعًى) and vowel variants (vaas, matras, ambassade, bacterie). Close: 15 rows where ours
+  carries a qualifier and the blind writer wrote the bare word (gehoor, breuk, zwangerschap, letsel, therapie, acuut, elleboog,
+  voorziening, ademen, maaien, overtreden, verpleeghuis, revalidatie, inbraak, vonnis); 30 synonyms or near words (bevallen
+  وَلَدَتْ, moordenaar قَاتِل, plicht وَاجِب, stadsdeel حَيٌّ فِي الْمَدِينَة, hygiëne نَظَافَةٌ صِحِّيَّة, herstel شِفَاء, aanhouding
+  اعْتِقَال, ongeldig بَاطِل, inbreken اقْتَحَمَ, aanklagen اتَّهَمَ, ...). Several blind texts are taken by other rows and could not
+  be used: woonruimte مَسْكَن (woning), therapie عِلَاج (behandeling), acuut حَادّ (scherp), plicht وَاجِب (taak), jurist
+  قَانُونِيّ (legaal), vaccineren طَعَّمَ (twin of smaak طَعْم), elleboog / voorziening مِرْفَق / مَرْفَق (twins of bijlage مُرْفَق).
+- **Article check** (128 nouns): 0 disagreements. matras: guess `de`, stored `het`; both are correct (T-080 both-article list,
+  `review/b1.findings.md`; webwoordenboek.nl "de en het matras"), so it counts as a match, as in the B1 article check.
+- **Close/close rows** (10): koopwoning, breuk, zwangerschap, letsel, therapie, overtreden, misbruik, voorziening set `OK` (both
+  readers read the meaning; the qualifier follows rule 10 or provisional rule 15 or 18); ademen and stadsdeel go to the owner.
+- **Verdicts (findings sheet):** 161 OK, 2 WEAK, 0 WRONG, 6 UNSURE. Result sheet: 163 `OK`, 6 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b1-2-result.csv --findings
+  review/ar-b1-2.findings.csv --deepl <header-only file> --dry-run`: 0 with a reading, 0 eligible, **0 released**, 6 held
+  (6 class). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json` (1 row, `reviewed` left `false`)
+| id | was | now | the two readers |
+|---|---|---|---|
+| noun-hygiëne | نَظَافَة | نَظَافَةٌ صِحِّيَّة | second editor (WEAK: plain "cleanliness", suggests نَظَافَةٌ صِحِّيَّة) and the blind Dutch writer (wrote نَظَافَةٌ صِحِّيَّة); no other row uses the text; NFC, fully vowelled, case vowel on the first word (rule 4) |
+
+It stays an owner row ("accept the fix"): the pivot read the old text. Considered and **not applied** although two readers
+agree: ademen تَنَفَّسَ and moordenaar قَاتِل (vowel-only twins of ademhaling تَنَفُّس and vechten قَاتَلَ, rule 10), plicht وَاجِب
+(exact text of taak), bevallen وَلَدَتْ (feminine, rule 8), stadsdeel حَيٌّ مِن/فِي الْمَدِينَة (head word حَيّ is buurt; the
+two readers did not see the other rows), ongeldig بَاطِل (the writer names it but keeps its text; second editor FIT, pivot
+"invalid" = en).
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 143, both WEAK 6, writer only 18, second editor only 2.
+- Both editors WEAK (6): 5 to the owner (bevallen, ademen, moordenaar, plicht, stadsdeel); therapie kept as WEAK: both blind
+  readers read the sense, and the plain عِلَاج the second editor and the blind writer name is behandeling's text.
+- Second editor only (2): hygiëne fixed (the blind writer chose the same text); gebit WEAK (the blind writer wrote أَسْنَان too,
+  tand is the singular سِنّ).
+- Writer only (18): all OK; the second editor and both blind readers read them as meant. 10 of them are rule rows (provisional
+  rules 15, 16, 18 and settled rule 10).
+
+## Owner rows (`review/ar-b1-2-owner.csv`, 6 lines; tier in the question)
+- **Tier 1, must read (2):** stadsdeel (recommended: change to قِسْمٌ مِنَ الْمَدِينَة "part of the city"), moordenaar
+  (recommended: keep the phrase, as pilot rule 3; the plain word would be a 6th accepted vowel-only pair).
+- **Tier 2, accept unless he objects (4):** hygiëne (applied fix, accept), bevallen (keep), plicht (keep), ademen (keep; follows
+  the pilot rule 2 answer).
+- **Tier 3, skip:** not listed: the 2 WEAK rows (therapie, gebit; optional suggestions in the findings sheet) and the 15 rows on
+  provisional rules (listed above under "Rows on PROVISIONAL rules"); they follow the owner's answers to the pilot rule questions
+  of `review/ar-b1-1-owner.csv` (a `no` changes them in the import, run plan 2.3).
+- The owner priority guide is written once per owner-sheet group (run plan 2.5 and section 4); batch 2 closes group G1
+  (pilot + batch 2), so the G1 guide is due before Pause 1 (business analyst), not written here.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b1-2-result.csv`: pool 163 (`OK` rows),
+  0 released, the tally does not force 50.
+- **Sheet** `review/ar-b1-2-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the
+  blind Dutch Arabic; DeepL not read. Initial 20: verpleeghuis, misdrijf, hoest, stadhuis, ontsteking, vaas, letsel, aanklacht,
+  erfelijk, wetsvoorstel, psycholoog, geneeskunde, breuk, besmettelijk, inbreken, diabetes, kliniek, verstrekken, kanker,
+  aanhouding.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches
+- The second editor and the blind passes do not see the other rows, so their fixes can collide with an older text (4 of the 7
+  two-reader fixes here did; a fifth broke rule 8). The compare editor checks every proposed text against `ar.json` before applying it.
+- Later B1 words that need another text: see the writer's list above; add nauwkeurig (keeps دَقِيق, pilot note).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; `ar.json` changed in one text only;
+`manifest.json`, `release/**`, `scripts/**` and the other translation files untouched; `ar` stays excluded.
+
+## How long the owner needs
+6 lines (2 to read, 4 to accept): about 5 minutes at the A2 pace, inside the plan's 5 to 10. With the pilot sheet (11 lines) at
+Pause 1: about 13 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it needs someone who reads
+Arabic.
