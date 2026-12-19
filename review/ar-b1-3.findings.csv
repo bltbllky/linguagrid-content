@@ -1,0 +1,170 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-wijkagent,wijkagent,arabic,شُرْطِيُّ الْحَيّ,,,,OK
+noun-tabel,tabel,arabic,جَدْوَل,,,,OK
+noun-diploma,diploma,arabic,شَهَادَةٌ دِرَاسِيَّة,,Close/close kept: blind Dutch شَهَادَة is certificaat; rule 10 inside B1,,OK
+noun-begeleiding,begeleiding,arabic,إِرْشَاد,,,,OK
+noun-hogeschool,hogeschool,arabic,جَامِعَةٌ تَطْبِيقِيَّة,,"Writer WEAK (no Arabic equivalent); second editor FIT; pivot ""university of applied sciences"" (match)",,OK
+noun-vaardigheid,vaardigheid,arabic,مَهَارَة,,,,OK
+noun-concentratie,concentratie,arabic,تَرْكِيز,,,,OK
+verb-opleiden,opleiden,arabic,دَرَّبَ عَلَى مِهْنَة,,,,OK
+verb-beheersen,beheersen,arabic,أَتْقَنَ,,,,OK
+verb-inleveren,inleveren,arabic,سَلَّمَ الْوَاجِب,,"Second editor only: ""handed in the assignment"" is narrower than inleveren; ours follows tr (ödevi) teslim etmek, and plain سَلَّمَ is afgeven (A2, rule 15). Pivot ""to hand in homework"" (match)",style,WEAK
+noun-oefening,oefening,arabic,تَمْرِين,,,,OK
+noun-leerkracht,leerkracht,arabic,مُدَرِّس,,,,OK
+noun-campus,campus,arabic,حَرَمٌ جَامِعِيّ,,,,OK
+adj-academisch,academisch,arabic,أَكَادِيمِيّ,,,,OK
+adj-geslaagd,geslaagd,arabic,نَاجِح,,,,OK
+noun-examen,examen,arabic,اِمْتِحَان,,,,OK
+noun-faculteit,faculteit,arabic,كُلِّيَّةٌ جَامِعِيَّة,,,,OK
+noun-grafiek,grafiek,arabic,رَسْمٌ بَيَانِيّ,,,,OK
+verb-corrigeren,corrigeren,arabic,صَحَّحَ,,,,OK
+noun-herhaling,herhaling,arabic,تَكْرَار,,,,OK
+verb-afstuderen,afstuderen,arabic,تَخَرَّجَ,,,,OK
+adj-schriftelijk,schriftelijk,arabic,كِتَابِيّ,,,,OK
+noun-afkorting,afkorting,arabic,اِخْتِصَار,,,,OK
+verb-toetsen,toetsen,arabic,اِخْتَبَرَ,,,,OK
+verb-markeren,markeren,arabic,ظَلَّلَ النَّصّ,,"Writer WEAK (object added); second editor FIT; pivot ""to highlight text"" (match)",,OK
+noun-master,master,arabic,مَاجِسْتِير,,,,OK
+noun-schooljaar,schooljaar,arabic,عَامٌ دِرَاسِيّ,,,,OK
+adj-onregelmatig,onregelmatig,arabic,غَيْرُ مُنْتَظِم,,,,OK
+noun-driehoek,driehoek,arabic,مُثَلَّث,,,,OK
+noun-spelling,spelling,arabic,إِمْلَاء,تَهْجِئَة,"Second editor only: إِمْلَاء also means dictation (pivot ""spelling or dictation"", close); the blind Dutch writer wrote إِمْلَاء too, and it is the school term for spelling. Optional: تَهْجِئَة (""spelling out"")",style,WEAK
+noun-essay,essay,arabic,مَقَالَة,,,,OK
+noun-proefschrift,proefschrift,arabic,أُطْرُوحَةُ دُكْتُورَاه,,,,OK
+verb-opletten,opletten,arabic,اِنْتَبَهَ جَيِّدًا,,"Writer and second editor both WEAK (""well"" only keeps it apart); the second editor and the blind Dutch writer both wrote اِنْتَبَهَ, the exact text of letten (A2): blocked by uniqueness. Settled rules 15 and 16 answer it; pivot ""to pay close attention"" (close)",style,WEAK
+verb-optellen,optellen,arabic,جَمَعَ الْأَعْدَاد,,,,OK
+verb-weglaten,weglaten,arabic,حَذَفَ,,,,OK
+noun-psychologie,psychologie,arabic,عِلْمُ النَّفْس,,,,OK
+noun-correctie,correctie,arabic,تَصْحِيح,,,,OK
+noun-biologie,biologie,arabic,عِلْمُ الْأَحْيَاء,,,,OK
+noun-certificaat,certificaat,arabic,شَهَادَة,شَهَادَةُ إِتْمَام,"Second editor only: plain شَهَادَة is close to diploma شَهَادَةٌ دِرَاسِيَّة and also reads ""testimony""; the blind Dutch writer wrote شَهَادَة and the pivot read ""certificate"" (match)",style,WEAK
+noun-aantekening,aantekening,arabic,مُلَاحَظَةٌ مَكْتُوبَة,,"Close/close kept: writer WEAK, second editor FIT; blind Dutch مُلَاحَظَة is opmerking (rule 15)",,OK
+noun-werkwoord,werkwoord,arabic,فِعْل (قَوَاعِد),,"Writer WEAK (parenthesis against doen فَعَلَ, rule 10); second editor FIT; pivot ""verb (grammar)"" (match)",,OK
+noun-samenvatting,samenvatting,arabic,مُلَخَّص,,,,OK
+noun-hoofdletter,hoofdletter,arabic,حَرْفٌ كَبِير,,,,OK
+verb-lesgeven,lesgeven,arabic,دَرَّسَ الطُّلَّاب,,Close/close kept: rule 14 (plain دَرَّسَ is a twin of les and studeren),,OK
+noun-inleiding,inleiding,arabic,مُقَدِّمَة,,,,OK
+verb-opschrijven,opschrijven,arabic,دَوَّنَ,,,,OK
+adj-mondeling,mondeling,arabic,شَفَهِيّ,,,,OK
+verb-voorlezen,voorlezen,arabic,قَرَأَ بِصَوْتٍ عَالٍ,,,,OK
+noun-alfabet,alfabet,arabic,أَبْجَدِيَّة,,,,OK
+verb-nakijken,nakijken,arabic,صَحَّحَ الْوَاجِبَات,رَاجَعَ وَصَحَّحَ (second editor) / رَاجَعَ (blind Dutch),"Writer and second editor both WEAK (the object only keeps it apart from corrigeren صَحَّحَ; settled rule 10 inside B1). The two readers name different texts; plain رَاجَعَ reads ""to review"", losing en ""to mark (homework)"". Pivot read ours ""to grade homework"" (match). Not applied",style,WEAK
+noun-geografie,geografie,arabic,جُغْرَافِيَا,,,,OK
+verb-aftrekken,aftrekken,arabic,طَرَحَ,,,,OK
+noun-aanmelding,aanmelding,arabic,طَلَبُ اِلْتِحَاق,,"Close/close kept: writer WEAK, second editor FIT; blind Dutch تَسْجِيل is registratie (rule 10)",,OK
+noun-eindexamen,eindexamen,arabic,اِمْتِحَانٌ نِهَائِيّ,,,,OK
+noun-klasgenoot,klasgenoot,arabic,زَمِيلُ دِرَاسَة,,,,OK
+noun-meervoud,meervoud,arabic,صِيغَةُ الْجَمْع,,,,OK
+noun-komma,komma,arabic,فَاصِلَة,,,,OK
+adj-tweetalig,tweetalig,arabic,ثُنَائِيُّ اللُّغَة,,,,OK
+noun-vragenlijst,vragenlijst,arabic,اِسْتِبْيَان,,,,OK
+noun-klaslokaal,klaslokaal,arabic,غُرْفَةُ الصَّفّ,,,,OK
+noun-alinea,alinea,arabic,فِقْرَة,,,,OK
+noun-scheikunde,scheikunde,arabic,كِيمْيَاء,,,,OK
+noun-grammatica,grammatica,arabic,قَوَاعِدُ اللُّغَة,,,,OK
+noun-doorbraak,doorbraak,arabic,اِخْتِرَاقٌ نَوْعِيّ,,"Writer WEAK (news phrase); second editor FIT; pivot ""breakthrough"" (match)",,OK
+verb-omkomen,omkomen,arabic,لَقِيَ حَتْفَهُ,,,,OK
+adj-actueel,actueel,arabic,رَاهِن,,,,OK
+noun-magazine,magazine,arabic,مَجَلَّةٌ مُصَوَّرَة,,"Close/close kept: writer WEAK, second editor FIT; blind Dutch مَجَلَّة is tijdschrift (rule 15)",,OK
+noun-dreiging,dreiging,arabic,تَهْدِيد,,,,OK
+noun-column,column,arabic,عَمُودٌ صَحَفِيّ,,,,OK
+noun-redacteur,redacteur,arabic,مُحَرِّر,,,,OK
+noun-aankondiging,aankondiging,arabic,إِعْلَانٌ رَسْمِيّ,,"Close/close kept: writer WEAK, second editor FIT; blind Dutch إِعْلَان is reclame (rule 15)",,OK
+noun-terrorist,terrorist,arabic,إِرْهَابِيّ,,,,OK
+verb-ontploffen,ontploffen,arabic,اِنْفَجَرَ,,,,OK
+verb-verdrinken,verdrinken,arabic,غَرِقَ,,,,OK
+noun-binnenland,binnenland,arabic,شُؤُونٌ دَاخِلِيَّة,,"Writer WEAK (plural; alternative دَاخِلُ الْبِلَاد); second editor FIT; pivot ""domestic affairs"" = en (match)",,OK
+noun-enquête,enquête,arabic,اِسْتِطْلَاعُ رَأْي,,Close/close kept: blind Dutch اسْتِطْلَاع is the head of ours; the same sense,,OK
+verb-instorten,instorten,arabic,اِنْهَارَ,,,,OK
+noun-podcast,podcast,arabic,بُودْكَاسْت,,,,OK
+noun-verslaggever,verslaggever,arabic,مُرَاسِل,,,,OK
+noun-schandaal,schandaal,arabic,فَضِيحَة,,,,OK
+noun-ontploffing,ontploffing,arabic,اِنْفِجَار,,,,OK
+verb-citeren,citeren,arabic,اِقْتَبَسَ,,,,OK
+verb-evacueren,evacueren,arabic,أَخْلَى,,,,OK
+noun-schietpartij,schietpartij,arabic,إِطْلَاقُ نَار,,,,OK
+noun-blog,blog,arabic,مُدَوَّنَة,,,,OK
+noun-rubriek,rubriek,arabic,بَابٌ صَحَفِيّ,,"Writer WEAK; second editor FIT; pivot ""newspaper section"" (match); blind Dutch بَاب is deur",,OK
+noun-episode,episode,arabic,حَلْقَة,,,,OK
+noun-terrorisme,terrorisme,arabic,إِرْهَاب,,,,OK
+noun-citaat,citaat,arabic,اِقْتِبَاس,,,,OK
+noun-censuur,censuur,arabic,رَقَابَة,,,,OK
+noun-ontvoering,ontvoering,arabic,اِخْتِطَاف,,,,OK
+adj-vermist,vermist,arabic,مَفْقُودُ الْأَثَر,,,,OK
+adj-gewelddadig,gewelddadig,arabic,عَنِيف,,,,OK
+noun-nepnieuws,nepnieuws,arabic,أَخْبَارٌ زَائِفَة,,,,OK
+noun-soap,soap,arabic,مُسَلْسَلٌ دِرَامِيّ,مُسَلْسَلٌ تِلْفِزْيُونِيٌّ طَوِيل,"Writer and second editor both WEAK: ""drama series"" is any TV drama, wider than soap opera (pivot ""drama series"", close); the blind Dutch writer wrote the same text as ours. The plain مُسَلْسَل is serie (A2). The second editor suggests مُسَلْسَلٌ تِلْفِزْيُونِيٌّ طَوِيل (""long-running TV serial"") or the calque أُوبِرَا صَابُونِيَّة; the writer names no text. Not applied (no two readers on one text)",unsure,UNSURE
+adj-schokkend,schokkend,arabic,صَادِم,,,,OK
+noun-ondertitel,ondertitel,arabic,تَرْجَمَةٌ عَلَى الشَّاشَة,,"Writer WEAK (no short term); second editor FIT; pivot ""subtitle"" (match)",,OK
+noun-nieuwsbrief,nieuwsbrief,arabic,نَشْرَةٌ بَرِيدِيَّة,,,,OK
+adj-racistisch,racistisch,arabic,عُنْصُرِيّ,,,,OK
+noun-onrust,onrust,arabic,اِضْطِرَابَات,,,,OK
+noun-referendum,referendum,arabic,اِسْتِفْتَاء,,,,OK
+noun-opvang,opvang,arabic,اِسْتِقْبَالُ اللَّاجِئِين,اِسْتِقْبَالُ اللَّاجِئِين (keep) or إِيوَاء,"Second editor WEAK (over-narrow: opvang is shelter and care in general), suggests إِيوَاءٌ وَرِعَايَة; the blind Dutch writer wrote إِيوَاء (""sheltering"", as tr barındırma). Ours follows en ""reception (of refugees)"" (pivot match). Rule 18 (sense follows tr where en is narrower) points to the readers; but إِيوَاء shares its root with onderdak مَأْوَى (""shelter"", A2), which neither reader saw. Not applied: owner decides the sense",unsure,UNSURE
+noun-slavernij,slavernij,arabic,عُبُودِيَّة,,,,OK
+noun-herkomst,herkomst,arabic,أَصْل,,,,OK
+noun-raadslid,raadslid,arabic,عُضْوُ مَجْلِسٍ بَلَدِيّ,,Close/close kept: blind Dutch عُضْوُ مَجْلِس is the head of ours; raadslid is mostly municipal,,OK
+verb-integreren,integreren,arabic,اِنْدَمَجَ,,,,OK
+noun-corruptie,corruptie,arabic,فَسَاد,,,,OK
+noun-bevrijding,bevrijding,arabic,تَحْرِير,,,,OK
+noun-immigratie,immigratie,arabic,هِجْرَةٌ وَافِدَة,,"Writer WEAK; second editor FIT; pivot ""immigration"" (match); blind Dutch هِجْرَة is migratie",,OK
+noun-vooruitgang,vooruitgang,arabic,تَقَدُّم,,,,OK
+noun-minderheid,minderheid,arabic,أَقَلِّيَّة,,,,OK
+noun-activist,activist,arabic,نَاشِط,,,,OK
+noun-solidariteit,solidariteit,arabic,تَضَامُن,,,,OK
+noun-onrecht,onrecht,arabic,ظُلْم,,,,OK
+verb-herdenken,herdenken,arabic,أَحْيَا ذِكْرَى,,,,OK
+noun-integratie,integratie,arabic,اِنْدِمَاج,,,,OK
+noun-godsdienst,godsdienst,arabic,دِين,,,,OK
+noun-buitenlander,buitenlander,arabic,أَجْنَبِيّ,,,,OK
+verb-aftreden,aftreden,arabic,اِسْتَقَالَ,,,,OK
+noun-migratie,migratie,arabic,هِجْرَة,,,,OK
+noun-buurland,buurland,arabic,بَلَدٌ مُجَاوِر,,,,OK
+noun-herdenking,herdenking,arabic,إِحْيَاءُ ذِكْرَى,,,,OK
+noun-lijsttrekker,lijsttrekker,arabic,مُتَصَدِّرُ قَائِمَةٍ اِنْتِخَابِيَّة,,"Writer WEAK (three words); second editor FIT; pivot ""head of an electoral list"" (match, tr liste başı aday)",,OK
+noun-nieuwkomer,nieuwkomer,arabic,وَافِدٌ جَدِيد,,,,OK
+verb-protesteren,protesteren,arabic,اِحْتَجَّ,,,,OK
+noun-voedselbank,voedselbank,arabic,بَنْكُ الطَّعَام,,,,OK
+noun-partijleider,partijleider,arabic,زَعِيمُ حِزْب,,,,OK
+verb-emigreren,emigreren,arabic,هَاجَرَ إِلَى الْخَارِج,,,,OK
+noun-asiel,asiel,arabic,لُجُوء,,,,OK
+noun-stemrecht,stemrecht,arabic,حَقُّ التَّصْوِيت,,,,OK
+noun-vooroordeel,vooroordeel,arabic,حُكْمٌ مُسْبَق,,,,OK
+noun-agressie,agressie,arabic,عُدْوَانِيَّة,,,,OK
+noun-gelijkheid,gelijkheid,arabic,مُسَاوَاة,,,,OK
+noun-dakloze,dakloze,arabic,مُشَرَّد,,,,OK
+adj-corrupt,corrupt,arabic,فَاسِد,,,,OK
+adj-progressief,progressief,arabic,تَقَدُّمِيّ,,,,OK
+noun-stembiljet,stembiljet,arabic,وَرَقَةُ اِقْتِرَاع,,,,OK
+noun-stembureau,stembureau,arabic,مَرْكَزُ اِقْتِرَاع,,,,OK
+noun-statushouder,statushouder,arabic,لَاجِئٌ مُعْتَرَفٌ بِهِ,,"Writer WEAK; second editor FIT; pivot ""recognised refugee"" = en (match)",,OK
+verb-inburgeren,inburgeren,arabic,حَضَرَ دَوْرَةَ اِنْدِمَاج,,"Close/close kept: writer WEAK, second editor FIT; blind Dutch انْدَمَجَ فِي المُجْتَمَع reads as integreren اِنْدَمَجَ",,OK
+noun-buurthuis,buurthuis,arabic,مَرْكَزٌ مُجْتَمَعِيّ,,,,OK
+noun-leverancier,leverancier,arabic,مُوَرِّد,,,,OK
+noun-investeerder,investeerder,arabic,مُسْتَثْمِر,,,,OK
+noun-marketing,marketing,arabic,تَسْوِيق,,,,OK
+noun-grondstof,grondstof,arabic,مَادَّةٌ خَام,,,,OK
+noun-innovatie,innovatie,arabic,اِبْتِكَار,,,,OK
+noun-export,export,arabic,تَصْدِير,,,,OK
+verb-importeren,importeren,arabic,اِسْتَوْرَدَ,,,,OK
+noun-welvaart,welvaart,arabic,رَخَاء,,,,OK
+noun-econoom,econoom,arabic,خَبِيرٌ اِقْتِصَادِيّ,,,,OK
+verb-promoten,promoten,arabic,رَوَّجَ لِ,,,,OK
+noun-zakenman,zakenman,arabic,رَجُلُ أَعْمَال,,,,OK
+noun-inflatie,inflatie,arabic,تَضَخُّم,,,,OK
+noun-import,import,arabic,اِسْتِيرَاد,,,,OK
+noun-consumptie,consumptie,arabic,اِسْتِهْلَاك,,,,OK
+verb-exporteren,exporteren,arabic,صَدَّرَ بَضَائِع,,Close/close kept: rule 14 (plain صَدَّرَ is a twin of borst),,OK
+noun-filiaal,filiaal,arabic,فَرْع,,,,OK
+adj-innovatief,innovatief,arabic,مُبْتَكِر,,,,OK
+noun-recessie,recessie,arabic,رُكُود,,,,OK
+noun-marktaandeel,marktaandeel,arabic,حِصَّةٌ سُوقِيَّة,,,,OK
+noun-staatsschuld,staatsschuld,arabic,دَيْنٌ عَامّ,,,,OK
+verb-concurreren,concurreren,arabic,نَافَسَ,,,,OK
+verb-adverteren,adverteren,arabic,نَشَرَ إِعْلَان,,,,OK
+noun-accountant,accountant,arabic,مُحَاسِب,,,,OK
+noun-detailhandel,detailhandel,arabic,تِجَارَةُ التَّجْزِئَة,,,,OK
+noun-kostprijs,kostprijs,arabic,سِعْرُ التَّكْلِفَة,,,,OK
+noun-aanbieder,aanbieder,arabic,مُزَوِّدُ خِدْمَات,,,,OK
+noun-bedrijfstak,bedrijfstak,arabic,قِطَاع,,,,OK
+noun-koopkracht,koopkracht,arabic,قُدْرَةٌ شِرَائِيَّة,,,,OK
