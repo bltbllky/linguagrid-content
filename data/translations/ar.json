@@ -9828,6 +9828,851 @@
       "word_id": "noun-koopkracht",
       "text": "قُدْرَةٌ شِرَائِيَّة",
       "reviewed": false
+    },
+    {
+      "word_id": "adj-winstgevend",
+      "text": "مُرْبِح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boekhouding",
+      "text": "مُحَاسَبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-helling",
+      "text": "مُنْحَدَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitstoot",
+      "text": "اِنْبِعَاثَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oever",
+      "text": "ضِفَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rots",
+      "text": "صَخْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beek",
+      "text": "جَدْوَلُ مَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-container",
+      "text": "حَاوِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-streek",
+      "text": "مِنْطَقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-natuurgebied",
+      "text": "مَحْمِيَّةٌ طَبِيعِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-roos",
+      "text": "وَرْدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-warmte",
+      "text": "دِفْء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-platteland",
+      "text": "رِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beer",
+      "text": "دُبّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-windmolen",
+      "text": "طَاحُونَةُ هَوَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bloeien",
+      "text": "أَزْهَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vijver",
+      "text": "بِرْكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vorst",
+      "text": "صَقِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kikker",
+      "text": "ضِفْدَع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zonnepaneel",
+      "text": "لَوْحٌ شَمْسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-teek",
+      "text": "قُرَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-overstroming",
+      "text": "فَيَضَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zaaien",
+      "text": "بَذَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-neerslag",
+      "text": "هُطُولُ الْأَمْطَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stikstof",
+      "text": "نِيتْرُوجِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oogsten",
+      "text": "حَصَدَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-struik",
+      "text": "شُجَيْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verbruiken",
+      "text": "اِسْتَهْلَكَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aardbeving",
+      "text": "زِلْزَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woestijn",
+      "text": "صَحْرَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weiland",
+      "text": "مَرْعَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bevriezen",
+      "text": "تَحَوَّلَ إِلَى جَلِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-smelten",
+      "text": "ذَابَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlinder",
+      "text": "فَرَاشَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-droogte",
+      "text": "جَفَاف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schildpad",
+      "text": "سُلَحْفَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vulkaan",
+      "text": "بُرْكَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeespiegel",
+      "text": "مُسْتَوَى سَطْحِ الْبَحْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vervuilen",
+      "text": "لَوَّثَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-orkaan",
+      "text": "إِعْصَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duurzaamheid",
+      "text": "اِسْتِدَامَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opwarming",
+      "text": "اِحْتِرَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-duif",
+      "text": "حَمَامَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hergebruiken",
+      "text": "أَعَادَ اِسْتِخْدَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorspelling",
+      "text": "تَنَبُّؤ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drinkwater",
+      "text": "مَاءُ الشُّرْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-modder",
+      "text": "وَحْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kerncentrale",
+      "text": "مَحَطَّةٌ نَوَوِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geur",
+      "text": "رَائِحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hittegolf",
+      "text": "مَوْجَةُ حَرّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vervuiling",
+      "text": "تَلَوُّث",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-waterval",
+      "text": "شَلَّال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mier",
+      "text": "نَمْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijger",
+      "text": "نَمِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inzamelen",
+      "text": "جَمَعَ النُّفَايَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geit",
+      "text": "عَنْزَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afkoelen",
+      "text": "بَرَدَ تَدْرِيجِيًّا",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verspillen",
+      "text": "أَهْدَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bewolking",
+      "text": "غَطَاءٌ سَحَابِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wesp",
+      "text": "دَبُّور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regenbui",
+      "text": "مَطَرٌ عَابِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-recyclen",
+      "text": "أَعَادَ تَدْوِير",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bewolkt",
+      "text": "غَائِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zadel",
+      "text": "سَرْج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wiel",
+      "text": "عَجَلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spoorweg",
+      "text": "سِكَّةُ حَدِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kruising",
+      "text": "مُفْتَرَقُ طُرُق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tanken",
+      "text": "تَزَوَّدَ بِالْوَقُود",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-helikopter",
+      "text": "مِرْوَحِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-botsing",
+      "text": "اِصْطِدَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-botsen",
+      "text": "تَصَادَمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-motorfiets",
+      "text": "دَرَّاجَةٌ نَارِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zitplaats",
+      "text": "مَقْعَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorrang",
+      "text": "أَوْلَوِيَّةُ الْمُرُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-remmen",
+      "text": "كَبَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-landing",
+      "text": "هُبُوط",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-diesel",
+      "text": "دِيزِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verblijf",
+      "text": "إِقَامَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-drukte",
+      "text": "اِزْدِحَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-helm",
+      "text": "خُوذَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inhalen",
+      "text": "تَجَاوَزَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fietspad",
+      "text": "مَسَارُ دَرَّاجَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijstrook",
+      "text": "حَارَةُ سَيْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-luchtvaart",
+      "text": "طَيَرَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mobiliteit",
+      "text": "تَنَقُّل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-truck",
+      "text": "شَاحِنَةُ نَقْلٍ ثَقِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voetganger",
+      "text": "مَاشٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-oversteken",
+      "text": "عَبَرَ الشَّارِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kenteken",
+      "text": "لَوْحَةُ أَرْقَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stadscentrum",
+      "text": "وَسَطُ الْمَدِينَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-scooter",
+      "text": "سِكُوتَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-metrostation",
+      "text": "مَحَطَّةُ مِتْرُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rotonde",
+      "text": "دَوَّار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afrit",
+      "text": "مَخْرَجُ الطَّرِيقِ السَّرِيع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plattegrond",
+      "text": "خَرِيطَةُ الْمَدِينَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-accommodatie",
+      "text": "سَكَنٌ مُؤَقَّت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-caravan",
+      "text": "مَقْطُورَةٌ سَكَنِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afslaan",
+      "text": "اِنْعَطَفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overnachten",
+      "text": "قَضَى اللَّيْلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laadpaal",
+      "text": "مَحَطَّةُ شَحْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-camper",
+      "text": "سَيَّارَةُ تَخْيِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opstijgen",
+      "text": "أَقْلَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-terugweg",
+      "text": "طَرِيقُ الْعَوْدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-visum",
+      "text": "تَأْشِيرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gordel",
+      "text": "حِزَامُ أَمَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verdwalen",
+      "text": "تَاهَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tankstation",
+      "text": "مَحَطَّةُ وَقُود",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veerboot",
+      "text": "عَبَّارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rugzak",
+      "text": "حَقِيبَةُ ظَهْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-omweg",
+      "text": "طَرِيقٌ اِلْتِفَافِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bumper",
+      "text": "مِصَدّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-leasen",
+      "text": "اِسْتَأْجَرَ لِمُدَّةٍ طَوِيلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-navigatie",
+      "text": "مِلَاحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verkeersbord",
+      "text": "لَافِتَةُ مُرُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brommer",
+      "text": "دَرَّاجَةٌ نَارِيَّةٌ خَفِيفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-instappen",
+      "text": "رَكِبَ السَّيَّارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-terugreis",
+      "text": "رِحْلَةُ الْعَوْدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-apparatuur",
+      "text": "مُعَدَّات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-account",
+      "text": "حِسَابُ مُسْتَخْدِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opstarten",
+      "text": "شَغَّلَ الْحَاسُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-downloaden",
+      "text": "نَزَّلَ مِنَ الْإِنْتَرْنِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-laden",
+      "text": "حَمَّلَ الْبَضَائِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontwikkelaar",
+      "text": "مُطَوِّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kabel",
+      "text": "كَابِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-volger",
+      "text": "مُتَابِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-gamen",
+      "text": "لَعِبَ أَلْعَابَ الْفِيدْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-klikken",
+      "text": "نَقَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-chip",
+      "text": "رُقَاقَةٌ إِلِكْتْرُونِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-accu",
+      "text": "بَطَّارِيَّةٌ قَابِلَةٌ لِلشَّحْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-activeren",
+      "text": "نَشَّطَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beveiliging",
+      "text": "حِمَايَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beveiligen",
+      "text": "أَمَّنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-crashen",
+      "text": "تَعَطَّلَ فَجْأَةً",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitvinding",
+      "text": "اِخْتِرَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opladen",
+      "text": "شَحَنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tablet",
+      "text": "حَاسُوبٌ لَوْحِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kopiëren",
+      "text": "نَسَخَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-storing",
+      "text": "عُطْلٌ فَنِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-microfoon",
+      "text": "مِيكْرُوفُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitvinden",
+      "text": "اِخْتَرَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-database",
+      "text": "قَاعِدَةُ بَيَانَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toetsenbord",
+      "text": "لَوْحَةُ مَفَاتِيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wachtwoord",
+      "text": "كَلِمَةُ مُرُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanmaken",
+      "text": "أَنْشَأَ حِسَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-draadloos",
+      "text": "لَاسِلْكِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hacker",
+      "text": "قُرْصَانٌ إِلِكْتْرُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-virtueel",
+      "text": "اِفْتِرَاضِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-browser",
+      "text": "مُتَصَفِّح",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-herstarten",
+      "text": "أَعَادَ تَشْغِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-filter",
+      "text": "فِلْتَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stekker",
+      "text": "قَابِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afdrukken",
+      "text": "طَبَعَ عَلَى الْوَرَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-programmeren",
+      "text": "بَرْمَجَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beeldscherm",
+      "text": "شَاشَةُ حَاسُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-elektronica",
+      "text": "إِلِكْتْرُونِيَّات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-provider",
+      "text": "مُزَوِّدُ إِنْتَرْنِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doorsturen",
+      "text": "أَعَادَ تَوْجِيه",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inloggen",
+      "text": "سَجَّلَ الدُّخُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wifi",
+      "text": "وَايْ فَاي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handleiding",
+      "text": "دَلِيلُ الْمُسْتَخْدِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-scannen",
+      "text": "مَسَحَ ضَوْئِيًّا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-computerspel",
+      "text": "لُعْبَةُ حَاسُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cookie",
+      "text": "مِلَفُّ تَعْرِيفِ الِارْتِبَاط",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zoekmachine",
+      "text": "مُحَرِّكُ بَحْث",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uploaden",
+      "text": "رَفَعَ إِلَى الْإِنْتَرْنِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koptelefoon",
+      "text": "سَمَّاعَةُ رَأْس",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-liken",
+      "text": "ضَغَطَ زِرَّ الْإِعْجَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-router",
+      "text": "رَاوْتَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oplader",
+      "text": "شَاحِن",
+      "reviewed": false
     }
   ],
   "categories": [
