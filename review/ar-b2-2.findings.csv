@@ -1,0 +1,158 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-geldnood,geldnood,arabic,ضَائِقَةٌ مَالِيَّة,,,,OK
+noun-krapte,krapte,arabic,شُحّ,,,,OK
+noun-verkoopprijs,verkoopprijs,arabic,سِعْرُ الْبَيْع,,,,OK
+adj-procentueel,procentueel,arabic,مِئَوِيّ,,,,OK
+noun-afdracht,afdracht,arabic,سَدَادُ الْمُسْتَحَقَّات,,,,OK
+noun-betaalmiddel,betaalmiddel,arabic,وَسِيلَةُ دَفْع,,,,OK
+noun-contributie,contributie,arabic,رَسْمُ عُضْوِيَّة,,,,OK
+verb-rondkomen,rondkomen,arabic,دَبَّرَ مَعِيشَتَهُ,,,,OK
+adj-voorradig,voorradig,arabic,مُتَوَفِّرٌ فِي الْمَخْزَن,,,,OK
+noun-bijproduct,bijproduct,arabic,مُنْتَجٌ ثَانَوِيّ,,,,OK
+noun-schuldenaar,schuldenaar,arabic,مَدِين,,,,OK
+noun-storting,storting,arabic,إِيدَاع,,,,OK
+noun-winstoogmerk,winstoogmerk,arabic,دَافِعُ الرِّبْح,,,,OK
+noun-bovengrens,bovengrens,arabic,حَدٌّ أَعْلَى,,,,OK
+noun-klandizie,klandizie,arabic,قَاعِدَةُ الزَّبَائِن,,,,OK
+adj-schatrijk,schatrijk,arabic,فَاحِشُ الثَّرَاء,,,,OK
+noun-stagnatie,stagnatie,arabic,جُمُودٌ اِقْتِصَادِيّ,,,,OK
+noun-wereldmarkt,wereldmarkt,arabic,سُوقٌ عَالَمِيَّة,,,,OK
+noun-bankwezen,bankwezen,arabic,قِطَاعٌ مَصْرِفِيّ,,,,OK
+noun-exporteur,exporteur,arabic,مُصَدِّر,,,,OK
+adj-schappelijk,schappelijk,arabic,مُنْصِف,,,,OK
+verb-afschrijven,afschrijven,arabic,شَطَبَ مِنَ الْحِسَابَات,,"Writer and second editor WEAK, three senses: ours follows en ""to write off"" (pivot match); tr amortize etmek is depreciation, whose verb اِسْتَهْلَكَ is the exact text of verb-verbruiken; the blind Dutch writer took that sense (أَهْلَكَ, which also reads ""to destroy""); the second editor names the everyday Dutch ""to debit an account"" (خَصَمَ مِنَ الْحِسَاب, free), which neither en nor tr gives. No common text; a rule 18 question. Owner row, recommended keep",unsure,UNSURE
+noun-huismerk,huismerk,arabic,عَلَامَةُ الْمَتْجَر,,,,OK
+verb-opdrijven,opdrijven,arabic,رَفَعَ الْأَسْعَار,,,,OK
+adj-armoedig,armoedig,arabic,رَثّ,,,,OK
+adj-besteedbaar,besteedbaar,arabic,قَابِلٌ لِلْإِنْفَاق,,,,OK
+verb-floreren,floreren,arabic,اِزْدَهَرَ,,,,OK
+adj-speculatief,speculatief,arabic,مُضَارِبِيّ,,,,OK
+noun-bekostiging,bekostiging,arabic,تَغْطِيَةُ التَّكَالِيف,,,,OK
+adj-spotgoedkoop,spotgoedkoop,arabic,رَخِيصٌ جِدًّا,,,,OK
+adj-straatarm,straatarm,arabic,مُعْدِم,,,,OK
+verb-renderen,renderen,arabic,دَرَّ الْأَرْبَاح,,,,OK
+verb-uitsparen,uitsparen,arabic,وَفَّرَ فِي النَّفَقَات,,,,OK
+verb-uitloven,uitloven,arabic,رَصَدَ مُكَافَأَة,,,,OK
+noun-incasso,incasso,article,het,,"Article disagreement: stored het (owner-reviewed), blind guess de. Woordenlijst (Groene Boekje): incasso ""zelfstandig naamwoord (m/o)"", both articles; nl.wiktionary het, en.wiktionary m. Recommend keep het; no data change. The blind writer also took the debt-collection sense (تَحْصِيلُ دَيْن); ours = en direct debit, tr otomatik tahsilat",unsure,UNSURE
+noun-koopavond,koopavond,arabic,مَسَاءُ التَّسَوُّق,,,,OK
+noun-verarming,verarming,arabic,إِفْقَار,,,,OK
+verb-afslanken,afslanken,arabic,تَقَلَّصَ,قَلَّصَ الْحَجْم,"Second editor only: تَقَلَّصَ ""to shrink"" loses ""slim down""; ours = tr küçülmek (şirket), pivot ""to shrink"". Blind Dutch قَلَّصَ is the exact text of verb-inkrimpen. Optional from the editor only: قَلَّصَ الْحَجْم (free). Not applied",style,WEAK
+noun-deflatie,deflatie,arabic,اِنْكِمَاش,اِنْكِمَاشٌ نَقْدِيّ,"Writer and second editor WEAK: اِنْكِمَاش alone can also read ""economic contraction""; the blind Dutch writer wrote exactly that reading (انْكِمَاشٌ اقْتِصَادِيّ). Pivot ""deflation"" (match). Optional from the editor only: اِنْكِمَاشٌ نَقْدِيّ (free); inflatie holds bare تَضَخُّم. Not applied",style,WEAK
+verb-zakendoen,zakendoen,arabic,مَارَسَ التِّجَارَة,,,,OK
+verb-aansmeren,aansmeren,arabic,بَاعَ بِالْخِدَاع,,,,OK
+verb-afromen,afromen,arabic,اِقْتَطَعَ الْأَرْبَاح,,,,OK
+verb-ontvoeren,ontvoeren,arabic,اِخْتَطَفَ,,,,OK
+verb-intrekken,intrekken,arabic,سَحَبَ الْقَرَار,,"Second editor only: over-narrow (""a decision""); ours = tr geri çekmek (karar). The editor and the blind Dutch writer both name bare سَحَبَ, the exact text of verb-trekken (rule 15); plain أَلْغَى is blocked. No change",style,WEAK
+verb-verwerpen,verwerpen,arabic,رَفَضَ الِاقْتِرَاح,,,,OK
+verb-betreden,betreden,arabic,وَطِئَ,,,,OK
+verb-schorsen,schorsen,arabic,أَوْقَفَ مُؤَقَّتًا,,,,OK
+verb-vrijgeven,vrijgeven,arabic,أَتَاحَ لِلِاسْتِخْدَام,,"Second editor only: approximate; the editor and the blind Dutch writer both wrote أَفْرَجَ عَنْ (free, en ""release""), but ours follows tr kullanıma açmak (rule 18; pivot ""to make available for use""). Rule 18 blocks the fix. No change",style,WEAK
+noun-regelgeving,regelgeving,arabic,لَوَائِحُ تَنْظِيمِيَّة,,,,OK
+noun-gerechtshof,gerechtshof,arabic,مَحْكَمَةُ الِاسْتِئْنَاف,,,,OK
+verb-witwassen,witwassen,arabic,غَسَلَ الْأَمْوَال,,,,OK
+noun-taakstraf,taakstraf,arabic,عُقُوبَةُ خِدْمَةِ الْمُجْتَمَع,,,,OK
+noun-strafzaak,strafzaak,arabic,قَضِيَّةٌ جِنَائِيَّة,,,,OK
+verb-opvragen,opvragen,arabic,طَلَبَ الْبَيَانَات,,,,OK
+verb-procederen,procederen,arabic,تَقَاضَى,,,,OK
+noun-bemiddeling,bemiddeling,arabic,وَسَاطَة,,,,OK
+verb-confisqueren,confisqueren,arabic,صَادَرَ,,,,OK
+adj-frauduleus,frauduleus,arabic,اِحْتِيَالِيّ,,,,OK
+adj-misdadig,misdadig,arabic,إِجْرَامِيّ,,,,OK
+verb-fouilleren,fouilleren,arabic,فَتَّشَ جَسَدِيًّا,,,,OK
+adj-geoorloofd,geoorloofd,arabic,مَسْمُوحٌ بِهِ,,,,OK
+noun-nalatigheid,nalatigheid,arabic,إِهْمَال,,,,OK
+noun-voorarrest,voorarrest,arabic,حَبْسٌ اِحْتِيَاطِيّ,,,,OK
+noun-ontvoerder,ontvoerder,arabic,خَاطِف,,,,OK
+noun-heterdaad,heterdaad,arabic,حَالَةُ تَلَبُّس,,,,OK
+verb-omkopen,omkopen,arabic,دَفَعَ رِشْوَة,,,,OK
+noun-wapenbezit,wapenbezit,arabic,حِيَازَةُ الْأَسْلِحَة,,,,OK
+noun-jurisdictie,jurisdictie,arabic,وِلَايَةٌ قَضَائِيَّة,,,,OK
+noun-plofkraak,plofkraak,arabic,تَفْجِيرُ صَرَّافٍ آلِيّ,,,,OK
+noun-klager,klager,arabic,مُشْتَكٍ,,,,OK
+noun-octrooi,octrooi,arabic,بَرَاءَةُ اِخْتِرَاع,,,,OK
+verb-gedogen,gedogen,arabic,تَغَاضَى عَنْ,,,,OK
+noun-consultatie,consultatie,arabic,اِسْتِشَارَة,اِسْتِشَارَة,"Applied in this PR, was اِسْتِشَارَةٌ عَامَّة (""public consultation"", narrower than tr istişare). The second editor (WEAK, اِسْتِشَارَة) and the blind Dutch writer (اسْتِشَارَة) independently wrote the same text; rule 18 follows tr; no other ar row or title shares its letters under any key. The pivot read the old text",unsure,UNSURE
+noun-mensenhandel,mensenhandel,arabic,اِتِّجَارٌ بِالْبَشَر,,,,OK
+noun-uitlevering,uitlevering,arabic,تَسْلِيمُ الْمُجْرِمِين,,,,OK
+verb-bemiddelen,bemiddelen,arabic,تَوَسَّطَ,,,,OK
+noun-medeweten,medeweten,arabic,عِلْمٌ بِالْأَمْر,,,,OK
+noun-raadsman,raadsman,arabic,مُحَامِي الدِّفَاع,,,,OK
+adj-ongegrond,ongegrond,arabic,عَارٍ عَنِ الصِّحَّة,,,,OK
+verb-verzegelen,verzegelen,arabic,خَتَمَ بِالشَّمْعِ الْأَحْمَر,,,,OK
+verb-sommeren,sommeren,arabic,أَنْذَرَ رَسْمِيًّا,,,,OK
+noun-ingezetene,ingezetene,arabic,مُقِيمٌ مُسَجَّل,,,,OK
+verb-aantekenen,aantekenen,arabic,قَيَّدَ فِي السِّجِلّ,,,,OK
+noun-geldigheid,geldigheid,arabic,صَلَاحِيَة,,,,OK
+noun-misleiding,misleiding,arabic,تَضْلِيل,,,,OK
+verb-ontvreemden,ontvreemden,arabic,اِخْتَلَسَ,اِسْتَوْلَى عَلَى,"Writer and second editor WEAK, pivot ""to embezzle"" (close): اِخْتَلَسَ leans to embezzlement. The blind Dutch writer wrote ours. سَرَقَ is the exact text of verb-stelen; optional from the editor only: اِسْتَوْلَى عَلَى (free). Not applied",style,WEAK
+verb-inwilligen,inwilligen,arabic,لَبَّى الطَّلَب,,,,OK
+noun-omkoping,omkoping,arabic,رِشْوَة,,,,OK
+adj-legitiem,legitiem,arabic,شَرْعِيّ,,,,OK
+noun-precedent,precedent,arabic,سَابِقَةٌ قَضَائِيَّة,,,,OK
+verb-seponeren,seponeren,arabic,أَسْقَطَ الدَّعْوَى,,,,OK
+verb-bestelen,bestelen,arabic,سَرَقَ مَالَهُ,,,,OK
+noun-deurwaarder,deurwaarder,arabic,مَأْمُورُ التَّنْفِيذ,,,,OK
+noun-amnestie,amnestie,arabic,عَفْوٌ عَامّ,,,,OK
+adj-medeplichtig,medeplichtig,arabic,مُتَوَاطِئ,,,,OK
+noun-valsheid,valsheid,arabic,تَزْوِير,,"Second editor only: valsheid alone is ""falseness""; تَزْوِير fits valsheid in geschrifte. Ours = en forgery (falsity), tr sahtecilik; the blind Dutch writer wrote ours. No change",style,WEAK
+noun-alibi,alibi,arabic,حُجَّةُ غِيَاب,,,,OK
+noun-bewijslast,bewijslast,arabic,عِبْءُ الْإِثْبَات,,,,OK
+noun-calamiteit,calamiteit,arabic,حَادِثٌ جَسِيم,,,,OK
+verb-inspecteren,inspecteren,arabic,فَتَّشَ,,"Second editor only: shares the head with fouilleren فَتَّشَ جَسَدِيًّا and leans to ""search"". Ours = tr teftiş etmek (same root as تَفْتِيش); the blind Dutch writer wrote ours; the editor's تَفَقَّدَ (verb-checken) and عَايَنَ (verb-bezichtigen) are exact texts of older rows. No change",style,WEAK
+verb-sjoemelen,sjoemelen,arabic,تَلَاعَبَ,,,,OK
+noun-detentie,detentie,arabic,اِحْتِجَاز,,,,OK
+noun-eiser,eiser,arabic,مُدَّعٍ,,,,OK
+noun-kadaster,kadaster,arabic,سِجِلٌّ عَقَارِيّ,,,,OK
+noun-smokkelaar,smokkelaar,arabic,مُهَرِّب,,,,OK
+noun-formaliteit,formaliteit,arabic,إِجْرَاءٌ شَكْلِيّ,,,,OK
+noun-schadeclaim,schadeclaim,arabic,مُطَالَبَةٌ بِالتَّعْوِيض,,,,OK
+verb-verzwaren,verzwaren,arabic,شَدَّدَ,شَدَّدَ,"Applied in this PR, was شَدَّدَ الْعُقُوبَة (""to increase the sentence"", narrower than tr ağırlaştırmak). The second editor (WEAK, شَدَّدَ) and the blind Dutch writer (شَدَّدَ) independently wrote the same text; rule 18 follows tr; masculine past (rule 8); free under every key; aanscherping تَشْدِيد is its noun (as omkopen/omkoping). The pivot read the old text",unsure,UNSURE
+adj-ambtelijk,ambtelijk,arabic,بِيرُوقْرَاطِيّ,إِدَارِيٌّ حُكُومِيّ,"Writer and second editor WEAK: بِيرُوقْرَاطِيّ can sound pejorative; ours = tr bürokratik (rule 18). Blind Dutch رَسْمِيّ (""official""). Optional from the editor only: إِدَارِيٌّ حُكُومِيّ (free). Not applied",style,WEAK
+noun-dekmantel,dekmantel,arabic,وَاجِهَةٌ وَهْمِيَّة,,,,OK
+adj-ongeoorloofd,ongeoorloofd,arabic,غَيْرُ مَسْمُوحٍ بِهِ,,,,OK
+noun-rookverbod,rookverbod,arabic,حَظْرُ التَّدْخِين,,,,OK
+adj-meerderjarig,meerderjarig,arabic,بَالِغٌ سِنَّ الرُّشْد,,,,OK
+noun-ooggetuige,ooggetuige,arabic,شَاهِدُ عِيَان,,,,OK
+noun-rijverbod,rijverbod,arabic,حَظْرُ الْقِيَادَة,,,,OK
+noun-dagvaarding,dagvaarding,arabic,اِسْتِدْعَاءٌ قَضَائِيّ,,,,OK
+noun-bedrieger,bedrieger,arabic,نَصَّاب,,,,OK
+noun-oogmerk,oogmerk,arabic,قَصْد,قَصْد,"Applied in this PR, was قَصْدٌ جِنَائِيّ (""criminal intent""; pivot close, narrower than en intent (aim), tr kasıt). The second editor (WEAK, قَصْد) and the blind Dutch writer (قَصْد) independently wrote the same text; free under every key (the writer left it free); voornemen نِيَّة, doel هَدَف, winstoogmerk دَافِعُ الرِّبْح stay apart",unsure,UNSURE
+noun-strafmaat,strafmaat,arabic,مِقْدَارُ الْعُقُوبَة,,,,OK
+noun-alleenrecht,alleenrecht,arabic,حَقٌّ حَصْرِيّ,,,,OK
+noun-inreisverbod,inreisverbod,arabic,حَظْرُ دُخُولِ الْبِلَاد,,,,OK
+adj-officieus,officieus,arabic,غَيْرُ مُعْتَمَدٍ رَسْمِيًّا,,,,OK
+verb-ontduiken,ontduiken,arabic,تَهَرَّبَ مِنَ الضَّرَائِب,تَهَرَّبَ مِنْ,"Second editor (WEAK, تَهَرَّبَ مِنْ) and blind Dutch (تَهَرَّبَ) agree the tax object is over-narrow, but en ""to evade (tax)"" and tr ""(vergiden) kaçmak"" both name tax, so the fix would leave the en/tr sense (rule 11, as diner in batch 6). Optional: تَهَرَّبَ مِنْ (free). Not applied",style,WEAK
+noun-opruiing,opruiing,arabic,تَحْرِيض,,,,OK
+noun-papierwerk,papierwerk,arabic,أَعْمَالٌ وَرَقِيَّة,,,,OK
+noun-laster,laster,arabic,اِفْتِرَاء,,,,OK
+noun-aanscherping,aanscherping,arabic,تَشْدِيد,,,,OK
+noun-aanvrager,aanvrager,arabic,صَاحِبُ الطَّلَب,,,,OK
+noun-drugsdealer,drugsdealer,arabic,تَاجِرُ مُخَدِّرَات,,,,OK
+verb-herroepen,herroepen,arabic,تَرَاجَعَ عَنْ,,,,OK
+noun-klopjacht,klopjacht,arabic,مُطَارَدَةٌ وَاسِعَة,,,,OK
+verb-stalken,stalken,arabic,لَاحَقَ بِإِصْرَار,,,,OK
+noun-advocatuur,advocatuur,arabic,مِهْنَةُ الْمُحَامَاة,,,,OK
+noun-beklag,beklag,arabic,تَظَلُّم,,,,OK
+noun-bestraffing,bestraffing,arabic,مُعَاقَبَة,,,,OK
+noun-bewijsstuk,bewijsstuk,arabic,دَلِيلٌ مَادِّيّ,,,,OK
+noun-borgtocht,borgtocht,arabic,كَفَالَة,,,,OK
+noun-navraag,navraag,arabic,اِسْتِفْسَار,,,,OK
+verb-vrijwaren,vrijwaren,arabic,أَعْفَى مِنَ الْمَسْؤُولِيَّة,,"Blind Dutch mismatch: the blind writer took ""to protect"" (حَمَى, a vowel-only twin of noun-koorts حُمَّى); the second editor names the same sense (صَانَ, حَمَى مِنْ; حَمَى مِنْ is near beschermen حَمَى مِنَ الْأَذَى). Writer and second editor WEAK. Ours follows tr muaf tutmak (rule 18; en safeguard (indemnify)); pivot ""to indemnify"" (match). Not applied; owner row, recommended keep",unsure,UNSURE
+adj-ontvankelijk,ontvankelijk,arabic,مَقْبُولٌ شَكْلًا,,,,OK
+verb-verjaren,verjaren,arabic,سَقَطَ بِالتَّقَادُم,,,,OK
+noun-aangever,aangever,arabic,مُقَدِّمُ الْبَلَاغ,,,,OK
+noun-afwikkeling,afwikkeling,arabic,تَسْوِيَة,,,,OK
+noun-beambte,beambte,arabic,مَسْؤُولٌ رَسْمِيّ,,,,OK
+adj-onwettig,onwettig,arabic,غَيْرُ قَانُونِيّ,,,,OK
+noun-rechtsgang,rechtsgang,arabic,إِجْرَاءَاتٌ قَضَائِيَّة,,,,OK
+verb-afpersen,afpersen,arabic,اِبْتَزَّ,,,,OK
+noun-arbitrage,arbitrage,arabic,تَحْكِيم,,,,OK
+noun-convenant,convenant,arabic,مُذَكِّرَةُ تَفَاهُم,,,,OK
+noun-meldkamer,meldkamer,arabic,غُرْفَةُ الْعَمَلِيَّات,,,,OK
+verb-verruimen,verruimen,arabic,خَفَّفَ الْقُيُود,,"Second editor (WEAK, وَسَّعَ) and blind Dutch (وَسَّعَ, free) agree on ""to widen"", but en ""to broaden (relax rules)"" and tr ""esnetmek (kural)"" both name relaxing rules, which ours says (pivot ""to ease restrictions""); rule 18 follows tr. Not applied",style,WEAK
+noun-bedenktijd,bedenktijd,arabic,مُهْلَةُ التَّفْكِير,,,,OK
+noun-machtiging,machtiging,arabic,تَفْوِيض,,,,OK
+noun-surveillance,surveillance,arabic,دَوْرِيَّة,,"Second editor (WEAK, مُرَاقَبَة) and blind Dutch (مُرَاقَبَة, free) agree on ""monitoring"", but en ""patrol (police)"" and tr devriye both give the patrol sense, which ours says (pivot ""patrol""); the fix would leave the en/tr sense (rule 11). Not applied",style,WEAK
+noun-verweer,verweer,arabic,دِفَاعٌ أَمَامَ الْقَضَاء,,,,OK
+verb-deponeren,deponeren,arabic,أَوْدَعَ,,,,OK
+noun-afschrift,afschrift,arabic,نُسْخَةٌ رَسْمِيَّة,,,,OK
