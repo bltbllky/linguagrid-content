@@ -150,3 +150,122 @@ No import, no `reviewed` or `review_source` change, no earlier `ar` row or title
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`), with the file prefix `ar-b2-1`; scratch folders `/tmp/ar-b2-1/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. The three readers saw the 157 words only, not the 16 category titles (the slice tool writes words only; the titles are checked in the compare step). `validate-blind-pass`: blind pivot valid (157 rows); blind Dutch valid (157 rows); fit check valid (157 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 141 FIT, 16 WEAK (arbeid, beloning, imago, beheerder, evaluatie, aansturing, innoveren, daadkrachtig, coaching, doelgericht, ambachtelijk, voortvarend, consulent, uitkeren, teruggave, aanprijzen), 0 WRONG; only the 16 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 8 = ar B2 batch 1, 2026-12-19)
+
+**Inputs** (committed in f7973e9 before any comparison; validated by the PM step, see above): `review/ar-b2-1-blind-pivot-out.csv`
+(sonnet), `review/ar-b2-1-blind-nl-out.csv` (sonnet, with `article_guess`; empty for verbs and adjectives), `review/ar-b2-1-fit-out.csv`
+(second editor, strongest model, writer marks blanked: 141 FIT, 16 WEAK, 0 WRONG), writer marks `review/ar-b2-1-writer-fit.csv` (130 FIT,
+27 WEAK). Compare editor: a new agent that wrote neither the batch nor the fit check.
+**Outputs:** result sheet `review/ar-b2-1-result.csv`, `review/ar-b2-1.findings.csv` (one row per word, `verdict` OK / WEAK /
+WRONG / UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet `review/ar-b2-1-owner.csv`, spot check
+`review/ar-b2-1-spot-check.csv`. `precheck` in the result sheet is the second editor's fit mark (as batch 7).
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+**Collision check:** every blind text, every suggested text and every title was compared with all `ar` rows and titles (exact,
+vowel-only, and the stricter key that also folds hamza forms, `ى`/`ي` and `ة`/`ه`) by a scratch script outside the repository.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 152 match, 5 close, 0 mismatch. Close: imago ("mental image"),
+  beheerder ("supervisor"), werkgebied ("scope of work"), doelgericht ("purposeful"), marge ("profit margin", narrower than en
+  margin). A reading that equals tr counts as match (evaluatie "evaluation of results", minimum "minimum amount", stroomlijnen "to
+  simplify procedures", segment "market segment", voortvarend "bold / enterprising" = tr atak, aanprijzen "to praise" = tr methetmek).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 84 match, 72 close, 1 mismatch. Match includes case endings, a
+  missing article inside a set phrase, a singular object (verrekenen) and a missing governed preposition (initiëren). Close: 28 rows
+  where the blind text is held by another row (exact text of werk, bonus, foto, directeur, coördineren, opruimen, beoordeling,
+  boodschap, partner, opleiding, oprecht, slordig, afwezigheid, actief, efficiënt, raadgever, bedrijfstak, recessie, aankoop, bedrijf,
+  uitgeven, promoten, zuinig; vowel-only twins of seizoen, bedenken, organisator, ondergrens, half), the rest bare heads of our
+  qualified text or synonyms. Mismatch: draagkracht (the blind writer took "capacity to bear, endurance" `الْقُدْرَة عَلَى التَّحَمُّل`).
+- **Article check** (100 nouns, 100 guesses): 1 disagreement, portfolio: stored `het` (owner-reviewed), guess `de`. nl.wiktionary
+  gives "portfolio m / o" (both articles). No data change; owner row (ADR-012 rule 5), recommended keep `het`.
+- **Close/close rows** (4): werkgebied, marge kept (OK: the money and work sense of the category; both editors FIT); imago, beheerder
+  kept as WEAK (no two readers name one rule-keeping text).
+- **Verdicts (findings sheet):** 139 OK, 16 WEAK (arbeid, beloning, imago, beheerder, evaluatie, aansturing, innoveren, daadkrachtig,
+  coaching, doelgericht, ambachtelijk, voortvarend, consulent, uitkeren, teruggave, aanprijzen), 0 WRONG, 2 UNSURE (draagkracht,
+  portfolio). Result sheet: 155 `OK`, 2 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b2-1-result.csv --findings
+  review/ar-b2-1.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run` (the script has no level flag; B2 ran as B1 did):
+  0 with a reading, 0 eligible, **0 released**, 2 held (not-text: portfolio; class: draagkracht). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json`
+**None.** Where two independent readers agree, a settled rule blocks their text, or they name no common text:
+- arbeid `عَمَل` (second editor, blind Dutch): exact text of werk, rule 15; `شُغْل` is a vowel-only twin of aanzetten.
+- beloning `مُكَافَأَة` (second editor, blind Dutch): exact text of bonus, rule 15.
+- evaluatie `تَقْيِيم` (second editor, blind Dutch): exact text of beoordeling, rule 15; ours follows tr (rule 18).
+- innoveren `اِبْتَكَرَ` (second editor, blind Dutch): exact text of bedenken, rule 15.
+- aanprijzen `رَوَّجَ لِ` (second editor, blind Dutch): exact text of promoten, rule 10; ours "to praise" = tr methetmek.
+- coaching: the second editor (`تَدْرِيبٌ شَخْصِيّ`, free) and the blind Dutch writer (`تَدْرِيب`, exact text of opleiding) share only
+  the head; `تَدْرِيبٌ شَخْصِيّ` also reads gym "personal training". Not applied.
+- voortvarend: writer, second editor and pivot agree on the defect ("bold"); the editor's `نَشِيطٌ مُبَادِر` is free, the blind Dutch
+  `نَشِيط` is the exact text of actief (rule 15). Not applied: ours = tr atak, so a move toward en is a rule 18 question; optional.
+- imago, beheerder: writer, second editor and pivot agree on the defect ("mental image", "supervisor"); only the second editor names
+  free texts (`سُمْعَة`, `صُورَةٌ عَامَّة`; `مَسْؤُولُ الْإِدَارَة`), and `صُورَةٌ ذِهْنِيَّة` is the usual Arabic PR term for a public image.
+  Not sure enough for a change; optional suggestions in the findings sheet.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 122, both WEAK 8, writer only 19, second editor only 8.
+- Both WEAK (8): arbeid, beloning, imago, beheerder, innoveren, coaching, voortvarend, consulent kept as WEAK (above; consulent: the
+  editor's free texts `مُرْشِدٌ مُخْتَصّ`, `مُسْتَشَارُ خِدْمَة` are one reader's, the blind writer wrote raadgever's `مُسْتَشَار`).
+- Second editor only (8): evaluatie, aansturing, daadkrachtig, doelgericht, ambachtelijk, uitkeren, teruggave, aanprijzen kept as WEAK
+  (one reader, a settled rule, or ours follows en and tr). Optional free text: doelgericht `مُوَجَّهٌ نَحْوَ الْهَدَف`.
+- Writer only (19): all OK (ordenen, roeping, slagkracht, uitbesteden, positioneren, vakkenvuller, klankbord, detacheren, stilstand,
+  minimum, omrekenen, vennootschap, verrekenen, wachtgeld, afdragen, declareren, niche, jaaromzet, spaarzaam); the second editor
+  and the pivot read them as meant.
+- Blind Dutch mismatch with both editors FIT (1): draagkracht, owner row, recommended keep.
+- Confusable notes (item 5): aansturing `تَوْجِيهُ الْفَرِيق` and coaching `تَوْجِيهٌ شَخْصِيّ` share the head `تَوْجِيه`; ambachtelijk
+  `حِرَفِيّ` and vakmanschap `حِرَفِيَّة` differ by one letter; minimum `أَقَلُّ مِقْدَار` and ondergrens `حَدٌّ أَدْنَى`; the blind writer
+  wrote `عَمَل إِضَافِيّ` for both bijbaan and overwerk, ours keep them apart (`عَمَلٌ جَانِبِيّ`, `سَاعَاتٌ إِضَافِيَّة`). None is a twin
+  under any key; all in one category, so the level builder may show them together; recorded only.
+- Sensitive words: staker `مُضْرِب`, incompetent `غَيْرُ كُفْء` are neutral glosses of neutral words; no owner row.
+
+## The 16 B2 category titles (compare editor; the three readers did not see them)
+| category | en / tr | ar | check |
+|---|---|---|---|
+| b2-work-organisation | Work and organisation / İş ve organizasyon | الْعَمَلُ وَالتَّنْظِيم | OK; apart from A1, A2, B1 work titles |
+| b2-money-economy | Money and the economy / Para ve ekonomi | الْمَالُ وَالِاقْتِصَاد | OK; wasl kasra on the lam is right |
+| b2-law-administration | Law and administration / Hukuk ve idare | الْقَانُونُ وَالْإِدَارَة | OK |
+| b2-politics-society | Politics and society / Siyaset ve toplum | السِّيَاسَةُ وَالْمُجْتَمَع | OK, kept: en and tr swap the same two words against B1 (Society and politics / Toplum ve siyaset); exact text unique (rule 17) |
+| b2-science-health | Science and health / Bilim ve sağlık | الْعُلُومُ وَالصِّحَّة | OK ("sciences") |
+| b2-environment-energy | Environment and energy / Çevre ve enerji | الْبِيئَةُ وَالطَّاقَة | OK |
+| b2-technology-media | Technology and media / Teknoloji ve medya | التِّقْنِيَةُ وَالْإِعْلَام | OK; apart from B1 `التِّكْنُولُوجْيَا…` and `الْإِعْلَامُ…` |
+| b2-education-research | Education and research / Eğitim ve araştırma | التَّعْلِيمُ وَالْبَحْثُ الْعِلْمِيّ | OK; "scientific" is the usual Arabic name for research and keeps `الْبَحْث` from reading "search" |
+| b2-culture-arts | Culture and the arts / Kültür ve sanat | الثَّقَافَةُ وَالْفُنُون | OK |
+| b2-housing-city | Housing and the city / Konut ve şehir | السَّكَنُ وَالْمَدِينَة | OK |
+| b2-travel-mobility | Travel and mobility / Seyahat ve ulaşım | السَّفَرُ وَالتَّنَقُّل | OK |
+| b2-relationships-behaviour | Relationships and behaviour / İlişkiler ve davranış | الْعَلَاقَاتُ وَالسُّلُوك | OK |
+| b2-feelings-attitudes | Feelings and attitudes / Duygular ve tutumlar | الْمَشَاعِرُ وَالْمَوَاقِف | OK; `الْمَوَاقِف` alone can mean "parking places", next to `الْمَشَاعِر` it reads "attitudes" |
+| b2-thinking-arguing | Thinking and arguing / Düşünme ve tartışma | التَّفْكِيرُ وَالنِّقَاش | OK |
+| b2-describing | Describing / Tanımlama | الْأَوْصَاف | OK, kept: "descriptions, features"; apart from A1 `الْوَصْف`, A2 `التَّوْصِيف`, B1 `الصِّفَات` under every key |
+| b2-abstract-verbs | Abstract verbs / Soyut fiiller | أَفْعَالٌ مُجَرَّدَة | OK; indefinite as the A1 and A2 verb titles |
+
+All 16: 0 exact, 0 vowel-only, 0 strict-key twins against the 2,717 words and 52 older titles; same style as the older titles. No title
+changed; no owner row.
+
+## Owner rows (`review/ar-b2-1-owner.csv`, 2 lines; tier in the question)
+- **Tier 1, must read:** none.
+- **Tier 2, accept unless he objects (2):** draagkracht (keep "ability to pay"), portfolio (keep `het`).
+- **Tier 3, skip:** not listed: the 16 WEAK rows (optional suggestions in the findings sheet) and the rule rows of the writer step.
+- No priority guide here: it is written once per owner-sheet group (G4 = batches 8 to 10) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b2-1-result.csv`: pool 155 (`OK` rows),
+  0 released, the tally does not force 50.
+- **Sheet** `review/ar-b2-1-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind
+  Dutch Arabic; DeepL not read. Initial 20: verrekenen, vennoot, nevenfunctie, beloning, bijsturen, staker, dekking, toegewijd,
+  groothandel, overschot, inkrimpen, loonlijst, raadgever, marktwaarde, dagdeel, coaching, tijdrovend, sleutelrol, meebetalen,
+  vennootschap.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches (B2)
+- Free and named here (exact, vowel-only and strict key): `سُمْعَة`, `صُورَةٌ عَامَّة`, `مَسْؤُولُ الْإِدَارَة`, `نَشِيطٌ مُبَادِر`,
+  `مُوَجَّهٌ نَحْوَ الْهَدَف`, `مُرْشِدٌ مُخْتَصّ`, `مُسْتَشَارُ خِدْمَة`, `تَدْرِيبٌ شَخْصِيّ`, `إِرْشَادٌ مِهْنِيّ`, `اِسْتِرْدَاد`, bare `صَرَفَ`,
+  `قُدْرَةٌ عَلَى التَّحَمُّل`.
+- Taken (checked here): `تَدْرِيب` (opleiding), `نَشِيط` (actief), `حَاسِم` (cruciaal), `صُورَة` (foto), `رِسَالَة` (boodschap), `رُكُود`
+  (recessie), `قِطَاع` (bedrijfstak), `مُخْلِص` (oprecht), `مُهْمِل` (slordig), `رَوَّجَ لِ` (promoten).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; `ar.json` unchanged in this step;
+`manifest.json`, `release/**`, `scripts/**` and the other translation files untouched; `ar` stays excluded.
+
+## How long the owner needs
+2 lines (0 to read, 2 to accept): about 1 to 2 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it
+needs someone who reads Arabic.

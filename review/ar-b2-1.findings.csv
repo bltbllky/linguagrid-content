@@ -1,0 +1,158 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-arbeid,arbeid,arabic,عَمَالَة,,"Writer and second editor WEAK: عَمَالَة also reads ""labour force, employment""; pivot ""labor / workforce"" (match en labour). The editor (عَمَل, شُغْل) and the blind Dutch writer (عَمَل) point to عَمَل, the exact text of noun-werk (rule 15); شُغْل is a vowel-only twin of verb-aanzetten. No change",style,WEAK
+verb-uitwerken,uitwerken,arabic,فَصَّلَ خُطَّة,,,,OK
+noun-beheer,beheer,arabic,إِدَارَة,,,,OK
+noun-beloning,beloning,arabic,مُكَافَأَةٌ مُسْتَحَقَّة,,"Writer and second editor WEAK: the qualifier ""deserved"" is extra; both the editor and the blind Dutch writer name مُكَافَأَة, the exact text of noun-bonus (rule 15). Pivot ""deserved reward"" (match). No change",style,WEAK
+noun-imago,imago,arabic,صُورَةٌ ذِهْنِيَّة,سُمْعَة,"Writer and second editor WEAK, pivot ""mental image"" (close): صُورَةٌ ذِهْنِيَّة is the usual Arabic PR term for a brand image, but read alone it is the private sense. Blind Dutch صُورَة is the exact text of noun-foto. The editor's texts are free (سُمْعَة ""reputation"", صُورَةٌ عَامَّة, which also reads ""general picture"") but no second reader names one; optional, a sense choice",style,WEAK
+noun-tactiek,tactiek,arabic,تَكْتِيك,,,,OK
+noun-beheerder,beheerder,arabic,مُشْرِف,مَسْؤُولُ الْإِدَارَة,"Writer and second editor WEAK, pivot ""supervisor"" (close): مُشْرِف leans to ""supervisor"" (supervisie holds إِشْرَاف). Blind Dutch مُدِير is the exact text of noun-directeur. Optional from the editor only: مَسْؤُولُ الْإِدَارَة (free)",style,WEAK
+noun-vakgebied,vakgebied,arabic,مَجَالُ تَخَصُّص,,,,OK
+noun-stichter,stichter,arabic,مُؤَسِّس,,,,OK
+verb-afstemmen,afstemmen,arabic,وَاءَمَ بَيْنَ,,,,OK
+verb-ordenen,ordenen,arabic,رَتَّبَ بِنِظَام,,,,OK
+noun-logistiek,logistiek,arabic,لُوجِسْتِيَّات,,,,OK
+noun-bezigheid,bezigheid,arabic,نَشَاط,,,,OK
+noun-evaluatie,evaluatie,arabic,تَقْيِيمُ النَّتَائِج,,"Second editor only: over-narrow (""of results""); suggests تَقْيِيم, as the blind Dutch writer, but تَقْيِيم is the exact text of noun-beoordeling (rule 15). Ours follows tr değerlendirme (sonuç) (rule 18). No change",style,WEAK
+noun-briefing,briefing,arabic,إِحَاطَة,,,,OK
+noun-roeping,roeping,arabic,نِدَاءٌ دَاخِلِيّ,,,,OK
+noun-strateeg,strateeg,arabic,خَبِيرٌ اِسْتِرَاتِيجِيّ,,,,OK
+verb-ambiëren,ambiëren,arabic,طَمَحَ إِلَى,,,,OK
+noun-nieuweling,nieuweling,arabic,مُبْتَدِئ,,,,OK
+noun-uitvoerder,uitvoerder,arabic,مُنَفِّذ,,,,OK
+noun-raadgever,raadgever,arabic,مُسْتَشَار,,,,OK
+noun-werkgebied,werkgebied,arabic,نِطَاقُ عَمَل,,,,OK
+verb-opschalen,opschalen,arabic,وَسَّعَ النِّطَاق,,,,OK
+noun-schoonmaker,schoonmaker,arabic,عَامِلُ نَظَافَة,,,,OK
+noun-zakenpartner,zakenpartner,arabic,شَرِيكُ أَعْمَال,,,,OK
+adj-proactief,proactief,arabic,اِسْتِبَاقِيّ,,,,OK
+noun-vennoot,vennoot,arabic,شَرِيكٌ فِي شَرِكَة,,,,OK
+noun-slagkracht,slagkracht,arabic,قُدْرَةٌ عَلَى التَّنْفِيذ,,,,OK
+noun-loondienst,loondienst,arabic,عَمَلٌ بِأَجْر,,,,OK
+noun-nevenfunctie,nevenfunctie,arabic,مَنْصِبٌ إِضَافِيّ,,,,OK
+adj-bekwaam,bekwaam,arabic,كُفْء,,,,OK
+verb-stroomlijnen,stroomlijnen,arabic,بَسَّطَ الْإِجْرَاءَات,,,,OK
+noun-inhaalslag,inhaalslag,arabic,تَدَارُكُ التَّأَخُّر,,,,OK
+adj-incompetent,incompetent,arabic,غَيْرُ كُفْء,,,,OK
+noun-thuiswerk,thuiswerk,arabic,عَمَلٌ مِنَ الْمَنْزِل,,,,OK
+noun-vakmanschap,vakmanschap,arabic,حِرَفِيَّة,,,,OK
+noun-supervisie,supervisie,arabic,إِشْرَاف,,,,OK
+noun-bijbaan,bijbaan,arabic,عَمَلٌ جَانِبِيّ,,,,OK
+noun-stagiair,stagiair,arabic,مُتَدَرِّب,,,,OK
+noun-werving,werving,arabic,تَوْظِيف,,,,OK
+noun-aansturing,aansturing,arabic,تَوْجِيهُ الْفَرِيق,,"Second editor only: over-narrow (a team) and near coaching تَوْجِيهٌ شَخْصِيّ (not a twin under any key). Pivot ""team direction"" = tr yönlendirme (ekip); blind Dutch تَوْجِيه (bare head). One reader; no change",style,WEAK
+noun-rangorde,rangorde,arabic,تَسَلْسُلُ الْمَرَاتِب,,,,OK
+noun-actieplan,actieplan,arabic,خُطَّةُ عَمَل,,,,OK
+verb-innoveren,innoveren,arabic,قَامَ بِالِابْتِكَار,,"Writer and second editor WEAK: periphrasis; both the editor and the blind Dutch writer name اِبْتَكَرَ, the exact text of verb-bedenken (rule 15). Pivot ""to innovate"" (match). No change",style,WEAK
+adj-daadkrachtig,daadkrachtig,arabic,حَازِم,,"Second editor only: حَازِم leans to ""firm, strict"". Pivot ""decisive"" (match) and the blind Dutch writer wrote our حَازِم; the editor's حَاسِم is the exact text of adj-cruciaal. One reader; no change",style,WEAK
+noun-gedragscode,gedragscode,arabic,قَوَاعِدُ السُّلُوك,,,,OK
+noun-coaching,coaching,arabic,تَوْجِيهٌ شَخْصِيّ,,"Writer and second editor WEAK; the editor suggests تَدْرِيبٌ شَخْصِيّ (free; also reads gym ""personal training"") or إِرْشَادٌ مِهْنِيّ, the blind Dutch writer تَدْرِيب, the exact text of noun-opleiding. Pivot ""personal coaching"" (match). No one rule-keeping text from two readers; no change",style,WEAK
+verb-uitbesteden,uitbesteden,arabic,اِسْتَعَانَ بِجِهَةٍ خَارِجِيَّة,,,,OK
+noun-portfolio,portfolio,article,het,,"Article disagreement: stored het (owner-reviewed), blind guess de. nl.wiktionary: ""portfolio m / o"" (de and het both used). Recommend keep het; no data change",unsure,UNSURE
+verb-meedenken,meedenken,arabic,سَاهَمَ بِالْأَفْكَار,,,,OK
+adj-tijdrovend,tijdrovend,arabic,مُسْتَهْلِكٌ لِلْوَقْت,,,,OK
+noun-werkervaring,werkervaring,arabic,خِبْرَةٌ مِهْنِيَّة,,,,OK
+verb-positioneren,positioneren,arabic,مَوْضَعَ,,,,OK
+noun-sleutelrol,sleutelrol,arabic,دَوْرٌ مِحْوَرِيّ,,,,OK
+noun-staker,staker,arabic,مُضْرِب,,,,OK
+adj-toegewijd,toegewijd,arabic,مُتَفَانٍ,,,,OK
+verb-doornemen,doornemen,arabic,رَاجَعَ,,,,OK
+noun-loonlijst,loonlijst,arabic,كَشْفُ الرَّوَاتِب,,,,OK
+noun-vakkenvuller,vakkenvuller,arabic,مُرَتِّبُ رُفُوف,,,,OK
+verb-bijsturen,bijsturen,arabic,عَدَّلَ الْمَسَار,,,,OK
+noun-offerte,offerte,arabic,عَرْضُ سِعْر,,,,OK
+adj-doelgericht,doelgericht,arabic,هَادِف,مُوَجَّهٌ نَحْوَ الْهَدَف,"Second editor only: هَادِف usually reads ""meaningful, purposeful""; pivot ""purposeful"" (close); the blind Dutch writer wrote our هَادِف. Optional: مُوَجَّهٌ نَحْوَ الْهَدَف (free, the editor's)",style,WEAK
+noun-takenpakket,takenpakket,arabic,مَجْمُوعَةُ مَهَامّ,,,,OK
+verb-structureren,structureren,arabic,هَيْكَلَ,,,,OK
+noun-shortlist,shortlist,arabic,قَائِمَةٌ مُخْتَصَرَة,,,,OK
+noun-tijdslimiet,tijdslimiet,arabic,حَدٌّ زَمَنِيّ,,,,OK
+adj-beroepsmatig,beroepsmatig,arabic,مِهْنِيّ,,,,OK
+noun-gegadigde,gegadigde,arabic,مُرَشَّح,,,,OK
+noun-nachtdienst,nachtdienst,arabic,مُنَاوَبَةٌ لَيْلِيَّة,,,,OK
+adj-geschoold,geschoold,arabic,مُؤَهَّل,,,,OK
+noun-deeltijd,deeltijd,arabic,عَمَلٌ بِدَوَامٍ جُزْئِيّ,,,,OK
+noun-zakenvrouw,zakenvrouw,arabic,سَيِّدَةُ أَعْمَال,,,,OK
+verb-archiveren,archiveren,arabic,أَرْشَفَ,,,,OK
+adj-inefficiënt,inefficiënt,arabic,غَيْرُ فَعَّال,,,,OK
+noun-klankbord,klankbord,arabic,مُحَاوِرٌ مُؤْتَمَن,,,,OK
+adj-onzorgvuldig,onzorgvuldig,arabic,غَيْرُ حَرِيص,,,,OK
+adj-werkbaar,werkbaar,arabic,قَابِلٌ لِلتَّطْبِيق,,,,OK
+noun-zakenwereld,zakenwereld,arabic,عَالَمُ الْأَعْمَال,,,,OK
+noun-verzuim,verzuim,arabic,تَغَيُّبٌ عَنِ الْعَمَل,,,,OK
+noun-vervolgstap,vervolgstap,arabic,خُطْوَةٌ تَالِيَة,,,,OK
+adj-ambachtelijk,ambachtelijk,arabic,حِرَفِيّ,,"Second editor only: حِرَفِيّ also reads the noun ""craftsman"" and is one letter from vakmanschap حِرَفِيَّة (not a twin under any key). Pivot ""artisanal"" (match) and the blind Dutch writer wrote our حِرَفِيّ. One reader; no change",style,WEAK
+verb-detacheren,detacheren,arabic,اِنْتَدَبَ,,,,OK
+adj-hiërarchisch,hiërarchisch,arabic,هَرَمِيّ,,,,OK
+noun-kantoortuin,kantoortuin,arabic,مَكْتَبٌ مَفْتُوح,,,,OK
+verb-leidinggeven,leidinggeven,arabic,قَادَ الْفَرِيق,,,,OK
+adj-voortvarend,voortvarend,arabic,مِقْدَام,نَشِيطٌ مُبَادِر,"Writer and second editor WEAK: مِقْدَام reads ""bold""; pivot ""bold / enterprising"" = tr atak, a shade from en energetic (quick to act). The blind Dutch writer wrote نَشِيط, the exact text of adj-actief (rule 15). Optional: the editor's نَشِيطٌ مُبَادِر (free); not applied, ours matches tr",style,WEAK
+adj-doelmatig,doelmatig,arabic,مُلَائِمٌ لِلْغَرَض,,,,OK
+noun-consulent,consulent,arabic,مُسْتَشَارٌ مُخْتَصّ,,"Writer and second editor WEAK: near raadgever مُسْتَشَار (the blind Dutch writer wrote that exact text). The editor's مُرْشِدٌ مُخْتَصّ and مُسْتَشَارُ خِدْمَة are free but named by one reader; pivot ""specialist consultant"" (match). No change",style,WEAK
+noun-uurloon,uurloon,arabic,أَجْرٌ بِالسَّاعَة,,,,OK
+verb-aankaarten,aankaarten,arabic,طَرَحَ لِلنِّقَاش,,,,OK
+noun-zakenreis,zakenreis,arabic,رِحْلَةُ عَمَل,,,,OK
+noun-overwerk,overwerk,arabic,سَاعَاتٌ إِضَافِيَّة,,,,OK
+verb-zwoegen,zwoegen,arabic,كَدَحَ,,,,OK
+adj-planmatig,planmatig,arabic,مُمَنْهَج,,,,OK
+noun-dagdeel,dagdeel,arabic,فَتْرَةٌ مِنَ الْيَوْم,,,,OK
+noun-vakkennis,vakkennis,arabic,مَعْرِفَةٌ تَخَصُّصِيَّة,,,,OK
+noun-droombaan,droombaan,arabic,وَظِيفَةُ الْأَحْلَام,,,,OK
+verb-initiëren,initiëren,arabic,بَادَرَ بِ,,,,OK
+noun-inkoper,inkoper,arabic,مَسْؤُولُ مُشْتَرَيَات,,,,OK
+verb-aanwerven,aanwerven,arabic,وَظَّفَ,,,,OK
+noun-segment,segment,arabic,شَرِيحَةٌ مِنَ السُّوق,,,,OK
+noun-marge,marge,arabic,هَامِشُ رِبْح,,,,OK
+noun-kapitaal,kapitaal,arabic,رَأْسُ مَال,,,,OK
+verb-reduceren,reduceren,arabic,قَلَّلَ,,,,OK
+adj-kostbaar,kostbaar,arabic,ثَمِين,,,,OK
+noun-stilstand,stilstand,arabic,تَوَقُّفٌ تَامّ,,,,OK
+verb-sponsoren,sponsoren,arabic,رَعَى مَالِيًّا,,,,OK
+noun-minimum,minimum,arabic,أَقَلُّ مِقْدَار,,,,OK
+noun-limiet,limiet,arabic,حَدّ,,,,OK
+verb-uitkeren,uitkeren,arabic,صَرَفَ إِعَانَة,,"Second editor only: over-narrow (benefits); ours = en to pay out (benefits), tr ödeme yapmak (sigorta). Blind Dutch bare صَرَفَ (free, also ""to spend, dismiss""). One reader; no change",style,WEAK
+noun-overschot,overschot,arabic,فَائِض,,,,OK
+noun-baat,baat,arabic,مَنْفَعَة,,,,OK
+noun-aanschaf,aanschaf,arabic,اِقْتِنَاء,,,,OK
+verb-omrekenen,omrekenen,arabic,حَوَّلَ إِلَى وَحْدَةٍ أُخْرَى,,,,OK
+noun-schenking,schenking,arabic,هِبَة,,,,OK
+noun-vennootschap,vennootschap,arabic,شَرِكَةٌ تِجَارِيَّة,,,,OK
+noun-obligatie,obligatie,arabic,سَنَدٌ مَالِيّ,,,,OK
+noun-dekking,dekking,arabic,تَغْطِيَةٌ تَأْمِينِيَّة,,,,OK
+verb-veilen,veilen,arabic,بَاعَ بِالْمَزَاد,,,,OK
+noun-basisinkomen,basisinkomen,arabic,دَخْلٌ أَسَاسِيّ,,,,OK
+noun-afzetmarkt,afzetmarkt,arabic,سُوقُ تَصْرِيف,,,,OK
+noun-sanering,sanering,arabic,إِعَادَةُ هَيْكَلَة,,,,OK
+noun-profijt,profijt,arabic,مَكْسَب,,,,OK
+noun-wisselkoers,wisselkoers,arabic,سِعْرُ صَرْف,,,,OK
+noun-besteding,besteding,arabic,إِنْفَاق,,,,OK
+noun-teruggave,teruggave,arabic,اِسْتِرْدَادٌ ضَرِيبِيّ,,"Second editor only: over-narrow (tax); ours = en refund (of tax) and tr vergi iadesi, pivot ""tax refund"". Blind Dutch bare اِسْتِرْدَاد (free). One reader; ours follows en and tr; no change",style,WEAK
+verb-begroten,begroten,arabic,وَضَعَ الْمِيزَانِيَّة,,,,OK
+verb-spenderen,spenderen,arabic,أَنْفَقَ الْمَال,,,,OK
+noun-herverdeling,herverdeling,arabic,إِعَادَةُ تَوْزِيع,,,,OK
+verb-verrekenen,verrekenen,arabic,سَوَّى الْحِسَابَات,,,,OK
+verb-aflossen,aflossen,arabic,سَدَّدَ الْقَرْض,,,,OK
+noun-groothandel,groothandel,arabic,تِجَارَةُ الْجُمْلَة,,,,OK
+noun-munteenheid,munteenheid,arabic,وَحْدَةٌ نَقْدِيَّة,,,,OK
+noun-staatslening,staatslening,arabic,سَنَدٌ حُكُومِيّ,,,,OK
+noun-wachtgeld,wachtgeld,arabic,تَعْوِيضُ إِنْهَاءِ الْخِدْمَة,,,,OK
+noun-marktwaarde,marktwaarde,arabic,قِيمَةٌ سُوقِيَّة,,,,OK
+noun-armoedegrens,armoedegrens,arabic,خَطُّ الْفَقْر,,,,OK
+noun-jaarrekening,jaarrekening,arabic,حِسَابَاتٌ سَنَوِيَّة,,,,OK
+noun-vakantiegeld,vakantiegeld,arabic,عِلَاوَةُ إِجَازَة,,,,OK
+noun-onderpand,onderpand,arabic,رَهْن,,,,OK
+verb-verzilveren,verzilveren,arabic,حَوَّلَ إِلَى نَقْد,,,,OK
+verb-afdragen,afdragen,arabic,وَرَّدَ الْمُسْتَحَقَّات,,,,OK
+verb-declareren,declareren,arabic,طَالَبَ بِاسْتِرْدَادِ النَّفَقَات,,,,OK
+verb-inkrimpen,inkrimpen,arabic,قَلَّصَ,,,,OK
+noun-niche,niche,arabic,سُوقٌ مُتَخَصِّصَة,,,,OK
+noun-schuldenlast,schuldenlast,arabic,عِبْءُ الدُّيُون,,,,OK
+adj-competitief,competitief,arabic,تَنَافُسِيّ,,,,OK
+verb-indexeren,indexeren,arabic,رَبَطَ بِمُؤَشِّرِ الْأَسْعَار,,,,OK
+verb-meebetalen,meebetalen,arabic,سَاهَمَ فِي الدَّفْع,,,,OK
+verb-halveren,halveren,arabic,خَفَّضَ إِلَى النِّصْف,,,,OK
+noun-ondergrens,ondergrens,arabic,حَدٌّ أَدْنَى,,,,OK
+noun-franchise,franchise,arabic,اِمْتِيَازٌ تِجَارِيّ,,,,OK
+verb-aanprijzen,aanprijzen,arabic,أَشَادَ بِ,,"Second editor (رَوَّجَ لِ ""to promote"") and the blind Dutch writer (رَوَّجَ لِ) agree, but it is the exact text of verb-promoten (rule 10). Ours أَشَادَ بِ ""to praise"" = tr methetmek; pivot ""to praise / to recommend"". No change",style,WEAK
+noun-jaaromzet,jaaromzet,arabic,إِيرَادَاتٌ سَنَوِيَّة,,,,OK
+noun-draagkracht,draagkracht,arabic,قُدْرَةٌ عَلَى الدَّفْع,,"Blind Dutch mismatch: the blind writer took the other sense, ""capacity to bear, endurance"" (الْقُدْرَةُ عَلَى التَّحَمُّل, free). Ours reads ""ability to pay"" (pivot), = en ability to pay, tr ödeme gücü; both editors FIT. Owner row, recommended keep",unsure,UNSURE
+adj-spaarzaam,spaarzaam,arabic,مُوَفِّر,,,,OK
+noun-zorgpremie,zorgpremie,arabic,قِسْطُ تَأْمِينٍ صِحِّيّ,,,,OK
