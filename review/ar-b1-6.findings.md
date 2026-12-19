@@ -107,3 +107,6 @@ only).
 ## Not done here
 No import, no `reviewed` or `review_source` change, no earlier `ar` row changed; `manifest.json`, `release/**`, `scripts/**`,
 `data/words*.json` and the other translation files untouched; `ar` stays excluded.
+
+## Agent instructions used and validation of the three outputs (PM)
+Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`); scratch folders `/tmp/ar-b1-6/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. `validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows); fit check valid (169 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 158 FIT, 11 WEAK (nuchter, slordig, irriteren, kalmeren, afraden, uitwisselen, omschrijving, beoefenen, beklimmen, schema, gokken), 0 WRONG; only the 11 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
