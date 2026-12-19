@@ -1,0 +1,158 @@
+id,dutch,pos,category,ar,fit,note
+noun-gasveld,gasveld,noun,b2-environment-energy,حَقْلُ غَاز,FIT,"idafa (rule 4): gas غَاز, veld حَقْل"
+noun-gifstof,gifstof,noun,b2-environment-energy,مَادَّةٌ سَامَّة,FIT,tr zehirli madde; giftig holds bare سَامّ
+noun-lozing,lozing,noun,b2-environment-energy,تَصْرِيفُ الْمُخَلَّفَات,FIT,"discharge of waste (en, tr, uk); set phrase (rule 3); afvalstof holds bare مُخَلَّفَات; vervoeging shares the head تَصْرِيف"
+adj-ongerept,ongerept,adj,b2-environment-energy,بِكْر,WEAK,"(c) second reading: also virgin, first-born; used of untouched land (أَرْضٌ بِكْر)"
+noun-pesticide,pesticide,noun,b2-environment-energy,مُبِيدُ آفَات,FIT,"pesticide (pest killer), wider than insecticide; tr tarım ilacı"
+noun-compost,compost,noun,b2-environment-energy,سَمَادٌ عُضْوِيّ,WEAK,"(a) loose rendering: organic fertiliser, also covers manure; the loanword كُومْبُوسْت is less usual; organisch holds bare عُضْوِيّ"
+adj-toxisch,toxisch,adj,b2-environment-energy,مُسَمِّم,WEAK,"(b) chosen to stay apart: giftig holds سَامّ (B1 batch 2 note) and bare سُمِّيّ is a strict-key twin of noemen سَمَّى; also reads ""poisoner"""
+noun-ozonlaag,ozonlaag,noun,b2-environment-energy,طَبَقَةُ الْأُوزُون,FIT,set phrase with a definite second term (rule 3)
+noun-smog,smog,noun,b2-environment-energy,ضَبَابٌ دُخَانِيّ,FIT,"usual MSA term (mist ضَبَاب, rook دُخَان)"
+verb-genereren,genereren,verb,b2-technology-media,وَلَّدَ تِلْقَائِيًّا,FIT,"rule 14 (bare وَلَّدَ twins jongen وَلَد, batch 11 note) with rule 16 (adverb keeps tanwin) and rule 18 (tr üretmek (otomatik))"
+noun-component,component,noun,b2-technology-media,عُنْصُر,FIT,"component, element; ingrediënt holds مُكَوِّن (synonym choice)"
+noun-ophef,ophef,noun,b2-technology-media,ضَجَّة,FIT,"fuss, uproar (tr yaygara); herrie holds ضَجِيج"
+noun-licentie,licentie,noun,b2-technology-media,رُخْصَة,FIT,licence (tr lisans)
+noun-weergave,weergave,noun,b2-technology-media,عَرْضٌ مَرْئِيّ,WEAK,"(b) rule 15: breedte holds bare عَرْض, so a qualifier; ""visual display"" (uk відображення)"
+noun-algoritme,algoritme,noun,b2-technology-media,خَوَارِزْمِيَّة,FIT,usual MSA term
+noun-voorloper,voorloper,noun,b2-technology-media,سَلَف,FIT,"forerunner, predecessor (tr öncül)"
+noun-statement,statement,noun,b2-technology-media,بَيَان,FIT,"public statement, communiqué (en statement (public)); also ""clarity"" in older use"
+adj-handmatig,handmatig,adj,b2-technology-media,يَدَوِيّ,FIT,"manual, by hand"
+adj-analoog,analoog,adj,b2-technology-media,تَنَاظُرِيّ,FIT,analogue (technical term)
+verb-trollen,trollen,verb,b2-technology-media,اِسْتَفَزَّ عَبْرَ الْإِنْتَرْنِت,WEAK,"(a) no short MSA term: ""to provoke online""; worded like posten and streamen (عَبْرَ الْإِنْتَرْنِت)"
+noun-voorpagina,voorpagina,noun,b2-technology-media,الصَّفْحَةُ الْأُولَى,WEAK,"rule 13: starts with the article; the front page of a paper is ""the first page"", the indefinite reads ""a first page"""
+verb-haperen,haperen,verb,b2-technology-media,اِخْتَلَّ,WEAK,"(c) ""to falter, be disrupted"" (tr aksamak); struikelen holds تَعَثَّرَ and stotteren تَأْتَأَ"
+noun-kortsluiting,kortsluiting,noun,b2-technology-media,تَمَاسٌّ كَهْرَبَائِيّ,FIT,usual MSA term for a short circuit
+noun-zoekopdracht,zoekopdracht,noun,b2-technology-media,اِسْتِعْلَامُ بَحْث,FIT,search query (tr arama sorgusu)
+noun-cyberaanval,cyberaanval,noun,b2-technology-media,هُجُومٌ إِلِكْتْرُونِيّ,FIT,usual MSA term
+verb-opwaarderen,opwaarderen,verb,b2-technology-media,شَحَنَ الرَّصِيد,FIT,"top up credit (en, tr, uk name the credit); opladen holds bare شَحَنَ"
+noun-broncode,broncode,noun,b2-technology-media,شِفْرَةُ الْمَصْدَر,FIT,set phrase (rule 3); code holds رَمْز
+noun-lettertype,lettertype,noun,b2-technology-media,نَوْعُ الْخَطّ,FIT,"set phrase (rule 3), usual UI term for a font"
+noun-vakblad,vakblad,noun,b2-technology-media,مَجَلَّةٌ مُتَخَصِّصَة,FIT,specialist journal; tijdschrift holds مَجَلَّة
+adj-contactloos,contactloos,adj,b2-technology-media,لَاتَلَامُسِيّ,FIT,one word with لا as draadloos لَاسِلْكِيّ
+verb-hacken,hacken,verb,b2-technology-media,اِخْتَرَقَ,WEAK,"(c) second reading: also ""to pierce, to cross""; usual verb for hacking a system"
+noun-malware,malware,noun,b2-technology-media,بَرْمَجِيَّةٌ خَبِيثَة,FIT,usual MSA term
+noun-notificatie,notificatie,noun,b2-technology-media,إِشْعَارُ تَطْبِيق,FIT,rule 15 (mededeling holds bare إِشْعَار) and rule 18 (tr (uygulama) bildirimi)
+noun-videogesprek,videogesprek,noun,b2-technology-media,مُكَالَمَةُ فِيدْيُو,FIT,usual term; beeldbellen is the verb
+verb-inzoomen,inzoomen,verb,b2-technology-media,قَرَّبَ الصُّورَة,FIT,"tr yakınlaştırmak; the object makes it the screen sense (bare قَرَّبَ ""bring closer"")"
+verb-vergrendelen,vergrendelen,verb,b2-technology-media,أَقْفَلَ الْجِهَاز,FIT,"(a device) is in en, tr and uk; bare قَفَلَ twins slot قُفْل; pair with ontgrendelen"
+adj-machinaal,machinaal,adj,b2-technology-media,آلِيّ,FIT,"by machine, mechanical; automatisch holds أُوتُومَاتِيكِيّ"
+noun-upgrade,upgrade,noun,b2-technology-media,تَرْقِيَة,WEAK,(c) second reading: also a promotion at work; usual software term
+noun-programmeur,programmeur,noun,b2-technology-media,مُبَرْمِج,FIT,usual term (programmeren بَرْمَجَ)
+noun-chatbot,chatbot,noun,b2-technology-media,رُوبُوتُ دَرْدَشَة,FIT,usual term (chatten دَرْدَشَ)
+noun-pincode,pincode,noun,b2-technology-media,رَقْمٌ سِرِّيّ,FIT,"PIN, secret number (tr kart şifresi)"
+noun-onderschrift,onderschrift,noun,b2-technology-media,تَعْلِيقُ صُورَة,WEAK,"(a) no one-word term: ""picture caption"" (uk підпис (до фото)); تَعْلِيق also reads ""comment"""
+verb-afmelden,afmelden,verb,b2-technology-media,سَجَّلَ الْخُرُوج,WEAK,"(b) opzeggen holds أَلْغَى الِاشْتِرَاك and uitschrijven أَلْغَى تَسْجِيلَهُ; ""to sign off"" (en), mirror of inloggen سَجَّلَ الدُّخُول; tr üyelikten çıkmak is wider"
+noun-vlogger,vlogger,noun,b2-technology-media,مُدَوِّنُ فِيدْيُو,FIT,video blogger; worded like blogger مُدَوِّن
+noun-werkgeheugen,werkgeheugen,noun,b2-technology-media,ذَاكِرَةٌ عَشْوَائِيَّة,FIT,usual Arabic term for RAM (en working memory (RAM)); geheugen ذَاكِرَة
+noun-informatica,informatica,noun,b2-technology-media,عِلْمُ الْحَاسُوب,FIT,"family عِلْمُ ... (psychologie, biologie); computer حَاسُوب"
+noun-opiniestuk,opiniestuk,noun,b2-technology-media,مَقَالُ رَأْي,FIT,usual term; essay holds مَقَالَة
+noun-rekenkracht,rekenkracht,noun,b2-technology-media,قُدْرَةٌ حَاسُوبِيَّة,FIT,computing power
+noun-ransomware,ransomware,noun,b2-technology-media,بَرْمَجِيَّةُ فِدْيَة,FIT,usual term; worded like malware
+noun-reclamespot,reclamespot,noun,b2-technology-media,إِعْلَانٌ تِلْفَازِيّ,FIT,"rule 15 (reclame holds bare إِعْلَان); tr reklam filmi, uk рекламний ролик; televisie تِلْفَاز"
+verb-zappen,zappen,verb,b2-technology-media,قَلَّبَ الْقَنَوَات,FIT,channel-hop (tr kanal değiştirmek)
+verb-ontgrendelen,ontgrendelen,verb,b2-technology-media,فَتَحَ قُفْلَ الْجِهَاز,FIT,tr kilidini açmak; mirror of vergrendelen
+noun-blogger,blogger,noun,b2-technology-media,مُدَوِّن,FIT,not a twin of blog مُدَوَّنَة (B1 batch 3 note)
+verb-ontkoppelen,ontkoppelen,verb,b2-technology-media,قَطَعَ الِاتِّصَال,FIT,tr bağlantıyı kesmek; bare فَصَلَ is blocked (seizoen فَصْل)
+noun-nieuwslezer,nieuwslezer,noun,b2-technology-media,مُذِيعُ أَخْبَار,FIT,tr haber spikeri
+noun-rectificatie,rectificatie,noun,b2-technology-media,تَصْوِيب,WEAK,"(b) correctie holds تَصْحِيح (B1 batch 3 note); (c) also ""aiming (a shot)"""
+noun-voorlichter,voorlichter,noun,b2-technology-media,مُتَحَدِّثٌ رَسْمِيّ,FIT,rule 15: spreker holds bare مُتَحَدِّث; spokesperson
+noun-krantenkop,krantenkop,noun,b2-technology-media,عُنْوَانٌ رَئِيسِيّ,FIT,rule 15: adres holds bare عُنْوَان; headline
+verb-beeldbellen,beeldbellen,verb,b2-technology-media,اِتَّصَلَ بِالْفِيدْيُو,FIT,bellen اِتَّصَلَ; videogesprek is the noun
+adj-tendentieus,tendentieus,adj,b2-technology-media,مُنْحَاز,FIT,"biased, slanted"
+adj-geavanceerd,geavanceerd,adj,b2-technology-media,مُتَطَوِّر,FIT,advanced (tr gelişmiş)
+noun-trefwoord,trefwoord,noun,b2-technology-media,كَلِمَةٌ مِفْتَاحِيَّة,FIT,usual term
+noun-bureaublad,bureaublad,noun,b2-technology-media,سَطْحُ الْمَكْتَب,FIT,"set phrase (rule 3), the UI term"
+noun-inbox,inbox,noun,b2-technology-media,صُنْدُوقُ الْوَارِد,FIT,"set phrase (rule 3), the mail UI term; brievenbus صُنْدُوقُ بَرِيد"
+adj-informatief,informatief,adj,b2-technology-media,غَنِيٌّ بِالْمَعْلُومَات,WEAK,"(a) no one-word adjective: ""rich in information""; adjective phrase"
+noun-zoekfunctie,zoekfunctie,noun,b2-technology-media,خَاصِّيَّةُ الْبَحْث,FIT,"set phrase (rule 3); ""search feature"""
+noun-profielfoto,profielfoto,noun,b2-technology-media,صُورَةُ الْمِلَفِّ الشَّخْصِيّ,FIT,the usual UI term (three words); foto صُورَة
+verb-configureren,configureren,verb,b2-technology-media,ضَبَطَ الْإِعْدَادَات,FIT,tr ayarlarını yapmak; definite object
+noun-techgigant,techgigant,noun,b2-technology-media,عِمْلَاقُ التِّقْنِيَة,FIT,set phrase (rule 3)
+verb-spammen,spammen,verb,b2-technology-media,أَرْسَلَ رَسَائِلَ مُزْعِجَة,WEAK,"(a) no short MSA verb: ""to send nuisance messages"""
+noun-gamer,gamer,noun,b2-technology-media,لَاعِبُ أَلْعَابِ فِيدْيُو,FIT,worded like gamen لَعِبَ أَلْعَابَ الْفِيدْيُو; speler holds لَاعِب
+noun-laadtijd,laadtijd,noun,b2-technology-media,مُدَّةُ التَّحْمِيل,FIT,worded like wachttijd مُدَّةُ الِانْتِظَار
+noun-wederhoor,wederhoor,noun,b2-technology-media,حَقُّ الرَّدّ,FIT,right of reply; set phrase (rule 3)
+noun-appgroep,appgroep,noun,b2-technology-media,مَجْمُوعَةُ دَرْدَشَة,FIT,"group chat (en); groep مَجْمُوعَة, chatten دَرْدَشَ"
+noun-sjabloon,sjabloon,noun,b2-technology-media,قَالَب,FIT,template
+verb-aanvinken,aanvinken,verb,b2-technology-media,وَضَعَ عَلَامَةَ صَحّ,FIT,"the usual phrase ""to put a tick"""
+noun-deepfake,deepfake,noun,b2-technology-media,تَزْيِيفٌ عَمِيق,FIT,the usual calque; nepnieuws أَخْبَارٌ زَائِفَة
+noun-slagzin,slagzin,noun,b2-technology-media,شِعَار,FIT,"slogan; also ""emblem, logo"""
+noun-vorming,vorming,noun,b2-education-research,تَكْوِين,WEAK,"(c) second reading: also ""creation, structure""; formation of a person (uk виховання, tr kişisel gelişim); opvoeding holds تَرْبِيَة"
+noun-bevinding,bevinding,noun,b2-education-research,نَتِيجَةُ بَحْث,FIT,"finding of research (uk висновок (дослідження)); bare نَتِيجَة is ""result"""
+noun-hypothese,hypothese,noun,b2-education-research,فَرَضِيَّة,FIT,usual term
+verb-verkennen,verkennen,verb,b2-education-research,اِسْتَكْشَفَ,FIT,explore; ontdekken holds اِكْتَشَفَ
+noun-universum,universum,noun,b2-education-research,كَوْن,FIT,universe (tr evren)
+noun-materie,materie,noun,b2-education-research,مَادَّة,WEAK,"(c) second reading: also ""substance, school subject""; physical matter (en, tr)"
+noun-volksmond,volksmond,noun,b2-education-research,لُغَةُ الْعَامَّة,WEAK,"(a) loose rendering: ""language of the common people""; family لُغَة ..."
+verb-doceren,doceren,verb,b2-education-research,دَرَّسَ فِي الْجَامِعَة,FIT,"rule 18 (tr (üniversitede) ders vermek, uk читати лекції); lesgeven holds دَرَّسَ الطُّلَّاب; bare حَاضَرَ twins aanwezig حَاضِر"
+noun-opstel,opstel,noun,b2-education-research,مَوْضُوعُ إِنْشَاء,FIT,the school term for a composition; essay holds مَقَالَة (B1 batch 3 note)
+verb-opdoen,opdoen,verb,b2-education-research,اِكْتَسَبَ الْخِبْرَة,FIT,"(experience) is in en, tr and uk; definite object"
+noun-opgave,opgave,noun,b2-education-research,مَسْأَلَة,WEAK,"(c) second reading: also ""matter, issue""; a problem to solve (tr çözülecek soru); oefening holds تَمْرِين"
+adj-educatief,educatief,adj,b2-education-research,تَعْلِيمِيّ,FIT,educational
+noun-sociologie,sociologie,noun,b2-education-research,عِلْمُ الِاجْتِمَاع,FIT,family عِلْمُ ...
+noun-studiebeurs,studiebeurs,noun,b2-education-research,مِنْحَةٌ دِرَاسِيَّة,FIT,student grant
+noun-klemtoon,klemtoon,noun,b2-education-research,نَبْر,FIT,"stress on a syllable or word (uk наголос); stress holds تَوَتُّر, accent لَكْنَة"
+noun-decaan,decaan,noun,b2-education-research,عَمِيد,FIT,dean
+noun-doctoraat,doctoraat,noun,b2-education-research,دُكْتُورَاه,FIT,doctorate; proefschrift أُطْرُوحَةُ دُكْتُورَاه
+noun-casus,casus,noun,b2-education-research,حَالَةٌ دِرَاسِيَّة,FIT,case study (en case (study))
+noun-taalkundige,taalkundige,noun,b2-education-research,عَالِمُ لُغَة,FIT,linguist; family عَالِمُ ... (socioloog)
+noun-terminologie,terminologie,noun,b2-education-research,مُصْطَلَحَات,FIT,"the set of terms (plural form, the usual word)"
+adj-leerzaam,leerzaam,adj,b2-education-research,غَنِيٌّ بِالدُّرُوس,WEAK,"(a) no one-word adjective: ""rich in lessons""; nuttig holds مُفِيد, educatief تَعْلِيمِيّ, leraar مُعَلِّم"
+noun-leerjaar,leerjaar,noun,b2-education-research,صَفٌّ دِرَاسِيّ,FIT,rule 15 (klas holds bare صَفّ) and rule 18 (tr sınıf düzeyi); schooljaar holds عَامٌ دِرَاسِيّ
+noun-cursist,cursist,noun,b2-education-research,مُشَارِكٌ فِي دَوْرَة,WEAK,"(a) no one-word term: ""course participant""; cursus دَوْرَة"
+noun-jargon,jargon,noun,b2-education-research,لُغَةٌ اِصْطِلَاحِيَّة,WEAK,"(a) loose rendering: ""technical language"" (tr meslek dili)"
+noun-spreekwoord,spreekwoord,noun,b2-education-research,مَثَل,FIT,"proverb; also ""parable"""
+adj-hoogopgeleid,hoogopgeleid,adj,b2-education-research,عَالِي التَّعْلِيم,FIT,adjective idafa (as ثُنَائِيُّ اللُّغَة); highly educated
+noun-astronomie,astronomie,noun,b2-education-research,عِلْمُ الْفَلَك,FIT,family عِلْمُ ...
+noun-enkelvoud,enkelvoud,noun,b2-education-research,صِيغَةُ الْمُفْرَد,FIT,worded like meervoud صِيغَةُ الْجَمْع
+verb-ontleden,ontleden,verb,b2-education-research,حَلَّلَ نَحْوِيًّا,FIT,rule 15 (analyseren holds bare حَلَّلَ) with rule 16 (adverb tanwin); en to analyse (parse)
+noun-plagiaat,plagiaat,noun,b2-education-research,اِنْتِحَال,FIT,plagiarism
+noun-herkansing,herkansing,noun,b2-education-research,إِعَادَةُ الِامْتِحَان,FIT,resit; set phrase (rule 3); examen اِمْتِحَان
+adj-engelstalig,engelstalig,adj,b2-education-research,إِنْجِلِيزِيُّ اللُّغَة,FIT,adjective idafa as tweetalig ثُنَائِيُّ اللُّغَة
+noun-woordenschat,woordenschat,noun,b2-education-research,حَصِيلَةٌ لُغَوِيَّة,FIT,"vocabulary, word stock (tr kelime hazinesi)"
+verb-bijbrengen,bijbrengen,verb,b2-education-research,أَكْسَبَ الْمَعْرِفَة,WEAK,"(a) loose rendering: ""to make acquire knowledge"" (tr (bilgi) kazandırmak); bare عَلَّمَ twins vlag عَلَم, lesgeven holds دَرَّسَ الطُّلَّاب"
+adj-didactisch,didactisch,adj,b2-education-research,تَدْرِيسِيّ,WEAK,"(b) educatief takes تَعْلِيمِيّ; ""relating to teaching"""
+adj-grammaticaal,grammaticaal,adj,b2-education-research,نَحْوِيّ,FIT,grammatical
+noun-socioloog,socioloog,noun,b2-education-research,عَالِمُ اِجْتِمَاع,FIT,family عَالِمُ ... (taalkundige)
+noun-studiejaar,studiejaar,noun,b2-education-research,عَامٌ أَكَادِيمِيّ,FIT,"academic year (en); schooljaar holds عَامٌ دِرَاسِيّ, academisch أَكَادِيمِيّ"
+noun-geologie,geologie,noun,b2-education-research,جِيُولُوجْيَا,FIT,loanword as geografie جُغْرَافِيَا
+noun-uitblinker,uitblinker,noun,b2-education-research,مُتَفَوِّق,FIT,"high achiever, top student"
+noun-voorvoegsel,voorvoegsel,noun,b2-education-research,بَادِئَة,FIT,prefix (grammar term)
+noun-seminar,seminar,noun,b2-education-research,حَلْقَةٌ دِرَاسِيَّة,FIT,seminar; episode holds bare حَلْقَة
+noun-spreektaal,spreektaal,noun,b2-education-research,لُغَةٌ مَحْكِيَّة,FIT,spoken language; family لُغَةٌ ...
+noun-leerstof,leerstof,noun,b2-education-research,مُحْتَوًى دِرَاسِيّ,WEAK,"(a) loose rendering: ""study content""; vak holds مَادَّةٌ دِرَاسِيَّة"
+noun-lidwoord,lidwoord,noun,b2-education-research,أَدَاةُ تَعْرِيف,WEAK,"(a) no general Arabic term: ""article (determiner)"" names the definite article first; tr tanımlık"
+noun-analfabeet,analfabeet,noun,b2-education-research,أُمِّيّ,FIT,illiterate person (noun use)
+noun-leenwoord,leenwoord,noun,b2-education-research,كَلِمَةٌ دَخِيلَة,FIT,loanword
+noun-onderbouw,onderbouw,noun,b2-education-research,صُفُوفٌ دُنْيَا,WEAK,"(a) no Arabic school term: ""lower classes"" (tr alt sınıflar)"
+noun-symposium,symposium,noun,b2-education-research,نَدْوَة,FIT,symposium
+noun-voetnoot,voetnoot,noun,b2-education-research,حَاشِيَةٌ سُفْلِيَّة,FIT,"footnote (the ""foot"" is in the Dutch word)"
+noun-toetsing,toetsing,noun,b2-education-research,تَقْيِيمُ الْمَعَارِف,WEAK,(b) rule 15 (beoordeling holds bare تَقْيِيم) and rule 18 (uk перевірка знань); toetsen holds اِخْتَبَرَ
+noun-leenstelsel,leenstelsel,noun,b2-education-research,نِظَامُ قُرُوضِ الطُّلَّاب,WEAK,"(a) Dutch policy concept, a phrase: ""student loan system""; lening قَرْض"
+noun-naslagwerk,naslagwerk,noun,b2-education-research,مَرْجِع,FIT,reference work
+noun-connotatie,connotatie,noun,b2-education-research,مَعْنًى ضِمْنِيّ,FIT,implied meaning (tr yan anlam)
+noun-methodiek,methodiek,noun,b2-education-research,مَنْهَجِيَّة,FIT,methodology
+noun-spelfout,spelfout,noun,b2-education-research,خَطَأٌ إِمْلَائِيّ,FIT,"spelling mistake; fout خَطَأ, spelling إِمْلَاء"
+noun-taalkunde,taalkunde,noun,b2-education-research,عِلْمُ اللُّغَة,FIT,family عِلْمُ ...; grammatica قَوَاعِدُ اللُّغَة
+verb-afkijken,afkijken,verb,b2-education-research,غَشَّ فِي الِامْتِحَان,WEAK,"(d) ""in the exam"" narrows copying; en to copy (cheat), tr kopya çekmek; leaves bare غَشَّ for valsspelen (later B2)"
+noun-eigennaam,eigennaam,noun,b2-education-research,اِسْمُ عَلَم,FIT,the grammar term
+noun-geometrie,geometrie,noun,b2-education-research,هَنْدَسَة,WEAK,"(c) second reading: also ""engineering"""
+noun-streektaal,streektaal,noun,b2-education-research,لُغَةٌ إِقْلِيمِيَّة,FIT,regional language; dialect holds لَهْجَة
+noun-pedagoog,pedagoog,noun,b2-education-research,خَبِيرٌ تَرْبَوِيّ,FIT,education expert (en educationalist)
+verb-spijbelen,spijbelen,verb,b2-education-research,هَرَبَ مِنَ الْمَدْرَسَة,WEAK,"(a) no one-word verb: ""to run away from school"" (tr okulu asmak)"
+noun-veldwerk,veldwerk,noun,b2-education-research,عَمَلٌ مَيْدَانِيّ,FIT,fieldwork
+noun-conciërge,conciërge,noun,b2-education-research,حَارِسُ مَدْرَسَة,WEAK,"(a) loose rendering: ""school guard""; the caretaker's tasks are wider"
+adj-ijverig,ijverig,adj,b2-education-research,مُجْتَهِد,FIT,diligent (tr çalışkan)
+noun-spreekbeurt,spreekbeurt,noun,b2-education-research,عَرْضٌ شَفَهِيّ,FIT,"oral presentation; presentatie عَرْضٌ تَقْدِيمِيّ, mondeling شَفَهِيّ"
+verb-doorstromen,doorstromen,verb,b2-education-research,اِنْتَقَلَ إِلَى مَرْحَلَةٍ أَعْلَى,WEAK,"(a) no one-word verb: ""to move to a higher stage"""
+noun-eufemisme,eufemisme,noun,b2-education-research,تَعْبِيرٌ مُلَطَّف,FIT,softened expression; uitdrukking تَعْبِير
+noun-scriptie,scriptie,noun,b2-education-research,رِسَالَةُ تَخَرُّج,FIT,graduation thesis (tr bitirme tezi); proefschrift أُطْرُوحَةُ دُكْتُورَاه
+noun-collegegeld,collegegeld,noun,b2-education-research,رُسُومٌ دِرَاسِيَّة,FIT,tuition fees
+adj-empirisch,empirisch,adj,b2-education-research,تَجْرِيبِيّ,FIT,"empirical; also ""experimental"""
+noun-schrijftaal,schrijftaal,noun,b2-education-research,لُغَةٌ مَكْتُوبَة,FIT,written language; family لُغَةٌ ...
+adj-verstaanbaar,verstaanbaar,adj,b2-education-research,مَسْمُوعٌ بِوُضُوح,WEAK,"(a) adjective phrase: ""clearly heard"" (rule 18: tr anlaşılır (ses), uk на слух); begrijpelijk holds قَابِلٌ لِلْفَهْم"
+noun-vervoeging,vervoeging,noun,b2-education-research,تَصْرِيفُ الْأَفْعَال,FIT,set phrase (rule 3); lozing shares the head تَصْرِيف
+noun-voertaal,voertaal,noun,b2-education-research,لُغَةُ التَّدْرِيس,FIT,language of instruction
+noun-bijles,bijles,noun,b2-education-research,دَرْسٌ خُصُوصِيّ,FIT,private lesson; les دَرْس
+noun-zelfstudie,zelfstudie,noun,b2-education-research,تَعَلُّمٌ ذَاتِيّ,FIT,self-study (uk самонавчання)
+noun-semester,semester,noun,b2-education-research,فَصْلٌ دِرَاسِيّ,FIT,"semester, term; seizoen holds bare فَصْل"

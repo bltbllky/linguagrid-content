@@ -16348,6 +16348,791 @@
       "word_id": "noun-blauwalg",
       "text": "طَحَالِبُ زَرْقَاء",
       "reviewed": false
+    },
+    {
+      "word_id": "noun-gasveld",
+      "text": "حَقْلُ غَاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gifstof",
+      "text": "مَادَّةٌ سَامَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lozing",
+      "text": "تَصْرِيفُ الْمُخَلَّفَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongerept",
+      "text": "بِكْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pesticide",
+      "text": "مُبِيدُ آفَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-compost",
+      "text": "سَمَادٌ عُضْوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-toxisch",
+      "text": "مُسَمِّم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ozonlaag",
+      "text": "طَبَقَةُ الْأُوزُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-smog",
+      "text": "ضَبَابٌ دُخَانِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-genereren",
+      "text": "وَلَّدَ تِلْقَائِيًّا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-component",
+      "text": "عُنْصُر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ophef",
+      "text": "ضَجَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-licentie",
+      "text": "رُخْصَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weergave",
+      "text": "عَرْضٌ مَرْئِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-algoritme",
+      "text": "خَوَارِزْمِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorloper",
+      "text": "سَلَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-statement",
+      "text": "بَيَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-handmatig",
+      "text": "يَدَوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-analoog",
+      "text": "تَنَاظُرِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-trollen",
+      "text": "اِسْتَفَزَّ عَبْرَ الْإِنْتَرْنِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorpagina",
+      "text": "الصَّفْحَةُ الْأُولَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-haperen",
+      "text": "اِخْتَلَّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kortsluiting",
+      "text": "تَمَاسٌّ كَهْرَبَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zoekopdracht",
+      "text": "اِسْتِعْلَامُ بَحْث",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cyberaanval",
+      "text": "هُجُومٌ إِلِكْتْرُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opwaarderen",
+      "text": "شَحَنَ الرَّصِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-broncode",
+      "text": "شِفْرَةُ الْمَصْدَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lettertype",
+      "text": "نَوْعُ الْخَطّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vakblad",
+      "text": "مَجَلَّةٌ مُتَخَصِّصَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-contactloos",
+      "text": "لَاتَلَامُسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-hacken",
+      "text": "اِخْتَرَقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-malware",
+      "text": "بَرْمَجِيَّةٌ خَبِيثَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-notificatie",
+      "text": "إِشْعَارُ تَطْبِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-videogesprek",
+      "text": "مُكَالَمَةُ فِيدْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inzoomen",
+      "text": "قَرَّبَ الصُّورَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vergrendelen",
+      "text": "أَقْفَلَ الْجِهَاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-machinaal",
+      "text": "آلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-upgrade",
+      "text": "تَرْقِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-programmeur",
+      "text": "مُبَرْمِج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-chatbot",
+      "text": "رُوبُوتُ دَرْدَشَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pincode",
+      "text": "رَقْمٌ سِرِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderschrift",
+      "text": "تَعْلِيقُ صُورَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afmelden",
+      "text": "سَجَّلَ الْخُرُوج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vlogger",
+      "text": "مُدَوِّنُ فِيدْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-werkgeheugen",
+      "text": "ذَاكِرَةٌ عَشْوَائِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-informatica",
+      "text": "عِلْمُ الْحَاسُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opiniestuk",
+      "text": "مَقَالُ رَأْي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rekenkracht",
+      "text": "قُدْرَةٌ حَاسُوبِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ransomware",
+      "text": "بَرْمَجِيَّةُ فِدْيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reclamespot",
+      "text": "إِعْلَانٌ تِلْفَازِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zappen",
+      "text": "قَلَّبَ الْقَنَوَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontgrendelen",
+      "text": "فَتَحَ قُفْلَ الْجِهَاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-blogger",
+      "text": "مُدَوِّن",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontkoppelen",
+      "text": "قَطَعَ الِاتِّصَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nieuwslezer",
+      "text": "مُذِيعُ أَخْبَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rectificatie",
+      "text": "تَصْوِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorlichter",
+      "text": "مُتَحَدِّثٌ رَسْمِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-krantenkop",
+      "text": "عُنْوَانٌ رَئِيسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beeldbellen",
+      "text": "اِتَّصَلَ بِالْفِيدْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-tendentieus",
+      "text": "مُنْحَاز",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geavanceerd",
+      "text": "مُتَطَوِّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trefwoord",
+      "text": "كَلِمَةٌ مِفْتَاحِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bureaublad",
+      "text": "سَطْحُ الْمَكْتَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inbox",
+      "text": "صُنْدُوقُ الْوَارِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-informatief",
+      "text": "غَنِيٌّ بِالْمَعْلُومَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zoekfunctie",
+      "text": "خَاصِّيَّةُ الْبَحْث",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-profielfoto",
+      "text": "صُورَةُ الْمِلَفِّ الشَّخْصِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-configureren",
+      "text": "ضَبَطَ الْإِعْدَادَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-techgigant",
+      "text": "عِمْلَاقُ التِّقْنِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spammen",
+      "text": "أَرْسَلَ رَسَائِلَ مُزْعِجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gamer",
+      "text": "لَاعِبُ أَلْعَابِ فِيدْيُو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laadtijd",
+      "text": "مُدَّةُ التَّحْمِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wederhoor",
+      "text": "حَقُّ الرَّدّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-appgroep",
+      "text": "مَجْمُوعَةُ دَرْدَشَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sjabloon",
+      "text": "قَالَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanvinken",
+      "text": "وَضَعَ عَلَامَةَ صَحّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deepfake",
+      "text": "تَزْيِيفٌ عَمِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slagzin",
+      "text": "شِعَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vorming",
+      "text": "تَكْوِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bevinding",
+      "text": "نَتِيجَةُ بَحْث",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hypothese",
+      "text": "فَرَضِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verkennen",
+      "text": "اِسْتَكْشَفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-universum",
+      "text": "كَوْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-materie",
+      "text": "مَادَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-volksmond",
+      "text": "لُغَةُ الْعَامَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doceren",
+      "text": "دَرَّسَ فِي الْجَامِعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opstel",
+      "text": "مَوْضُوعُ إِنْشَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opdoen",
+      "text": "اِكْتَسَبَ الْخِبْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opgave",
+      "text": "مَسْأَلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-educatief",
+      "text": "تَعْلِيمِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sociologie",
+      "text": "عِلْمُ الِاجْتِمَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-studiebeurs",
+      "text": "مِنْحَةٌ دِرَاسِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-klemtoon",
+      "text": "نَبْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-decaan",
+      "text": "عَمِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-doctoraat",
+      "text": "دُكْتُورَاه",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-casus",
+      "text": "حَالَةٌ دِرَاسِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taalkundige",
+      "text": "عَالِمُ لُغَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-terminologie",
+      "text": "مُصْطَلَحَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-leerzaam",
+      "text": "غَنِيٌّ بِالدُّرُوس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leerjaar",
+      "text": "صَفٌّ دِرَاسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cursist",
+      "text": "مُشَارِكٌ فِي دَوْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jargon",
+      "text": "لُغَةٌ اِصْطِلَاحِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spreekwoord",
+      "text": "مَثَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-hoogopgeleid",
+      "text": "عَالِي التَّعْلِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-astronomie",
+      "text": "عِلْمُ الْفَلَك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-enkelvoud",
+      "text": "صِيغَةُ الْمُفْرَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ontleden",
+      "text": "حَلَّلَ نَحْوِيًّا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plagiaat",
+      "text": "اِنْتِحَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herkansing",
+      "text": "إِعَادَةُ الِامْتِحَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-engelstalig",
+      "text": "إِنْجِلِيزِيُّ اللُّغَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woordenschat",
+      "text": "حَصِيلَةٌ لُغَوِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bijbrengen",
+      "text": "أَكْسَبَ الْمَعْرِفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-didactisch",
+      "text": "تَدْرِيسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-grammaticaal",
+      "text": "نَحْوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-socioloog",
+      "text": "عَالِمُ اِجْتِمَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-studiejaar",
+      "text": "عَامٌ أَكَادِيمِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geologie",
+      "text": "جِيُولُوجْيَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitblinker",
+      "text": "مُتَفَوِّق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorvoegsel",
+      "text": "بَادِئَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-seminar",
+      "text": "حَلْقَةٌ دِرَاسِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spreektaal",
+      "text": "لُغَةٌ مَحْكِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leerstof",
+      "text": "مُحْتَوًى دِرَاسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lidwoord",
+      "text": "أَدَاةُ تَعْرِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-analfabeet",
+      "text": "أُمِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leenwoord",
+      "text": "كَلِمَةٌ دَخِيلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-onderbouw",
+      "text": "صُفُوفٌ دُنْيَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-symposium",
+      "text": "نَدْوَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voetnoot",
+      "text": "حَاشِيَةٌ سُفْلِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toetsing",
+      "text": "تَقْيِيمُ الْمَعَارِف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leenstelsel",
+      "text": "نِظَامُ قُرُوضِ الطُّلَّاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-naslagwerk",
+      "text": "مَرْجِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-connotatie",
+      "text": "مَعْنًى ضِمْنِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-methodiek",
+      "text": "مَنْهَجِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spelfout",
+      "text": "خَطَأٌ إِمْلَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taalkunde",
+      "text": "عِلْمُ اللُّغَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afkijken",
+      "text": "غَشَّ فِي الِامْتِحَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eigennaam",
+      "text": "اِسْمُ عَلَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geometrie",
+      "text": "هَنْدَسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-streektaal",
+      "text": "لُغَةٌ إِقْلِيمِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pedagoog",
+      "text": "خَبِيرٌ تَرْبَوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-spijbelen",
+      "text": "هَرَبَ مِنَ الْمَدْرَسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veldwerk",
+      "text": "عَمَلٌ مَيْدَانِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-conciërge",
+      "text": "حَارِسُ مَدْرَسَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ijverig",
+      "text": "مُجْتَهِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spreekbeurt",
+      "text": "عَرْضٌ شَفَهِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-doorstromen",
+      "text": "اِنْتَقَلَ إِلَى مَرْحَلَةٍ أَعْلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eufemisme",
+      "text": "تَعْبِيرٌ مُلَطَّف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-scriptie",
+      "text": "رِسَالَةُ تَخَرُّج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-collegegeld",
+      "text": "رُسُومٌ دِرَاسِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-empirisch",
+      "text": "تَجْرِيبِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schrijftaal",
+      "text": "لُغَةٌ مَكْتُوبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verstaanbaar",
+      "text": "مَسْمُوعٌ بِوُضُوح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vervoeging",
+      "text": "تَصْرِيفُ الْأَفْعَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voertaal",
+      "text": "لُغَةُ التَّدْرِيس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bijles",
+      "text": "دَرْسٌ خُصُوصِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zelfstudie",
+      "text": "تَعَلُّمٌ ذَاتِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-semester",
+      "text": "فَصْلٌ دِرَاسِيّ",
+      "reviewed": false
     }
   ],
   "categories": [
