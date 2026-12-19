@@ -1,0 +1,158 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-gasveld,gasveld,arabic,حَقْلُ غَاز,,,,OK
+noun-gifstof,gifstof,arabic,مَادَّةٌ سَامَّة,,,,OK
+noun-lozing,lozing,arabic,تَصْرِيفُ الْمُخَلَّفَات,,,,OK
+adj-ongerept,ongerept,arabic,بِكْر,لَمْ يُمَسّ,"Writer and second editor WEAK: بِكْر reads first ""virgin, first-born"". Optional from the editor only: لَمْ يُمَسّ (""untouched""; free; a verb phrase for an adjective). The blind Dutch writer wrote ours; pivot ""virgin / unspoiled"" (match). No change",style,WEAK
+noun-pesticide,pesticide,arabic,مُبِيدُ آفَات,,,,OK
+noun-compost,compost,arabic,سَمَادٌ عُضْوِيّ,,,,OK
+adj-toxisch,toxisch,arabic,مُسَمِّم,,"Writer and second editor WEAK: مُسَمِّم reads ""poisoning, poisoner""; pivot ""poisoning / toxic"" (close). The second editor and the blind Dutch writer both name سَامّ, exact text of adj-giftig (uniqueness); bare سُمِّيّ is a strict-key twin of verb-noemen سَمَّى (rule 10). No free plain word; close/close row with a finding. Owner row, recommended keep",unsure,UNSURE
+noun-ozonlaag,ozonlaag,arabic,طَبَقَةُ الْأُوزُون,,,,OK
+noun-smog,smog,arabic,ضَبَابٌ دُخَانِيّ,,,,OK
+verb-genereren,genereren,arabic,وَلَّدَ تِلْقَائِيًّا,,,,OK
+noun-component,component,arabic,عُنْصُر,,,,OK
+noun-ophef,ophef,arabic,ضَجَّة,,,,OK
+noun-licentie,licentie,arabic,رُخْصَة,,,,OK
+noun-weergave,weergave,arabic,عَرْضٌ مَرْئِيّ,,,,OK
+noun-algoritme,algoritme,arabic,خَوَارِزْمِيَّة,,,,OK
+noun-voorloper,voorloper,arabic,سَلَف,,,,OK
+noun-statement,statement,arabic,بَيَان,,,,OK
+adj-handmatig,handmatig,arabic,يَدَوِيّ,,,,OK
+adj-analoog,analoog,arabic,تَنَاظُرِيّ,,,,OK
+verb-trollen,trollen,arabic,اِسْتَفَزَّ عَبْرَ الْإِنْتَرْنِت,,,,OK
+noun-voorpagina,voorpagina,arabic,الصَّفْحَةُ الْأُولَى,,,,OK
+verb-haperen,haperen,arabic,اِخْتَلَّ,تَعَطَّلَ,"Writer and second editor WEAK: اِخْتَلَّ is ""to become disordered"". The editor names تَعَثَّرَ, exact text of verb-struikelen (blocked); the blind Dutch writer wrote تَعَطَّلَ (""to break down""; free, but stronger than a brief falter). Different texts, so no change. Pivot ""to malfunction / to falter"" (match). Optional",style,WEAK
+noun-kortsluiting,kortsluiting,arabic,تَمَاسٌّ كَهْرَبَائِيّ,,,,OK
+noun-zoekopdracht,zoekopdracht,arabic,اِسْتِعْلَامُ بَحْث,,,,OK
+noun-cyberaanval,cyberaanval,arabic,هُجُومٌ إِلِكْتْرُونِيّ,,,,OK
+verb-opwaarderen,opwaarderen,arabic,شَحَنَ الرَّصِيد,,,,OK
+noun-broncode,broncode,arabic,شِفْرَةُ الْمَصْدَر,,,,OK
+noun-lettertype,lettertype,arabic,نَوْعُ الْخَطّ,,,,OK
+noun-vakblad,vakblad,arabic,مَجَلَّةٌ مُتَخَصِّصَة,,,,OK
+adj-contactloos,contactloos,arabic,لَاتَلَامُسِيّ,,,,OK
+verb-hacken,hacken,arabic,اِخْتَرَقَ,,,,OK
+noun-malware,malware,arabic,بَرْمَجِيَّةٌ خَبِيثَة,,,,OK
+noun-notificatie,notificatie,arabic,إِشْعَارُ تَطْبِيق,,,,OK
+noun-videogesprek,videogesprek,arabic,مُكَالَمَةُ فِيدْيُو,,,,OK
+verb-inzoomen,inzoomen,arabic,قَرَّبَ الصُّورَة,,,,OK
+verb-vergrendelen,vergrendelen,arabic,أَقْفَلَ الْجِهَاز,,,,OK
+adj-machinaal,machinaal,arabic,آلِيّ,,,,OK
+noun-upgrade,upgrade,arabic,تَرْقِيَة,,,,OK
+noun-programmeur,programmeur,arabic,مُبَرْمِج,,,,OK
+noun-chatbot,chatbot,arabic,رُوبُوتُ دَرْدَشَة,,,,OK
+noun-pincode,pincode,arabic,رَقْمٌ سِرِّيّ,,,,OK
+noun-onderschrift,onderschrift,arabic,تَعْلِيقُ صُورَة,,,,OK
+verb-afmelden,afmelden,arabic,سَجَّلَ الْخُرُوج,,"Pivot ""to log out"" (close): en to unsubscribe (sign off) (owner-reviewed) and tr üyelikten çıkmak name leaving a subscription; ours is the log-out sense, the mirror of inloggen سَجَّلَ الدُّخُول. Writer WEAK; the blind Dutch writer wrote ours exactly; second editor FIT. The unsubscribe wording أَلْغَى الِاشْتِرَاك is the exact text of verb-opzeggen, and verb-uitschrijven holds أَلْغَى تَسْجِيلَهُ, so an unsubscribe text would be confusable with both. No uitloggen in the list. Sense choice: owner row, recommended keep",unsure,UNSURE
+noun-vlogger,vlogger,arabic,مُدَوِّنُ فِيدْيُو,,,,OK
+noun-werkgeheugen,werkgeheugen,arabic,ذَاكِرَةٌ عَشْوَائِيَّة,,,,OK
+noun-informatica,informatica,arabic,عِلْمُ الْحَاسُوب,,,,OK
+noun-opiniestuk,opiniestuk,arabic,مَقَالُ رَأْي,,,,OK
+noun-rekenkracht,rekenkracht,arabic,قُدْرَةٌ حَاسُوبِيَّة,,,,OK
+noun-ransomware,ransomware,arabic,بَرْمَجِيَّةُ فِدْيَة,,,,OK
+noun-reclamespot,reclamespot,arabic,إِعْلَانٌ تِلْفَازِيّ,,,,OK
+verb-zappen,zappen,arabic,قَلَّبَ الْقَنَوَات,,,,OK
+verb-ontgrendelen,ontgrendelen,arabic,فَتَحَ قُفْلَ الْجِهَاز,,,,OK
+noun-blogger,blogger,arabic,مُدَوِّن,,,,OK
+verb-ontkoppelen,ontkoppelen,arabic,قَطَعَ الِاتِّصَال,,,,OK
+noun-nieuwslezer,nieuwslezer,arabic,مُذِيعُ أَخْبَار,,,,OK
+noun-rectificatie,rectificatie,arabic,تَصْوِيب,,,,OK
+noun-voorlichter,voorlichter,arabic,مُتَحَدِّثٌ رَسْمِيّ,,,,OK
+noun-krantenkop,krantenkop,arabic,عُنْوَانٌ رَئِيسِيّ,,,,OK
+verb-beeldbellen,beeldbellen,arabic,اِتَّصَلَ بِالْفِيدْيُو,,,,OK
+adj-tendentieus,tendentieus,arabic,مُنْحَاز,,,,OK
+adj-geavanceerd,geavanceerd,arabic,مُتَطَوِّر,,,,OK
+noun-trefwoord,trefwoord,arabic,كَلِمَةٌ مِفْتَاحِيَّة,,,,OK
+noun-bureaublad,bureaublad,arabic,سَطْحُ الْمَكْتَب,,,,OK
+noun-inbox,inbox,arabic,صُنْدُوقُ الْوَارِد,,,,OK
+adj-informatief,informatief,arabic,غَنِيٌّ بِالْمَعْلُومَات,,,,OK
+noun-zoekfunctie,zoekfunctie,arabic,خَاصِّيَّةُ الْبَحْث,,,,OK
+noun-profielfoto,profielfoto,arabic,صُورَةُ الْمِلَفِّ الشَّخْصِيّ,,,,OK
+verb-configureren,configureren,arabic,ضَبَطَ الْإِعْدَادَات,,,,OK
+noun-techgigant,techgigant,arabic,عِمْلَاقُ التِّقْنِيَة,,,,OK
+verb-spammen,spammen,arabic,أَرْسَلَ رَسَائِلَ مُزْعِجَة,,,,OK
+noun-gamer,gamer,arabic,لَاعِبُ أَلْعَابِ فِيدْيُو,,,,OK
+noun-laadtijd,laadtijd,arabic,مُدَّةُ التَّحْمِيل,,,,OK
+noun-wederhoor,wederhoor,article,de,de,"Article check: stored de (review_source owner), blind guess het. The Woordenlijst lists wederhoor as m only (de). No data change; owner row, recommended keep de",unsure,UNSURE
+noun-appgroep,appgroep,arabic,مَجْمُوعَةُ دَرْدَشَة,,,,OK
+noun-sjabloon,sjabloon,arabic,قَالَب,,,,OK
+verb-aanvinken,aanvinken,arabic,وَضَعَ عَلَامَةَ صَحّ,,,,OK
+noun-deepfake,deepfake,arabic,تَزْيِيفٌ عَمِيق,,,,OK
+noun-slagzin,slagzin,arabic,شِعَار,شِعَارٌ دِعَائِيّ,"Second editor WEAK: شِعَار also means ""logo, emblem""; the writer named the same second reading. Optional from the editor only: شِعَارٌ دِعَائِيّ (""advertising slogan""; free). No logo word in the list; the blind Dutch writer wrote ours; pivot ""slogan"" (match). No change",style,WEAK
+noun-vorming,vorming,arabic,تَكْوِين,تَكْوِينٌ تَعْلِيمِيّ,"Writer and second editor WEAK: تَكْوِين reads first ""formation, composition"". Optional from the editor only: تَكْوِينٌ تَعْلِيمِيّ (""educational formation""; free); his other option تَنْشِئَة (free) sits next to opvoeding تَرْبِيَة. The blind Dutch writer wrote ours; pivot ""formation"" (match). No change",style,WEAK
+noun-bevinding,bevinding,arabic,نَتِيجَةُ بَحْث,نَتِيجَةٌ بَحْثِيَّة,"Second editor WEAK: نَتِيجَةُ بَحْث can read ""search result"" (بَحْث is ""search"" in zoekopdracht and zoekfunctie of this batch). Optional from the editor only: نَتِيجَةٌ بَحْثِيَّة (""research finding""; free). No zoekresultaat in the list; pivot ""research finding"" (match). No change",style,WEAK
+noun-hypothese,hypothese,arabic,فَرَضِيَّة,,,,OK
+verb-verkennen,verkennen,arabic,اِسْتَكْشَفَ,,,,OK
+noun-universum,universum,arabic,كَوْن,,,,OK
+noun-materie,materie,arabic,مَادَّة,مَادَّةٌ فِيزْيَائِيَّة,"Writer and second editor WEAK: مَادَّة is also ""substance, school subject"". Optional from the editor only: مَادَّةٌ فِيزْيَائِيَّة (""physical matter""; free); his other option الْمَادَّة breaks rule 13. The blind Dutch writer wrote ours; pivot ""matter / substance"" (match). No change",style,WEAK
+noun-volksmond,volksmond,arabic,لُغَةُ الْعَامَّة,,,,OK
+verb-doceren,doceren,arabic,دَرَّسَ فِي الْجَامِعَة,,,,OK
+noun-opstel,opstel,arabic,مَوْضُوعُ إِنْشَاء,,,,OK
+verb-opdoen,opdoen,arabic,اِكْتَسَبَ الْخِبْرَة,,,,OK
+noun-opgave,opgave,arabic,مَسْأَلَة,,,,OK
+adj-educatief,educatief,arabic,تَعْلِيمِيّ,,,,OK
+noun-sociologie,sociologie,arabic,عِلْمُ الِاجْتِمَاع,,,,OK
+noun-studiebeurs,studiebeurs,arabic,مِنْحَةٌ دِرَاسِيَّة,,,,OK
+noun-klemtoon,klemtoon,arabic,نَبْر,,,,OK
+noun-decaan,decaan,arabic,عَمِيد,,,,OK
+noun-doctoraat,doctoraat,arabic,دُكْتُورَاه,,,,OK
+noun-casus,casus,arabic,حَالَةٌ دِرَاسِيَّة,,,,OK
+noun-taalkundige,taalkundige,arabic,عَالِمُ لُغَة,,,,OK
+noun-terminologie,terminologie,arabic,مُصْطَلَحَات,,,,OK
+adj-leerzaam,leerzaam,arabic,غَنِيٌّ بِالدُّرُوس,مُفِيدٌ لِلتَّعَلُّم,"Writer and second editor WEAK: ""rich in lessons"" is a made phrase. The editor names مُفِيدٌ لِلتَّعَلُّم, the blind Dutch writer مُفِيدٌ تَعْلِيمِيًّا (both ""useful for learning"", both free, not the same text). Pivot ""rich in lessons / instructive"" (match). Optional",style,WEAK
+noun-leerjaar,leerjaar,arabic,صَفٌّ دِرَاسِيّ,,,,OK
+noun-cursist,cursist,arabic,مُشَارِكٌ فِي دَوْرَة,,,,OK
+noun-jargon,jargon,arabic,لُغَةٌ اِصْطِلَاحِيَّة,,,,OK
+noun-spreekwoord,spreekwoord,arabic,مَثَل,,,,OK
+adj-hoogopgeleid,hoogopgeleid,arabic,عَالِي التَّعْلِيم,,,,OK
+noun-astronomie,astronomie,arabic,عِلْمُ الْفَلَك,,,,OK
+noun-enkelvoud,enkelvoud,arabic,صِيغَةُ الْمُفْرَد,,,,OK
+verb-ontleden,ontleden,arabic,حَلَّلَ نَحْوِيًّا,,,,OK
+noun-plagiaat,plagiaat,arabic,اِنْتِحَال,,,,OK
+noun-herkansing,herkansing,arabic,إِعَادَةُ الِامْتِحَان,,,,OK
+adj-engelstalig,engelstalig,arabic,إِنْجِلِيزِيُّ اللُّغَة,,,,OK
+noun-woordenschat,woordenschat,arabic,حَصِيلَةٌ لُغَوِيَّة,,,,OK
+verb-bijbrengen,bijbrengen,arabic,أَكْسَبَ الْمَعْرِفَة,,,,OK
+adj-didactisch,didactisch,arabic,تَدْرِيسِيّ,,,,OK
+adj-grammaticaal,grammaticaal,arabic,نَحْوِيّ,,,,OK
+noun-socioloog,socioloog,arabic,عَالِمُ اِجْتِمَاع,,,,OK
+noun-studiejaar,studiejaar,arabic,عَامٌ أَكَادِيمِيّ,,,,OK
+noun-geologie,geologie,arabic,جِيُولُوجْيَا,,,,OK
+noun-uitblinker,uitblinker,arabic,مُتَفَوِّق,,,,OK
+noun-voorvoegsel,voorvoegsel,arabic,بَادِئَة,,,,OK
+noun-seminar,seminar,arabic,حَلْقَةٌ دِرَاسِيَّة,,,,OK
+noun-spreektaal,spreektaal,arabic,لُغَةٌ مَحْكِيَّة,,,,OK
+noun-leerstof,leerstof,arabic,مُحْتَوًى دِرَاسِيّ,,,,OK
+noun-lidwoord,lidwoord,arabic,أَدَاةُ تَعْرِيف,أَدَاةُ تَعْرِيفٍ أَوْ تَنْكِير,"Writer and second editor WEAK: أَدَاةُ تَعْرِيف names the definite article only (lidwoord also covers een). Optional from the editor only: أَدَاةُ تَعْرِيفٍ أَوْ تَنْكِير (free, four words). The blind Dutch writer wrote ours; pivot ""article / definite particle"" (match). No change",style,WEAK
+noun-analfabeet,analfabeet,arabic,أُمِّيّ,,,,OK
+noun-leenwoord,leenwoord,arabic,كَلِمَةٌ دَخِيلَة,,,,OK
+noun-onderbouw,onderbouw,arabic,صُفُوفٌ دُنْيَا,,,,OK
+noun-symposium,symposium,arabic,نَدْوَة,,,,OK
+noun-voetnoot,voetnoot,arabic,حَاشِيَةٌ سُفْلِيَّة,,,,OK
+noun-toetsing,toetsing,arabic,تَقْيِيمُ الْمَعَارِف,,,,OK
+noun-leenstelsel,leenstelsel,arabic,نِظَامُ قُرُوضِ الطُّلَّاب,,,,OK
+noun-naslagwerk,naslagwerk,arabic,مَرْجِع,,,,OK
+noun-connotatie,connotatie,arabic,مَعْنًى ضِمْنِيّ,,,,OK
+noun-methodiek,methodiek,arabic,مَنْهَجِيَّة,,,,OK
+noun-spelfout,spelfout,arabic,خَطَأٌ إِمْلَائِيّ,,,,OK
+noun-taalkunde,taalkunde,arabic,عِلْمُ اللُّغَة,,,,OK
+verb-afkijken,afkijken,arabic,غَشَّ فِي الِامْتِحَان,,,,OK
+noun-eigennaam,eigennaam,arabic,اِسْمُ عَلَم,,,,OK
+noun-geometrie,geometrie,arabic,هَنْدَسَة,عِلْمُ الْهَنْدَسَة,"Writer and second editor WEAK: هَنْدَسَة alone is also ""engineering"". Optional from the editor: عِلْمُ الْهَنْدَسَة (free; the sciences family عِلْمُ ...); his other option الْهَنْدَسَةُ الرِّيَاضِيَّة breaks rule 13. The blind Dutch writer wrote ours; pivot ""geometry"" (match). No change",style,WEAK
+noun-streektaal,streektaal,arabic,لُغَةٌ إِقْلِيمِيَّة,,,,OK
+noun-pedagoog,pedagoog,arabic,خَبِيرٌ تَرْبَوِيّ,,,,OK
+verb-spijbelen,spijbelen,arabic,هَرَبَ مِنَ الْمَدْرَسَة,,,,OK
+noun-veldwerk,veldwerk,arabic,عَمَلٌ مَيْدَانِيّ,,,,OK
+noun-conciërge,conciërge,arabic,حَارِسُ مَدْرَسَة,,,,OK
+adj-ijverig,ijverig,arabic,مُجْتَهِد,,,,OK
+noun-spreekbeurt,spreekbeurt,arabic,عَرْضٌ شَفَهِيّ,,,,OK
+verb-doorstromen,doorstromen,arabic,اِنْتَقَلَ إِلَى مَرْحَلَةٍ أَعْلَى,,,,OK
+noun-eufemisme,eufemisme,arabic,تَعْبِيرٌ مُلَطَّف,,,,OK
+noun-scriptie,scriptie,arabic,رِسَالَةُ تَخَرُّج,,,,OK
+noun-collegegeld,collegegeld,arabic,رُسُومٌ دِرَاسِيَّة,,,,OK
+adj-empirisch,empirisch,arabic,تَجْرِيبِيّ,إِمْبِرِيقِيّ,"Second editor WEAK: تَجْرِيبِيّ reads first ""experimental""; the pivot read ""experimental / empirical"" (close) and the writer named the same point. Optional from the editor only: إِمْبِرِيقِيّ (free, a loanword). No experimenteel in the list; the blind Dutch writer wrote ours. No change",style,WEAK
+noun-schrijftaal,schrijftaal,arabic,لُغَةٌ مَكْتُوبَة,,,,OK
+adj-verstaanbaar,verstaanbaar,arabic,مَسْمُوعٌ بِوُضُوح,,,,OK
+noun-vervoeging,vervoeging,arabic,تَصْرِيفُ الْأَفْعَال,,,,OK
+noun-voertaal,voertaal,arabic,لُغَةُ التَّدْرِيس,,,,OK
+noun-bijles,bijles,arabic,دَرْسٌ خُصُوصِيّ,,,,OK
+noun-zelfstudie,zelfstudie,arabic,تَعَلُّمٌ ذَاتِيّ,,,,OK
+noun-semester,semester,arabic,فَصْلٌ دِرَاسِيّ,,,,OK
