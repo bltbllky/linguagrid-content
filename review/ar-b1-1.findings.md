@@ -132,3 +132,6 @@ No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_sourc
 ## How long the owner needs
 11 lines (5 yes/no from English, 6 rule questions): about 8 minutes at the A2 pace (81 rows in about one hour). The 20-word
 native read: about 20 minutes, 30 more only after one error; it needs someone who reads Arabic.
+
+## Owner answer 2026-12-19
+Owner answer 2026-12-19 (relayed by the coordinator): "Kurallar 1-6: evet. Tier 1: hepsi evet. Tier 2: hepsi kabul." Rules 13 to 18 (pilot rules 1 to 6) are yes; rule 18 reads schilder = artist. Changed in `data/translations/ar.json`: doelstelling `هَدَفٌ مُحَدَّد`, zorgvuldig `حَرِيص`, werkvloer `مَوْقِعُ الْعَمَل` (follows en; removed from rule 18's rows), motivatie `دَافِعِيَّة`, vergaderen `اِجْتَمَعَ`. Nothing imported; `reviewed` stays false.
