@@ -10673,6 +10673,851 @@
       "word_id": "noun-oplader",
       "text": "شَاحِن",
       "reviewed": false
+    },
+    {
+      "word_id": "noun-printer",
+      "text": "طَابِعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vastlopen",
+      "text": "تَوَقَّفَ عَنِ الِاسْتِجَابَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-googelen",
+      "text": "بَحَثَ فِي غُوغِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-streamen",
+      "text": "بَثَّ عَبْرَ الْإِنْتَرْنِت",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ruilen",
+      "text": "تَبَادَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mode",
+      "text": "مُوضَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-terugbrengen",
+      "text": "أَعَادَ إِلَى الْمَتْجَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-annuleren",
+      "text": "أَلْغَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-korting",
+      "text": "تَخْفِيض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-shirt",
+      "text": "تِي شِيرْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-exclusief",
+      "text": "غَيْرُ مَشْمُولٍ فِي السِّعْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-abonnement",
+      "text": "اِشْتِرَاك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontvangst",
+      "text": "اِسْتِلَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lidmaatschap",
+      "text": "عُضْوِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-levering",
+      "text": "تَوْصِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-garantie",
+      "text": "ضَمَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-winkelier",
+      "text": "صَاحِبُ مَتْجَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ketting",
+      "text": "قِلَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aanbieding",
+      "text": "عَرْضٌ خَاصّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veiling",
+      "text": "مَزَادٌ عَلَنِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verpakking",
+      "text": "تَغْلِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mand",
+      "text": "سَلَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-knoop",
+      "text": "زِرُّ مَلَابِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-catalogus",
+      "text": "كَتَالُوج",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verzenden",
+      "text": "شَحَنَ طَرْد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeep",
+      "text": "صَابُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-levensduur",
+      "text": "عُمْرٌ اِفْتِرَاضِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reparatie",
+      "text": "إِصْلَاح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mouw",
+      "text": "كُمّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-terugsturen",
+      "text": "أَعَادَ إِرْسَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-assortiment",
+      "text": "تَشْكِيلَةُ مُنْتَجَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-tweedehands",
+      "text": "مُسْتَعْمَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sieraad",
+      "text": "حِلْيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-postzegel",
+      "text": "طَابَعُ بَرِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-voordelig",
+      "text": "اِقْتِصَادِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-boekhandel",
+      "text": "مَتْجَرُ كُتُب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afhalen",
+      "text": "اِسْتَلَمَ الطَّلَبِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onbeperkt",
+      "text": "غَيْرُ مَحْدُود",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-etiket",
+      "text": "مُلْصَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-balie",
+      "text": "مَكْتَبُ الْخِدْمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-karton",
+      "text": "كَرْتُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-luxueus",
+      "text": "فَاخِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wachtrij",
+      "text": "صَفُّ الِانْتِظَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-winkelketen",
+      "text": "سِلْسِلَةُ مَتَاجِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kapsel",
+      "text": "تَسْرِيحَةُ شَعْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-inbegrepen",
+      "text": "مَشْمُولٌ فِي السِّعْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opsturen",
+      "text": "أَرْسَلَ بِالْبَرِيد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kledingstuk",
+      "text": "قِطْعَةُ مَلَابِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-laars",
+      "text": "حِذَاءٌ طَوِيلُ السَّاق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-terugkrijgen",
+      "text": "اِسْتَعَادَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-katoen",
+      "text": "قُطْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afrekenen",
+      "text": "دَفَعَ الْحِسَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tatoeage",
+      "text": "وَشْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-peperduur",
+      "text": "بَاهِظُ الثَّمَن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brochure",
+      "text": "كُتَيِّب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bouwmarkt",
+      "text": "مَتْجَرُ مَوَادِّ الْبِنَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bezorger",
+      "text": "عَامِلُ تَوْصِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-toiletpapier",
+      "text": "وَرَقُ الْمِرْحَاض",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vrijblijvend",
+      "text": "غَيْرُ مُلْزِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opzeggen",
+      "text": "أَلْغَى الِاشْتِرَاك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-parfum",
+      "text": "عِطْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-reservering",
+      "text": "حَجْزٌ مُسْبَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afzender",
+      "text": "مُرْسِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-mengen",
+      "text": "خَلَطَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-proeven",
+      "text": "تَذَوَّقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gevuld",
+      "text": "مَحْشُوّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voeding",
+      "text": "تَغْذِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eiwit",
+      "text": "بُرُوتِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-graan",
+      "text": "حُبُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bitter",
+      "text": "مُرّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-plukken",
+      "text": "قَطَفَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zoet",
+      "text": "حُلْو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-menu",
+      "text": "قَائِمَةُ الطَّعَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-mixen",
+      "text": "خَلَطَ بِالْخَلَّاط",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mengsel",
+      "text": "خَلِيط",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-schillen",
+      "text": "قَشَّرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-pittig",
+      "text": "حِرِّيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rauw",
+      "text": "نَيِّئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-houdbaar",
+      "text": "طَوِيلُ الصَّلَاحِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-diner",
+      "text": "عَشَاءٌ رَسْمِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-saus",
+      "text": "صَلْصَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mosterd",
+      "text": "خَرْدَل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-slager",
+      "text": "جَزَّار",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zelfgemaakt",
+      "text": "مَنْزِلِيُّ الصُّنْع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deksel",
+      "text": "غِطَاءُ قِدْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-portie",
+      "text": "حِصَّةُ طَعَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vegetarisch",
+      "text": "نَبَاتِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-trakteren",
+      "text": "دَعَا عَلَى حِسَابِهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-borrel",
+      "text": "جَلْسَةُ شَرَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kruid",
+      "text": "عُشْبَةٌ عِطْرِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-rijp",
+      "text": "نَاضِج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-pannenkoek",
+      "text": "فَطِيرَةٌ رَقِيقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-airfryer",
+      "text": "قَلَّايَةٌ هَوَائِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deeg",
+      "text": "عَجِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zalm",
+      "text": "سَلْمُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-smeren",
+      "text": "دَهَنَ الْخُبْز",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kers",
+      "text": "كَرَز",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bederven",
+      "text": "فَسَدَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ruziën",
+      "text": "تَشَاجَرَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opvoeding",
+      "text": "تَرْبِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-pesten",
+      "text": "تَنَمَّرَ عَلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opgroeien",
+      "text": "نَشَأَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bevriend",
+      "text": "عَلَى صَدَاقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kleinzoon",
+      "text": "حَفِيدٌ ذَكَر",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vergeven",
+      "text": "سَامَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verwelkomen",
+      "text": "رَحَّبَ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-adopteren",
+      "text": "تَبَنَّى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bedriegen",
+      "text": "خَدَعَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gastheer",
+      "text": "مُضِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grootouder",
+      "text": "أَحَدُ الْجَدَّيْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gehuwd",
+      "text": "مُتَأَهِّل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kleuter",
+      "text": "طِفْلُ رَوْضَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tweeling",
+      "text": "تَوْأَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-plagen",
+      "text": "مَازَحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verwennen",
+      "text": "دَلَّلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-knuffelen",
+      "text": "عَانَقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-uitvaart",
+      "text": "جِنَازَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schoonzoon",
+      "text": "زَوْجُ الِابْنَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kleindochter",
+      "text": "حَفِيدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zwager",
+      "text": "أَخُو الزَّوْجِ أَوِ الزَّوْجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-flirten",
+      "text": "غَازَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-daten",
+      "text": "وَاعَدَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schoonvader",
+      "text": "وَالِدُ الزَّوْجِ أَوِ الزَّوْجَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schoonmoeder",
+      "text": "حَمَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gezinslid",
+      "text": "فَرْدٌ مِنَ الْعَائِلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-puber",
+      "text": "يَافِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jarige",
+      "text": "صَاحِبُ عِيدِ الْمِيلَاد",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-alleenstaand",
+      "text": "يَعِيشُ بِمُفْرَدِهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verloofde",
+      "text": "خَطِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vrijgezel",
+      "text": "أَعْزَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-langskomen",
+      "text": "مَرَّ عَلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-samenwonen",
+      "text": "عَاشَ مَعًا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kennismaking",
+      "text": "تَعَارُف",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitlachen",
+      "text": "سَخِرَ مِنْ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-peuter",
+      "text": "طِفْلٌ دَارِج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-discipline",
+      "text": "اِنْضِبَاط",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-zielig",
+      "text": "مُثِيرٌ لِلشَّفَقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gewoonte",
+      "text": "عَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-benieuwd",
+      "text": "مُتَشَوِّقٌ لِلْمَعْرِفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verwarring",
+      "text": "اِرْتِبَاك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-moed",
+      "text": "شَجَاعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-spontaan",
+      "text": "عَفْوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stilte",
+      "text": "صَمْت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hekel",
+      "text": "نُفُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-oprecht",
+      "text": "مُخْلِص",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-haat",
+      "text": "كَرَاهِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stoer",
+      "text": "جَرِيء",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-gemeen",
+      "text": "لَئِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-frustratie",
+      "text": "إِحْبَاط",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-romantisch",
+      "text": "رُومَانْسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bescheiden",
+      "text": "مُتَوَاضِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geliefd",
+      "text": "مَحْبُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-kwetsen",
+      "text": "جَرَحَ الْمَشَاعِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-passie",
+      "text": "شَغَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bewonderen",
+      "text": "أُعْجِبَ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stom",
+      "text": "أَحْمَق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wantrouwen",
+      "text": "اِنْعِدَامُ الثِّقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verbazing",
+      "text": "دَهْشَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-fantasie",
+      "text": "خَيَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geduld",
+      "text": "صَبْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vijandig",
+      "text": "عِدَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spijt",
+      "text": "نَدَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-enthousiasme",
+      "text": "حَمَاس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schrik",
+      "text": "فَزَعٌ مُفَاجِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-somber",
+      "text": "كَئِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-eenzaamheid",
+      "text": "وَحْدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-naïef",
+      "text": "سَاذَج",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-fanatiek",
+      "text": "شَدِيدُ الْحَمَاس",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verward",
+      "text": "مُرْتَبِك",
+      "reviewed": false
     }
   ],
   "categories": [

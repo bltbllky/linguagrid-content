@@ -1,0 +1,170 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-printer,printer,arabic,طَابِعَة,,,,OK
+verb-vastlopen,vastlopen,arabic,تَوَقَّفَ عَنِ الِاسْتِجَابَة,,"Writer WEAK (phrase; no one-word MSA verb, تَجَمَّدَ is vriezen); second editor FIT; pivot ""to stop responding"" (match)",,OK
+verb-googelen,googelen,arabic,بَحَثَ فِي غُوغِل,,Writer WEAK (spelling غُوغِل / جُوجِل); second editor FIT; the blind Dutch writer wrote the same text,,OK
+verb-streamen,streamen,arabic,بَثَّ عَبْرَ الْإِنْتَرْنِت,,,,OK
+verb-ruilen,ruilen,arabic,تَبَادَلَ,,,,OK
+noun-mode,mode,arabic,مُوضَة,,,,OK
+verb-terugbrengen,terugbrengen,arabic,أَعَادَ إِلَى الْمَتْجَر,أَرْجَعَ,"Second editor only: over-narrow (terugbrengen is ""bring back"" in general); suggests أَرْجَعَ. Ours follows en ""to take back (to a shop)"" and the shopping category; pivot ""to take back to the store"" (match); the blind Dutch أَعَادَ is the exact text of teruggeven (A2, rule 15). Optional",style,WEAK
+verb-annuleren,annuleren,arabic,أَلْغَى,,,,OK
+noun-korting,korting,arabic,تَخْفِيض,,,,OK
+noun-shirt,shirt,arabic,تِي شِيرْت,,"Writer WEAK (loanword); second editor FIT; pivot ""T-shirt"" (match)",,OK
+adj-exclusief,exclusief,arabic,غَيْرُ مَشْمُولٍ فِي السِّعْر,,"Blind Dutch mismatch: the blind writer took the other sense of exclusief (حَصْرِيّ ""exclusive""). Ours follows en excluding and tr hariç (fiyat) and pairs with inbegrepen; pivot ""not included in the price"" (match); writer and second editor FIT. Recommend keep; no data change (ADR-012: a mismatch goes to the owner)",unsure,UNSURE
+noun-abonnement,abonnement,arabic,اِشْتِرَاك,,,,OK
+noun-ontvangst,ontvangst,arabic,اِسْتِلَام,,,,OK
+noun-lidmaatschap,lidmaatschap,arabic,عُضْوِيَّة,,,,OK
+noun-levering,levering,arabic,تَوْصِيل,,,,OK
+noun-garantie,garantie,arabic,ضَمَان,,,,OK
+noun-winkelier,winkelier,arabic,صَاحِبُ مَتْجَر,,,,OK
+noun-ketting,ketting,arabic,قِلَادَة,,,,OK
+noun-aanbieding,aanbieding,arabic,عَرْضٌ خَاصّ,,,,OK
+noun-veiling,veiling,arabic,مَزَادٌ عَلَنِيّ,,,,OK
+noun-verpakking,verpakking,arabic,تَغْلِيف,,,,OK
+noun-mand,mand,arabic,سَلَّة,,,,OK
+noun-knoop,knoop,arabic,زِرُّ مَلَابِس,,,,OK
+noun-catalogus,catalogus,arabic,كَتَالُوج,,,,OK
+verb-verzenden,verzenden,arabic,شَحَنَ طَرْد,,"Second editor only: over-narrow (verzenden also covers e-mail), suggests أَرْسَلَ or شَحَنَ; the blind Dutch writer also wrote أَرْسَلَ. Blocked: أَرْسَلَ is the exact text of sturen (A1) and شَحَنَ of opladen (rule 15). The accusative remark is not taken (rule 5). Ours follows tr kargoyla göndermek; pivot ""to ship a parcel"". Kept",style,WEAK
+noun-zeep,zeep,arabic,صَابُون,,,,OK
+noun-levensduur,levensduur,arabic,عُمْرٌ اِفْتِرَاضِيّ,,,,OK
+noun-reparatie,reparatie,arabic,إِصْلَاح,,,,OK
+noun-mouw,mouw,arabic,كُمّ,,,,OK
+verb-terugsturen,terugsturen,arabic,أَعَادَ إِرْسَال,أَرْجَعَ بِالْبَرِيد,"Second editor WEAK: أَعَادَ إِرْسَال is the usual term for ""to resend"" (send again), not ""to send back""; suggests أَرْجَعَ بِالْبَرِيد or رَدَّ إِلَى الْمُرْسِل. The blind Dutch writer wrote أَرْجَعَ (the head of the editor's first text); the pivot read ""to send back"" (match). Not applied: the readers share the head word, not the text. أَرْجَعَ بِالْبَرِيد is free (no exact or vowel-only twin) and is built like opsturen أَرْسَلَ بِالْبَرِيد. Owner",unsure,UNSURE
+noun-assortiment,assortiment,arabic,تَشْكِيلَةُ مُنْتَجَات,,,,OK
+adj-tweedehands,tweedehands,arabic,مُسْتَعْمَل,,,,OK
+noun-sieraad,sieraad,arabic,حِلْيَة,,,,OK
+noun-postzegel,postzegel,arabic,طَابَعُ بَرِيد,,,,OK
+adj-voordelig,voordelig,arabic,اِقْتِصَادِيّ,,"Writer WEAK (also reads ""economic""); second editor FIT; pivot ""economical"" (= tr hesaplı); the blind Dutch writer wrote the same text",,OK
+noun-boekhandel,boekhandel,arabic,مَتْجَرُ كُتُب,,,,OK
+verb-afhalen,afhalen,arabic,اِسْتَلَمَ الطَّلَبِيَّة,,,,OK
+adj-onbeperkt,onbeperkt,arabic,غَيْرُ مَحْدُود,,,,OK
+noun-etiket,etiket,arabic,مُلْصَق,,,,OK
+noun-balie,balie,arabic,مَكْتَبُ الْخِدْمَة,,"Writer WEAK (kept apart from receptie); second editor FIT; pivot ""service desk"" (match)",,OK
+noun-karton,karton,arabic,كَرْتُون,,,,OK
+adj-luxueus,luxueus,arabic,فَاخِر,,,,OK
+noun-wachtrij,wachtrij,arabic,صَفُّ الِانْتِظَار,,,,OK
+noun-winkelketen,winkelketen,arabic,سِلْسِلَةُ مَتَاجِر,,,,OK
+noun-kapsel,kapsel,arabic,تَسْرِيحَةُ شَعْر,,,,OK
+adj-inbegrepen,inbegrepen,arabic,مَشْمُولٌ فِي السِّعْر,,,,OK
+verb-opsturen,opsturen,arabic,أَرْسَلَ بِالْبَرِيد,,,,OK
+noun-kledingstuk,kledingstuk,arabic,قِطْعَةُ مَلَابِس,,,,OK
+noun-laars,laars,arabic,حِذَاءٌ طَوِيلُ السَّاق,,,,OK
+verb-terugkrijgen,terugkrijgen,arabic,اِسْتَعَادَ,,,,OK
+noun-katoen,katoen,arabic,قُطْن,,,,OK
+verb-afrekenen,afrekenen,arabic,دَفَعَ الْحِسَاب,,,,OK
+noun-tatoeage,tatoeage,arabic,وَشْم,,,,OK
+adj-peperduur,peperduur,arabic,بَاهِظُ الثَّمَن,,,,OK
+noun-brochure,brochure,arabic,كُتَيِّب,,,,OK
+noun-bouwmarkt,bouwmarkt,arabic,مَتْجَرُ مَوَادِّ الْبِنَاء,,Writer WEAK (phrase); second editor FIT; the blind Dutch writer wrote the same text,,OK
+noun-bezorger,bezorger,arabic,عَامِلُ تَوْصِيل,,,,OK
+noun-toiletpapier,toiletpapier,arabic,وَرَقُ الْمِرْحَاض,,,,OK
+adj-vrijblijvend,vrijblijvend,arabic,غَيْرُ مُلْزِم,,,,OK
+verb-opzeggen,opzeggen,arabic,أَلْغَى الِاشْتِرَاك,,,,OK
+noun-parfum,parfum,arabic,عِطْر,,,,OK
+noun-reservering,reservering,arabic,حَجْزٌ مُسْبَق,,,,OK
+noun-afzender,afzender,arabic,مُرْسِل,,,,OK
+verb-mengen,mengen,arabic,خَلَطَ,,,,OK
+verb-proeven,proeven,arabic,تَذَوَّقَ,,,,OK
+adj-gevuld,gevuld,arabic,مَحْشُوّ,,,,OK
+noun-voeding,voeding,arabic,تَغْذِيَة,,,,OK
+noun-eiwit,eiwit,arabic,بُرُوتِين,,,,OK
+noun-graan,graan,arabic,حُبُوب,,,,OK
+adj-bitter,bitter,arabic,مُرّ,,,,OK
+verb-plukken,plukken,arabic,قَطَفَ,,,,OK
+adj-zoet,zoet,arabic,حُلْو,,,,OK
+noun-menu,menu,arabic,قَائِمَةُ الطَّعَام,,,,OK
+verb-mixen,mixen,arabic,خَلَطَ بِالْخَلَّاط,,,,OK
+noun-mengsel,mengsel,arabic,خَلِيط,,,,OK
+verb-schillen,schillen,arabic,قَشَّرَ,,,,OK
+adj-pittig,pittig,arabic,حِرِّيف,,,,OK
+adj-rauw,rauw,arabic,نَيِّئ,,,,OK
+adj-houdbaar,houdbaar,arabic,طَوِيلُ الصَّلَاحِيَة,صَالِحٌ لِلْحِفْظ,"Writer and second editor both WEAK on different points (writer: a phrase, spelling صَلَاحِيَة or صَلَاحِيَّة; editor: over-narrow, houdbaar is ""keepable""). Editor صَالِحٌ لِلْحِفْظ and blind Dutch صَالِحٌ لِلتَّخْزِين share the head but not the text. Ours follows en non-perishable and tr uzun ömürlü (gıda); pivot match. Optional",style,WEAK
+noun-diner,diner,arabic,عَشَاءٌ رَسْمِيّ,عَشَاء,"Second editor (over-narrow, any dinner) and the blind Dutch writer both wrote عَشَاء (free). Not applied: en ""dinner (formal meal)"" and tr ""akşam yemeği (davet)"" both name the formal meal, which is the Dutch sense of diner; the fix would leave the en/tr sense (rule 11). Kept",style,WEAK
+noun-saus,saus,arabic,صَلْصَة,,,,OK
+noun-mosterd,mosterd,arabic,خَرْدَل,,,,OK
+noun-slager,slager,arabic,جَزَّار,,,,OK
+adj-zelfgemaakt,zelfgemaakt,arabic,مَنْزِلِيُّ الصُّنْع,,,,OK
+noun-deksel,deksel,arabic,غِطَاءُ قِدْر,,,,OK
+noun-portie,portie,arabic,حِصَّةُ طَعَام,,,,OK
+adj-vegetarisch,vegetarisch,arabic,نَبَاتِيّ,,,,OK
+verb-trakteren,trakteren,arabic,دَعَا عَلَى حِسَابِهِ,,Writer WEAK (phrase); second editor FIT; the blind Dutch writer wrote the same text,,OK
+noun-borrel,borrel,arabic,جَلْسَةُ شَرَاب,,"Writer WEAK (phrase; شَرَاب may read as alcohol, as tr içkili buluşma); second editor FIT; pivot ""drinks gathering"" (match). Not offensive",,OK
+noun-kruid,kruid,arabic,عُشْبَةٌ عِطْرِيَّة,,,,OK
+adj-rijp,rijp,arabic,نَاضِج,,,,OK
+noun-pannenkoek,pannenkoek,arabic,فَطِيرَةٌ رَقِيقَة,كِرِيب,"Writer and second editor both WEAK (approximate, ""thin pie""). No common text: editor بَانْكِيك, writer names كِرِيب or بَان كِيك; tr krep (rule 18) points to the crêpe. Pivot ""thin pancake"" (match). Kept",style,WEAK
+noun-airfryer,airfryer,arabic,قَلَّايَةٌ هَوَائِيَّة,,,,OK
+noun-deeg,deeg,arabic,عَجِين,,,,OK
+noun-zalm,zalm,arabic,سَلْمُون,,,,OK
+verb-smeren,smeren,arabic,دَهَنَ الْخُبْز,,"Writer WEAK (rule 14 against vet دُهْن); second editor FIT; pivot ""to spread on bread"" (= tr ekmeğe sürmek)",,OK
+noun-kers,kers,arabic,كَرَز,,,,OK
+verb-bederven,bederven,arabic,فَسَدَ,,,,OK
+verb-ruziën,ruziën,arabic,تَشَاجَرَ,,,,OK
+noun-opvoeding,opvoeding,arabic,تَرْبِيَة,,,,OK
+verb-pesten,pesten,arabic,تَنَمَّرَ عَلَى,,,,OK
+verb-opgroeien,opgroeien,arabic,نَشَأَ,,,,OK
+adj-bevriend,bevriend,arabic,عَلَى صَدَاقَة,,"Writer WEAK (prepositional phrase); second editor FIT; pivot ""friendly with"" (match)",,OK
+noun-kleinzoon,kleinzoon,arabic,حَفِيدٌ ذَكَر,,,,OK
+verb-vergeven,vergeven,arabic,سَامَحَ,,,,OK
+verb-verwelkomen,verwelkomen,arabic,رَحَّبَ بِ,,,,OK
+verb-adopteren,adopteren,arabic,تَبَنَّى,,,,OK
+verb-bedriegen,bedriegen,arabic,خَدَعَ,,,,OK
+noun-gastheer,gastheer,arabic,مُضِيف,,,,OK
+noun-grootouder,grootouder,arabic,أَحَدُ الْجَدَّيْن,,,,OK
+adj-gehuwd,gehuwd,arabic,مُتَأَهِّل,,"Writer and second editor both WEAK: مُتَأَهِّل is the formal or regional word and in MSA often reads ""qualified"" (sport). Editor and blind Dutch both wrote مُتَزَوِّج: the exact text of getrouwd (A2), blocked by rule 15. Pivot ""married"" (match). Kept",style,WEAK
+noun-kleuter,kleuter,arabic,طِفْلُ رَوْضَة,,,,OK
+noun-tweeling,tweeling,arabic,تَوْأَم,,,,OK
+verb-plagen,plagen,arabic,مَازَحَ,أَغَاظَ,"Writer and second editor both WEAK (مَازَحَ is ""to joke with""); editor suggests أَغَاظَ (""to vex""), which the writer also names; blind Dutch أَزْعَجَ is the exact text of storen. Not applied: tr takılmak (şakayla) names the playful sense (rule 18), and the pivot read ""to tease"" (match). Optional",style,WEAK
+verb-verwennen,verwennen,arabic,دَلَّلَ,,,,OK
+verb-knuffelen,knuffelen,arabic,عَانَقَ,,,,OK
+noun-uitvaart,uitvaart,arabic,جِنَازَة,,,,OK
+noun-schoonzoon,schoonzoon,arabic,زَوْجُ الِابْنَة,,,,OK
+noun-kleindochter,kleindochter,arabic,حَفِيدَة,,,,OK
+noun-zwager,zwager,arabic,أَخُو الزَّوْجِ أَوِ الزَّوْجَة,صِهْر,"Writer and second editor both WEAK on one defect: ours (""brother of the husband or wife"") leaves out the sister's husband (tr enişte). No common text: editor صِهْر (free), blind Dutch نَسِيب, writer none. Pivot ""brother-in-law"" (match). Kept",style,WEAK
+verb-flirten,flirten,arabic,غَازَلَ,,,,OK
+verb-daten,daten,arabic,وَاعَدَ,,Writer WEAK (approximate); second editor FIT; the blind Dutch writer wrote the same text,,OK
+noun-schoonvader,schoonvader,arabic,وَالِدُ الزَّوْجِ أَوِ الزَّوْجَة,,"Writer WEAK (long phrase; not parallel to schoonmoeder); second editor FIT; pivot ""father-in-law"" (match)",,OK
+noun-schoonmoeder,schoonmoeder,arabic,حَمَاة,,,,OK
+noun-gezinslid,gezinslid,arabic,فَرْدٌ مِنَ الْعَائِلَة,,,,OK
+noun-puber,puber,arabic,يَافِع,,"Writer and second editor both WEAK (يَافِع is literary). Editor and blind Dutch both wrote مُرَاهِق: the exact text of tiener (A2), blocked by rule 15. Pivot ""adolescent"" (= en). Kept",style,WEAK
+noun-jarige,jarige,arabic,صَاحِبُ عِيدِ الْمِيلَاد,,,,OK
+adj-alleenstaand,alleenstaand,arabic,يَعِيشُ بِمُفْرَدِهِ,غَيْرُ مُرْتَبِط,"Writer and second editor both WEAK on one defect: a verb phrase for an adjective. No common text: editor بِلَا شَرِيك or غَيْرُ مُرْتَبِط (""without a partner""); blind Dutch أَعْزَب is the exact text of vrijgezel. Ours follows en ""single (living alone)"" and tr yalnız yaşayan; pivot ""living alone"" (match). Kept",style,WEAK
+noun-verloofde,verloofde,arabic,خَطِيب,,,,OK
+noun-vrijgezel,vrijgezel,arabic,أَعْزَب,,,,OK
+verb-langskomen,langskomen,arabic,مَرَّ عَلَى,,,,OK
+verb-samenwonen,samenwonen,arabic,عَاشَ مَعًا,,,,OK
+noun-kennismaking,kennismaking,arabic,تَعَارُف,,,,OK
+verb-uitlachen,uitlachen,arabic,سَخِرَ مِنْ,,,,OK
+noun-peuter,peuter,arabic,طِفْلٌ دَارِج,,"Writer WEAK (dictionary term); second editor FIT; pivot ""toddler"" (match)",,OK
+noun-discipline,discipline,arabic,اِنْضِبَاط,,,,OK
+adj-zielig,zielig,arabic,مُثِيرٌ لِلشَّفَقَة,,,,OK
+noun-gewoonte,gewoonte,arabic,عَادَة,,,,OK
+adj-benieuwd,benieuwd,arabic,مُتَشَوِّقٌ لِلْمَعْرِفَة,,"Writer WEAK (phrase; nieuwsgierig holds فُضُولِيّ); second editor FIT; pivot ""eager to know"" (match)",,OK
+noun-verwarring,verwarring,arabic,اِرْتِبَاك,,,,OK
+noun-moed,moed,arabic,شَجَاعَة,,,,OK
+adj-spontaan,spontaan,arabic,عَفْوِيّ,,,,OK
+noun-stilte,stilte,arabic,صَمْت,,,,OK
+noun-hekel,hekel,arabic,نُفُور,,,,OK
+adj-oprecht,oprecht,arabic,مُخْلِص,,"Second editor only: مُخْلِص often reads ""loyal""; suggests صَادِق, the exact text of eerlijk (A2, rule 15). The blind Dutch writer wrote مُخْلِص itself and the pivot read ""sincere"" (match). Kept",style,WEAK
+noun-haat,haat,arabic,كَرَاهِيَة,,,,OK
+adj-stoer,stoer,arabic,جَرِيء,قَوِيُّ الْمَظْهَر,"Writer and second editor both WEAK on one defect: جَرِيء reads ""bold, daring"" (durf), while en is tough and tr havalı (cool); pivot ""bold"" (close), blind Dutch قَوِيّ (close; the exact text of sterk, A1). The editor's قَوِيُّ الْمَظْهَر (""tough-looking"") is free and shares the blind writer's head. Not applied: no common text. Owner",unsure,UNSURE
+adj-gemeen,gemeen,arabic,لَئِيم,,,,OK
+noun-frustratie,frustratie,arabic,إِحْبَاط,,,,OK
+adj-romantisch,romantisch,arabic,رُومَانْسِيّ,,,,OK
+adj-bescheiden,bescheiden,arabic,مُتَوَاضِع,,,,OK
+adj-geliefd,geliefd,arabic,مَحْبُوب,,,,OK
+verb-kwetsen,kwetsen,arabic,جَرَحَ الْمَشَاعِر,,,,OK
+noun-passie,passie,arabic,شَغَف,,,,OK
+verb-bewonderen,bewonderen,arabic,أُعْجِبَ بِ,,,,OK
+adj-stom,stom,arabic,أَحْمَق,,"Writer WEAK (rule 15 against dom and belachelijk); second editor FIT; pivot ""stupid"" (match)",,OK
+noun-wantrouwen,wantrouwen,arabic,اِنْعِدَامُ الثِّقَة,,,,OK
+noun-verbazing,verbazing,arabic,دَهْشَة,,,,OK
+noun-fantasie,fantasie,arabic,خَيَال,,,,OK
+noun-geduld,geduld,arabic,صَبْر,,,,OK
+adj-vijandig,vijandig,arabic,عِدَائِيّ,,,,OK
+noun-spijt,spijt,arabic,نَدَم,,,,OK
+noun-enthousiasme,enthousiasme,arabic,حَمَاس,,,,OK
+noun-schrik,schrik,arabic,فَزَعٌ مُفَاجِئ,,,,OK
+adj-somber,somber,arabic,كَئِيب,,,,OK
+noun-eenzaamheid,eenzaamheid,arabic,وَحْدَة,شُعُورٌ بِالْوَحْدَة,"Second editor only: وَحْدَة also reads ""unit, unity""; suggests شُعُورٌ بِالْوَحْدَة (free). The blind Dutch writer wrote وَحْدَة itself and the pivot read ""loneliness"" (match). Optional",style,WEAK
+adj-naïef,naïef,arabic,سَاذَج,,,,OK
+adj-fanatiek,fanatiek,arabic,شَدِيدُ الْحَمَاس,,"Writer WEAK (sense follows tr hevesli, tutkulu, settled rule 18); second editor FIT; pivot ""very enthusiastic"" = tr",,OK
+adj-verward,verward,arabic,مُرْتَبِك,,,,OK
