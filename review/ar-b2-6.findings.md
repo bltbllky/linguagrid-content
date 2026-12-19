@@ -201,3 +201,128 @@ row (PR #223) and the batch 12 owner rows of group G5 (3 + 3 so far) added to `r
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`), with the file prefix `ar-b2-6`; scratch folders `/tmp/ar-b2-6/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. The three agents were told to write their output once, complete; every output was validated only after its agent had handed back. The blind Dutch agent was told to leave `article_guess` empty for verbs and adjectives (48 empty, 77 de, 32 het). `validate-blind-pass`: blind pivot valid (157 rows); blind Dutch valid (157 rows); fit check valid (157 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 148 FIT, 9 WEAK (deelwoord, inzending, poppodium, bijgeloof, omheining, dakkapel, kraakpand, knus, gladheid), 0 WRONG; only the 9 WEAK rows have a note. The fit reader saw no other file, so its suggested texts (for example سِيَاج for omheining) must be checked against ar.json in the compare step. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 13 = ar B2 batch 6, 2026-12-19)
+
+**Inputs** (committed in b257274 before any comparison; validated by the PM step, see above): `review/ar-b2-6-blind-pivot-out.csv`
+(sonnet), `review/ar-b2-6-blind-nl-out.csv` (sonnet, with `article_guess`; empty for the 48 verbs and adjectives),
+`review/ar-b2-6-fit-out.csv` (second editor, strongest model, writer marks blanked: 148 FIT, 9 WEAK, 0 WRONG), writer marks
+`review/ar-b2-6-writer-fit.csv` (132 FIT, 25 WEAK). Compare editor: a new agent that wrote neither the batch nor the fit check.
+**Outputs:** result sheet `review/ar-b2-6-result.csv`, `review/ar-b2-6.findings.csv` (one row per word, `verdict` OK / WEAK / WRONG /
+UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet `review/ar-b2-6-owner.csv`, spot check
+`review/ar-b2-6-spot-check.csv`. `precheck` in the result sheet is the second editor's fit mark.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+**Collision check:** every suggested text and every blind Dutch text was compared with all 3,502 `ar` rows and 68 titles (exact,
+vowel-only, and the stricter key that also folds hamza forms, `ى`/`ي` and `ة`/`ه`) by a scratch script outside the repository. Later words
+were searched in the word list (lemma and en) before any sense call: no dakraam, evacuatie, concertzaal, voltooid deelwoord or
+participium, and no later B2 word for cosy, pop, venue, junction, fence, squat or superstition.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 156 match, 1 close, 0 mismatch. Close: knooppunt ("transport hub";
+  en interchange (junction), tr otoyol kavşağı). A reading that equals tr counts as match: afleren and gladheid (rule 18 rows),
+  ontruiming ("evacuation"; tr tahliye also names eviction), omleiding, vluchtstrook, stalling, omhelzen ("to hug" = kucaklamak).
+  knus: the pivot read the old text ("small and cosy").
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 86 match, 71 close, 0 mismatch. Match includes a missing hamzat
+  al-wasl vowel (6), a spelling variant (tolken `شَفَوِيًّا`), a definite form (nachtleven, loopafstand, middenberm, and vraagprijs, whose
+  indefinite stays under rule 13) and `لِ` for the idafa (stalling). Close: **18 rows where the blind text is held by another row**: exact
+  text of afwennen (afleren), stage (practicum), weer (ritueel), creativiteit (creatie), beroemd (befaamd), hek (omheining), beoordeling
+  (taxatie), apart (vrijstaand), elektrisch (elektricien), verzekering (borgsom), annulering (afgelasting), vertraging (oponthoud),
+  schattig (geestig), knuffelen (omhelzen); a vowel-only twin of wonen (bewoning `سَكَن`), lekken (lekkage `تَسَرُّب`), dijk (versperren
+  `سَدَّ`), drukte (opstopping `اِزْدِحَام`). 1 other kind of the same word (deelwoord: the active participle `اسْمُ الْفَاعِل`); 1 the
+  applied text (knus, without the conjunction); 1 that carries pop (poppodium); 50 synonyms, bare heads or near phrases.
+- **Article check** (109 nouns, 109 guesses: 77 de, 32 het): every stored article was looked up in the Woordenlijst (Taalunie,
+  `woordenlijst.org`, one query per word): all 109 are accepted there, and **all 109 guesses equal the stored article: 0
+  disagreements**, so no article owner row. **Two accepted articles** in the Woordenlijst: plot (m/o for the story sense
+  "verwikkeling"; stored de = guess). krot has two lemmas there (m/v "mud", o "hovel"); the hovel sense is het only, stored het. No
+  other noun of the batch has two articles there.
+- **Close/close rows (1):** knooppunt, with a finding (owner row, below). No close/close row was decided as OK here.
+- **Verdicts (findings sheet):** 149 OK, 5 WEAK (deelwoord, inzending, dakkapel, kraakpand, bijgeloof), 0 WRONG, 3 UNSURE (knus,
+  poppodium, knooppunt). Result sheet: 154 `OK`, 3 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b2-6-result.csv --findings
+  review/ar-b2-6.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**, 3 held
+  (class: poppodium, knus, knooppunt). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json` (1 row, `reviewed` left `false`)
+| id | was | now | the two readers |
+|---|---|---|---|
+| adj-knus | صَغِيرٌ وَدَافِئ | دَافِئٌ وَمُرِيح | second editor (WEAK: "small" is not in knus; suggests دَافِئٌ وَمُرِيح) and the blind Dutch writer (wrote دَافِئٌ مُرِيح, the same two words without the conjunction); the writer marked ours WEAK too |
+
+The text: no other ar row or title shares its letters under any key (warm `دَافِئ` and comfortabel `مُرِيح` are single-word rows,
+gezellig is `حَمِيمِيّ`, gezelligheid `أُلْفَة`); NFC, fully vowelled, case tanwin on the non-final word (rule 4), pause form on the last
+(rule 2); adjective, category unchanged. en snug and tr şirin ve sıcak ("lovely and warm") do not name "small", so rule 18 does not hold
+the old text. `npm run validate` after the change: same 5 vowel-only warnings. It stays an owner row ("accept the fix"): the pivot read
+the old text, as afraden in batch 6.
+
+Considered and **not applied** although two readers agree:
+- **omheining** `سُور` (second editor and blind Dutch both name `سِيَاج`): exact text of noun-hek (A2); uniqueness. Pivot "fence" (= en). OK.
+- **gladheid** `جَلِيدٌ عَلَى الطُّرُق` (second editor WEAK, over-narrow; the blind Dutch writer wrote `انْزِلَاقِيَّةُ الطَّرِيق`, "slipperiness"):
+  the two texts differ, tr buzlanma (yol) and uk ожеледиця name ice (rule 18, as opdoen in batch 12), and glad (B1) holds `زَلِق`. OK.
+- **poppodium** `قَاعَةُ مُوسِيقَى` (second editor `قَاعَةُ حَفَلَاتِ الْبُوب`, blind Dutch `مَسْرَحُ حَفَلَاتِ الْبُوب`): one second term, two head words,
+  so no shared text (as opvang in B1 batch 3). tr konser salonu (pop) names pop (rule 18). Owner row, recommended change to the editor's
+  text (free under every key; popmuziek is `مُوسِيقَى الْبُوب`, zaal bare `قَاعَة`).
+- **deelwoord** `اِسْمُ مَفْعُول` (writer and second editor agree: past participle only): the editor names `صِيغَةُ الْفَاعِلِ أَوِ الْمَفْعُول`,
+  the blind writer the other participle `اسْمُ الْفَاعِل`; no shared text, and the pivot read "participle" (= en), as nakijken in B1 batch 3.
+  WEAK, optional `اِسْمُ الْفَاعِلِ أَوِ الْمَفْعُول` (the dictionary gloss, free).
+- **dakkapel**, **kraakpand**, **inzending** (writer and second editor WEAK each): no second reader names the editor's text (the blind
+  writer wrote a roof window, ours exactly, and bare `مُشَارَكَة`), and the pivot read each as en ("dormer window", "squatted building",
+  "entry (submitted work)"). WEAK, optional.
+- **knooppunt** (pivot and blind Dutch agree that ours reads as a hub, not a road junction): no shared text (blind `مُلْتَقًى`). Owner row,
+  recommended keep.
+
+## The second editor's claims, checked
+The fit reader saw no other file; its notes were checked against `ar.json`, the word list and the anchors:
+- Suggested texts free under every key: `صِيغَةُ الْفَاعِلِ أَوِ الْمَفْعُول`, `عَمَلٌ مُقَدَّمٌ لِلْمُسَابَقَة`, `مُشَارَكَةٌ مُقَدَّمَة`, `قَاعَةُ حَفَلَاتِ
+  الْبُوب`, `اِعْتِقَادٌ خُرَافِيّ`, `تَطَيُّر`, `نَافِذَةٌ بَارِزَةٌ مِنَ السَّقْف`, `مَبْنًى يَسْكُنُهُ وَاضِعُو الْيَد`, `دَافِئٌ وَمُرِيح` (applied),
+  `اِنْزِلَاقُ الطُّرُق`, `طُرُقٌ زَلِقَة`. **Blocked:** `سِيَاج` (omheining) is the exact text of noun-hek.
+- omheining "سُور is mainly a wall": the pivot read "fence"; tr çevre çiti and en fence (enclosure) name an enclosure, which `سُور` is. OK.
+- gladheid "over-narrow": the narrow sense is the one tr and uk name (rule 18); `طُرُقٌ زَلِقَة` would also echo glad `زَلِق`. OK.
+- bijgeloof "close to mythe": `خُرَافَة` and `أُسْطُورَة` are different words; the pivot read "superstition" and the blind writer wrote ours. WEAK,
+  optional.
+- kraakpand "military occupation": true of `مُحْتَلّ` (the writer said the same, check 6); the editor's text is a relative clause in legal
+  wording, and the other two readers read or wrote ours. WEAK, optional.
+- deelwoord "or keep if the level means only the past participle": en and tr are generic; no later word needs the other participle. WEAK.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 128, both WEAK 5 (deelwoord, inzending, dakkapel, kraakpand, knus), writer only 20, second editor only 4.
+- Both WEAK (5): knus fixed (UNSURE, owner "accept the fix"); the other 4 WEAK (above).
+- Second editor only (4): poppodium UNSURE (owner), bijgeloof WEAK, omheining and gladheid OK (above).
+- Writer only (20): knooppunt UNSURE (owner row, close/close). The other 19 OK (brugklas, ritueel, anekdote, filmhuis, kassucces,
+  bebouwing, lekkage, bouwkundig, ongedierte, sfeervol, stadswijk, vrijstaand, verloedering, erfpacht, volkstuin, woonerf, forens,
+  tegenligger, snorfiets): the second editor marked them FIT and the pivot read each as en or tr; where the blind writer wrote another
+  text it is held by another row (ritueel, lekkage, vrijstaand) or no second reader names it.
+- Writer's least-sure FIT rows: regie, ligging, leegstaand, startbaan, middenberm, avontuurlijk, theatraal, afleren, practicum,
+  corporatie, vraagprijs, folklore, cliché, geestig and omhelzen were read as en or tr by the pivot; ontruiming read "evacuation" (= tr
+  tahliye; evacueren holds the verb `أَخْلَى`, not a twin, and the blind writer wrote `إِخْلَاء` too). OK.
+- Confusables (check 5): knus `دَافِئٌ وَمُرِيح` next to warm `دَافِئ`, comfortabel `مُرِيح` and gezellig `حَمِيمِيّ` (different levels; no twin);
+  the rest as listed in the writer step. None is a twin under any key.
+- Sensitive words (check 6): kraakpand (`مُحْتَلّ`, WEAK above); ongedierte, krot, verloedering, spiritueel, bijgeloof, ritueel neutral.
+
+## Owner rows (`review/ar-b2-6-owner.csv`, 3 lines; tier in the question)
+- **Tier 1, must read (1):** poppodium (suggested, not applied: "music hall" -> "pop concert hall").
+- **Tier 2, accept unless he objects (2):** knus (applied fix "warm and comfortable"), knooppunt (keep "transport hub").
+- **Tier 3, skip:** not listed: the 5 WEAK rows (optional suggestions in the findings sheet) and the rule rows of the writer step.
+- No priority guide here: it is written once per owner-sheet group (G5 = batches 11 to 13) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b2-6-result.csv`: pool 154 (`OK` rows), 0 released,
+  the tally does not force 50. Seed form copied from batch 12 (the date; batch 13 runs on 2026-12-19, so the same seed).
+- **Sheet** `review/ar-b2-6-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind Dutch
+  Arabic; DeepL not read. Initial 20: pendelen, stadsrand, corporatie, verval, bebouwing, bouwput, bewoning, wegennet, weggebruiker,
+  befaamd, noodlanding, nachtleven, ontruiming, pittoresk, ceremonieel, verkeersader, leefbaar, nominatie, talentvol, tijdverdrijf.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches (B2)
+- Free and named here (exact, vowel-only and strict key): `قَاعَةُ حَفَلَاتِ الْبُوب`, `اِسْمُ الْفَاعِلِ أَوِ الْمَفْعُول`, `مُشَارَكَةٌ مُقَدَّمَة`,
+  `نَافِذَةٌ بَارِزَةٌ مِنَ السَّقْف`, `اِعْتِقَادٌ خُرَافِيّ`, `تَطَيُّر`, `عُقْدَةُ طُرُق`, `مُلْتَقًى`, `تَوْرِيَة`, `نَادِرَة`, `تَعْبِيرِيّ`, `رَمْزِيّ`,
+  `زُخْرُفِيّ`, `مُكْتَظّ`, bare `حَوَّلَ`, `إِخْلَاءُ الْمَسْكَن`.
+- Taken or blocked (checked here): `دَافِئٌ وَمُرِيح` (knus), `سِيَاج` (hek), `أَقْلَعَ عَنْ عَادَة` (afwennen), `تَدْرِيبٌ عَمَلِيّ` (stage), `إِبْدَاع`
+  (creativiteit), `مَشْهُور` (beroemd), `تَقْيِيم` (beoordeling), `تَأْخِير` (vertraging), `اِزْدِحَام` (drukte), `زَلِق` (glad).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; in `ar.json` only the knus text changed;
+`manifest.json`, `release/**`, `scripts/**`, `data/words*.json`, `data/annotations.json` and the other translation files untouched; `ar`
+stays excluded.
+
+## How long the owner needs
+3 lines (1 to read, 2 to accept): about 3 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it needs
+someone who reads Arabic.
