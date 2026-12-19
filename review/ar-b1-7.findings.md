@@ -127,3 +127,97 @@ No import, no `reviewed` or `review_source` change, no earlier `ar` row changed;
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`); scratch folders `/tmp/ar-b1-7/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. `validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows); fit check valid (169 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 153 FIT, 16 WEAK (puzzel, fris, strikt, privé, intens, gaaf, heftig, krap, alledaags, splitsen, neerleggen, uitvallen, omkeren, omvallen, inpakken, losmaken), 0 WRONG; only the 16 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 7, 2026-12-19)
+
+**Inputs** (committed in 1ccfb9a before any comparison; validated by the PM step, see above): `review/ar-b1-7-blind-pivot-out.csv`
+(sonnet), `review/ar-b1-7-blind-nl-out.csv` (sonnet, with `article_guess`; empty for verbs and adjectives), `review/ar-b1-7-fit-out.csv`
+(second editor, strongest model, writer marks blanked: 153 FIT, 16 WEAK, 0 WRONG), writer marks `review/ar-b1-7-writer-fit.csv` (148 FIT,
+21 WEAK). Compare editor: a new agent that wrote neither the batch nor the fit check.
+**Outputs:** result sheet `review/ar-b1-7-result.csv`, `review/ar-b1-7.findings.csv` (one row per word, `verdict` OK / WEAK /
+WRONG / UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet `review/ar-b1-7-owner.csv`, spot check
+`review/ar-b1-7-spot-check.csv`.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+**Collision check:** every blind text and every suggested text was compared with all `ar` rows (exact, vowel-only, and the writer's
+stricter key that also folds hamza forms, `ى`/`ي` and `ة`/`ه`) by a scratch script outside the repository.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 163 match, 6 close, 0 mismatch. Close: bereikbaar ("easy to
+  reach"), fris ("refreshing"), alledaags ("ordinary"), splitsen ("to split in two"), uitzoeken ("to look into a matter"), bijhouden
+  ("to keep up with", = tr güncel tutmak, not en keep track of). A reading that equals tr counts as match (matig "mediocre" = vasat,
+  omkeren "to turn upside down" = ters çevirmek, uitpakken "to unwrap" = paketi açmak, inpakken "to wrap" = paketlemek, volhouden
+  "to hold out" = dayanmak; rule 18 rows).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 96 match, 70 close, 3 mismatch. Match includes case endings, a
+  missing article inside a set phrase (atletiek, pretpark), a spelling variant (afgelegen) and a missing governed preposition
+  (profiteren, riskeren, leunen, uitdelen; bare uitdelen `وَزَّعَ` is the text of verdelen). Close: 36 rows where the blind text is
+  taken by another row (exact text of mislukken, doorgaan, houden, klikken, trappen, zoeken, zetten, schreeuwen, vallen, openen,
+  ontsnappen, geven, testen; vowel-only twins of theater, evalueren, streng, keurig, zwak, gaaf, geweldig, flexibel, gewelddadig,
+  smal, elegant, ongeldig, gemiddeld, dagelijks, koud, leuk, afdeling, kiezen, nul, keel, hangen, kaak; strict-key twin of beginnen),
+  three verb phrases the writer avoided for an adjective (bereikbaar, ongelooflijk, voorspelbaar), verwarren (the "bewilder" reading
+  `أَرْبَكَ` of en to confuse; ours is the "mix up" reading of tr, rule 18), the rest bare heads of our qualified text or synonyms.
+  Mismatch: glad (the blind writer took "smooth" `أَمْلَس`), uitvallen (took "to break down" `تَعَطَّلَ`), omkeren (took "to turn
+  around" `اِسْتَدَارَ`, the vowel-only twin of omdraaien).
+- **Article check** (14 nouns): 0 disagreements.
+- **Close/close rows** (4): bereikbaar, uitzoeken kept (OK); alledaags, splitsen kept (WEAK, a settled rule blocks the readers'
+  text).
+- **Verdicts (findings sheet):** 152 OK, 14 WEAK (puzzel, fris, strikt, privé, intens, gaaf, heftig, krap, alledaags, splitsen,
+  neerleggen, omvallen, inpakken, losmaken), 0 WRONG, 3 UNSURE (glad, uitvallen, omkeren). Result sheet: 166 `OK`, 3 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b1-7-result.csv --findings
+  review/ar-b1-7.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**,
+  3 held (class: glad, uitvallen, omkeren). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json`
+**None.** Every row where two independent readers (second editor, blind Dutch writer) name the same text hits a settled rule:
+- strikt `صَارِم`: exact text of streng (A2), rules 10 and 15.
+- gaaf `رَائِع`: exact text of geweldig (A2), rules 10 and 15.
+- heftig `عَنِيف`: exact text of gewelddadig, rule 10.
+- krap `ضَيِّق`: exact text of smal, rule 15.
+- splitsen `قَسَّمَ`: vowel-only twin of afdeling `قِسْم`, rule 14. Optional from the compare editor only: `قَسَّمَ إِلَى أَجْزَاء` (free).
+- losmaken `فَكَّ`: vowel-only twin of kaak `فَكّ`, rule 14; ours equals en "to undo (a knot)" and tr "(düğümü) çözmek".
+- uitvallen: the second editor and the blind Dutch writer agree on one defect (the failure sense is missing) but name three texts
+  (`تَوَقَّفَ عَنِ الْعَمَل`, `اِنْقَطَعَ`, `تَعَطَّلَ`, all free), and the change leaves en "to be cancelled (lesson, train)": a sense
+  decision, so an owner row, not a silent change.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 140, both WEAK 8, writer only 13, second editor only 8.
+- Both WEAK (8): uitvallen and omkeren to the owner (each also a blind Dutch mismatch); strikt, gaaf, intens, alledaags, fris,
+  inpakken kept as WEAK (a settled rule blocks the readers' text, or the blind writer wrote our text, or ours follows tr under rule 18).
+- Second editor only (8): puzzel, privé, heftig, krap, splitsen, neerleggen, omvallen, losmaken kept as WEAK (one reader, a settled
+  rule, or ours follows en and tr). Optional free texts in the findings sheet: puzzel `لُعْبَةُ أَلْغَاز`, omvallen `سَقَطَ أَرْضًا`.
+- Writer only (13): all OK (fictie, bereikbaar, matig, schattig, tegenhouden, terechtkomen, bijhouden, uitzien, uitpakken, stinken,
+  scheren, vastzitten, uitproberen); the second editor and the pivot read them as meant.
+- Blind Dutch mismatch with both editors FIT (1): glad, owner row, recommended keep.
+- Confusable note (item 5): gaaf `مُذْهِل` and verrassend `مُدْهِش` differ by one dot (ذ/د), both in b1-describing next to spectaculair
+  `مُبْهِر`; not a twin under any key, recorded on the gaaf row only.
+- Sensitive words: kaal `أَصْلَع`, stinken `نَتُنَ`, verraden `خَانَ` are neutral glosses of neutral words; no owner row.
+- realistisch `وَاقِعِيّ` stays linked to the batch 6 tier 1 row nuchter (no answer yet); no new owner row.
+
+## Owner rows (`review/ar-b1-7-owner.csv`, 3 lines; tier in the question)
+- **Tier 1, must read (1):** uitvallen (recommended keep "to be cancelled"; or "to break down").
+- **Tier 2, accept unless he objects (2):** glad (keep "slippery"), omkeren (keep "to turn upside down").
+- **Tier 3, skip:** not listed: the 14 WEAK rows (optional suggestions in the findings sheet) and the rule rows listed under "Rows on
+  rules 13 to 18 and rule 10"; settled rules answer them.
+- No priority guide here: it is written once per owner-sheet group (G3 = batches 6 and 7) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b1-7-result.csv`: pool 166 (`OK` rows),
+  0 released, the tally does not force 50.
+- **Sheet** `review/ar-b1-7-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind
+  Dutch Arabic; DeepL not read. Initial 20: levendig, buitengewoon, begrijpelijk, schouwburg, fotografie, ouderwets, soepel,
+  waardevol, vochtig, nuttig, tillen, realistisch, uitproberen, afgelegen, fictie, uitkijken, krap, applaus, scheuren, identiek.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches (B2)
+- Free and named here: `لُعْبَةُ أَلْغَاز`, `سَقَطَ أَرْضًا`, `قَسَّمَ إِلَى أَجْزَاء`, `مُعْتَاد`, `نَقِيّ`, `تَعَطَّلَ`, `اِنْقَطَعَ`,
+  `تَوَقَّفَ عَنِ الْعَمَل`, `عَكَسَ`, `حَزَمَ`, `أَمْلَس`, `أَرْبَكَ`, `مُنَاسِب`, `تَحَقَّقَ` (exact and vowel-only; `تَعَطَّلَ` is taken
+  only if the owner moves uitvallen to it).
+- Taken (checked here): `شَخْصِيّ` (persoonlijk), `حَلَّ` (oplossen), `فَصْل` (seizoen, so plain `فَصَلَ` is blocked), `شَدِيد` (ernstig),
+  `طَازَج` (vers).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; `ar.json` unchanged in this step;
+`manifest.json`, `release/**`, `scripts/**` and the other translation files untouched; `ar` stays excluded.
+
+## How long the owner needs
+3 lines (1 to read, 2 to accept): about 2 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it
+needs someone who reads Arabic.
