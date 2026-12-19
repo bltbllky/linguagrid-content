@@ -147,3 +147,6 @@ bidirectional controls. `validate-blind-pass` on the writer sheet against `fit-i
 ## Not done here
 No import, no `reviewed` or `review_source` change, no earlier `ar` row or title changed; `manifest.json`, `release/**`,
 `scripts/**`, `data/words*.json` and the other translation files untouched; `ar` stays excluded.
+
+## Agent instructions used and validation of the three outputs (PM)
+Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`), with the file prefix `ar-b2-1`; scratch folders `/tmp/ar-b2-1/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. The three readers saw the 157 words only, not the 16 category titles (the slice tool writes words only; the titles are checked in the compare step). `validate-blind-pass`: blind pivot valid (157 rows); blind Dutch valid (157 rows); fit check valid (157 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 141 FIT, 16 WEAK (arbeid, beloning, imago, beheerder, evaluatie, aansturing, innoveren, daadkrachtig, coaching, doelgericht, ambachtelijk, voortvarend, consulent, uitkeren, teruggave, aanprijzen), 0 WRONG; only the 16 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
