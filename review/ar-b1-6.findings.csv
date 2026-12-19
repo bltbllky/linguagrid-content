@@ -1,0 +1,170 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-mentaliteit,mentaliteit,arabic,عَقْلِيَّة,,,,OK
+adj-optimistisch,optimistisch,arabic,مُتَفَائِل,,,,OK
+adj-dapper,dapper,arabic,شُجَاع,,,,OK
+noun-medelijden,medelijden,arabic,شَفَقَة,,,,OK
+adj-ontevreden,ontevreden,arabic,غَيْرُ رَاضٍ,,,,OK
+noun-woede,woede,arabic,غَضَب,,,,OK
+adj-alert,alert,arabic,يَقِظ,,,,OK
+adj-gerust,gerust,arabic,مُطْمَئِنّ,,,,OK
+noun-traan,traan,arabic,دَمْعَة,,,,OK
+adj-braaf,braaf,arabic,مُطِيع,,,,OK
+adj-arrogant,arrogant,arabic,مُتَكَبِّر,,,,OK
+adj-wanhopig,wanhopig,arabic,يَائِس,,,,OK
+noun-nachtmerrie,nachtmerrie,arabic,كَابُوس,,,,OK
+noun-ergernis,ergernis,arabic,اِنْزِعَاج,,,,OK
+noun-leugenaar,leugenaar,arabic,كَذَّاب,,,,OK
+verb-troosten,troosten,arabic,وَاسَى,,,,OK
+adj-wreed,wreed,arabic,قَاسِي الْقَلْب,,,,OK
+noun-schaamte,schaamte,arabic,خَجَل,,,,OK
+adj-sympathiek,sympathiek,arabic,لَطِيفُ الْمَعْشَر,,,,OK
+adj-loyaal,loyaal,arabic,وَفِيّ,,,,OK
+adj-onhandig,onhandig,arabic,أَخْرَق,,"Writer WEAK (أَخْرَق is the usual word for clumsy but can also read ""foolish, inept""; tr beceriksiz (inept) covers both); second editor FIT; pivot ""clumsy"" (match)",,OK
+adj-asociaal,asociaal,arabic,غَيْرُ مُرَاعٍ لِلْآخَرِين,,"Close/close row kept by the editor: ours reads ""inconsiderate of others"", the Dutch everyday sense, between en antisocial and tr görgüsüz; writer WEAK, second editor FIT",,OK
+adj-nuchter,nuchter,arabic,رَزِين,وَاقِعِيّ,"Writer WEAK and second editor WEAK on one defect (رَزِين reads ""composed, sober-minded"", not en down-to-earth; tr ayık is ""sober, not drunk""); the second editor and the blind Dutch writer both wrote وَاقِعِيّ (""realistic""), which no ar row holds. Not applied: it is the plain text of realistisch (B1, later in the list), which the writer left free for it, so the choice moves a text between two words; en and tr name different senses (rule 18 cannot settle). Owner row",unsure,UNSURE
+adj-onrustig,onrustig,arabic,مُضْطَرِب,,,,OK
+adj-slordig,slordig,arabic,مُهْمِل,غَيْرُ مُرَتَّب,"Second editor only: مُهْمِل is ""careless, negligent"", slordig mainly ""sloppy, untidy""; suggests فَوْضَوِيّ or غَيْرُ مُرَتَّب (both free). Pivot ""sloppy"" (match) and the blind Dutch writer wrote our مُهْمِل. One reader; optional",style,WEAK
+noun-jaloezie,jaloezie,arabic,غَيْرَة,,,,OK
+adj-brutaal,brutaal,arabic,وَقِح,,,,OK
+adj-verlegen,verlegen,arabic,خَجُول,,,,OK
+adj-egoïstisch,egoïstisch,arabic,أَنَانِيّ,,,,OK
+adj-terughoudend,terughoudend,arabic,مُتَحَفِّظ,,,,OK
+noun-verveling,verveling,arabic,مَلَل,,,,OK
+noun-opluchting,opluchting,arabic,اِرْتِيَاح,,,,OK
+adj-hopeloos,hopeloos,arabic,مَيْئُوسٌ مِنْهُ,,,,OK
+noun-schuldgevoel,schuldgevoel,arabic,شُعُورٌ بِالذَّنْب,,,,OK
+verb-irriteren,irriteren,arabic,أَغَاظَ,,"Second editor (أَغَاظَ ""to vex"", stronger; suggests أَزْعَجَ) and the blind Dutch writer (أَزْعَجَ) agree, but أَزْعَجَ is the exact text of storen (A2), rules 10 and 15. Pivot ""to irritate"" (match). No change",style,WEAK
+adj-gespannen,gespannen,arabic,مَشْدُودُ الْأَعْصَاب,,"Writer WEAK (Rule 15: nerveus holds مُتَوَتِّر (and stress تَوَتُّر); the idafa ""with taut nerves"" fits a tense person, less a tense situation); second editor FIT; pivot ""tense"" (match)",,OK
+noun-gezelligheid,gezelligheid,arabic,أُلْفَة,,"Writer WEAK (Dutch concept without an MSA term; أُلْفَة = familiarity, warmth of company (tr samimiyet). gezellig (A2) is حَمِيمِيّ); second editor FIT; pivot ""coziness"" (match)",,OK
+adj-tolerant,tolerant,arabic,مُتَسَامِح,,,,OK
+verb-kalmeren,kalmeren,arabic,هَدَأَ,هَدَّأَ,"Second editor (هَدَأَ is intransitive; suggests transitive هَدَّأَ) and the blind Dutch writer (هَدَّأَ) agree. Not applied: en ""to calm down"" and tr sakinleşmek are both intransitive, and ours follows them (rule 11); pivot ""to calm down"" (match). Optional, only if the owner wants the transitive sense",style,WEAK
+noun-glimlach,glimlach,arabic,اِبْتِسَامَة,,,,OK
+noun-eerlijkheid,eerlijkheid,arabic,أَمَانَة,,"Writer WEAK (Rule 10: صِدْق is blocked (vowel-only twin of geloven صَدَّقَ; batch 5 note). أَمَانَة = honesty, trustworthiness, but can also read ""trust, deposit, secretariat""); second editor FIT; pivot ""honesty"" (match)",,OK
+adj-charmant,charmant,arabic,جَذَّاب,,,,OK
+noun-toespraak,toespraak,arabic,خُطْبَة,,"Writer WEAK (Rule 10: خِطَاب is the exact text of brief (letter). خُطْبَة = speech, address; it may first read as a sermon); second editor FIT; pivot ""speech"" (match)",,OK
+noun-noodzaak,noodzaak,arabic,ضَرُورَة,,,,OK
+verb-toegeven,toegeven,arabic,اِعْتَرَفَ بِ,,,,OK
+noun-dialect,dialect,arabic,لَهْجَة,,,,OK
+verb-zwijgen,zwijgen,arabic,اِلْتَزَمَ الصَّمْت,,,,OK
+verb-beledigen,beledigen,arabic,أَهَانَ,,,,OK
+noun-mededeling,mededeling,arabic,إِشْعَار,,,,OK
+noun-uitdrukking,uitdrukking,arabic,تَعْبِير,,,,OK
+adj-objectief,objectief,arabic,مَوْضُوعِيّ,,,,OK
+noun-onderscheid,onderscheid,arabic,تَمْيِيز,,"Writer WEAK (تَمْيِيز = distinction, but its first reading may be ""discrimination""; verschil holds فَرْق); second editor FIT; pivot ""distinction"" (match)",,OK
+noun-overtuiging,overtuiging,arabic,قَنَاعَة,,,,OK
+verb-bekritiseren,bekritiseren,arabic,اِنْتَقَدَ,,,,OK
+adj-relevant,relevant,arabic,ذُو صِلَة,,,,OK
+adj-onterecht,onterecht,arabic,غَيْرُ مُبَرَّر,,,,OK
+noun-dialoog,dialoog,arabic,حِوَار,,,,OK
+noun-oordeel,oordeel,arabic,حُكْمٌ شَخْصِيّ,,,,OK
+noun-spreker,spreker,arabic,مُتَحَدِّث,,,,OK
+verb-aanraden,aanraden,arabic,نَصَحَ بِ,,,,OK
+noun-accent,accent,arabic,لَكْنَة,,,,OK
+noun-bewering,bewering,arabic,اِدِّعَاء,,,,OK
+verb-formuleren,formuleren,arabic,صَاغَ,,,,OK
+noun-suggestie,suggestie,arabic,اِقْتِرَاح,,,,OK
+noun-aanbeveling,aanbeveling,arabic,تَوْصِيَة,,,,OK
+noun-compromis,compromis,arabic,حَلٌّ وَسَط,,,,OK
+verb-uitdrukken,uitdrukken,arabic,عَبَّرَ عَنْ,,,,OK
+verb-overdrijven,overdrijven,arabic,بَالَغَ فِي,,,,OK
+verb-aanmoedigen,aanmoedigen,arabic,شَجَّعَ,,,,OK
+verb-schelden,schelden,arabic,شَتَمَ,,,,OK
+noun-taalgebruik,taalgebruik,arabic,اِسْتِعْمَالُ اللُّغَة,,,,OK
+noun-toelichting,toelichting,arabic,تَوْضِيح,,,,OK
+noun-misverstand,misverstand,arabic,سُوءُ فَهْم,,,,OK
+noun-opinie,opinie,arabic,وِجْهَةُ نَظَر,,,,OK
+adj-ironisch,ironisch,arabic,سَاخِر,,,,OK
+adj-telefonisch,telefonisch,arabic,هَاتِفِيّ,,,,OK
+verb-instemmen,instemmen,arabic,وَافَقَ عَلَى,,,,OK
+verb-uitwisselen,uitwisselen,arabic,تَبَادَلَ الْآرَاء,,"Second editor (over-narrow; suggests تَبَادَلَ) and the blind Dutch writer (تَبَادَلَ) agree, but تَبَادَلَ is the exact text of ruilen (A2), rules 10 and 15 (batch 5 note). Ours follows en ""to exchange (ideas)""; pivot ""to exchange views"" (match). No change",style,WEAK
+verb-betwijfelen,betwijfelen,arabic,شَكَّ فِي,,,,OK
+noun-telefoontje,telefoontje,arabic,مُكَالَمَةٌ هَاتِفِيَّة,,,,OK
+verb-discussiëren,discussiëren,arabic,تَنَاقَشَ,,,,OK
+noun-compliment,compliment,arabic,إِطْرَاء,,,,OK
+noun-omschrijving,omschrijving,arabic,وَصْفٌ مَكْتُوب,تَعْرِيف,"Writer and second editor both WEAK: ""written description"" is narrower than tr tanım; the editor and the blind Dutch writer both wrote وَصْف, a vowel-only twin of beschrijven وَصَفَ (rules 10 and 15). Close/close row kept by the editor. Optional: تَعْرِيف (""definition"", = tr tanım, free; compare editor only)",style,WEAK
+verb-zeuren,zeuren,arabic,تَذَمَّرَ,,"Close/close row kept by the editor: ""to grumble"" is near tr mızmızlanmak; writer and second editor FIT",,OK
+adj-schandalig,schandalig,arabic,مُخْزٍ,,,,OK
+verb-redeneren,redeneren,arabic,فَكَّرَ بِمَنْطِق,,,,OK
+verb-afraden,afraden,arabic,نَصَحَ بِعَدَم,نَصَحَ بِعَدَم,"Applied in this PR, was ثَنَى عَنْ (""to dissuade""; rare verb, ثَنَى alone reads ""to fold""). Writer WEAK and second editor WEAK; the second editor (suggests نَصَحَ بِعَدَم) and the blind Dutch writer (نَصَحَ بِعَدَمِ) independently wrote the same text, en ""to advise against"", the mirror of aanraden نَصَحَ بِ; no other ar row or title shares its letters. tr caydırmak (dissuade) is a different aspect, not a wider or narrower sense, so rule 18 does not apply. Pivot read the old text",unsure,UNSURE
+adj-oneens,oneens,arabic,غَيْرُ مُوَافِق,,,,OK
+noun-gebaar,gebaar,arabic,إِيمَاءَة,,,,OK
+noun-dilemma,dilemma,arabic,مُعْضِلَة,,,,OK
+verb-kletsen,kletsen,arabic,ثَرْثَرَ,,,,OK
+adj-onacceptabel,onacceptabel,arabic,غَيْرُ مَقْبُول,,,,OK
+adj-sceptisch,sceptisch,arabic,مُتَشَكِّك,,,,OK
+adj-oneerlijk,oneerlijk,arabic,غَيْرُ عَادِل,,,,OK
+verb-fluisteren,fluisteren,arabic,هَمَسَ,,,,OK
+noun-volgorde,volgorde,arabic,تَرْتِيب,,,,OK
+adj-eenmalig,eenmalig,arabic,غَيْرُ مُتَكَرِّر,,,,OK
+noun-planning,planning,arabic,تَخْطِيط,,,,OK
+noun-tijdstip,tijdstip,arabic,وَقْتٌ مُحَدَّد,,,,OK
+noun-vrijdagavond,vrijdagavond,arabic,مَسَاءُ الْجُمُعَة,,,,OK
+noun-tijdperk,tijdperk,arabic,حِقْبَة,,,,OK
+adj-dringend,dringend,arabic,عَاجِل,,,,OK
+noun-zondagavond,zondagavond,arabic,مَسَاءُ الْأَحَد,,,,OK
+adj-gelijktijdig,gelijktijdig,arabic,مُتَزَامِن,,,,OK
+verb-doorbrengen,doorbrengen,arabic,أَمْضَى الْوَقْت,,,,OK
+noun-haast,haast,arabic,اِسْتِعْجَال,,,,OK
+verb-afwisselen,afwisselen,arabic,تَنَاوَبَ,,,,OK
+noun-middernacht,middernacht,arabic,مُنْتَصَفُ اللَّيْل,,,,OK
+adj-tijdig,tijdig,arabic,فِي الْوَقْتِ الْمُنَاسِب,,"Writer WEAK (Prepositional phrase ""at the right time"" for an adjective; Dutch tijdig is mostly used as an adverb; laat/vroeg hold the plain adjectives); second editor FIT; pivot ""in good time"" (match)",,OK
+noun-bevestiging,bevestiging,arabic,تَأْكِيد,,,,OK
+noun-jaartal,jaartal,arabic,رَقْمُ السَّنَة,,,,OK
+noun-schema,schema,arabic,جَدْوَلٌ زَمَنِيّ,مُخَطَّط,"Second editor WEAK: close to noun-rooster جَدْوَلُ الْمَوَاعِيد in the same category; suggests مُخَطَّط or خُطَّةٌ زَمَنِيَّة; the blind Dutch writer also wrote مُخَطَّط (free). Not applied: closeness is a decision, and مُخَطَّط reads ""plan, diagram"", away from en schedule, tr program. Recommended keep: pivot ""time schedule"" against rooster ""schedule of appointments"", the en pair schedule / timetable",unsure,UNSURE
+noun-zondagmiddag,zondagmiddag,arabic,بَعْدَ ظُهْرِ الْأَحَد,,,,OK
+noun-voornemen,voornemen,arabic,نِيَّة,,,,OK
+noun-namiddag,namiddag,arabic,وَقْتُ الْعَصْر,,"Writer WEAK (Follows tr ikindi vakti; ""time of the asr"" may read as the prayer time; عَصْر alone left to avoid a twin reading with ""era""); second editor FIT; pivot ""late afternoon"" (match)",,OK
+noun-etmaal,etmaal,arabic,أَرْبَعٌ وَعِشْرُونَ سَاعَة,,,,OK
+noun-halfjaar,halfjaar,arabic,نِصْفُ سَنَة,,,,OK
+noun-wachttijd,wachttijd,arabic,مُدَّةُ الِانْتِظَار,,,,OK
+verb-afzeggen,afzeggen,arabic,أَلْغَى مَوْعِد,,,,OK
+noun-poos,poos,arabic,بُرْهَة,,,,OK
+noun-routine,routine,arabic,رُوتِين,,,,OK
+adj-doordeweeks,doordeweeks,arabic,فِي أَيَّامِ الْعَمَل,,"Blind Dutch mismatch: the blind writer wrote أُسْبُوعِيّ ""weekly"" (adj-wekelijks), another word. Ours reads ""on workdays"" (pivot), = en on weekdays, tr hafta içi; writer WEAK (prepositional phrase for an adjective), second editor FIT. Keep",unsure,UNSURE
+verb-opschieten,opschieten,arabic,أَسْرَعَ,,,,OK
+noun-rooster,rooster,arabic,جَدْوَلُ الْمَوَاعِيد,,"Close/close row kept by the editor: pivot ""schedule of appointments"" (narrower than timetable); the blind جَدْوَل is tabel; the pair with schema is the schema owner row. Writer WEAK, second editor FIT",,OK
+noun-kalenderjaar,kalenderjaar,arabic,سَنَةٌ تَقْوِيمِيَّة,,,,OK
+verb-inplannen,inplannen,arabic,أَدْرَجَ فِي الْجَدْوَل,,,,OK
+noun-strip,strip,arabic,قِصَّةٌ مُصَوَّرَة,,,,OK
+verb-filmen,filmen,arabic,صَوَّرَ بِالْفِيدْيُو,,,,OK
+noun-rock,rock,arabic,مُوسِيقَى الرُّوك,,,,OK
+noun-genre,genre,arabic,نَوْعٌ فَنِّيّ,,,,OK
+noun-tent,tent,arabic,خَيْمَة,,,,OK
+noun-marathon,marathon,arabic,مَارَاثُون,,,,OK
+verb-breien,breien,arabic,حَاكَ بِالصِّنَّارَة,,"Writer WEAK (No everyday MSA verb; حَاكَ = to weave, knit (also ""to plot""); the complement ""with the knitting needle"" fixes the sense); second editor FIT; pivot ""to knit"" (match)",,OK
+noun-toneel,toneel,arabic,فَنُّ الْمَسْرَح,,,,OK
+noun-amateur,amateur,arabic,هَاوٍ,,,,OK
+noun-carnaval,carnaval,arabic,كَرْنَفَال,,,,OK
+noun-inspiratie,inspiratie,arabic,إِلْهَام,,,,OK
+noun-kroeg,kroeg,arabic,حَانَة,,,,OK
+noun-zang,zang,arabic,غِنَاء,,,,OK
+noun-sporter,sporter,arabic,لَاعِبٌ رِيَاضِيّ,,,,OK
+noun-biografie,biografie,arabic,سِيرَةُ حَيَاة,,,,OK
+noun-musical,musical,arabic,مَسْرَحِيَّةٌ غِنَائِيَّة,,,,OK
+noun-poëzie,poëzie,arabic,فَنُّ الشِّعْر,,,,OK
+noun-expositie,expositie,arabic,مَعْرِض,,,,OK
+noun-viool,viool,arabic,كَمَان,,,,OK
+noun-gids,gids,arabic,مُرْشِدٌ سِيَاحِيّ,,,,OK
+noun-wielrenner,wielrenner,arabic,مُتَسَابِقُ دَرَّاجَات,,,,OK
+noun-gelijkspel,gelijkspel,arabic,تَعَادُل,,,,OK
+noun-recensie,recensie,arabic,مُرَاجَعَةٌ نَقْدِيَّة,,,,OK
+verb-juichen,juichen,arabic,هَتَفَ,,,,OK
+noun-hoofdpersoon,hoofdpersoon,arabic,شَخْصِيَّةٌ رَئِيسِيَّة,,,,OK
+verb-fotograferen,fotograferen,arabic,صَوَّرَ,,,,OK
+verb-beoefenen,beoefenen,arabic,مَارَسَ هِوَايَة,,"Writer and second editor both WEAK: ""to practise a hobby"" is narrower than en ""a sport or art""; the editor and the blind Dutch writer both wrote مَارَسَ, a vowel-only twin of maart مَارِس (rule 14; sporten holds مَارَسَ الرِّيَاضَة). Close/close row kept by the editor; no rule-keeping text from two readers",style,WEAK
+noun-melodie,melodie,arabic,لَحْن,,,,OK
+noun-viering,viering,arabic,اِحْتِفَال,,,,OK
+verb-zeilen,zeilen,arabic,أَبْحَرَ بِالشِّرَاع,,,,OK
+noun-sprookje,sprookje,arabic,حِكَايَةٌ خُرَافِيَّة,,,,OK
+noun-dagboek,dagboek,arabic,يَوْمِيَّات,,,,OK
+noun-creativiteit,creativiteit,arabic,إِبْدَاع,,,,OK
+noun-ritme,ritme,arabic,إِيقَاع,,,,OK
+verb-bijwonen,bijwonen,arabic,حَضَرَ,,,,OK
+verb-beklimmen,beklimmen,arabic,تَسَلَّقَ الْجَبَل,,"Second editor (over-narrow; suggests تَسَلَّقَ) and the blind Dutch writer (تَسَلَّقَ) agree, but تَسَلَّقَ is the exact text of klimmen (A2), rule 15. Ours = en ""to climb (a mountain)""; pivot match. No change",style,WEAK
+noun-komedie,komedie,arabic,كُومِيدْيَا,,,,OK
+noun-trofee,trofee,arabic,كَأْسُ الْبُطُولَة,,,,OK
+verb-gokken,gokken,arabic,قَامَرَ,,"Second editor only: gokken also means ""to guess"" (خَمَّنَ, the exact text of raden). Ours follows en ""to gamble"", tr kumar oynamak and the culture-sport category; pivot ""to gamble"" (match). No change; neutral gloss of a neutral word",style,WEAK
+noun-danser,danser,arabic,رَاقِص,,,,OK
+noun-poster,poster,arabic,مُلْصَقٌ جِدَارِيّ,,,,OK
+noun-entree,entree,arabic,رَسْمُ الدُّخُول,,"Blind Dutch mismatch: the blind writer took the other sense, ""entrance"" (مَدْخَل, noun-ingang). Ours reads ""entrance fee"" (pivot), = en admission, tr giriş ücreti. Keep",unsure,UNSURE
+noun-speeltuin,speeltuin,arabic,مَلْعَبُ أَطْفَال,,,,OK
