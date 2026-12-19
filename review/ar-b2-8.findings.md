@@ -226,3 +226,146 @@ row (PR #226) added to `review/ar-b1-b2-summary.md`; group G6 (batches 14 to 17)
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`), with the file prefix `ar-b2-8`; scratch folders `/tmp/ar-b2-8/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. The three agents were told to write their output once, complete (the two blind agents with Python's csv module); every output was validated only after its agent had handed back. The blind Dutch agent left `article_guess` empty for verbs and adjectives (98 empty, 42 de, 17 het). `validate-blind-pass`: blind pivot valid (157 rows); blind Dutch valid (157 rows); fit check valid (157 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 149 FIT, 8 WEAK (akelig, doormaken, huiverig, overstuur, sentimenteel, aangrijpend, zalig, aarzeling), 0 WRONG; only the 8 WEAK rows have a note. The fit reader saw no other file, so its suggested texts must be checked against ar.json in the compare step. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 15 = ar B2 batch 8, 2026-12-19)
+
+**Inputs** (committed in cf643c5 before any comparison; validated by the PM step, see above): `review/ar-b2-8-blind-pivot-out.csv`
+(sonnet), `review/ar-b2-8-blind-nl-out.csv` (sonnet, with `article_guess`; empty for the 98 verbs and adjectives),
+`review/ar-b2-8-fit-out.csv` (second editor, strongest model, writer marks blanked: 149 FIT, 8 WEAK, 0 WRONG), writer marks
+`review/ar-b2-8-writer-fit.csv` (128 FIT, 29 WEAK). Compare editor: a new agent that wrote neither the batch nor the fit check.
+**Outputs:** result sheet `review/ar-b2-8-result.csv`, `review/ar-b2-8.findings.csv` (one row per word, `verdict` OK / WEAK / WRONG /
+UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet `review/ar-b2-8-owner.csv`, spot check
+`review/ar-b2-8-spot-check.csv`. `precheck` in the result sheet is the second editor's fit mark.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+**Collision check:** every suggested text and every blind Dutch text was compared with all 3,816 `ar` rows and 68 titles (exact,
+vowel-only, and the stricter key that also folds hamza forms, `ى`/`ي` and `ة`/`ه`) by a scratch script outside the repository. The later
+B2 words (positions 1257 to 1572) were read in the word list (lemma and en) before any sense call: tekenend (characteristic (telling)),
+doorstaan (to endure), kansrijk, lauw, overdenken and fraai, grandioos, verbluffend are later words; none needs a text of this batch.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 154 match, 3 close, 0 mismatch. Close: doormaken ("to go through an
+  ordeal": stronger than "a hard time"), piekeren ("to overthink": the rumination of tr kara kara düşünmek, the worry of en implied),
+  dooddoener ("hackneyed reply, platitude": the cliché, not the "stopper"). A reading that equals tr counts as match: berouw ("deep
+  regret" = tr derin pişmanlık), blauwdruk ("preliminary draft, blueprint" = tr taslak plan, rule 18), gevoelsmatig ("based on feeling" = tr
+  hisse dayalı). aangrijpend "heartbreaking" counts as match with en harrowing and tr sarsıcı; zalig "blissful" matches en, not tr enfes
+  (below).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 69 match, 88 close, 0 mismatch. Match: 58 identical texts and 11 small
+  form differences (an indefinite second term in ongeloof and wroeging, an indefinite object in intrigeren, a final case vowel in
+  zorgeloos, a dropped preposition in hunkeren, vernemen, ontlenen and samenhangen, a dropped pronoun vowel in onomstreden and betwist,
+  a vowel slip in tegenwicht). Close: **36 rows where the blind text is held by another row**: exact text of gezelligheid (affiniteit),
+  stug (chagrijnig), vrolijk (uitgelaten), schaamte (verlegenheid), spijt (berouw), onrustig (overstuur), flexibel (veerkrachtig), bezorgd
+  (rusteloos), optimistisch (optimist), besmettelijk (aanstekelijk), terughoudend (geremd), nerveus (gestrest), eng (griezelig), vervelend
+  (ergerlijk), verkeerd (onjuist), verbergen (verhullen), redelijk (zinnig), toelichting (opheldering), verwachten (anticiperen), raden
+  (gissen), virtueel (hypothetisch), idee (benul), compromis (middenweg), handig (pragmatisch), oplossen (ontrafelen), werkbaar
+  (toepasbaar), bijwerking (neveneffect), controleren (verifiëren); nonchalant `لَا مُبَالٍ` written as one word (apathisch); a vowel-only
+  twin of bezorgd (piekeren `قَلِقَ`), aarzelen (aarzeling `تَرَدُّد`), getal (opsommen `عَدَّدَ`), bijzonder (typerend `مُمَيِّز`), kaak
+  (ontcijferen `فَكَّ`), nadenken (bezinning `تَأَمُّل`); a strict-key twin of rood (blozen `اِحْمَرَّ`). 4 texts kept for a later word
+  (hoopgevend `مُبَشِّر` for kansrijk, kopzorg `هَمّ`, lusteloos `فَاتِر` for lauw, doordenken `تَدَبَّرَ` for overdenken). 1 the other sense of
+  the Dutch word (bezeten `مَسْكُون` "possessed, haunted"; en obsessed and tr name ours). 47 synonyms, bare heads, neighbour senses or
+  phrases, among them doormaken `مَرَّ بِتَجْرِبَة`, aangrijpend `مُؤَثِّرٌ جِدًّا` and zalig `هَنِيء` (below).
+- **Article check** (59 nouns, 59 guesses: 42 de, 17 het): every stored article was looked up in the Woordenlijst (Taalunie lexicon
+  service behind `woordenlijst.org`, one query per word): all 59 are accepted there, and **all 59 guesses equal the stored article: 0
+  disagreements**, so no article owner row. **Two accepted articles:** hiaat (m/o there; stored het = guess). valkuil has two lemmas
+  there, both m (de only). No other noun of the batch has two articles there.
+- **Close/close rows (3):** doormaken (WEAK, optional text, below), piekeren and dooddoener (decided OK: see the findings sheet).
+- **Fit verdicts (findings sheet):** 152 OK, 4 WEAK (doormaken, overstuur, aangrijpend, aarzeling), 0 WRONG, 1 UNSURE (zalig). Result
+  sheet: 156 `OK`, 1 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b2-8-result.csv --findings
+  review/ar-b2-8.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**, 1 held
+  (class: zalig). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json`
+**None.** No row meets the fix rule: where two readers agree, a rule blocks the text or the defect runs against en and tr.
+Considered and **not applied**:
+- **aarzeling** `شُعُورٌ بِالتَّرَدُّد` (second editor and blind Dutch both write `تَرَدُّد`): vowel-only twin of aarzelen `تَرَدَّدَ` (rule 10; rule
+  14 puts the complement on the noun). WEAK.
+- **doormaken** `مَرَّ بِمِحْنَة` (second editor "over-narrow, ordeal bakes in the object"; blind Dutch `مَرَّ بِتَجْرِبَة`, same head): the two
+  readers want a wider sense, but en "(a hard time)" and tr "(zor dönemden) geçmek" both name the hardship; the editor's `عَاشَ تَجْرِبَة` is
+  the exact text of meemaken and the blind text drops the hard time. The editor's other text `مَرَّ بِتَجْرِبَةٍ صَعْبَة` (free under every
+  key, keeps the hard time, softer than "ordeal") is an optional suggestion. WEAK.
+- **aangrijpend** `مُفْجِع` (writer WEAK (c) and second editor: reads "tragic", the "deeply moving" side weak; blind Dutch `مُؤَثِّرٌ جِدًّا`):
+  one defect, but en harrowing and tr sarsıcı lead with the distressing side, which ours carries (pivot "heartbreaking"); the texts
+  differ: `مُؤَثِّرٌ جِدًّا` is ontroerend `مُؤَثِّر` plus "very", and the editor's `مُهِزٌّ لِلْمَشَاعِر` uses `مُهِزّ`, not a standard form. WEAK.
+- **overstuur** `مُضْطَرِبٌ نَفْسِيًّا` (writer WEAK (b), second editor WEAK for a clinical "mentally disturbed" reading): two different defects,
+  and the pivot read "upset, emotionally distressed"; the blind text `مُضْطَرِب` is onrustig's. Optional `مُنْهَار` (free). WEAK.
+- **zalig** `هَانِئ` (writer WEAK (a), second editor WEAK: "lovely, delicious" of tr enfes missing): no shared text (`رَائِعٌ جِدًّا`, `مُبْهِج`,
+  blind `هَنِيء`, all free); en blissful and tr enfes name different senses, so the sense is the owner's call. UNSURE, owner row.
+
+## The writer's two edge cases
+- **ondragelijk** `لَا يُطَاق` (a verb form for an adjective): **kept, OK.** The pivot read "unbearable" (= en, tr dayanılmaz), the second
+  editor marked it FIT; it is the set Arabic expression for "unbearable", masculine (`يُطَاق`, rule 9), as nonchalant `لَا مُبَالٍ`. The blind
+  Dutch writer's adjective `غَيْرُ مُحْتَمَل` (free) also reads "improbable".
+- **typerend** `مُمَيِّزٌ لِ` (adjective ending in a bare preposition): **kept, OK.** The pivot read "characteristic of" (= en typical
+  (characteristic), tr karakteristik), the second editor marked it FIT; the bare `مُمَيِّز` (the blind Dutch text) is a vowel-only twin of
+  bijzonder `مُمَيَّز`, so the head needs its complement; `لِ` is the "voor" of typerend voor, the governed-preposition form of rule 8, as
+  the verbs with a final `بِ` / `لِ` and betwist `مُتَنَازَعٌ عَلَيْهِ`. Later B2 tekenend (characteristic (telling)) needs another text.
+
+## The second editor's claims, checked
+The fit reader saw no other file; its notes were checked against `ar.json`, the word list and the anchors:
+- Suggested texts free under every key: `مُزْعِجٌ وَمُنَفِّر`, `مَرَّ بِتَجْرِبَةٍ صَعْبَة`, `مُتَوَجِّس`, `مُنْهَار`, `مُضْطَرِبٌ وَمُنْفَعِل`,
+  `مُفْرِطُ الْعَاطِفَة`, `مُهِزٌّ لِلْمَشَاعِر`, `رَائِعٌ جِدًّا`, `مُبْهِج`. **Blocked:** `عَاشَ تَجْرِبَة` (exact text of meemaken), `تَرَدُّد` (vowel-only
+  twin of aarzelen), `مُوحِش` (kept free in the writer step for a later word).
+- akelig "too strong, repulsive": the blind writer wrote ours, the pivot read "nasty" first (en nasty, tr nahoş). OK.
+- huiverig "only hesitant, near aarzeling": the blind writer wrote ours, the pivot read "hesitant, wary" (= en wary (hesitant)); kept for
+  huiverig in batch 14; not a twin of aarzeling. OK.
+- sentimenteel "over-broad, emotional": the blind writer wrote ours, the pivot read "sentimental". OK.
+- doormaken, overstuur, aangrijpend, zalig, aarzeling: above.
+
+## The writer's compound and culture-bound sense reads, checked
+Every reading named in the writer step was set against en and tr and the pivot: leedvermaak "schadenfreude", uitlaatklep "outlet",
+kopzorg "source of worry", meevaller "stroke of luck, windfall", eigenwaarde, zelfbeeld, wilskracht, tweestrijd, bijzaak, neveneffect,
+minpunt, reikwijdte, valkuil "hidden trap" (tr gizli tuzak), graadmeter "gauge, yardstick", tegenwicht "counterweight", raamwerk,
+drogreden, middenweg "middle path", blauwdruk "preliminary draft, blueprint", ongeloof "disbelief" (not `كُفْر`), dogma "rigid doctrine"
+(tr katı inanç), bezeten "obsessed": all read as en or tr. dooddoener reads "hackneyed reply" (the cliché of tr; close/close, OK).
+zalig is the one sense read that en and tr do not share (owner row).
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 124, both non-FIT 4 (overstuur, aangrijpend, zalig, aarzeling), second editor only 4 (akelig,
+  doormaken, huiverig, sentimenteel), writer only 25.
+- Both non-FIT (4): 3 WEAK, 1 UNSURE (zalig, owner); none fixed (above).
+- Second editor only (4): doormaken WEAK (pivot and blind writer lean the same way); akelig, huiverig, sentimenteel OK (the blind writer
+  wrote ours each time).
+- Writer only (25): all OK (nostalgisch, fascinerend, opgetogen, affiniteit, uitgelaten, verlegenheid, ondragelijk, verhit, idealiseren,
+  gevoelsmatig, onbegrepen, optimist, aanstekelijk, geremd, gestrest, griezelig, apathisch, onwennig, onredelijk, opheldering, typerend,
+  dooddoener, middenweg, toepasbaar, verifiëren): the second editor marked them FIT and the pivot read each as en or tr; where the blind
+  writer wrote another text it is held by another row (14 of them) or no second reader names the defect.
+- Writer's least-sure FIT rows: leegte, onmacht, opwinding, euforie, ontroerend, hiaat, vredig, obsessief, beroerd ("unwell, under the
+  weather"), opgewonden and the pair onjuist / onwaar were read as en by the pivot (no swap); afschuw reads "disgust" (en horror
+  (disgust); tr dehşet leans to horror; the blind writer wrote ours). OK.
+- Confusables (check 5): as listed in the writer step; none is a twin under any key.
+- Sensitive words (check 6): as the writer step; geremd `مَكْبُوت` read "inhibited, repressed", bezeten `مَهْوُوس` "obsessed" (the blind
+  writer's `مَسْكُون` is the possessed sense). Nothing new.
+
+## Owner rows (`review/ar-b2-8-owner.csv`, 1 line; tier in the question)
+- **Tier 1:** none. **Tier 2, accept unless he objects (1):** zalig (en blissful vs tr enfes; recommended keep).
+- **Tier 3, skip:** not listed: the 4 WEAK rows (optional suggestions in the findings sheet) and the rule rows of the writer step.
+- No priority guide here: it is written once per owner-sheet group (G6 = batches 14 to 17) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b2-8-result.csv`: pool 156 (`OK` rows), 0 released,
+  the tally does not force 50. Seed form copied from batch 14 (the date; batch 15 runs on 2026-12-19, so the same seed).
+- **Sheet** `review/ar-b2-8-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind Dutch
+  Arabic; DeepL not read. Initial 20: dooddoener, doorzien, blauwdruk, relevantie, verwerpelijk, bezielen, huiverig, stressvol, humeur,
+  fascinatie, kwellen, vredig, inleiden, toepasbaar, hiaat, wilskracht, gissen, ontroerend, tweestrijd, opwelling.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches (B2)
+- Free and named here (exact, vowel-only and strict key): `مَرَّ بِتَجْرِبَةٍ صَعْبَة`, `مُتَوَجِّس`, `مُنْهَار`, `مُضْطَرِبٌ وَمُنْفَعِل`, `مُفْرِطُ
+  الْعَاطِفَة`, `رَائِعٌ جِدًّا`, `مُبْهِج`, `هَنِيء`, `مَكْرُوب`, `مُتَعَلِّق`, `فَرْحَة`, `مَسْرُور`, `قِيمَةٌ ذَاتِيَّة`, `أَثَّرَ فِي`, `حَنِين`, `بُؤْس`,
+  `غَيْرُ مُحْتَمَل`, `أَلْهَمَ`, `مُجْهِد`, `مُحْتَدّ`, `عَزِيمَة`, `سُخْط`, `وِجْدَانِيّ`, `مُثَبَّط`, `غَيْرُ وَاقِعِيّ`, `مُفَاجَأَةٌ سَارَّة`, `عَبَثِيّ`,
+  `غَيْرُ مُرِيح`, `نَزْوَة`, `مَلُول`, `حَدَّدَ`, `عَقِيدَة`, `صِلَة`, `اِسْتِنْكَار`, `فَخّ`, `كَشَفَ`, `مَرْفُوض`, `عِبَارَةٌ مُبْتَذَلَة`, `تَوَافَقَ`,
+  `حَاجَّ`, `كَاذِب`, `سَرْد`, `إِطَار`, `عَيْب`.
+- tekenend (characteristic (telling), later B2) cannot take `مُمَيِّزٌ لِ` (typerend) or bare `مُمَيِّز` (twin of bijzonder); doorstaan (to
+  endure) sits next to doormaken `مَرَّ بِمِحْنَة`.
+- Taken or blocked (checked here): `عَاشَ تَجْرِبَة` (meemaken), `أُلْفَة` (gezelligheid), `مَرِن` (flexibel), `قَلِق` (bezorgd; bare `قَلِقَ` is
+  its vowel-only twin), `تَوَقَّعَ` (verwachten), `فِكْرَة` (idee), `حَلَّ` (oplossen), bare `فَكَّ` (twin of kaak), `مُخِيف` (eng), `مُزْعِج`
+  (vervelend), `مَعْقُول` (redelijk), `عَمَلِيّ` (handig).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; no text in `ar.json` changed in this step;
+`manifest.json`, `release/**`, `scripts/**`, `data/words*.json`, `data/annotations.json` and the other translation files untouched; `ar`
+stays excluded. The batch 15 row of `review/ar-b1-b2-summary.md` is left to the PM after the merge.
+
+## How long the owner needs
+1 line (tier 2): about 1 minute. The 20-word native read: about 20 minutes, 30 more only after one error; it needs someone who reads
+Arabic.
