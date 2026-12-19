@@ -1,0 +1,170 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-wachtlijst,wachtlijst,arabic,قَائِمَةُ اِنْتِظَار,,,,OK
+noun-emmer,emmer,arabic,دَلْو,,,,OK
+noun-huisgenoot,huisgenoot,arabic,زَمِيلُ سَكَن,,,,OK
+noun-woningmarkt,woningmarkt,arabic,سُوقُ الْإِسْكَان,,,,OK
+noun-vaas,vaas,arabic,مَزْهَرِيَّة,,,,OK
+verb-maaien,maaien,arabic,جَزَّ الْعُشْب,,,,OK
+noun-warmtepomp,warmtepomp,arabic,مِضَخَّةٌ حَرَارِيَّة,,,,OK
+noun-airco,airco,arabic,مُكَيِّفُ هَوَاء,,,,OK
+noun-ventilator,ventilator,arabic,مِرْوَحَة,,,,OK
+noun-huurder,huurder,arabic,مُسْتَأْجِر,,,,OK
+noun-prullenbak,prullenbak,arabic,سَلَّةُ مُهْمَلَات,,,,OK
+noun-woonruimte,woonruimte,arabic,مَسَاحَةٌ سَكَنِيَّة,,"Writer WEAK (also ""accommodation""); second editor FIT; pivot ""living space""; blind Dutch مَسْكَن (close) is the exact text of woning (rule 10)",,OK
+noun-flatgebouw,flatgebouw,arabic,عِمَارَةٌ سَكَنِيَّة,,Writer WEAK (rule 15 qualifier against flat عِمَارَة); second editor FIT; both blind readers read it as ours,,OK
+noun-schakelaar,schakelaar,arabic,مِفْتَاحُ كَهْرَبَاء,,,,OK
+noun-matras,matras,arabic,مِرْتَبَة,,"Article: blind guess de, stored het; both are correct (T-080 both-article list, review/b1.findings.md), counts as match",,OK
+noun-huiseigenaar,huiseigenaar,arabic,مَالِكُ مَنْزِل,,,,OK
+noun-herrie,herrie,arabic,ضَجِيج,,,,OK
+noun-koopwoning,koopwoning,arabic,مَسْكَنٌ لِلتَّمَلُّك,,"Close/close kept: pivot ""home for purchase"" (tr satılık ev), blind Dutch مَنْزِلٌ لِلتَّمَلُّك (same sense). Writer WEAK, second editor FIT; provisional rule 18 (pilot rule 6)",,OK
+noun-stopcontact,stopcontact,arabic,مَقْبِسٌ كَهْرَبَائِيّ,,,,OK
+noun-aandoening,aandoening,arabic,حَالَةٌ مَرَضِيَّة,,,,OK
+noun-herstel,herstel,arabic,تَعَافٍ,,,,OK
+verb-bevallen,bevallen,arabic,أَنْجَبَ,أَنْجَبَ (keep) or وَلَدَتْ,"Writer and second editor both WEAK: أَنْجَبَ ""to have a child"" is also said of a father; the second editor and the blind Dutch writer both wrote the feminine وَلَدَتْ, which breaks rule 8 (masculine citation), and masculine وَلَدَ is a vowel-only twin of jongen وَلَد. Pivot read ours ""to give birth"" (match). Not applied",unsure,UNSURE
+noun-gewonde,gewonde,arabic,جَرِيح,,,,OK
+noun-geheugen,geheugen,arabic,ذَاكِرَة,,,,OK
+noun-depressie,depressie,arabic,اِكْتِئَاب,,,,OK
+noun-ambulance,ambulance,arabic,سَيَّارَةُ إِسْعَاف,,,,OK
+noun-gehoor,gehoor,arabic,حَاسَّةُ السَّمْع,,"Qualifier against horen سَمِعَ: provisional rule 15; pivot ""sense of hearing""",,OK
+noun-verpleeghuis,verpleeghuis,arabic,دَارُ رِعَايَةِ الْمُسِنِّين,,"Writer WEAK (three words); second editor FIT; pivot ""nursing home""",,OK
+adj-schadelijk,schadelijk,arabic,ضَارّ,,,,OK
+noun-bewustzijn,bewustzijn,arabic,وَعْي,,,,OK
+noun-zuurstof,zuurstof,arabic,أُكْسِجِين,,,,OK
+verb-ademen,ademen,arabic,تَنَفَّسَ الْهَوَاء,تَنَفَّسَ,"Writer and second editor both WEAK (""breathed the air"" is a phrase); the second editor and the blind Dutch writer both wrote تَنَفَّسَ, but that is a vowel-only twin of ademhaling تَنَفُّس (A2; the second editor did not see that row). The object follows provisional rule 14 (pilot rule 2); settled by that answer. Not applied",unsure,UNSURE
+noun-wang,wang,arabic,خَدّ,,,,OK
+adj-besmettelijk,besmettelijk,arabic,مُعْدٍ,,,,OK
+noun-breuk,breuk,arabic,كَسْرُ عَظْم,,"Close/close kept: qualifier against breken كَسَرَ (provisional rule 15); both readers read ""fracture""",,OK
+noun-bacterie,bacterie,arabic,بَكْتِيرْيَا,,,,OK
+noun-hulpdienst,hulpdienst,arabic,خِدْمَةُ طَوَارِئ,,,,OK
+noun-kanker,kanker,arabic,سَرَطَان,,,,OK
+noun-dosis,dosis,arabic,جُرْعَة,,,,OK
+noun-hals,hals,arabic,عُنُق,,Writer WEAK (synonym of nek رَقَبَة); second editor FIT; both blind readers wrote عُنُق,,OK
+noun-vaccinatie,vaccinatie,arabic,تَطْعِيم,,,,OK
+adj-acuut,acuut,arabic,حَادّ (مَرَض),,"Writer WEAK (parenthesis against scherp حَادّ, provisional rule 15); second editor FIT; pivot ""acute (illness)""",,OK
+adj-giftig,giftig,arabic,سَامّ,,,,OK
+noun-diagnose,diagnose,arabic,تَشْخِيص,,,,OK
+verb-vaccineren,vaccineren,arabic,لَقَّحَ,,"Blind Dutch wrote طَعَّمَ, a vowel-only twin of smaak طَعْم; ours avoids it; pivot ""to vaccinate""",,OK
+noun-vitamine,vitamine,arabic,فِيتَامِين,,,,OK
+noun-hulpverlener,hulpverlener,arabic,عَامِلُ رِعَايَة,,"Writer WEAK (Dutch word is broad); second editor FIT; pivot ""care worker"" = en",,OK
+noun-ingreep,ingreep,arabic,تَدَخُّلٌ طِبِّيّ,,,,OK
+noun-infectie,infectie,arabic,عَدْوَى,,,,OK
+noun-geneeskunde,geneeskunde,arabic,طِبّ,,,,OK
+adj-erfelijk,erfelijk,arabic,وِرَاثِيّ,,,,OK
+noun-kliniek,kliniek,arabic,عِيَادَة,,,,OK
+noun-hulpmiddel,hulpmiddel,arabic,أَدَاةٌ مُسَاعِدَة,,,,OK
+adj-chronisch,chronisch,arabic,مُزْمِن,,,,OK
+noun-zwangerschap,zwangerschap,arabic,فَتْرَةُ الْحَمْل,,"Close/close kept: qualifier against dragen حَمَلَ (provisional rule 15); both readers read ""pregnancy""",,OK
+noun-psycholoog,psycholoog,arabic,أَخِصَّائِيٌّ نَفْسِيّ,,,,OK
+noun-hartaanval,hartaanval,arabic,نَوْبَةٌ قَلْبِيَّة,,,,OK
+noun-levensstijl,levensstijl,arabic,نَمَطُ حَيَاة,,,,OK
+noun-conditie,conditie,arabic,لِيَاقَةٌ بَدَنِيَّة,,,,OK
+noun-sigaret,sigaret,arabic,سِيجَارَة,,,,OK
+noun-nagel,nagel,arabic,ظُفْر,,,,OK
+noun-dieet,dieet,arabic,حِمْيَة,,,,OK
+noun-letsel,letsel,arabic,إِصَابَةٌ جَسَدِيَّة,,"Close/close kept: qualifier against blessure إِصَابَة (provisional rule 15); both readers read ""injury""",,OK
+noun-therapie,therapie,arabic,عِلَاجٌ نَفْسِيّ,,"Writer and second editor: ""psychological"" narrows therapie (also physiotherapy). Kept: the plain عِلَاج (second editor, blind Dutch) is the exact text of behandeling (A2); provisional rule 15; pivot ""psychological therapy"" (close)",style,WEAK
+verb-plassen,plassen,arabic,تَبَوَّلَ,,"Writer WEAK (formal register); second editor FIT; the blind Dutch writer wrote بَالَ (the same sense); pivot ""to urinate""",,OK
+noun-verzorging,verzorging,arabic,رِعَايَة,,,,OK
+noun-hoest,hoest,arabic,سُعَال,,,,OK
+noun-psychiater,psychiater,arabic,طَبِيبٌ نَفْسِيّ,,,,OK
+noun-handicap,handicap,arabic,إِعَاقَة,,,,OK
+verb-prikken,prikken,arabic,وَخَزَ بِإِبْرَة,,"Writer WEAK (sense between en and tr, provisional rule 18); second editor FIT; pivot ""to prick with a needle""",,OK
+adj-lichamelijk,lichamelijk,arabic,جَسَدِيّ,,,,OK
+noun-hygiëne,hygiëne,arabic,نَظَافَة,نَظَافَةٌ صِحِّيَّة,"Applied in this PR: نَظَافَة is plain ""cleanliness""; the second editor (WEAK, نَظَافَةٌ صِحِّيَّة) and the blind Dutch writer (نَظَافَةٌ صِحِّيَّة) independently wrote the same text; no other ar row uses it. The pivot read the old text as ""hygiene""",unsure,UNSURE
+noun-overgewicht,overgewicht,arabic,وَزْنٌ زَائِد,,,,OK
+noun-spier,spier,arabic,عَضَلَة,,,,OK
+adj-stijf,stijf,arabic,مُتَيَبِّس,,,,OK
+noun-dementie,dementie,arabic,خَرَف,,,,OK
+noun-rolstoel,rolstoel,arabic,كُرْسِيٌّ مُتَحَرِّك,,,,OK
+noun-adem,adem,arabic,نَفَس,,,,OK
+noun-heup,heup,arabic,وَرِك,,,,OK
+noun-voorlichting,voorlichting,arabic,تَوْعِيَة,,"Pivot close (""awareness raising""); the blind Dutch writer wrote the same text",,OK
+adj-bewusteloos,bewusteloos,arabic,فَاقِدُ الْوَعْي,,,,OK
+noun-darm,darm,arabic,أَمْعَاء,,"Writer WEAK (plural); second editor FIT; pivot ""intestines""; blind Dutch singular مِعًى (number counts as match)",,OK
+noun-elleboog,elleboog,arabic,مِرْفَقُ الذِّرَاع,,"Writer WEAK (rule 10 against bijlage مُرْفَق); second editor FIT; pivot ""elbow""",,OK
+noun-tumor,tumor,arabic,وَرَم,,,,OK
+noun-chirurg,chirurg,arabic,جَرَّاح,,,,OK
+noun-injectie,injectie,arabic,حُقْنَة,,,,OK
+noun-verkoudheid,verkoudheid,arabic,زُكَام,,,,OK
+noun-nier,nier,arabic,كُلْيَة,,,,OK
+noun-bloeddruk,bloeddruk,arabic,ضَغْطُ الدَّم,,,,OK
+noun-verslaving,verslaving,arabic,إِدْمَان,,,,OK
+verb-zweten,zweten,arabic,عَرِقَ,,,,OK
+noun-preventie,preventie,arabic,وِقَايَة,,,,OK
+noun-ontsteking,ontsteking,arabic,اِلْتِهَاب,,,,OK
+adj-dronken,dronken,arabic,سَكْرَان,,,,OK
+noun-diabetes,diabetes,arabic,مَرَضُ السُّكَّرِيّ,,,,OK
+noun-dierenarts,dierenarts,arabic,طَبِيبٌ بَيْطَرِيّ,,,,OK
+adj-depressief,depressief,arabic,مُكْتَئِب,,,,OK
+noun-trauma,trauma,arabic,صَدْمَةٌ نَفْسِيَّة,,Pivot close (the qualifier narrows en); the blind Dutch writer wrote the same text,,OK
+noun-ontspanning,ontspanning,arabic,اِسْتِرْخَاء,,,,OK
+noun-vermoeidheid,vermoeidheid,arabic,تَعَب,,,,OK
+noun-mantelzorger,mantelzorger,arabic,مُقَدِّمُ رِعَايَةٍ أُسَرِيَّة,,"Writer WEAK (phrase, no one-word term); second editor FIT; pivot ""family caregiver"" (tr bakım veren yakın)",,OK
+adj-psychisch,psychisch,arabic,نَفْسِيّ,,,,OK
+noun-litteken,litteken,arabic,نَدْبَة,,,,OK
+noun-revalidatie,revalidatie,arabic,إِعَادَةُ تَأْهِيل,,,,OK
+adj-doof,doof,arabic,أَصَمّ,,,,OK
+noun-hartslag,hartslag,arabic,نَبْضُ الْقَلْب,,,,OK
+adj-spoedeisend,spoedeisend,arabic,طَارِئ,,,,OK
+noun-brandwond,brandwond,arabic,حَرْق,,,,OK
+verb-niezen,niezen,arabic,عَطَسَ,,,,OK
+noun-gebit,gebit,arabic,أَسْنَان,مَجْمُوعَةُ الْأَسْنَان,"Second editor only: plain ""teeth"" is close to tand سِنّ (A1). Kept: tand holds the singular, the text is unique, tr dişler is the same plural, and the blind Dutch writer also wrote أَسْنَان; pivot ""teeth""",style,WEAK
+noun-bloeding,bloeding,arabic,نَزِيف,,,,OK
+noun-diarree,diarree,arabic,إِسْهَال,,,,OK
+noun-antibioticum,antibioticum,arabic,مُضَادٌّ حَيَوِيّ,,,,OK
+adj-verslaafd,verslaafd,arabic,مُدْمِن,,,,OK
+adj-verkouden,verkouden,arabic,مُصَابٌ بِالزُّكَام,,,,OK
+noun-beterschap,beterschap,arabic,شِفَاءٌ عَاجِل,,,,OK
+noun-griepprik,griepprik,arabic,لِقَاحُ الْإِنْفْلُوَنْزَا,,,,OK
+adj-misselijk,misselijk,arabic,مُصَابٌ بِالْغَثَيَان,,,,OK
+noun-moordenaar,moordenaar,arabic,مُرْتَكِبُ جَرِيمَةِ قَتْل,قَاتِل,"Writer and second editor both WEAK (three-word phrase); the second editor and the blind Dutch writer both wrote قَاتِل, a vowel-only twin of vechten قَاتَلَ (A2) that would add a sixth validate warning (rule 10). Pivot read ours ""murderer"" (match). Provisional rule 15 (pilot rule 3). Not applied",unsure,UNSURE
+verb-verstrekken,verstrekken,arabic,زَوَّدَ بِ,,,,OK
+adj-onschuldig,onschuldig,arabic,بَرِيء,,,,OK
+noun-misdrijf,misdrijf,arabic,جَرِيمَة,,,,OK
+adj-levenslang,levenslang,arabic,مُؤَبَّد,,"Writer WEAK (legal ""life"" sense); second editor FIT; both blind readers wrote مُؤَبَّد",,OK
+noun-overtreding,overtreding,arabic,مُخَالَفَة,,,,OK
+noun-diefstal,diefstal,arabic,سَرِقَة,,,,OK
+noun-goedkeuring,goedkeuring,arabic,مُوَافَقَة,,,,OK
+adj-strafbaar,strafbaar,arabic,مُعَاقَبٌ عَلَيْهِ,,,,OK
+noun-celstraf,celstraf,arabic,عُقُوبَةُ السِّجْن,,,,OK
+noun-verdenking,verdenking,arabic,اِشْتِبَاه,,,,OK
+verb-ondervragen,ondervragen,arabic,اِسْتَجْوَبَ,,,,OK
+verb-overvallen,overvallen,arabic,سَطَا عَلَى,,,,OK
+noun-testament,testament,arabic,وَصِيَّة,,,,OK
+noun-stadhuis,stadhuis,arabic,مَبْنَى الْبَلَدِيَّة,,"Qualifier against gemeente بَلَدِيَّة (provisional rule 15); pivot ""city hall""",,OK
+noun-veroordeling,veroordeling,arabic,إِدَانَة,,,,OK
+verb-mishandelen,mishandelen,arabic,أَسَاءَ مُعَامَلَتَهُ,,,,OK
+noun-plicht,plicht,arabic,اِلْتِزَام,اِلْتِزَام (keep),"Writer and second editor both WEAK: اِلْتِزَام is ""obligation""; the second editor and the blind Dutch writer both wrote وَاجِب, the exact text of taak (A2), not allowed (rule 10). Pivot read ours ""duty"" (match). Not applied",unsure,UNSURE
+noun-inspectie,inspectie,arabic,تَفْتِيش,,,,OK
+verb-beroven,beroven,arabic,سَلَبَ,,,,OK
+verb-overtreden,overtreden,arabic,خَالَفَ الْقَانُون,,"Close/close kept: the object separates it from خَالَفَ ""to differ"" (writer note); both readers read the sense",,OK
+noun-aanklacht,aanklacht,arabic,تُهْمَة,,,,OK
+noun-wetsvoorstel,wetsvoorstel,arabic,مَشْرُوعُ قَانُون,,,,OK
+adj-legaal,legaal,arabic,قَانُونِيّ,,,,OK
+noun-ambassade,ambassade,arabic,سِفَارَة,,,,OK
+noun-misbruik,misbruik,arabic,سُوءُ اِسْتِخْدَام,,"Close/close kept: writer WEAK, second editor FIT; pivot ""misuse"" (tr kötüye kullanma) and the blind Dutch writer (إِسَاءَةُ اسْتِعْمَال) took the same sense; provisional rule 18 (pilot rule 6)",,OK
+noun-aanhouding,aanhouding,arabic,إِلْقَاءُ الْقَبْض,,,,OK
+noun-dief,dief,arabic,لِصّ,,,,OK
+noun-overval,overval,arabic,سَطْوٌ مُسَلَّح,,,,OK
+noun-stadsdeel,stadsdeel,arabic,مِنْطَقَةٌ بَلَدِيَّة,قِسْمٌ مِنَ الْمَدِينَة,"Writer and second editor both WEAK: مِنْطَقَةٌ بَلَدِيَّة reads ""municipal area"" (pivot ""municipal district"", close). The second editor (حَيٌّ مِنَ الْمَدِينَة) and the blind Dutch writer (حَيٌّ فِي الْمَدِينَة) both use حَيّ, the text of buurt (A1), so ""a neighbourhood in the city"" would read as buurt; the second editor's other text قِسْمٌ مِنَ الْمَدِينَة (""part of the city"") is unique. Not applied",unsure,UNSURE
+noun-aanklager,aanklager,arabic,مُدَّعٍ عَامّ,,,,OK
+noun-bezwaar,bezwaar,arabic,اِعْتِرَاض,,,,OK
+verb-aanklagen,aanklagen,arabic,رَفَعَ دَعْوَى,,"Blind Dutch اتَّهَمَ (""to accuse"", the criminal sense); ours follows en ""to sue"" and tr dava açmak; pivot ""to file a lawsuit""",,OK
+noun-vonnis,vonnis,arabic,حُكْمٌ قَضَائِيّ,,,,OK
+verb-opsporen,opsporen,arabic,تَعَقَّبَ,,,,OK
+noun-stempel,stempel,arabic,خَتْم,,,,OK
+noun-minderjarige,minderjarige,arabic,قَاصِر,,,,OK
+noun-inbraak,inbraak,arabic,سَطْوٌ عَلَى مَنْزِل,,,,OK
+verb-uitschrijven,uitschrijven,arabic,أَلْغَى تَسْجِيلَهُ,,,,OK
+noun-jurist,jurist,arabic,خَبِيرٌ قَانُونِيّ,,"Blind Dutch قَانُونِيّ is the exact text of legaal; ours is unique; pivot ""legal expert""",,OK
+adj-opzettelijk,opzettelijk,arabic,مُتَعَمَّد,,,,OK
+noun-registratie,registratie,arabic,تَسْجِيل,,,,OK
+noun-rechtspraak,rechtspraak,arabic,قَضَاء,,,,OK
+noun-strafblad,strafblad,arabic,سِجِلٌّ جِنَائِيّ,,,,OK
+noun-oplichter,oplichter,arabic,مُحْتَال,,,,OK
+noun-inbreker,inbreker,arabic,لِصُّ مَنَازِل,,,,OK
+adj-ongeldig,ongeldig,arabic,غَيْرُ صَالِح,,"Writer WEAK (could read ""unfit""); second editor FIT; pivot ""invalid"" = en; the blind Dutch بَاطِل (""void"") stays a suggestion",,OK
+noun-rechtszaal,rechtszaal,arabic,قَاعَةُ مَحْكَمَة,,,,OK
+verb-inbreken,inbreken,arabic,دَخَلَ عُنْوَةً,,"Writer WEAK (phrase, provisional rule 16); second editor FIT; pivot ""to break in by force""",,OK
+noun-misdadiger,misdadiger,arabic,مُجْرِم,,,,OK
+noun-voorziening,voorziening,arabic,مَرْفَقٌ عَامّ,,"Close/close kept: qualifier against bijlage مُرْفَق (rule 10); both readers read ""facility""",,OK
