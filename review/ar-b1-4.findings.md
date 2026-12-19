@@ -93,3 +93,6 @@ other near rows named above (instappen against monteren, downloaden against uits
 ## Not done here
 No import, no `reviewed` or `review_source` change, no earlier `ar` row changed; `manifest.json`, `release/**`, `scripts/**`,
 `data/words*.json` and the other translation files untouched; `ar` stays excluded.
+
+## Agent instructions used and validation of the three outputs (PM)
+Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`); scratch folders `/tmp/ar-b1-4/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. `validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows; the blind writer put "-" in `article_guess` for verbs and adjectives); fit check valid (169 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 156 FIT, 13 WEAK (laden [sense for the category], streek, neerslag, opwarming, inzamelen, instappen, aanmaken, bevriezen, afkoelen, truck, voetganger, activeren, brommer), 0 WRONG; only the 13 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
