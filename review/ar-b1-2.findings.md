@@ -69,3 +69,17 @@ spellings bacterie `بَكْتِيرْيَا` and zuurstof `أُكْسِجِين
 `npm run typecheck` clean; `npm test`: 564 tests, 563 pass, 0 fail, 1 skipped; `npm run validate`: content and audio valid,
 `ar B1: 319 translated, 0 reviewed (0 by round trip) / 1164 words`, `ar B2: 0 translated`, 5 `ar` vowel-only warnings (the same 5
 as on `main`, none new). DeepL: not read (`DEEPL_API_KEY` not set; advisory only).
+
+## Agent instructions used (batch 2, recorded once; batches 3 onwards reuse this wording)
+Each agent worked in its own scratch folder outside the repository (`/tmp/ar-b1-2/{fit,blind-pivot,blind-nl}/`) with only its input sheet.
+The three prompts are the texts of `docs/04-plan/drafts/ar-run-plan.md` section 2.4 in the LinguaGrid repository, plus one line that names the
+folder and file and forbids reading anything outside it. Fit check: strongest model (content-editor), different agent from the writer. Blind pivot and
+blind Dutch: sonnet, started by the PM.
+- **Fit check:** "You are an independent second editor for Arabic prompts of a Dutch vocabulary app. Your only file is fit-in.csv ... FIT / WEAK / WRONG ... Keep the id, dutch, pos, category and ar columns unchanged and the same row order. Output: fit-out.csv ... Modern Standard Arabic, fully vowelled, is the house style; do not 'fix' vowelling conventions."
+- **Blind pivot:** "You translate Arabic words back into English. Your only file is blind-pivot-in.csv (id,dutch,pos,ar,en_back). For each row write in en_back the English word or short phrase that the Arabic text means (verbs as 'to ...'). Use the Dutch word and part of speech only as context for which sense is meant. You have not seen any English text for these rows."
+- **Blind Dutch:** "You write Arabic for a Dutch vocabulary app without seeing any existing text. Your only file is blind-nl-in.csv (id,dutch,pos,ar_blind_nl,article_guess). Write the Modern Standard Arabic word or short gloss, fully vowelled (nouns indefinite without ال, verbs 3rd person masculine singular past, adjectives masculine singular, one short gloss), and for every noun the de or het article you believe it has."
+
+## Validation of the three outputs (PM)
+`validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows); fit check: the fit sheet keeps its `note` column from the input, so the
+validator was run on a copy whose `note` column was emptied (`--answers fit`): valid (169 rows); 161 FIT, 8 WEAK (bevallen, ademen, therapie, hygiëne,
+gebit, moordenaar, plicht, stadsdeel), 0 WRONG; the 8 WEAK rows are the only rows with a note. Outputs copied unchanged into `review/` before any comparison.
