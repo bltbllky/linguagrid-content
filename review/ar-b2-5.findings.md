@@ -186,3 +186,124 @@ row (PR #222) and the start of owner-sheet group G5 (batch 11: 3 rows, all tier 
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`), with the file prefix `ar-b2-5`; scratch folders `/tmp/ar-b2-5/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. The three agents were told to write their output once, complete; every output was validated only after its agent had handed back. The blind Dutch agent was told to leave `article_guess` empty for verbs and adjectives (41 empty, 82 de, 34 het). `validate-blind-pass`: blind pivot valid (157 rows); blind Dutch valid (157 rows); fit check valid (157 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 143 FIT, 14 WEAK (ongerept, toxisch, genereren, component, haperen, slagzin, vorming, bevinding, materie, opdoen, leerzaam, lidwoord, geometrie, empirisch), 0 WRONG; only the 14 WEAK rows have a note. The blind pivot agent wrote both senses separated by " / " where the Arabic allowed more than one; kept unchanged. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 12 = ar B2 batch 5, 2026-12-19)
+
+**Inputs** (committed in 0e06564 before any comparison; validated by the PM step, see above): `review/ar-b2-5-blind-pivot-out.csv`
+(sonnet; some readings carry two senses split by " / ", read as given), `review/ar-b2-5-blind-nl-out.csv` (sonnet, with `article_guess`;
+empty for the 41 verbs and adjectives), `review/ar-b2-5-fit-out.csv` (second editor, strongest model, writer marks blanked: 143 FIT, 14
+WEAK, 0 WRONG), writer marks `review/ar-b2-5-writer-fit.csv` (123 FIT, 34 WEAK). Compare editor: a new agent that wrote neither the batch
+nor the fit check.
+**Outputs:** result sheet `review/ar-b2-5-result.csv`, `review/ar-b2-5.findings.csv` (one row per word, `verdict` OK / WEAK / WRONG /
+UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK; the article row has `field` `article`), owner sheet
+`review/ar-b2-5-owner.csv`, spot check `review/ar-b2-5-spot-check.csv`. `precheck` in the result sheet is the second editor's fit mark.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+**Collision check:** every suggested text and every blind Dutch text was compared with all `ar` rows and titles (exact, vowel-only,
+and the stricter key that also folds hamza forms, `ى`/`ي` and `ة`/`ه`) by a scratch script outside the repository. Later words were
+searched in the word list (lemma and en) before any sense call: valsspelen, vreemdgaan, sjoemelen (cheat), zwichten, uitdagend; no
+uitloggen, experimenteel, logo, zoekresultaat, element or verwerven is in the list.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 154 match, 3 close, 0 mismatch. Close: toxisch ("poisoning / toxic",
+  the causing participle first), afmelden ("to log out"; en to unsubscribe (sign off), tr üyelikten çıkmak), empirisch ("experimental /
+  empirical"). A reading that equals tr counts as match (genereren, doceren, afkijken, verstaanbaar); a two-sense reading that names the
+  en sense counts as match (ongerept "virgin / unspoiled", upgrade, materie, hacken).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 91 match, 66 close, 0 mismatch. Match includes case endings, a missing
+  hamzat al-wasl vowel, spacing (contactloos), a spelling variant (reclamespot `تِلْفِزْيُونِيّ`), a definite form (onderbouw, conciërge)
+  and the indefinite of the rule 13 row voorpagina (`صَفْحَةٌ أُولَى`; ours kept: the indefinite reads "a first page"). Close: 16 rows
+  where the blind text is held by another row (exact text of giftig, ingrediënt, breedte, mededeling, correctie, oefening, stagiair,
+  analyseren, educatief, symposium, vak, test; a vowel-only twin of jongen (genereren `وَلَّدَ`), seizoen (ontkoppelen `فَصَلَ`), les and
+  studeren (doceren `دَرَّسَ`), vlag (bijbrengen `عَلَّمَ`)); 2 other readings of a two-sense word (opwaarderen "to upgrade" `رَقَّى`,
+  werkgeheugen the cognitive "working memory" `ذَاكِرَةٌ عَامِلَة`); 48 synonyms, bare heads, bare verbs or near phrases.
+- **Article check** (116 nouns, 116 guesses): every stored article was looked up in the Woordenlijst (Taalunie, `woordenlijst.org`, one
+  query per word): all 116 are accepted there. 115 guesses equal the stored article. **1 disagreement:** wederhoor (stored de, review_source
+  owner; guess het); the Woordenlijst lists wederhoor as m only, so de is right and het is not; owner row (ADR-012: every article
+  disagreement goes to the owner), recommended keep de. **Two accepted articles** in the Woordenlijst (stored = guess each time):
+  pesticide (v/o, stored het), compost (m/o, de), algoritme (m/v/o, het), sjabloon (m/v/o, het), seminar (m/o, het). No other noun of the
+  batch has two articles there.
+- **Close/close rows (1):** toxisch, with a finding (owner row, below). No close/close row was decided as OK here.
+- **Verdicts (findings sheet):** 144 OK, 10 WEAK (ongerept, haperen, slagzin, vorming, bevinding, materie, leerzaam, lidwoord, geometrie,
+  empirisch), 0 WRONG, 3 UNSURE (toxisch, afmelden; the article of wederhoor). Result sheet: 154 `OK`, 3 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b2-5-result.csv --findings
+  review/ar-b2-5.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**, 3 held
+  (class: toxisch, afmelden; not-text: wederhoor). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json`: none
+No row met the fix rule (two independent readers agree on the defect and on the same better text, and every settled rule holds).
+Considered and **not applied**:
+- **toxisch** `مُسَمِّم` (writer and second editor WEAK; the editor and the blind Dutch writer both name `سَامّ`): `سَامّ` is the exact text of
+  adj-giftig (uniqueness); bare `سُمِّيّ` is a strict-key twin of noemen `سَمَّى` (rule 10). Close/close: owner row, recommended keep.
+- **component** `عُنْصُر` (second editor WEAK; the editor and the blind Dutch writer both name `مُكَوِّن`): exact text of noun-ingrediënt.
+  Pivot "component / element". OK.
+- **genereren** `وَلَّدَ تِلْقَائِيًّا` (second editor WEAK; the editor and the blind Dutch writer both name bare `وَلَّدَ`): a vowel-only twin of
+  jongen `وَلَد` (rules 10, 14); ours = tr üretmek (otomatik) (rule 18). OK.
+- **opdoen** `اِكْتَسَبَ الْخِبْرَة` (second editor WEAK, over-narrow; the editor and the blind Dutch writer both name bare `اِكْتَسَبَ`, free
+  under every key): en to gain (experience), tr (deneyim) edinmek and uk набувати (досвіду) all name experience, so the narrow sense is
+  the anchors' (rule 18, as inname in batch 11). OK.
+- **haperen** `اِخْتَلَّ` (writer and second editor WEAK): the editor names `تَعَثَّرَ` (exact text of struikelen), the blind writer `تَعَطَّلَ`
+  ("to break down", free); different texts. WEAK.
+- **leerzaam** `غَنِيٌّ بِالدُّرُوس` (writer and second editor WEAK): the editor names `مُفِيدٌ لِلتَّعَلُّم`, the blind writer `مُفِيدٌ تَعْلِيمِيًّا`;
+  one sense, two texts, so no shared text. WEAK, optional.
+- **afkijken** `غَشَّ فِي الِامْتِحَان` (writer WEAK (d); the blind writer wrote bare `غَشَّ`, which the writer named as the plain verb): bare
+  `غَشَّ` would clash with valsspelen (later B2, en to cheat (at a game)), the word the writer kept it for. Pivot "to cheat on the exam" =
+  tr kopya çekmek. OK.
+
+## The second editor's claims, checked
+The fit reader saw no other file; its notes were checked against `ar.json`, the word list and the anchors:
+- Suggested texts free under every key: `لَمْ يُمَسّ`, `بِكْرٌ لَمْ يُمَسّ`, `شِعَارٌ دِعَائِيّ`, `عِبَارَةٌ دِعَائِيَّة`, `تَنْشِئَة`, `تَكْوِينٌ تَعْلِيمِيّ`,
+  `نَتِيجَةٌ بَحْثِيَّة`, `اِسْتِنْتَاج`, `مَادَّةٌ فِيزْيَائِيَّة`, bare `اِكْتَسَبَ`, `مُفِيدٌ لِلتَّعَلُّم`, `تَثْقِيفِيّ`, `أَدَاةُ تَعْرِيفٍ أَوْ تَنْكِير`,
+  `عِلْمُ الْهَنْدَسَة`, `إِمْبِرِيقِيّ`. Blocked: `سَامّ` (giftig, exact), bare `وَلَّدَ` (jongen, vowel-only), `مُكَوِّن` (ingrediënt, exact),
+  `تَعَثَّرَ` (struikelen, exact). Rule 13 (an indefinite form exists): `الْمَادَّة`, `الْهَنْدَسَةُ الرِّيَاضِيَّة`.
+- "Over-narrow" on genereren and opdoen: the narrow sense is what tr (genereren) or all three anchors (opdoen) name; rule 18. OK.
+- bevinding "reads as search result (zoekresultaat)": there is no zoekresultaat in the list, but `بَحْث` is "search" in zoekopdracht and
+  zoekfunctie of this batch, so the point holds in part. WEAK, optional `نَتِيجَةٌ بَحْثِيَّة`.
+- empirisch "first experimental (= experimenteel)": no experimenteel in the list; the pivot read "experimental" first. WEAK, optional.
+- slagzin "also logo": no logo word in the list; the pivot read "slogan". WEAK, optional (the writer named the same second reading).
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 117, both WEAK 8 (ongerept, toxisch, haperen, vorming, materie, leerzaam, lidwoord, geometrie),
+  writer only 26, second editor only 6.
+- Both WEAK (8): toxisch UNSURE (owner); the other 7 WEAK (one reader's text, or two different texts).
+- Second editor only (6): slagzin, bevinding, empirisch WEAK (above); genereren, component, opdoen OK (above).
+- Writer only (26): afmelden UNSURE (owner row: the pivot read "to log out", which differs from the owner-reviewed en to unsubscribe
+  (sign off) and tr üyelikten çıkmak; the blind Dutch writer wrote our text; an unsubscribe text would be confusable with opzeggen
+  `أَلْغَى الِاشْتِرَاك`, which holds that wording, and uitschrijven `أَلْغَى تَسْجِيلَهُ`; recommended keep). The other 25 OK (compost, weergave,
+  trollen, voorpagina, hacken, upgrade, onderschrift, rectificatie, informatief, spammen, volksmond, opgave, cursist, jargon, bijbrengen,
+  didactisch, leerstof, onderbouw, toetsing, leenstelsel, afkijken, spijbelen, conciërge, doorstromen, verstaanbaar): the second editor and
+  the pivot read them as meant, and where the blind writer wrote another text it is held by another row (rectificatie, opgave, cursist,
+  bijbrengen, didactisch, leerstof, toetsing, weergave) or no second reader names it.
+- Confusables (check 5): lozing / vervoeging (one head `تَصْرِيف`, two second terms); afmelden / inloggen / opzeggen / uitschrijven (above);
+  afkijken / valsspelen (above). None is a twin under any key.
+- Sensitive words: the seven neutral words the writer named (analfabeet .. plagiaat); none offensive, no owner row.
+
+## Owner rows (`review/ar-b2-5-owner.csv`, 3 lines; tier in the question)
+- **Tier 1, must read:** none.
+- **Tier 2, accept unless he objects (3):** toxisch (keep "poisoning"), afmelden (keep "to log out"), wederhoor (keep de).
+- **Tier 3, skip:** not listed: the 10 WEAK rows (optional suggestions in the findings sheet) and the rule rows of the writer step.
+- No priority guide here: it is written once per owner-sheet group (G5 = batches 11 to 13) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b2-5-result.csv`: pool 154 (`OK` rows), 0 released,
+  the tally does not force 50. Seed form copied from batch 11 (the date; batch 12 runs on 2026-12-19, so the same seed).
+- **Sheet** `review/ar-b2-5-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind Dutch
+  Arabic; DeepL not read. Initial 20: didactisch, bijbrengen, materie, voorlichter, ontkoppelen, taalkundige, nieuwslezer, socioloog,
+  veldwerk, opiniestuk, naslagwerk, bevinding, doceren, empirisch, rekenkracht, analfabeet, tendentieus, trollen, ontgrendelen, ransomware.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches (B2)
+- **valsspelen** (later B2, "to cheat (at a game)"): bare `غَشَّ` is free and fits it; **vreemdgaan** ("to cheat (on a partner)") needs
+  another verb. **uitdagend** ("challenging (provocative)"): trollen holds `اِسْتَفَزَّ عَبْرَ الْإِنْتَرْنِت`; bare `اِسْتَفَزَّ` is free.
+- Free and named here (exact, vowel-only and strict key): `لَمْ يُمَسّ`, `شِعَارٌ دِعَائِيّ`, `عِبَارَةٌ دِعَائِيَّة`, `تَنْشِئَة`, `تَكْوِينٌ تَعْلِيمِيّ`,
+  `نَتِيجَةٌ بَحْثِيَّة`, `اِسْتِنْتَاج`, `مَادَّةٌ فِيزْيَائِيَّة`, bare `اِكْتَسَبَ`, `مُفِيدٌ لِلتَّعَلُّم`, `مُفِيدٌ تَعْلِيمِيًّا`, `تَثْقِيفِيّ`, `عِلْمُ
+  الْهَنْدَسَة`, `إِمْبِرِيقِيّ`, `تَعَطَّلَ`, `مَفْهُوم`, bare `تَعْلِيق`, bare `نَتِيجَة`.
+- Taken or blocked (checked here): `سَامّ` (giftig), `سُمِّيّ` (strict key, noemen), `مُكَوِّن` (ingrediënt), `تَعَثَّرَ` (struikelen), bare `وَلَّدَ`
+  (twin of jongen), `مُتَدَرِّب` (stagiair), `تَمْرِين` (oefening), `اِخْتِبَار` (test), `نَدْوَة` (symposium), `تَعْلِيمِيّ` (educatief).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; `ar.json` unchanged in this step;
+`manifest.json`, `release/**`, `scripts/**`, `data/words*.json`, `data/annotations.json` and the other translation files untouched; `ar`
+stays excluded.
+
+## How long the owner needs
+3 lines (0 to read, 3 to accept): about 2 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it needs
+someone who reads Arabic.
