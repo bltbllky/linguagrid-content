@@ -1,0 +1,170 @@
+id,dutch,pos,category,ar,fit,note
+noun-wachtlijst,wachtlijst,noun,b1-housing-contracts,قَائِمَةُ اِنْتِظَار,FIT,
+noun-emmer,emmer,noun,b1-housing-contracts,دَلْو,FIT,
+noun-huisgenoot,huisgenoot,noun,b1-housing-contracts,زَمِيلُ سَكَن,FIT,
+noun-woningmarkt,woningmarkt,noun,b1-housing-contracts,سُوقُ الْإِسْكَان,FIT,
+noun-vaas,vaas,noun,b1-housing-contracts,مَزْهَرِيَّة,FIT,
+verb-maaien,maaien,verb,b1-housing-contracts,جَزَّ الْعُشْب,FIT,
+noun-warmtepomp,warmtepomp,noun,b1-housing-contracts,مِضَخَّةٌ حَرَارِيَّة,FIT,
+noun-airco,airco,noun,b1-housing-contracts,مُكَيِّفُ هَوَاء,FIT,
+noun-ventilator,ventilator,noun,b1-housing-contracts,مِرْوَحَة,FIT,
+noun-huurder,huurder,noun,b1-housing-contracts,مُسْتَأْجِر,FIT,
+noun-prullenbak,prullenbak,noun,b1-housing-contracts,سَلَّةُ مُهْمَلَات,FIT,
+noun-woonruimte,woonruimte,noun,b1-housing-contracts,مَسَاحَةٌ سَكَنِيَّة,WEAK,woonruimte is also everyday 'accommodation' (woonruimte zoeken); مَسَاحَةٌ سَكَنِيَّة reads 'residential space' and sits near wijk مِنْطَقَةٌ سَكَنِيَّة
+noun-flatgebouw,flatgebouw,noun,b1-housing-contracts,عِمَارَةٌ سَكَنِيَّة,WEAK,applies PROVISIONAL rule 15: flat (A1) holds عِمَارَة; the qualifier 'residential' only keeps the two apart
+noun-schakelaar,schakelaar,noun,b1-housing-contracts,مِفْتَاحُ كَهْرَبَاء,FIT,
+noun-matras,matras,noun,b1-housing-contracts,مِرْتَبَة,FIT,
+noun-huiseigenaar,huiseigenaar,noun,b1-housing-contracts,مَالِكُ مَنْزِل,FIT,
+noun-herrie,herrie,noun,b1-housing-contracts,ضَجِيج,FIT,
+noun-koopwoning,koopwoning,noun,b1-housing-contracts,مَسْكَنٌ لِلتَّمَلُّك,WEAK,"applies PROVISIONAL rule 18 in part: en owner-occupied home, tr satılık ev (for sale); 'dwelling for ownership' covers both and pairs with huurwoning مَسْكَنٌ مُسْتَأْجَر"
+noun-stopcontact,stopcontact,noun,b1-housing-contracts,مَقْبِسٌ كَهْرَبَائِيّ,FIT,
+noun-aandoening,aandoening,noun,b1-health-care,حَالَةٌ مَرَضِيَّة,FIT,
+noun-herstel,herstel,noun,b1-health-care,تَعَافٍ,FIT,
+verb-bevallen,bevallen,verb,b1-health-care,أَنْجَبَ,WEAK,rule 8 asks the masculine past; وَلَدَ would be a vowel-only twin of jongen وَلَد (A1); أَنْجَبَ 'to bear a child' also reads 'to father'
+noun-gewonde,gewonde,noun,b1-health-care,جَرِيح,FIT,
+noun-geheugen,geheugen,noun,b1-health-care,ذَاكِرَة,FIT,
+noun-depressie,depressie,noun,b1-health-care,اِكْتِئَاب,FIT,
+noun-ambulance,ambulance,noun,b1-health-care,سَيَّارَةُ إِسْعَاف,FIT,
+noun-gehoor,gehoor,noun,b1-health-care,حَاسَّةُ السَّمْع,FIT,"applies PROVISIONAL rule 15: horen (A1) holds سَمِعَ, so the noun is the set phrase 'the sense of hearing'"
+noun-verpleeghuis,verpleeghuis,noun,b1-health-care,دَارُ رِعَايَةِ الْمُسِنِّين,WEAK,"'care home for the elderly', three words; a verpleeghuis is mostly but not only for the elderly"
+adj-schadelijk,schadelijk,adj,b1-health-care,ضَارّ,FIT,
+noun-bewustzijn,bewustzijn,noun,b1-health-care,وَعْي,FIT,
+noun-zuurstof,zuurstof,noun,b1-health-care,أُكْسِجِين,FIT,
+verb-ademen,ademen,verb,b1-health-care,تَنَفَّسَ الْهَوَاء,WEAK,applies PROVISIONAL rule 14: plain تَنَفَّسَ is a vowel-only twin of ademhaling تَنَفُّس (A2); object 'the air' added
+noun-wang,wang,noun,b1-health-care,خَدّ,FIT,
+adj-besmettelijk,besmettelijk,adj,b1-health-care,مُعْدٍ,FIT,
+noun-breuk,breuk,noun,b1-health-care,كَسْرُ عَظْم,FIT,"applies PROVISIONAL rule 15: breken (A1) holds كَسَرَ, so plain كَسْر would twin it; 'bone fracture'"
+noun-bacterie,bacterie,noun,b1-health-care,بَكْتِيرْيَا,FIT,
+noun-hulpdienst,hulpdienst,noun,b1-health-care,خِدْمَةُ طَوَارِئ,FIT,
+noun-kanker,kanker,noun,b1-health-care,سَرَطَان,FIT,
+noun-dosis,dosis,noun,b1-health-care,جُرْعَة,FIT,
+noun-hals,hals,noun,b1-health-care,عُنُق,WEAK,"hals and nek (A1 رَقَبَة) are both 'neck'; عُنُق is the synonym, so only the word choice keeps them apart"
+noun-vaccinatie,vaccinatie,noun,b1-health-care,تَطْعِيم,FIT,تَطْعِيم (vaccination); vaccin (A2) holds لِقَاح
+adj-acuut,acuut,adj,b1-health-care,حَادّ (مَرَض),WEAK,applies PROVISIONAL rule 15: scherp (A2) holds حَادّ; parenthesis '(illness)' as A1 patiënt مَرِيض (شَخْص); alternative شَدِيدٌ وَمُفَاجِئ
+adj-giftig,giftig,adj,b1-health-care,سَامّ,FIT,
+noun-diagnose,diagnose,noun,b1-health-care,تَشْخِيص,FIT,
+verb-vaccineren,vaccineren,verb,b1-health-care,لَقَّحَ,FIT,"لَقَّحَ, not طَعَّمَ (a vowel-only twin of smaak طَعْم); لَقَّحَ can also mean 'to pollinate' outside health"
+noun-vitamine,vitamine,noun,b1-health-care,فِيتَامِين,FIT,
+noun-hulpverlener,hulpverlener,noun,b1-health-care,عَامِلُ رِعَايَة,WEAK,"Dutch hulpverlener is broad (social worker, aid worker, paramedic); en care worker, uk social worker; 'care worker' written"
+noun-ingreep,ingreep,noun,b1-health-care,تَدَخُّلٌ طِبِّيّ,FIT,
+noun-infectie,infectie,noun,b1-health-care,عَدْوَى,FIT,
+noun-geneeskunde,geneeskunde,noun,b1-health-care,طِبّ,FIT,
+adj-erfelijk,erfelijk,adj,b1-health-care,وِرَاثِيّ,FIT,
+noun-kliniek,kliniek,noun,b1-health-care,عِيَادَة,FIT,
+noun-hulpmiddel,hulpmiddel,noun,b1-health-care,أَدَاةٌ مُسَاعِدَة,FIT,
+adj-chronisch,chronisch,adj,b1-health-care,مُزْمِن,FIT,
+noun-zwangerschap,zwangerschap,noun,b1-health-care,فَتْرَةُ الْحَمْل,WEAK,"applies PROVISIONAL rule 15: dragen (A1) holds حَمَلَ, so plain حَمْل would twin it; 'period of pregnancy'"
+noun-psycholoog,psycholoog,noun,b1-health-care,أَخِصَّائِيٌّ نَفْسِيّ,FIT,
+noun-hartaanval,hartaanval,noun,b1-health-care,نَوْبَةٌ قَلْبِيَّة,FIT,
+noun-levensstijl,levensstijl,noun,b1-health-care,نَمَطُ حَيَاة,FIT,
+noun-conditie,conditie,noun,b1-health-care,لِيَاقَةٌ بَدَنِيَّة,FIT,
+noun-sigaret,sigaret,noun,b1-health-care,سِيجَارَة,FIT,
+noun-nagel,nagel,noun,b1-health-care,ظُفْر,FIT,
+noun-dieet,dieet,noun,b1-health-care,حِمْيَة,FIT,
+noun-letsel,letsel,noun,b1-health-care,إِصَابَةٌ جَسَدِيَّة,FIT,applies PROVISIONAL rule 15: blessure (A2) holds إِصَابَة; 'bodily injury' is the usual legal and medical term
+noun-therapie,therapie,noun,b1-health-care,عِلَاجٌ نَفْسِيّ,WEAK,applies PROVISIONAL rule 15: behandeling (A2) holds عِلَاج; 'psychological treatment' narrows therapy to psychotherapy
+verb-plassen,plassen,verb,b1-health-care,تَبَوَّلَ,WEAK,تَبَوَّلَ is the formal 'to urinate'; MSA has no neutral word for 'to pee'
+noun-verzorging,verzorging,noun,b1-health-care,رِعَايَة,FIT,
+noun-hoest,hoest,noun,b1-health-care,سُعَال,FIT,
+noun-psychiater,psychiater,noun,b1-health-care,طَبِيبٌ نَفْسِيّ,FIT,
+noun-handicap,handicap,noun,b1-health-care,إِعَاقَة,FIT,
+verb-prikken,prikken,verb,b1-health-care,وَخَزَ بِإِبْرَة,WEAK,"applies PROVISIONAL rule 18: en to prick, tr iğne yapmak (give a jab); 'pricked with a needle' covers both"
+adj-lichamelijk,lichamelijk,adj,b1-health-care,جَسَدِيّ,FIT,
+noun-hygiëne,hygiëne,noun,b1-health-care,نَظَافَة,FIT,
+noun-overgewicht,overgewicht,noun,b1-health-care,وَزْنٌ زَائِد,FIT,
+noun-spier,spier,noun,b1-health-care,عَضَلَة,FIT,
+adj-stijf,stijf,adj,b1-health-care,مُتَيَبِّس,FIT,
+noun-dementie,dementie,noun,b1-health-care,خَرَف,FIT,
+noun-rolstoel,rolstoel,noun,b1-health-care,كُرْسِيٌّ مُتَحَرِّك,FIT,
+noun-adem,adem,noun,b1-health-care,نَفَس,FIT,
+noun-heup,heup,noun,b1-health-care,وَرِك,FIT,
+noun-voorlichting,voorlichting,noun,b1-health-care,تَوْعِيَة,FIT,
+adj-bewusteloos,bewusteloos,adj,b1-health-care,فَاقِدُ الْوَعْي,FIT,
+noun-darm,darm,noun,b1-health-care,أَمْعَاء,WEAK,plural أَمْعَاء 'intestines' is the usual word (rule 3 asks singular; مِعًى is rare)
+noun-elleboog,elleboog,noun,b1-health-care,مِرْفَقُ الذِّرَاع,WEAK,"rule 10: bijlage (B1 batch 1) holds مُرْفَق, a vowel-only twin of مِرْفَق; 'elbow of the arm'"
+noun-tumor,tumor,noun,b1-health-care,وَرَم,FIT,
+noun-chirurg,chirurg,noun,b1-health-care,جَرَّاح,FIT,
+noun-injectie,injectie,noun,b1-health-care,حُقْنَة,FIT,
+noun-verkoudheid,verkoudheid,noun,b1-health-care,زُكَام,FIT,
+noun-nier,nier,noun,b1-health-care,كُلْيَة,FIT,
+noun-bloeddruk,bloeddruk,noun,b1-health-care,ضَغْطُ الدَّم,FIT,
+noun-verslaving,verslaving,noun,b1-health-care,إِدْمَان,FIT,
+verb-zweten,zweten,verb,b1-health-care,عَرِقَ,FIT,
+noun-preventie,preventie,noun,b1-health-care,وِقَايَة,FIT,
+noun-ontsteking,ontsteking,noun,b1-health-care,اِلْتِهَاب,FIT,
+adj-dronken,dronken,adj,b1-health-care,سَكْرَان,FIT,
+noun-diabetes,diabetes,noun,b1-health-care,مَرَضُ السُّكَّرِيّ,FIT,
+noun-dierenarts,dierenarts,noun,b1-health-care,طَبِيبٌ بَيْطَرِيّ,FIT,
+adj-depressief,depressief,adj,b1-health-care,مُكْتَئِب,FIT,
+noun-trauma,trauma,noun,b1-health-care,صَدْمَةٌ نَفْسِيَّة,FIT,
+noun-ontspanning,ontspanning,noun,b1-health-care,اِسْتِرْخَاء,FIT,
+noun-vermoeidheid,vermoeidheid,noun,b1-health-care,تَعَب,FIT,
+noun-mantelzorger,mantelzorger,noun,b1-health-care,مُقَدِّمُ رِعَايَةٍ أُسَرِيَّة,WEAK,"no one-word term; 'provider of family care', three words"
+adj-psychisch,psychisch,adj,b1-health-care,نَفْسِيّ,FIT,
+noun-litteken,litteken,noun,b1-health-care,نَدْبَة,FIT,
+noun-revalidatie,revalidatie,noun,b1-health-care,إِعَادَةُ تَأْهِيل,FIT,
+adj-doof,doof,adj,b1-health-care,أَصَمّ,FIT,
+noun-hartslag,hartslag,noun,b1-health-care,نَبْضُ الْقَلْب,FIT,
+adj-spoedeisend,spoedeisend,adj,b1-health-care,طَارِئ,FIT,
+noun-brandwond,brandwond,noun,b1-health-care,حَرْق,FIT,
+verb-niezen,niezen,verb,b1-health-care,عَطَسَ,FIT,
+noun-gebit,gebit,noun,b1-health-care,أَسْنَان,FIT,"plural أَسْنَان 'teeth' for the set of teeth, as tr dişler"
+noun-bloeding,bloeding,noun,b1-health-care,نَزِيف,FIT,
+noun-diarree,diarree,noun,b1-health-care,إِسْهَال,FIT,
+noun-antibioticum,antibioticum,noun,b1-health-care,مُضَادٌّ حَيَوِيّ,FIT,
+adj-verslaafd,verslaafd,adj,b1-health-care,مُدْمِن,FIT,
+adj-verkouden,verkouden,adj,b1-health-care,مُصَابٌ بِالزُّكَام,FIT,
+noun-beterschap,beterschap,noun,b1-health-care,شِفَاءٌ عَاجِل,FIT,the wish 'speedy recovery' (Dutch noun used as 'get well soon'); herstel holds تَعَافٍ
+noun-griepprik,griepprik,noun,b1-health-care,لِقَاحُ الْإِنْفْلُوَنْزَا,FIT,
+adj-misselijk,misselijk,adj,b1-health-care,مُصَابٌ بِالْغَثَيَان,FIT,
+noun-moordenaar,moordenaar,noun,b1-government-law,مُرْتَكِبُ جَرِيمَةِ قَتْل,WEAK,"applies PROVISIONAL rule 15: vechten (A2) holds قَاتَلَ, a vowel-only twin of قَاتِل; 'perpetrator of a murder' is long"
+verb-verstrekken,verstrekken,verb,b1-government-law,زَوَّدَ بِ,FIT,
+adj-onschuldig,onschuldig,adj,b1-government-law,بَرِيء,FIT,
+noun-misdrijf,misdrijf,noun,b1-government-law,جَرِيمَة,FIT,
+adj-levenslang,levenslang,adj,b1-government-law,مُؤَبَّد,WEAK,"مُؤَبَّد is the legal 'life (sentence)', fits the law category; the general 'lifelong' is مَدَى الْحَيَاة, not an adjective"
+noun-overtreding,overtreding,noun,b1-government-law,مُخَالَفَة,FIT,
+noun-diefstal,diefstal,noun,b1-government-law,سَرِقَة,FIT,
+noun-goedkeuring,goedkeuring,noun,b1-government-law,مُوَافَقَة,FIT,
+adj-strafbaar,strafbaar,adj,b1-government-law,مُعَاقَبٌ عَلَيْهِ,FIT,
+noun-celstraf,celstraf,noun,b1-government-law,عُقُوبَةُ السِّجْن,FIT,
+noun-verdenking,verdenking,noun,b1-government-law,اِشْتِبَاه,FIT,
+verb-ondervragen,ondervragen,verb,b1-government-law,اِسْتَجْوَبَ,FIT,
+verb-overvallen,overvallen,verb,b1-government-law,سَطَا عَلَى,FIT,
+noun-testament,testament,noun,b1-government-law,وَصِيَّة,FIT,
+noun-stadhuis,stadhuis,noun,b1-government-law,مَبْنَى الْبَلَدِيَّة,FIT,applies PROVISIONAL rule 15: gemeente (A2) holds بَلَدِيَّة; 'the municipality building' is the usual term
+noun-veroordeling,veroordeling,noun,b1-government-law,إِدَانَة,FIT,
+verb-mishandelen,mishandelen,verb,b1-government-law,أَسَاءَ مُعَامَلَتَهُ,FIT,
+noun-plicht,plicht,noun,b1-government-law,اِلْتِزَام,WEAK,applies PROVISIONAL rule 15 and 18: taak (A2) holds وَاجِب (duty); اِلْتِزَام 'obligation' follows tr yükümlülük
+noun-inspectie,inspectie,noun,b1-government-law,تَفْتِيش,FIT,
+verb-beroven,beroven,verb,b1-government-law,سَلَبَ,FIT,
+verb-overtreden,overtreden,verb,b1-government-law,خَالَفَ الْقَانُون,FIT,"'broke the law'; en to break (a rule); plain خَالَفَ also reads 'to differ, to contradict'"
+noun-aanklacht,aanklacht,noun,b1-government-law,تُهْمَة,FIT,
+noun-wetsvoorstel,wetsvoorstel,noun,b1-government-law,مَشْرُوعُ قَانُون,FIT,
+adj-legaal,legaal,adj,b1-government-law,قَانُونِيّ,FIT,
+noun-ambassade,ambassade,noun,b1-government-law,سِفَارَة,FIT,
+noun-misbruik,misbruik,noun,b1-government-law,سُوءُ اِسْتِخْدَام,WEAK,"applies PROVISIONAL rule 18: en abuse, tr kötüye kullanma (misuse); 'misuse' written, the abuse-of-a-person sense is not covered"
+noun-aanhouding,aanhouding,noun,b1-government-law,إِلْقَاءُ الْقَبْض,FIT,
+noun-dief,dief,noun,b1-government-law,لِصّ,FIT,
+noun-overval,overval,noun,b1-government-law,سَطْوٌ مُسَلَّح,FIT,
+noun-stadsdeel,stadsdeel,noun,b1-government-law,مِنْطَقَةٌ بَلَدِيَّة,WEAK,approximate 'municipal district'; buurt حَيّ and wijk مِنْطَقَةٌ سَكَنِيَّة are taken
+noun-aanklager,aanklager,noun,b1-government-law,مُدَّعٍ عَامّ,FIT,
+noun-bezwaar,bezwaar,noun,b1-government-law,اِعْتِرَاض,FIT,
+verb-aanklagen,aanklagen,verb,b1-government-law,رَفَعَ دَعْوَى,FIT,
+noun-vonnis,vonnis,noun,b1-government-law,حُكْمٌ قَضَائِيّ,FIT,
+verb-opsporen,opsporen,verb,b1-government-law,تَعَقَّبَ,FIT,
+noun-stempel,stempel,noun,b1-government-law,خَتْم,FIT,
+noun-minderjarige,minderjarige,noun,b1-government-law,قَاصِر,FIT,
+noun-inbraak,inbraak,noun,b1-government-law,سَطْوٌ عَلَى مَنْزِل,FIT,
+verb-uitschrijven,uitschrijven,verb,b1-government-law,أَلْغَى تَسْجِيلَهُ,FIT,
+noun-jurist,jurist,noun,b1-government-law,خَبِيرٌ قَانُونِيّ,FIT,
+adj-opzettelijk,opzettelijk,adj,b1-government-law,مُتَعَمَّد,FIT,
+noun-registratie,registratie,noun,b1-government-law,تَسْجِيل,FIT,
+noun-rechtspraak,rechtspraak,noun,b1-government-law,قَضَاء,FIT,
+noun-strafblad,strafblad,noun,b1-government-law,سِجِلٌّ جِنَائِيّ,FIT,
+noun-oplichter,oplichter,noun,b1-government-law,مُحْتَال,FIT,
+noun-inbreker,inbreker,noun,b1-government-law,لِصُّ مَنَازِل,FIT,
+adj-ongeldig,ongeldig,adj,b1-government-law,غَيْرُ صَالِح,WEAK,"غَيْرُ صَالِح can also read 'unfit, unusable'; the legal 'void' is بَاطِل"
+noun-rechtszaal,rechtszaal,noun,b1-government-law,قَاعَةُ مَحْكَمَة,FIT,
+verb-inbreken,inbreken,verb,b1-government-law,دَخَلَ عُنْوَةً,WEAK,"applies PROVISIONAL rule 16: 'entered by force', the adverb keeps tanwin; a phrase, follows tr (bir yere) zorla girmek"
+noun-misdadiger,misdadiger,noun,b1-government-law,مُجْرِم,FIT,
+noun-voorziening,voorziening,noun,b1-government-law,مَرْفَقٌ عَامّ,WEAK,"rule 10: bijlage holds مُرْفَق, a vowel-only twin of مَرْفَق; 'public facility' narrows voorziening (also 'provision')"
