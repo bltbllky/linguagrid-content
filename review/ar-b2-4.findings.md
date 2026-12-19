@@ -177,3 +177,115 @@ row (PR #220) and the close of owner-sheet group G4 (batches 8 to 10: 2 + 6 + 2 
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`), with the file prefix `ar-b2-4`; scratch folders `/tmp/ar-b2-4/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. The three agents were told to write their output once, complete; every output was validated only after its agent had handed back. `validate-blind-pass`: blind pivot valid (157 rows); blind Dutch valid (157 rows); fit check valid (157 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 147 FIT, 10 WEAK (bezwijken, inname, psyche, ziekelijk, hygiënisch, waanidee, heilzaam, inheems, voetafdruk, inzameling), 0 WRONG; only the 10 WEAK rows have a note. Blind Dutch: the agent wrote "-" (not empty) in `article_guess` for the 42 verbs and adjectives (88 de, 27 het for the 115 nouns); the validator accepts it and the compare step must treat "-" as "no article". Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 11 = ar B2 batch 4, 2026-12-19)
+
+**Inputs** (committed in dd04347 before any comparison; validated by the PM step, see above): `review/ar-b2-4-blind-pivot-out.csv`
+(sonnet), `review/ar-b2-4-blind-nl-out.csv` (sonnet, with `article_guess`; "-" for the 42 verbs and adjectives, read as "no article"
+and written blank in the result sheet), `review/ar-b2-4-fit-out.csv` (second editor, strongest model, writer marks blanked: 147 FIT,
+10 WEAK, 0 WRONG), writer marks `review/ar-b2-4-writer-fit.csv` (132 FIT, 25 WEAK). Compare editor: a new agent that wrote neither the
+batch nor the fit check.
+**Outputs:** result sheet `review/ar-b2-4-result.csv`, `review/ar-b2-4.findings.csv` (one row per word, `verdict` OK / WEAK / WRONG /
+UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK; the two article rows have `field` `article`), owner sheet
+`review/ar-b2-4-owner.csv`, spot check `review/ar-b2-4-spot-check.csv`. `precheck` in the result sheet is the second editor's fit mark.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+**Collision check:** every suggested text and every blind Dutch text was compared with all `ar` rows and titles (exact, vowel-only,
+and the stricter key that also folds hamza forms, `ى`/`ي` and `ة`/`ه`) by a scratch script outside the repository.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 154 match, 3 close, 0 mismatch. Close: bezwijken ("to die from an
+  illness", narrower than en to succumb), labiel ("moody", a shade weaker than unstable (mentally)), natuurbeheer ("nature
+  conservation"; en and tr say management). A reading that equals tr counts as match (sterfte, inname, overspanning, natuurbrand,
+  voetafdruk); menstruatie "menstrual cycle" is match (`دَوْرَةٌ شَهْرِيَّة` is the everyday word for the period).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 101 match, 56 close, 0 mismatch. Match includes case endings, a missing
+  hamzat al-wasl vowel, an indefinite second term (bloedgroep, afvalwater, hergebruik) and spelling, vowel or number variants
+  (ontlasting `بِرَاز`, wervelkolom `فَقْرِيّ`, diëtist, cholesterol, veehouderij `الْمَوَاشِي`). Close: 12 rows where the blind text is held
+  by another row (exact text of vaccineren, vegetarisch (twice), droogte, verslaafd, nadenken, gezond, schokkend, laag; a vowel-only twin
+  of adem (psyche `نَفْس`), ruiken (reuk `شَمّ`), verzamelen (inzameling `جَمْع`)); 43 synonyms, bare heads, singulars, loanwords or the
+  colloquial term (menopauze `سِنُّ الْيَأْس`); 1 other reading of a two-sense word (bezwijken "to give in", `اسْتَسْلَمَ`).
+- **Article check** (115 nouns, 115 guesses): every stored article was looked up in the Woordenlijst (Taalunie, `woordenlijst.org`, one
+  query per word): all 115 are accepted there. 113 guesses equal the stored article. **2 disagreements:** cholesterol (stored de, guess
+  het) and reuma (stored de, guess het); the Woordenlijst lists **both articles** for each (cholesterol m/o, reuma v/o), so both readings are
+  correct; owner rows (ADR-012: every article disagreement goes to the owner), recommended keep de. **waanidee** also has two accepted
+  articles (Woordenlijst v/o); stored het = the guess. No other noun of the batch has two articles in the Woordenlijst.
+- **Close/close rows (2), decided here:** labiel (blind `مُتَقَلْقِل` "unsteady") kept, OK: `مُتَقَلِّبُ الْمِزَاج` is the usual Arabic for
+  emotionally labile; natuurbeheer (blind `إِدَارَة الطَّبِيعَة`) kept, OK: `صَوْنُ الطَّبِيعَة` is what natuurbeheer does (uk охорона
+  природи); the free `إِدَارَةُ الطَّبِيعَة` would follow en and tr word for word. bezwijken is close/close too but has a finding (owner row).
+- **Verdicts (findings sheet):** 150 OK, 4 WEAK (hygiënisch, heilzaam, inheems, waanidee), 0 WRONG, 3 UNSURE (bezwijken; the articles of
+  cholesterol and reuma). Result sheet: 154 `OK`, 3 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b2-4-result.csv --findings
+  review/ar-b2-4.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**, 3 held
+  (class: bezwijken; not-text: cholesterol, reuma). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json`: none
+No row met the fix rule (two independent readers agree on the defect and on the same better text, and every settled rule holds).
+Considered and **not applied**:
+- **bezwijken** `مَاتَ مُتَأَثِّرًا بِالْمَرَض` (writer and second editor WEAK; the editor's first option and the blind Dutch writer both
+  name `اِسْتَسْلَمَ`, free under every key): the change is a sense choice, not a text fix. Ours is the dying sense (uk помирати (від
+  хвороби), category science-health); `اِسْتَسْلَمَ` is "to give in, surrender" (tr yenik düşmek). **zwichten** (B2, later batch, en "to give
+  in") needs exactly that sense, so the two prompts would be confusable (check 5). Owner row, recommended keep.
+- **hygiënisch** (writer and second editor WEAK): the editor and the blind writer both name `صِحِّيّ`, exact text of adj-gezond
+  (uniqueness, rule 15). The editor's other option `مُرَاعٍ لِلنَّظَافَة` (free) is one reader's. WEAK.
+- **heilzaam** (second editor WEAK, the writer named the same second reading "conclusive"): the editor and the blind writer both name
+  `نَافِع` (free), but it drops the healing sense of both anchors (en beneficial (healing), tr şifalı; rule 18), and nuttig holds `مُفِيد`.
+  WEAK, optional.
+- **inname** (second editor and blind writer: bare `تَنَاوُل`, free): rule 18 (tr (ilaç) alımı) makes the narrow sense deliberate; bare
+  `تَنَاوُل` also reads "dealing with (a topic)". OK.
+- **psyche** (second editor and blind writer: `نَفْس`): a vowel-only twin of adem `نَفَس` (rule 10); `النَّفْس` starts with `ال` (rule 13:
+  an indefinite form exists); ours = tr ruhsal yapı (rule 18). OK.
+- **inzameling** (second editor and blind writer: `جَمْع`): a vowel-only twin of verzamelen `جَمَعَ` (rule 10); en and tr both say "(of
+  waste)". OK.
+
+## The second editor's claims, checked
+The fit reader saw no other file; its notes were checked against `ar.json`, the word list and the anchors:
+- No note claims "same as another word" this time. Its suggested texts: `اِسْتَسْلَمَ`, bare `تَنَاوُل`, `نَفْسِيَّة`, `مِعْلَال`, `مَرَضِيّ`,
+  `مُرَاعٍ لِلنَّظَافَة`, `فِكْرَةٌ وَهْمِيَّة`, `ضَلَالَة`, `نَافِع`, `مُفِيدٌ لِلصِّحَّة`, `أَصْلِيّ`, `مُسْتَوْطِن`, `بَصْمَةُ قَدَم`, `بَصْمَةٌ بِيئِيَّة`,
+  bare `تَجْمِيع` are free under every key; `صِحِّيّ` (gezond, exact), `جَمْع` (verzamelen, vowel-only) and `نَفْس` (adem, vowel-only) are
+  blocked; `النَّفْس` breaks rule 13.
+- "Over-narrow" on inname, voetafdruk, inzameling: each narrow sense is what tr (and for inzameling en too) names; rule 18 settles it. OK.
+- ziekelijk "second sense morbid": en sickly (unhealthy) and tr hastalıklı anchor the sense ours carries. OK.
+- inheems and waanidee: the writer had named the same point among the rows he is least sure of (and `أَصْلِيّ` as free); the blind
+  writer wrote ours both times and the pivot read "native" and "delusion". WEAK, optional texts `أَصْلِيّ` and `فِكْرَةٌ وَهْمِيَّة`.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 124, both WEAK 2 (bezwijken, hygiënisch), writer only 23, second editor only 8.
+- Second editor only (8): heilzaam, inheems, waanidee WEAK (above); inname, psyche, ziekelijk, voetafdruk, inzameling OK (above).
+- Writer only (23): all OK (immuun, hartinfarct, vitaal, infuus, koolhydraat, revalideren, paranoïde, dagbesteding, allergisch,
+  complicatie, resistent, ongeneeslijk, welbevinden, traumatisch, plantaardig, laaggelegen, circulair, afvalstof, milieustraat,
+  vergroening, zwerfvuil, statiegeld, blauwalg); the second editor and the pivot read them as meant, and no second reader names the
+  writer's alternative (hartinfarct: writer `اِحْتِشَاءُ عَضَلَةِ الْقَلْب`, blind `احْتِشَاء الْقَلْب`; ongeneeslijk: writer `غَيْرُ قَابِلٍ لِلشِّفَاء`,
+  blind `مُسْتَعْصٍ`).
+- Confusables (check 5): bezwijken / zwichten (above); inenten `طَعَّمَ ضِدَّ الْمَرَض` and vaccineren `لَقَّحَ` (the blind writer wrote
+  vaccineren's text); heilzaam `شَافٍ` and nuttig `مُفِيد`. None is a twin under any key.
+- Sensitive words: the fifteen neutral words the writer named (miskraam .. proefdier); none offensive, no owner row.
+
+## Owner rows (`review/ar-b2-4-owner.csv`, 3 lines; tier in the question)
+- **Tier 1, must read:** none.
+- **Tier 2, accept unless he objects (3):** bezwijken (keep "died of the illness"), cholesterol (keep de), reuma (keep de).
+- **Tier 3, skip:** not listed: the 4 WEAK rows (optional suggestions in the findings sheet) and the rule rows of the writer step.
+- No priority guide here: it is written once per owner-sheet group (G5 = batches 11 to 13) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b2-4-result.csv`: pool 154 (`OK` rows), 0 released,
+  the tally does not force 50. Seed form copied from batch 10 (the date; batch 11 runs on 2026-12-19, so the same seed).
+- **Sheet** `review/ar-b2-4-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind Dutch
+  Arabic; DeepL not read. Initial 20: afkicken, labiel, ziekelijk, complicatie, allergisch, specialisme, bacterieel, voedzaam,
+  gaswinning, placebo, natuurramp, wondermiddel, doseren, waterbeheer, alcoholvrij, vrijkomen, risicofactor, psychose, kramp, inzinking.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches (B2)
+- **zwichten** (later B2, "to give in"): `اِسْتَسْلَمَ` is free and fits it; bezwijken keeps the dying sense unless the owner says otherwise.
+- Free and named here (exact, vowel-only and strict key): `اِسْتَسْلَمَ`, `نَافِع`, `أَصْلِيّ`, `مُسْتَوْطِن`, `فِكْرَةٌ وَهْمِيَّة`, `ضَلَالَة`,
+  `مَرَضِيّ`, `مِعْلَال`, `مُرَاعٍ لِلنَّظَافَة`, `مُفِيدٌ لِلصِّحَّة`, `إِدَارَةُ الطَّبِيعَة`, `بَصْمَةُ قَدَم`, `بَصْمَةٌ بِيئِيَّة`, bare `تَنَاوُل`, bare
+  `تَجْمِيع`, bare `بَصْمَة`.
+- Taken or blocked (checked here): `لَقَّحَ` (vaccineren), `صِحِّيّ` (gezond), bare `جَمْع` (twin of verzamelen `جَمَعَ`), bare `نَفْس` (twin of
+  adem `نَفَس`).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; `ar.json` unchanged in this step;
+`manifest.json`, `release/**`, `scripts/**`, `data/words*.json`, `data/annotations.json` and the other translation files untouched; `ar`
+stays excluded.
+
+## How long the owner needs
+3 lines (0 to read, 3 to accept): about 2 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it needs
+someone who reads Arabic.
