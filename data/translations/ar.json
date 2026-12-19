@@ -8138,6 +8138,851 @@
       "word_id": "noun-brievenbus",
       "text": "صُنْدُوقُ بَرِيد",
       "reviewed": false
+    },
+    {
+      "word_id": "noun-wachtlijst",
+      "text": "قَائِمَةُ اِنْتِظَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-emmer",
+      "text": "دَلْو",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huisgenoot",
+      "text": "زَمِيلُ سَكَن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woningmarkt",
+      "text": "سُوقُ الْإِسْكَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vaas",
+      "text": "مَزْهَرِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-maaien",
+      "text": "جَزَّ الْعُشْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-warmtepomp",
+      "text": "مِضَخَّةٌ حَرَارِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-airco",
+      "text": "مُكَيِّفُ هَوَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ventilator",
+      "text": "مِرْوَحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huurder",
+      "text": "مُسْتَأْجِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-prullenbak",
+      "text": "سَلَّةُ مُهْمَلَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woonruimte",
+      "text": "مَسَاحَةٌ سَكَنِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-flatgebouw",
+      "text": "عِمَارَةٌ سَكَنِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-schakelaar",
+      "text": "مِفْتَاحُ كَهْرَبَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-matras",
+      "text": "مِرْتَبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huiseigenaar",
+      "text": "مَالِكُ مَنْزِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herrie",
+      "text": "ضَجِيج",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-koopwoning",
+      "text": "مَسْكَنٌ لِلتَّمَلُّك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stopcontact",
+      "text": "مَقْبِسٌ كَهْرَبَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aandoening",
+      "text": "حَالَةٌ مَرَضِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-herstel",
+      "text": "تَعَافٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-bevallen",
+      "text": "أَنْجَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gewonde",
+      "text": "جَرِيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geheugen",
+      "text": "ذَاكِرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-depressie",
+      "text": "اِكْتِئَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ambulance",
+      "text": "سَيَّارَةُ إِسْعَاف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gehoor",
+      "text": "حَاسَّةُ السَّمْع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verpleeghuis",
+      "text": "دَارُ رِعَايَةِ الْمُسِنِّين",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-schadelijk",
+      "text": "ضَارّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bewustzijn",
+      "text": "وَعْي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zuurstof",
+      "text": "أُكْسِجِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ademen",
+      "text": "تَنَفَّسَ الْهَوَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wang",
+      "text": "خَدّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-besmettelijk",
+      "text": "مُعْدٍ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-breuk",
+      "text": "كَسْرُ عَظْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bacterie",
+      "text": "بَكْتِيرْيَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hulpdienst",
+      "text": "خِدْمَةُ طَوَارِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kanker",
+      "text": "سَرَطَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dosis",
+      "text": "جُرْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hals",
+      "text": "عُنُق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vaccinatie",
+      "text": "تَطْعِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-acuut",
+      "text": "حَادّ (مَرَض)",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-giftig",
+      "text": "سَامّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-diagnose",
+      "text": "تَشْخِيص",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vaccineren",
+      "text": "لَقَّحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vitamine",
+      "text": "فِيتَامِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hulpverlener",
+      "text": "عَامِلُ رِعَايَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ingreep",
+      "text": "تَدَخُّلٌ طِبِّيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-infectie",
+      "text": "عَدْوَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-geneeskunde",
+      "text": "طِبّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-erfelijk",
+      "text": "وِرَاثِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kliniek",
+      "text": "عِيَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hulpmiddel",
+      "text": "أَدَاةٌ مُسَاعِدَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-chronisch",
+      "text": "مُزْمِن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zwangerschap",
+      "text": "فَتْرَةُ الْحَمْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-psycholoog",
+      "text": "أَخِصَّائِيٌّ نَفْسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hartaanval",
+      "text": "نَوْبَةٌ قَلْبِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-levensstijl",
+      "text": "نَمَطُ حَيَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-conditie",
+      "text": "لِيَاقَةٌ بَدَنِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sigaret",
+      "text": "سِيجَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nagel",
+      "text": "ظُفْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dieet",
+      "text": "حِمْيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-letsel",
+      "text": "إِصَابَةٌ جَسَدِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-therapie",
+      "text": "عِلَاجٌ نَفْسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-plassen",
+      "text": "تَبَوَّلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verzorging",
+      "text": "رِعَايَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoest",
+      "text": "سُعَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-psychiater",
+      "text": "طَبِيبٌ نَفْسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-handicap",
+      "text": "إِعَاقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-prikken",
+      "text": "وَخَزَ بِإِبْرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-lichamelijk",
+      "text": "جَسَدِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hygiëne",
+      "text": "نَظَافَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-overgewicht",
+      "text": "وَزْنٌ زَائِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spier",
+      "text": "عَضَلَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-stijf",
+      "text": "مُتَيَبِّس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dementie",
+      "text": "خَرَف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rolstoel",
+      "text": "كُرْسِيٌّ مُتَحَرِّك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-adem",
+      "text": "نَفَس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-heup",
+      "text": "وَرِك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorlichting",
+      "text": "تَوْعِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bewusteloos",
+      "text": "فَاقِدُ الْوَعْي",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-darm",
+      "text": "أَمْعَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-elleboog",
+      "text": "مِرْفَقُ الذِّرَاع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tumor",
+      "text": "وَرَم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-chirurg",
+      "text": "جَرَّاح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-injectie",
+      "text": "حُقْنَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verkoudheid",
+      "text": "زُكَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nier",
+      "text": "كُلْيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bloeddruk",
+      "text": "ضَغْطُ الدَّم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verslaving",
+      "text": "إِدْمَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-zweten",
+      "text": "عَرِقَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-preventie",
+      "text": "وِقَايَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontsteking",
+      "text": "اِلْتِهَاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dronken",
+      "text": "سَكْرَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-diabetes",
+      "text": "مَرَضُ السُّكَّرِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dierenarts",
+      "text": "طَبِيبٌ بَيْطَرِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-depressief",
+      "text": "مُكْتَئِب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-trauma",
+      "text": "صَدْمَةٌ نَفْسِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontspanning",
+      "text": "اِسْتِرْخَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vermoeidheid",
+      "text": "تَعَب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mantelzorger",
+      "text": "مُقَدِّمُ رِعَايَةٍ أُسَرِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-psychisch",
+      "text": "نَفْسِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-litteken",
+      "text": "نَدْبَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-revalidatie",
+      "text": "إِعَادَةُ تَأْهِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-doof",
+      "text": "أَصَمّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hartslag",
+      "text": "نَبْضُ الْقَلْب",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-spoedeisend",
+      "text": "طَارِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brandwond",
+      "text": "حَرْق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-niezen",
+      "text": "عَطَسَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gebit",
+      "text": "أَسْنَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bloeding",
+      "text": "نَزِيف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-diarree",
+      "text": "إِسْهَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-antibioticum",
+      "text": "مُضَادٌّ حَيَوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verslaafd",
+      "text": "مُدْمِن",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-verkouden",
+      "text": "مُصَابٌ بِالزُّكَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-beterschap",
+      "text": "شِفَاءٌ عَاجِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-griepprik",
+      "text": "لِقَاحُ الْإِنْفْلُوَنْزَا",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-misselijk",
+      "text": "مُصَابٌ بِالْغَثَيَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-moordenaar",
+      "text": "مُرْتَكِبُ جَرِيمَةِ قَتْل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verstrekken",
+      "text": "زَوَّدَ بِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onschuldig",
+      "text": "بَرِيء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-misdrijf",
+      "text": "جَرِيمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-levenslang",
+      "text": "مُؤَبَّد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-overtreding",
+      "text": "مُخَالَفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-diefstal",
+      "text": "سَرِقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-goedkeuring",
+      "text": "مُوَافَقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-strafbaar",
+      "text": "مُعَاقَبٌ عَلَيْهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-celstraf",
+      "text": "عُقُوبَةُ السِّجْن",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verdenking",
+      "text": "اِشْتِبَاه",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-ondervragen",
+      "text": "اِسْتَجْوَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overvallen",
+      "text": "سَطَا عَلَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-testament",
+      "text": "وَصِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stadhuis",
+      "text": "مَبْنَى الْبَلَدِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-veroordeling",
+      "text": "إِدَانَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-mishandelen",
+      "text": "أَسَاءَ مُعَامَلَتَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plicht",
+      "text": "اِلْتِزَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inspectie",
+      "text": "تَفْتِيش",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-beroven",
+      "text": "سَلَبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-overtreden",
+      "text": "خَالَفَ الْقَانُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aanklacht",
+      "text": "تُهْمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wetsvoorstel",
+      "text": "مَشْرُوعُ قَانُون",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-legaal",
+      "text": "قَانُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ambassade",
+      "text": "سِفَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-misbruik",
+      "text": "سُوءُ اِسْتِخْدَام",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aanhouding",
+      "text": "إِلْقَاءُ الْقَبْض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dief",
+      "text": "لِصّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-overval",
+      "text": "سَطْوٌ مُسَلَّح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stadsdeel",
+      "text": "مِنْطَقَةٌ بَلَدِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-aanklager",
+      "text": "مُدَّعٍ عَامّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bezwaar",
+      "text": "اِعْتِرَاض",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-aanklagen",
+      "text": "رَفَعَ دَعْوَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vonnis",
+      "text": "حُكْمٌ قَضَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-opsporen",
+      "text": "تَعَقَّبَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stempel",
+      "text": "خَتْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-minderjarige",
+      "text": "قَاصِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inbraak",
+      "text": "سَطْوٌ عَلَى مَنْزِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-uitschrijven",
+      "text": "أَلْغَى تَسْجِيلَهُ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-jurist",
+      "text": "خَبِيرٌ قَانُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-opzettelijk",
+      "text": "مُتَعَمَّد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-registratie",
+      "text": "تَسْجِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rechtspraak",
+      "text": "قَضَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-strafblad",
+      "text": "سِجِلٌّ جِنَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oplichter",
+      "text": "مُحْتَال",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inbreker",
+      "text": "لِصُّ مَنَازِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongeldig",
+      "text": "غَيْرُ صَالِح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rechtszaal",
+      "text": "قَاعَةُ مَحْكَمَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inbreken",
+      "text": "دَخَلَ عُنْوَةً",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-misdadiger",
+      "text": "مُجْرِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-voorziening",
+      "text": "مَرْفَقٌ عَامّ",
+      "reviewed": false
     }
   ],
   "categories": [
