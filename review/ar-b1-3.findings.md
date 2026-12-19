@@ -1,0 +1,89 @@
+# ar B1 batch 3 (run plan batch 3, 2026-12-19): writer step
+
+**Words:** 169 B1 words, positions 320 to 488 in file order of `data/words-own.json` (`data/words.json` is empty):
+`noun-wijkagent` .. `noun-koopkracht`. Slice row `3,B1,169,noun-wijkagent,noun-koopkracht` of `review/ar-b1-b2-batches.csv`; the
+four sheets were written empty by `npm run ar-slice -- --level b1 --batch 3` and filled in this step in the same row order. 0 of the
+169 were already in `ar.json`; all 169 are `cefr` B1.
+**Mix:** 123 nouns, 32 verbs, 14 adjectives. **Categories:** 62 `b1-education-courses`, 43 `b1-society-politics`, 35
+`b1-media-news`, 28 `b1-economy-business`, 1 `b1-government-law` (wijkagent). No category title written (all 21 B1 titles exist).
+**State:** 169 rows appended after `noun-voorziening`, all `reviewed: false`, no `review_source`; no earlier row changed. No fit
+check, blind pass, compare step or DeepL yet.
+
+## Writing rule
+Rules 1 to 12 of `review/ar-a2-summary.md`, the A2 writing rule of `review/ar-a2-1.findings.md`, and rules 13 to 18 as settled by
+the owner on 2026-12-19 (`review/ar-b1-b2-rules.md`). The owner's sense answers of 2026-12-19 are taken as given; none of the open
+sense questions (aarde, attractie, broodje) is in this slice, and nauwkeurig is not in it either.
+
+## New rules
+None. Choices that lean on an existing precedent:
+- **Parenthesis to separate a twin:** werkwoord `فِعْل (قَوَاعِد)` (doen `فَعَلَ`), after acuut `حَادّ (مَرَض)` and patiënt `مَرِيض (شَخْص)`.
+- **Plural for a word whose usual Arabic is plural:** onrust `اِضْطِرَابَات`, binnenland `شُؤُونٌ دَاخِلِيَّة`, nepnieuws `أَخْبَارٌ زَائِفَة`
+  (as nieuws `أَخْبَار`, spaargeld `مُدَّخَرَات`).
+- **A synonym instead of a qualifier (rule 10):** leerkracht `مُدَرِّس` (leraar `مُعَلِّم`), examen `اِمْتِحَان` (test `اِخْتِبَار`),
+  toetsen `اِخْتَبَرَ` (testen `جَرَّبَ`), verslaggever `مُرَاسِل` (journalist `صَحَفِيّ`), welvaart `رَخَاء` (rijkdom `ثَرْوَة`).
+- **Definite second term in a set phrase (rule 3):** wijkagent `شُرْطِيُّ الْحَيّ`, voedselbank `بَنْكُ الطَّعَام`, klaslokaal
+  `غُرْفَةُ الصَّفّ`, as `سُوقُ الْعَمَل`.
+
+## Rows on rules 13 to 18 (13 rows) and rule 10 inside B1 (7 rows)
+- Rule 13 (definite start), rule 17 (titles), rule 18 (sense follows tr): none. Where a qualifier was needed, its wording follows
+  tr or uk (inleveren, optellen, adverteren, emigreren, aanbieder, magazine, inburgeren); none of these is an en/tr sense conflict.
+- Rule 14 (the verb takes the complement), 3 rows: opleiden `دَرَّبَ عَلَى مِهْنَة` (pad `دَرْب`), lesgeven `دَرَّسَ الطُّلَّاب`
+  (les `دَرْس`, studeren `دَرَسَ`), exporteren `صَدَّرَ بَضَائِع` (borst `صَدْر`).
+- Rule 15 (an A1/A2 neighbour holds the plain gloss), 9 rows: inleveren `سَلَّمَ الْوَاجِب` (afgeven), opletten `اِنْتَبَهَ جَيِّدًا`
+  (letten), optellen `جَمَعَ الْأَعْدَاد` (verzamelen), aantekening `مُلَاحَظَةٌ مَكْتُوبَة` (opmerking), klaslokaal `غُرْفَةُ الصَّفّ`
+  (klas), magazine `مَجَلَّةٌ مُصَوَّرَة` (tijdschrift), aankondiging `إِعْلَانٌ رَسْمِيّ` (reclame), vermist `مَفْقُودُ الْأَثَر` (kwijt),
+  soap `مُسَلْسَلٌ دِرَامِيّ` (serie).
+- Rule 16 (final adverb keeps tanwin): opletten `اِنْتَبَهَ جَيِّدًا`.
+- Rule 10 only (B1 against B1, or a noun against an older verb): diploma `شَهَادَةٌ دِرَاسِيَّة` (certificaat `شَهَادَة`), faculteit
+  `كُلِّيَّةٌ جَامِعِيَّة` (nier `كُلْيَة`, a vowel-only twin the validate run found), meervoud `صِيغَةُ الْجَمْع` (verzamelen `جَمَعَ`),
+  werkwoord `فِعْل (قَوَاعِد)` (doen `فَعَلَ`), nakijken `صَحَّحَ الْوَاجِبَات` (corrigeren `صَحَّحَ`), immigratie `هِجْرَةٌ وَافِدَة`
+  (migratie `هِجْرَة`), aanmelding `طَلَبُ اِلْتِحَاق` (registratie `تَسْجِيل`).
+
+## Writer marks (`review/ar-b1-3-writer-fit.csv`: 151 FIT, 18 WEAK)
+Same columns as the fit sheet (`id,dutch,pos,category,ar,fit,note`); a reason on each WEAK row and a note on 38 FIT rows (the rule
+rows above, synonyms, and the texts kept apart from an older row). The fit check gets `review/ar-b1-3-fit-in.csv` with `fit` and
+`note` blank and must not see the writer sheet.
+WEAK patterns:
+- **Word or qualifier chosen only to stay apart from an older row (8):** opletten, aantekening, werkwoord, nakijken, magazine,
+  aankondiging, soap, immigratie.
+- **Dutch institution or term with no Arabic equivalent (4):** hogeschool `جَامِعَةٌ تَطْبِيقِيَّة`, lijsttrekker
+  `مُتَصَدِّرُ قَائِمَةٍ اِنْتِخَابِيَّة`, statushouder `لَاجِئٌ مُعْتَرَفٌ بِهِ`, inburgeren `حَضَرَ دَوْرَةَ اِنْدِمَاج`.
+- **Approximate gloss or phrase for a word with no short MSA term (5):** markeren `ظَلَّلَ النَّصّ`, aanmelding `طَلَبُ اِلْتِحَاق`,
+  doorbraak `اِخْتِرَاقٌ نَوْعِيّ`, rubriek `بَابٌ صَحَفِيّ`, ondertitel `تَرْجَمَةٌ عَلَى الشَّاشَة`.
+- **Form and section sense (1):** binnenland `شُؤُونٌ دَاخِلِيَّة` (plural, en domestic affairs; tr yurt içi; alternative
+  `دَاخِلُ الْبِلَاد`, which mirrors buitenland `خَارِجُ الْبِلَاد`).
+WEAK rate 10.7 per 100, below the pilot (15.3) and batch 2 (14.2): education and economy words mostly have a plain one-word Arabic
+term that no older row holds.
+
+## Rows the writer is least sure of (UNVERIFIED: no Arabic reader checked any row)
+binnenland, rubriek, ondertitel, doorbraak, hogeschool, inburgeren, statushouder, markeren, opletten; among the FIT rows: wijkagent
+`شُرْطِيُّ الْحَيّ` (definite second term), actueel `رَاهِن` (formal register), aftrekken `طَرَحَ` (second sense 'to put forward'),
+evacueren `أَخْلَى` (also 'to vacate'), nieuwsbrief `نَشْرَةٌ بَرِيدِيَّة` (web usage), and the loanword spellings podcast
+`بُودْكَاسْت`, master `مَاجِسْتِير`, geografie `جُغْرَافِيَا`, scheikunde `كِيمْيَاء`; mondeling `شَفَهِيّ` has a second dictionary form
+`شَفَوِيّ`.
+
+## Notes for later batches
+- Taken here, so the later word needs another text: godsdienst `دِين` (a later schuld/debt must not be plain `دَيْن`, a vowel-only
+  twin; staatsschuld took `دَيْنٌ عَامّ`); provider (B1) against aanbieder `مُزَوِّدُ خِدْمَات`; rooster (B1) against tabel `جَدْوَل`;
+  opstel (B2) against essay `مَقَالَة`; leerjaar (B2) against schooljaar `عَامٌ دِرَاسِيّ`; rectificatie (B2) against correctie `تَصْحِيح`;
+  doceren (B2) against lesgeven `دَرَّسَ الطُّلَّاب` and leerkracht `مُدَرِّس`; scriptie (B2) against proefschrift; toetsing (B2) against
+  toetsen `اِخْتَبَرَ`; inburgering (B2) against integratie `اِنْدِمَاج` and inburgeren; immigrant and emigrant (B2) against
+  emigreren `هَاجَرَ إِلَى الْخَارِج` and immigratie; oproer (B2) against onrust `اِضْطِرَابَات`; betoger (B2) against protesteren
+  `اِحْتَجَّ` and activist `نَاشِط`; blogger (B2) `مُدَوِّن` is not a twin of blog `مُدَوَّنَة` (ة).
+- faculteit/nier: `كُلِّيَّة` and `كُلْيَة` share one skeleton; any later word on either root needs a qualifier.
+
+## Files for the next steps (all in `review/`)
+- `ar-b1-3-fit-in.csv` (`id,dutch,pos,category,ar,fit,note`, answer columns blank): the second editor's fit check.
+- `ar-b1-3-blind-pivot-in.csv` (`id,dutch,pos,ar,en_back`) and `ar-b1-3-blind-nl-in.csv` (`id,dutch,pos,ar_blind_nl,article_guess`):
+  the blind sheets, 169 rows each, answer columns blank. Agent wording: as recorded in `review/ar-b1-2.findings.md`.
+
+## Checks (writer step)
+`npm run typecheck` clean; `npm test`: 564 tests, 563 pass, 0 fail, 1 skipped; `npm run validate`: content and audio valid,
+`ar B1: 488 translated, 0 reviewed (0 by round trip) / 1164 words`, `ar B2: 0 translated`, 5 `ar` vowel-only warnings (the same 5
+as on `main`, none new; faculteit/nier was caught by a pre-write check and resolved with a qualifier). Every new text is NFC, fully
+vowelled, without tatweel or bidirectional controls, and unique across `ar` words and titles. DeepL: not read (`DEEPL_API_KEY` not
+set; advisory only).
+
+## Not done here
+No import, no `reviewed` or `review_source` change, no earlier `ar` row changed; `manifest.json`, `release/**`, `scripts/**`,
+`data/words*.json` and the other translation files untouched; `ar` stays excluded.
