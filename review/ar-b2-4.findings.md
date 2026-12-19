@@ -1,0 +1,176 @@
+# ar B2 batch 4 (run plan batch 11, 2026-12-19): writer step
+
+**Words:** 157 B2 words, positions 472 to 628 of the B2 words in file order of `data/words-own.json`: `adj-organisch` ..
+`noun-blauwalg`. Slice row `11,B2,157,adj-organisch,noun-blauwalg` of `review/ar-b1-b2-batches.csv`. 0 of the 157 were already in
+`ar.json`; all 157 are `cefr` B2.
+**Sheet names:** made with `npm run ar-slice -- --level b2 --batch 4` (the tool counts B2 batches within the level; `--batch 11` would
+slice another batch), after the texts were written, so every file is `review/ar-b2-4-*`. First and last ids checked against the slice
+row before writing and again in the generated sheets: `adj-organisch`, `noun-blauwalg`.
+**Mix:** 115 nouns, 12 verbs, 30 adjectives. **Categories:** 119 `b2-science-health` (organisch .. cognitief), 38
+`b2-environment-energy` (agrarisch .. blauwalg). All Dutch lemmas are at most 12 letters (paniekaanval, risicofactor, schizofrenie,
+veganistisch, voedselketen, wisselvallig, wondermiddel, zenuwstelsel are the longest).
+**State:** 157 rows appended after `verb-toedienen`, all `reviewed: false`, no `review_source`. No earlier row and no category title
+changed (the 16 B2 titles were written in batch 8). No fit check, blind pass, compare step or DeepL yet.
+
+## Writing rule
+Rules 1 to 12 of `review/ar-a2-summary.md`, the A2 writing rule of `review/ar-a2-1.findings.md`, and rules 13 to 18 as settled on
+2026-12-19 (`review/ar-b1-b2-rules.md`). Settled owner answers: none of the six changed words (doelstelling, zorgvuldig, motivatie,
+vergaderen, werkvloer, stadsdeel) is in the slice; of the kept rows, ademen `تَنَفَّسَ الْهَوَاء` is the neighbour of inademen
+`اِسْتَنْشَقَ` and bevallen `أَنْجَبَ` stays apart from miskraam and borstvoeding; moordenaar and plicht are not touched. No debt word is
+in the slice and no text uses `دَيْن`. None of the open sense questions (aarde, attractie, broodje) is in the slice or used by a text
+here. No text depends on a pending G2, G3 or G4 owner row. humaan is not in this slice (it must still not take `إِنْسَانِيّ`).
+
+Notes from earlier batches applied: psyche not `نَفْس` (B1 batch 2 note: twin of adem `نَفَس`); verslaafde not `مُدْمِن` (B1 batch 2);
+mantelzorg against mantelzorger `مُقَدِّمُ رِعَايَةٍ أُسَرِيَّة` (worded alike, `رِعَايَةٌ أُسَرِيَّة`); polikliniek against kliniek `عِيَادَة`;
+reuk against geur `رَائِحَة`; inzameling not `جَمْعُ النُّفَايَات` (twin of inzamelen); verspilling `إِهْدَار` (named free in B1 batch 4);
+natuurramp `كَارِثَةٌ طَبِيعِيَّة` leaves bare `كَارِثَة` free for a later ramp; faculteit/nier: nierfalen takes `كُلَوِيّ` (another
+skeleton than `كُلْيَة` and `كُلِّيَّة`).
+
+## New rules
+None. Choices that lean on an existing precedent:
+- **Definite object instead of a pause-form tanwin object:** reanimeren `أَجْرَى الْإِنْعَاش`, doseren `حَدَّدَ الْجُرْعَة`, mediteren
+  `مَارَسَ التَّأَمُّل`. One indefinite object after a preposition where "a habit" reads right: afwennen `أَقْلَعَ عَنْ عَادَة`.
+- **Verb with its governed preposition** (rule 8): revalideren `خَضَعَ لِلتَّأْهِيل`, afkicken `تَخَلَّصَ مِنَ الْإِدْمَان`.
+- **Adjective written as an adjective, not a verb phrase:** dement `مُصَابٌ بِالْخَرَف`, alcoholvrij `خَالٍ مِنَ الْكُحُول`, rookvrij
+  `خَالٍ مِنَ التَّدْخِين`; adjective idafa as `مُعْتَدِلُ الْآرَاء`: labiel `مُتَقَلِّبُ الْمِزَاج`, plantaardig `نَبَاتِيُّ الْأَصْل`;
+  adjective plus adverb (rule 16): hygiënisch `نَظِيفٌ صِحِّيًّا`, traumatisch `صَادِمٌ نَفْسِيًّا`. One-word adjectives elsewhere.
+- **Defective forms (rule 6):** alcoholvrij and rookvrij `خَالٍ`, voedzaam `مُغَذٍّ`, heilzaam `شَافٍ`.
+- **Set phrase with a definite second term (rule 3):** sterfte `مُعَدَّلُ الْوَفَيَات`, inname `تَنَاوُلُ الدَّوَاء`, bloedgroep
+  `فَصِيلَةُ الدَّم`, ondervoeding `سُوءُ التَّغْذِيَة`, triage `فَرْزُ الْمَرْضَى`, eetstoornis `اِضْطِرَابُ الْأَكْل`, reuk `حَاسَّةُ الشَّمّ`,
+  hooikoorts `حُمَّى الْقَشّ`, menopauze `اِنْقِطَاعُ الطَّمْث`, the three sciences, windenergie, veehouderij, afvalwater, opwekking,
+  uitlaatgas, akkerbouw, gaswinning, inzameling, recycling, hergebruik, waterbeheer, natuurbeheer, ouderenzorg, nachtrust. No text
+  starts with `ال` (rule 13 not used).
+- **Families worded alike** (check 4): doctors `طَبِيبُ ...` (gynaecoloog `طَبِيبُ نِسَاء`, oogarts `طَبِيبُ عُيُون`, kinderarts `طَبِيبُ
+  أَطْفَال`, as huisarts); sciences `عِلْمُ ...` (genetica, virologie, ecologie, as psychologie `عِلْمُ النَّفْس`); organ failure
+  hartfalen `قُصُورٌ قَلْبِيّ` / nierfalen `قُصُورٌ كُلَوِيّ`; muscle kramp `تَشَنُّجٌ عَضَلِيّ` / spierpijn `أَلَمٌ عَضَلِيّ`; persons
+  vegetariër `شَخْصٌ نَبَاتِيّ` / verslaafde `شَخْصٌ مُدْمِن`; nervous overspanning `إِرْهَاقٌ عَصَبِيّ`, inzinking `اِنْهِيَارٌ عَصَبِيّ`,
+  zenuwstelsel `جِهَازٌ عَصَبِيّ`; anaesthesia verdoving `تَخْدِير` / narcose `تَخْدِيرٌ عَامّ`; build lichaamsbouw `بِنْيَةٌ جَسَدِيَّة` /
+  psyche `بِنْيَةٌ نَفْسِيَّة`; cells stamcel `خَلِيَّةٌ جِذْعِيَّة` / zonnecel `خَلِيَّةٌ شَمْسِيَّة`; "-free" alcoholvrij / rookvrij `خَالٍ مِنَ`;
+  rubbish afval `قُمَامَة` (A1) with huisvuil `قُمَامَةٌ مَنْزِلِيَّة` and zwerfvuil `قُمَامَةٌ مُتَنَاثِرَة`; waste inzamelen `النُّفَايَات` with
+  inzameling `تَجْمِيعُ النُّفَايَات`; mirror pair vitaal `حَيَوِيّ` / vitaliteit `حَيَوِيَّة` (as diplomatiek / diplomatie).
+
+## Plant, animal and material names (the brief's nature words)
+Common Arabic names: koolhydraat `كَرْبُوهِيدْرَات` (usual loanword, plural form), cholesterol `كُولِسْتِرُول`, insuline `إِنْسُولِين`,
+biomassa `كُتْلَةٌ حَيَوِيَّة`, blauwalg `طَحَالِبُ زَرْقَاء`, proefdier `حَيَوَانُ تَجَارِب`, reuma `رُومَاتِيزْم`. Least sure: **blauwalg** (the
+everyday name is plural "blue algae"; the exact البكتيريا الزرقاء starts with `ال`), **koolhydraat** (plural loanword; no singular in
+use), afvalstof `مُخَلَّفَات` (plural).
+
+## Qualifiers (batches 9 and 10: compare steps removed qualifiers that no rule needed)
+Every qualifier in this batch is required by a rule or is the sense of the Dutch word itself:
+- Rule 15 (an older row holds the plain gloss), 9 rows: medicatie `عِلَاجٌ دَوَائِيّ` (behandeling `عِلَاج`), vegetariër `شَخْصٌ نَبَاتِيّ`
+  (vegetarisch `نَبَاتِيّ`), uitdroging `جَفَافُ الْجِسْم` (droogte `جَفَاف`), veganistisch `نَبَاتِيٌّ صِرْف`, verslaafde `شَخْصٌ مُدْمِن`
+  (verslaafd `مُدْمِن`), polikliniek `عِيَادَةٌ خَارِجِيَّة` (kliniek `عِيَادَة`), hygiënisch `نَظِيفٌ صِحِّيًّا` (gezond `صِحِّيّ`, schoon `نَظِيف`),
+  plantaardig `نَبَاتِيُّ الْأَصْل`, traumatisch `صَادِمٌ نَفْسِيًّا` (schokkend `صَادِم`).
+- Rule 18 (sense follows tr where en is wider or narrower), 8 rows: medicatie (ilaç tedavisi), inname (`(ilaç) alımı`), overspanning
+  `إِرْهَاقٌ عَصَبِيّ` (sinir yorgunluğu), psyche (ruhsal yapı), kramp `تَشَنُّجٌ عَضَلِيّ` (kas kasılması), uitdroging (vücudun susuz
+  kalması), natuurbrand `حَرِيقُ غَابَات` (orman yangını), voetafdruk `بَصْمَةٌ كَرْبُونِيَّة` (karbon ayak izi).
+- Rule 14 (verb complement against a twin), 2 rows: inenten `طَعَّمَ ضِدَّ الْمَرَض` (bare `طَعَّمَ` twins smaak `طَعْم`), mediteren
+  `مَارَسَ التَّأَمُّل` (nadenken holds bare `تَأَمَّلَ`).
+- Rule 10 only (the phrase avoids a twin), 4 rows: pijnstiller `مُسَكِّنُ أَلَم` (bare `مُسَكِّن` twins woning `مَسْكَن`), reuk (bare `شَمّ`
+  twins ruiken `شَمَّ`), inzameling, dement (`خَرِف` twins dementie `خَرَف`); psyche also rule 10 (adem `نَفَس`).
+- The sense of the Dutch word itself, not a qualifier: miskraam `إِجْهَاضٌ تِلْقَائِيّ` (bare `إِجْهَاض` is also abortion), sterfte (rate,
+  = tr ölüm oranı), nachtrust `نَوْمُ اللَّيْل`, narcose `تَخْدِيرٌ عَامّ` (general), opwekking `تَوْلِيدُ الطَّاقَة` (en "of power", tr enerji
+  üretimi), spierpijn, hersenletsel, the doctors and sciences.
+- **One qualifier outside rules 14, 15, 16, 18:** bezwijken `مَاتَ مُتَأَثِّرًا بِالْمَرَض` carries "of the illness" from uk помирати (від
+  хвороби) and the category; plain `مَاتَ` alone loses "succumb". WEAK (a), below; the fit check should look at it.
+- Dropped while writing: specialisme first had `تَخَصُّصٌ طِبِّيّ` (en and uk say "medical"); no rule needs the qualifier and no row
+  holds bare `تَخَصُّص`, so the row is bare `تَخَصُّص` (tr uzmanlık dalı). resistent stays bare `مُقَاوِم` for the same reason (WEAK, below).
+
+## Rows on rules 13 to 18 and rule 10 (21 distinct rows)
+- Rule 13 (definite start), rule 17 (titles): none.
+- Rule 14, 2 rows: inenten, mediteren.
+- Rule 15, 9 rows: medicatie, vegetariër, uitdroging, veganistisch, verslaafde, polikliniek, hygiënisch, plantaardig, traumatisch.
+- Rule 16, 2 rows: hygiënisch, traumatisch (also rule 15).
+- Rule 18, 8 rows: medicatie, uitdroging (both also rule 15), inname, overspanning, psyche, kramp, natuurbrand, voetafdruk.
+- Rule 10 only, 4 rows: pijnstiller, reuk, inzameling, dement.
+- Synonym choices where an older row holds the first gloss (writer sheet notes, not rule rows): bezwijken (overlijden `تُوُفِّيَ`, omkomen
+  `لَقِيَ حَتْفَهُ`), vitaal `حَيَوِيّ` (levendig `مُفْعَمٌ بِالْحَيَوِيَّة`, actief `نَشِيط`), laaggelegen `وَاطِئ` (laag `مُنْخَفِض`), welbevinden
+  `عَافِيَة` (welvaart `رَخَاء`), uitputting `إِنْهَاك` (vermoeidheid `تَعَب`), inademen `اِسْتَنْشَقَ` (ademen), heilzaam `شَافٍ` (nuttig
+  `مُفِيد`), hartinfarct `جَلْطَةٌ قَلْبِيَّة` (hartaanval `نَوْبَةٌ قَلْبِيَّة`).
+
+## Writer marks (`review/ar-b2-4-writer-fit.csv`: 132 FIT, 25 WEAK)
+Same columns as the fit sheet (`id,dutch,pos,category,ar,fit,note`); a reason on each WEAK row and a note on every FIT row. The fit check
+gets `review/ar-b2-4-fit-in.csv` with `fit` and `note` blank and must not see the writer sheet. WEAK by part of speech: 12 nouns, 2
+verbs, 11 adjectives.
+WEAK patterns:
+- **(a) No short MSA term, a phrase or a loose rendering (12):** bezwijken `مَاتَ مُتَأَثِّرًا بِالْمَرَض`, revalideren `خَضَعَ لِلتَّأْهِيل`,
+  infuus `مَحْلُولٌ وَرِيدِيّ` (the solution, not the device), koolhydraat `كَرْبُوهِيدْرَات`, dagbesteding `أَنْشِطَةٌ نَهَارِيَّة`,
+  ongeneeslijk `عُضَال` (literary set adjective), hygiënisch `نَظِيفٌ صِحِّيًّا`, afvalstof `مُخَلَّفَات`, milieustraat `مَرْكَزُ إِعَادَةِ
+  التَّدْوِير`, zwerfvuil `قُمَامَةٌ مُتَنَاثِرَة`, statiegeld `تَأْمِينُ الْعُبُوَّات` (also reads "insurance"), blauwalg `طَحَالِبُ زَرْقَاء`.
+- **(b) Text chosen to stay apart from an older row (4):** hartinfarct `جَلْطَةٌ قَلْبِيَّة`, plantaardig `نَبَاتِيُّ الْأَصْل`, traumatisch
+  `صَادِمٌ نَفْسِيًّا`, laaggelegen `وَاطِئ`.
+- **(c) Second reading (9):** immuun `مَنِيع` ("impregnable"), vitaal `حَيَوِيّ` ("essential"), allergisch `تَحَسُّسِيّ` (clinical, not of a
+  person), paranoïde `اِرْتِيَابِيّ` ("suspicious"), complicatie `مُضَاعَفَة` ("doubling"), resistent `مُقَاوِم` ("resistance fighter"),
+  welbevinden `عَافِيَة` ("good health"), circulair `دَائِرِيّ` ("round"), vergroening `تَخْضِير` (planting green only).
+- **(d) Qualifier the Dutch word does not carry:** none beyond bezwijken (counted under (a)); see "Qualifiers".
+WEAK rate 15.9 per 100, between batch 10 (14.6) and batch 8 (17.2). The medical words mostly have fixed MSA terms (`ذُهَان`, `فُصَام`,
+`صَرَع`, `شِرْيَان`, `فَصِيلَةُ الدَّم`, `عَمُودٌ فِقْرِيّ`); the weak rows are Dutch policy concepts (dagbesteding, milieustraat, statiegeld,
+zwerfvuil), adjectives with no one-word form, and medical adjectives with a second reading.
+
+## Rows the writer is least sure of (UNVERIFIED: no Arabic reader checked any row)
+The 25 WEAK rows, most of all bezwijken, statiegeld, blauwalg, welbevinden, vergroening, laaggelegen and ongeneeslijk. Among the FIT rows:
+heilzaam `شَافٍ` (also "satisfying, sufficient" of an answer), inheems `مَحَلِّيّ` ("local"; native species read `أَصْلِيّ` too, free),
+behandelaar `مُعَالِج` (also "processor"), voorzorg `اِحْتِيَاط` (also "reserve"), veroudering `شَيْخُوخَة` (also "old age"), waanidee `وَهْم`
+("illusion" as much as "delusion"), wisselvallig `مُتَقَلِّب` (en changeable; tr names the weather), natuurbeheer `صَوْنُ الطَّبِيعَة` (en
+management, uk protection), menopauze `اِنْقِطَاعُ الطَّمْث` (blind writers may write `سِنُّ الْيَأْس`, free), autistisch `تَوَحُّدِيّ`,
+mantelzorg `رِعَايَةٌ أُسَرِيَّة` (tr gönüllü not carried), organisch `عُضْوِيّ` (also "organic" food).
+
+## Confusables inside the batch (check 5; none is a twin under any key)
+- verdoving `تَخْدِير` and narcose `تَخْدِيرٌ عَامّ`; stoornis `اِضْطِرَاب` and eetstoornis `اِضْطِرَابُ الْأَكْل` (and onrust `اِضْطِرَابَات`).
+- onvruchtbaar `عَقِيم` and steriel `مُعَقَّم`: one root, two words on purpose (infertile / sterilised).
+- vitaal `حَيَوِيّ`, vitaliteit `حَيَوِيَّة`, biomassa `كُتْلَةٌ حَيَوِيَّة`, and levendig `مُفْعَمٌ بِالْحَيَوِيَّة` (B1).
+- labiel `مُتَقَلِّبُ الْمِزَاج` and wisselvallig `مُتَقَلِّب`.
+- allergie `حَسَاسِيَّة` and allergisch `تَحَسُّسِيّ` (next to gevoelig `حَسَّاس`).
+- recycling `إِعَادَةُ التَّدْوِير`, milieustraat `مَرْكَزُ إِعَادَةِ التَّدْوِير`, hergebruik `إِعَادَةُ الِاسْتِخْدَام`, recyclen `أَعَادَ تَدْوِير` (B1).
+- inname `تَنَاوُلُ الدَّوَاء` (noun) next to innemen `تَنَاوَلَ دَوَاء` (verb) and toedienen `أَعْطَى الدَّوَاء`.
+- afwennen `أَقْلَعَ عَنْ عَادَة` and afkicken `تَخَلَّصَ مِنَ الْإِدْمَان`; verslaafde `شَخْصٌ مُدْمِن`, alcoholisme `إِدْمَانُ الْكُحُول`.
+- uitputting `إِنْهَاك` and overspanning `إِرْهَاقٌ عَصَبِيّ`; inzinking `اِنْهِيَارٌ عَصَبِيّ`.
+- psyche `بِنْيَةٌ نَفْسِيَّة` and lichaamsbouw `بِنْيَةٌ جَسَدِيَّة` (one head, two senses).
+- organisch `عُضْوِيّ` next to lid `عُضْو` and lidmaatschap `عُضْوِيَّة`.
+
+## Sensitive words (check 6)
+miskraam, menstruatie, menopauze, ontlasting, onvruchtbaar, borstvoeding, dement, autistisch, paranoïde, schizofrenie, psychose,
+verslaafde, alcoholisme, eetstoornis, proefdier: neutral MSA or medical terms for neutral Dutch words (menopauze takes the medical
+`اِنْقِطَاعُ الطَّمْث`, not `سِنُّ الْيَأْس` "age of despair"; dement avoids the pejorative `خَرِف`). None offensive. No owner row from the
+writer.
+
+## Notes for later batches (B2)
+- Taken here, so a later word needs another text: `عُضْوِيّ`, `طَفْرَة`, `اِنْتِظَام`, `اِحْتِيَاط`, `مَنِيع`, `اِضْطِرَاب`, `اِنْتِكَاسَة`, `بُرَاز`,
+  `اِسْتَنْسَخَ`, `ذُهَان`, `حَيَوِيّ`, `حَيَوِيَّة`, `حَسَاسِيَّة`, `تَوَحُّدِيّ`, `بُلُوغ`, `إِنْهَاك`, `إِخْصَاب`, `اِرْتِيَابِيّ`, `شَيْخُوخَة`, `تَحَسُّسِيّ`,
+  `بَكْتِيرِيّ`, `اِسْتَنْشَقَ`, `مُضَاعَفَة`, `رُهَاب`, `شَلَل`, `عَقِيم`, `صَرَع`, `فُصَام`, `شِرْيَان`, `مُعَالِج`, `مُقَاوِم`, `مُعَقَّم`, `عَلِيل`, `عُضَال`,
+  `تَأْتَأَ`, `عَافِيَة`, `تَخَصُّص`, `تَخْدِير`, `وَهْم`, `حَرَكِيّ`, `شَهِيَّة`, `مُغَذٍّ`, `شَافٍ`, `مَعْرِفِيّ`, `زِرَاعِيّ`, `حِفَاظ`, `نَوَوِيّ`, `مَحَلِّيّ`,
+  `اِنْبَعَثَ`, `إِهْدَار`, `مُتَقَلِّب`, `وَاطِئ`, `دَائِرِيّ`, `مُخَلَّفَات`, `تَخْضِير`, `صَادِمٌ نَفْسِيًّا`.
+- Planned neighbours: **energiek** (later B2) next to vitaal `حَيَوِيّ`, levendig and actief: `مُفْعَمٌ بِالطَّاقَة` is free; **genereren**
+  (later B2) next to opwekking `تَوْلِيدُ الطَّاقَة`: bare `وَلَّدَ` is blocked (vowel-only twin of jongen `وَلَد`), so it needs a complement
+  (rule 14); **veerkrachtig** (later B2): `صُمُود` is taken (weerbaarheid); **waterleiding** (later B2) next to waterbeheer and drinkwater.
+- Free and named here (exact, vowel-only and strict key): `مُرَاهَقَة`, `سِنُّ الْيَأْس`, `غَيْرُ قَابِلٍ لِلشِّفَاء`, `اِحْتِشَاءُ عَضَلَةِ الْقَلْب`,
+  `مُصَابٌ بِالْحَسَاسِيَّة`, `اِقْتِصَادٌ دَائِرِيّ`, `رَفَاه`, `مُقَاوِمٌ لِلْأَدْوِيَة`, bare `تَشَنُّج`, `أَنْعَشَ`, bare `إِجْهَاض`, `حَيْض`, `مُسْتَوْطِن`,
+  `أَصْلِيّ`, `تَعَافَى`, bare `نُفَايَات`, `فَضَلَات`, `مُفْعَمٌ بِالطَّاقَة`.
+- Checked and blocked, for every later word: bare `طَعَّمَ` (smaak `طَعْم`), bare `تَأَمَّلَ` (nadenken), bare `مُسَكِّن` (woning `مَسْكَن`),
+  bare `شَمّ` (ruiken `شَمَّ`), `خَرِف` (dementie `خَرَف`), bare `وَلَّدَ` (jongen `وَلَد`), bare `جَفَاف` (droogte), bare `مُنْخَفِض` (laag),
+  `صَادِم` (schokkend), `لَقِيَ حَتْفَهُ` (omkomen), `تُوُفِّيَ` (overlijden), `مُفْعَمٌ بِالْحَيَوِيَّة` (levendig).
+
+## Files for the next steps (all in `review/`)
+- `ar-b2-4-fit-in.csv` (`id,dutch,pos,category,ar,fit,note`, answer columns blank): the second editor's fit check.
+- `ar-b2-4-blind-pivot-in.csv` (`id,dutch,pos,ar,en_back`) and `ar-b2-4-blind-nl-in.csv` (`id,dutch,pos,ar_blind_nl,article_guess`):
+  the blind sheets, 157 rows each, answer columns blank. Agent wording: as recorded in `review/ar-b1-2.findings.md`. 115 nouns for the
+  article check.
+- `ar-b2-4-writer-fit.csv`: the writer's marks; never copied into a scratch folder.
+
+## Checks (writer step)
+`npm run typecheck` clean; `npm test`: 564 tests, 563 pass, 0 fail, 1 skipped; `npm run validate`: content and audio valid
+(`ar B1: 1164 translated, 0 reviewed (0 by round trip) / 1164 words`, `ar B2: 628 translated, 0 reviewed (0 by round trip) / 1572
+words`, 5 `ar` vowel-only warnings, the same 5 as on `main`: bakken/brood, werken/werk, les/studeren, helpen/onderarm,
+symptoom/breedte; none new). A pre-write script outside the repository compared every new text with all 3,031 earlier `ar` words and
+68 titles and with the other new texts (exact, vowel-only, and the stricter key that also folds hamza forms, `ى`/`ي` and `ة`/`ه`). The
+first run found 2 exact clashes, both fixed before the write: bezwijken `لَقِيَ حَتْفَهُ` (held by omkomen) and traumatisch `صَادِم` (held by
+schokkend). The final run: 0 exact, 0 vowel-only, 0 strict-key pairs. Every new text is NFC, without tatweel or bidirectional controls;
+a second script checked that every letter carries a mark except long vowels, `ة`, a sun-letter lam after the article (also after `لِ`) and
+the pausal last letter, and that every non-final word of a phrase ends in its case vowel or is a particle or ends in a long vowel (`عَنْ`,
+`مِنَ`, `أَجْرَى`, `حُمَّى`). `validate-blind-pass` on the writer sheet against `fit-in.csv`: valid (157 rows). The ar text in
+`fit-in`, `writer-fit` and `blind-pivot-in` equals `ar.json` on all 157 rows. DeepL: not read (`DEEPL_API_KEY` not set; advisory only).
+
+## Not done here
+No import, no `reviewed` or `review_source` change, no earlier `ar` row or title changed; `manifest.json`, `release/**`, `scripts/**`,
+`data/words*.json`, `data/annotations.json` and the other translation files untouched; `ar` stays excluded. Bookkeeping: the batch 10
+row (PR #220) and the close of owner-sheet group G4 (batches 8 to 10: 2 + 6 + 2 = 10 rows) added to `review/ar-b1-b2-summary.md`.
