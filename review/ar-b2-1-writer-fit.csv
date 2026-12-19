@@ -1,0 +1,158 @@
+id,dutch,pos,category,ar,fit,note
+noun-arbeid,arbeid,noun,b2-work-organisation,عَمَالَة,WEAK,"rule 15: werk holds عَمَل and the A1 verb werken عَمِلَ; plain شُغْل is blocked (vowel-only twin of aanzetten شَغَّلَ). عَمَالَة reads ""labour"" as in child labour (later kinderarbeid can take عِمَالَةُ الْأَطْفَال-type phrase) but also ""labour force"""
+verb-uitwerken,uitwerken,verb,b2-work-organisation,فَصَّلَ خُطَّة,FIT,"rule 14: plain فَصَّلَ is a vowel-only twin of seizoen فَصْل; the object names the everyday sense (work out a plan, tr ayrıntılandırmak)"
+noun-beheer,beheer,noun,b2-work-organisation,إِدَارَة,FIT,management of resources; free (directeur holds مُدِير)
+noun-beloning,beloning,noun,b2-work-organisation,مُكَافَأَةٌ مُسْتَحَقَّة,WEAK,"rule 15: bonus holds مُكَافَأَة (pilot note); ""deserved reward"" adds a shade the Dutch word does not stress"
+noun-imago,imago,noun,b2-work-organisation,صُورَةٌ ذِهْنِيَّة,WEAK,"the PR term for a firm's public image; foto holds صُورَة; a reader may take ""mental image"" literally"
+noun-tactiek,tactiek,noun,b2-work-organisation,تَكْتِيك,FIT,loanword in common MSA use
+noun-beheerder,beheerder,noun,b2-work-organisation,مُشْرِف,WEAK,"directeur holds مُدِير and plain قَيِّم is blocked (twin of evalueren); مُشْرِف reads ""supervisor/administrator"" (site admin), tr idareci; next to supervisie إِشْرَاف"
+noun-vakgebied,vakgebied,noun,b2-work-organisation,مَجَالُ تَخَصُّص,FIT,field of expertise; kept apart from werkgebied نِطَاقُ عَمَل
+noun-stichter,stichter,noun,b2-work-organisation,مُؤَسِّس,FIT,founder
+verb-afstemmen,afstemmen,verb,b2-work-organisation,وَاءَمَ بَيْنَ,FIT,"rule 15: coördineren holds نَسَّقَ; ""to bring into line"" with its governed preposition (rule 8), tr uyumlu hale getirmek"
+verb-ordenen,ordenen,verb,b2-work-organisation,رَتَّبَ بِنِظَام,WEAK,"rule 15: opruimen holds رَتَّبَ and organiseren نَظَّمَ; the complement ""systematically"" keeps it apart"
+noun-logistiek,logistiek,noun,b2-work-organisation,لُوجِسْتِيَّات,FIT,"loanword plural, the usual MSA term"
+noun-bezigheid,bezigheid,noun,b2-work-organisation,نَشَاط,FIT,"activity, the everyday sense (tr uğraş); free"
+noun-evaluatie,evaluatie,noun,b2-work-organisation,تَقْيِيمُ النَّتَائِج,FIT,"rule 15: beoordeling holds تَقْيِيم (and evalueren قَيَّمَ); follows tr ""değerlendirme (sonuç)"" and uk ""оцінка результатів"""
+noun-briefing,briefing,noun,b2-work-organisation,إِحَاطَة,FIT,the MSA term for a briefing (UN and press usage); single word
+noun-roeping,roeping,noun,b2-work-organisation,نِدَاءٌ دَاخِلِيّ,WEAK,"no short MSA noun for a vocation; ""inner call"" is the usual rendering; tr meslek aşkı"
+noun-strateeg,strateeg,noun,b2-work-organisation,خَبِيرٌ اِسْتِرَاتِيجِيّ,FIT,built like econoom خَبِيرٌ اِقْتِصَادِيّ
+verb-ambiëren,ambiëren,verb,b2-work-organisation,طَمَحَ إِلَى,FIT,"to aspire to, with its governed preposition (rule 8)"
+noun-nieuweling,nieuweling,noun,b2-work-organisation,مُبْتَدِئ,FIT,novice; nieuwkomer holds وَافِدٌ جَدِيد
+noun-uitvoerder,uitvoerder,noun,b2-work-organisation,مُنَفِّذ,FIT,the one who carries out a task; note: a later مَنْفَذ (outlet) would be a vowel-only twin
+noun-raadgever,raadgever,noun,b2-work-organisation,مُسْتَشَار,FIT,adviser; free (advies نَصِيحَة)
+noun-werkgebied,werkgebied,noun,b2-work-organisation,نِطَاقُ عَمَل,FIT,area of work; kept apart from vakgebied
+verb-opschalen,opschalen,verb,b2-work-organisation,وَسَّعَ النِّطَاق,FIT,"to scale up (widen the scope); definite object, no tanwin question"
+noun-schoonmaker,schoonmaker,noun,b2-work-organisation,عَامِلُ نَظَافَة,FIT,built like bezorger عَامِلُ تَوْصِيل
+noun-zakenpartner,zakenpartner,noun,b2-work-organisation,شَرِيكُ أَعْمَال,FIT,rule 15: partner holds شَرِيك
+adj-proactief,proactief,adj,b2-work-organisation,اِسْتِبَاقِيّ,FIT,proactive
+noun-vennoot,vennoot,noun,b2-work-organisation,شَرِيكٌ فِي شَرِكَة,FIT,"rule 15: partner holds شَرِيك; ""partner in a firm"" as en; kept apart from zakenpartner"
+noun-slagkracht,slagkracht,noun,b2-work-organisation,قُدْرَةٌ عَلَى التَّنْفِيذ,WEAK,"no one-word MSA term; ""ability to carry out"" (tr icraat gücü)"
+noun-loondienst,loondienst,noun,b2-work-organisation,عَمَلٌ بِأَجْر,FIT,paid employment; rule 15 qualifier on werk
+noun-nevenfunctie,nevenfunctie,noun,b2-work-organisation,مَنْصِبٌ إِضَافِيّ,FIT,side position; kept apart from bijbaan عَمَلٌ جَانِبِيّ and overwerk
+adj-bekwaam,bekwaam,adj,b2-work-organisation,كُفْء,FIT,"capable, competent; mirror of incompetent"
+verb-stroomlijnen,stroomlijnen,verb,b2-work-organisation,بَسَّطَ الْإِجْرَاءَات,FIT,tr sadeleştirmek (süreç): simplify procedures; definite object
+noun-inhaalslag,inhaalslag,noun,b2-work-organisation,تَدَارُكُ التَّأَخُّر,FIT,"making up for a lag, tr açığı kapatma"
+adj-incompetent,incompetent,adj,b2-work-organisation,غَيْرُ كُفْء,FIT,mirror of bekwaam; rule 4 case vowel on the first word
+noun-thuiswerk,thuiswerk,noun,b2-work-organisation,عَمَلٌ مِنَ الْمَنْزِل,FIT,working from home
+noun-vakmanschap,vakmanschap,noun,b2-work-organisation,حِرَفِيَّة,FIT,"craftsmanship; not a twin of ambachtelijk حِرَفِيّ (ة), but a confusable pair"
+noun-supervisie,supervisie,noun,b2-work-organisation,إِشْرَاف,FIT,supervision
+noun-bijbaan,bijbaan,noun,b2-work-organisation,عَمَلٌ جَانِبِيّ,FIT,side job; rule 15 qualifier on werk
+noun-stagiair,stagiair,noun,b2-work-organisation,مُتَدَرِّب,FIT,"intern, trainee; stage holds تَدْرِيبٌ عَمَلِيّ"
+noun-werving,werving,noun,b2-work-organisation,تَوْظِيف,FIT,"recruitment; sollicitatie holds طَلَبُ تَوْظِيف (phrase), plain free"
+noun-aansturing,aansturing,noun,b2-work-organisation,تَوْجِيهُ الْفَرِيق,FIT,"direction of staff, uk ""керівництво командою""; definite second term as the team meant"
+noun-rangorde,rangorde,noun,b2-work-organisation,تَسَلْسُلُ الْمَرَاتِب,FIT,order of rank (tr sıra düzeni); set phrase with a definite second term
+noun-actieplan,actieplan,noun,b2-work-organisation,خُطَّةُ عَمَل,FIT,rule 15: plan holds خُطَّة
+verb-innoveren,innoveren,verb,b2-work-organisation,قَامَ بِالِابْتِكَار,WEAK,"rule 14/15: bedenken holds اِبْتَكَرَ and innovatie اِبْتِكَار; follows tr ""yenilik yapmak""; a light-verb phrase"
+adj-daadkrachtig,daadkrachtig,adj,b2-work-organisation,حَازِم,FIT,"decisive, firm; cruciaal holds حَاسِم"
+noun-gedragscode,gedragscode,noun,b2-work-organisation,قَوَاعِدُ السُّلُوك,FIT,tr davranış kuralları; set phrase; avoids مُدَوَّنَة (blog)
+noun-coaching,coaching,noun,b2-work-organisation,تَوْجِيهٌ شَخْصِيّ,WEAK,"no settled MSA term (loan كُوتْشِينْغ is informal); rule 15: begeleiding holds إِرْشَاد; ""personal guidance"""
+verb-uitbesteden,uitbesteden,verb,b2-work-organisation,اِسْتَعَانَ بِجِهَةٍ خَارِجِيَّة,WEAK,no one-word MSA verb; the usual phrase for outsourcing
+noun-portfolio,portfolio,noun,b2-work-organisation,مِلَفُّ أَعْمَال,FIT,portfolio of work; vowel of مِلَفّ as map in the file
+verb-meedenken,meedenken,verb,b2-work-organisation,سَاهَمَ بِالْأَفْكَار,FIT,"to contribute ideas, tr fikir katmak"
+adj-tijdrovend,tijdrovend,adj,b2-work-organisation,مُسْتَهْلِكٌ لِلْوَقْت,FIT,"adjective phrase, not a verb phrase"
+noun-werkervaring,werkervaring,noun,b2-work-organisation,خِبْرَةٌ مِهْنِيَّة,FIT,rule 15: ervaring holds خِبْرَة; expertise holds خِبْرَةٌ مُتَخَصِّصَة
+verb-positioneren,positioneren,verb,b2-work-organisation,مَوْضَعَ,WEAK,marketing verb (to position a product or oneself); rarer than the noun تَمَوْضُع
+noun-sleutelrol,sleutelrol,noun,b2-work-organisation,دَوْرٌ مِحْوَرِيّ,FIT,key role; beurt holds دَوْر
+noun-staker,staker,noun,b2-work-organisation,مُضْرِب,FIT,striker; staking holds إِضْرَاب; note: a later مِضْرَب (racket) would be a vowel-only twin
+adj-toegewijd,toegewijd,adj,b2-work-organisation,مُتَفَانٍ,FIT,dedicated; rule 6 defective tanwin form
+verb-doornemen,doornemen,verb,b2-work-organisation,رَاجَعَ,FIT,to go over a text; free
+noun-loonlijst,loonlijst,noun,b2-work-organisation,كَشْفُ الرَّوَاتِب,FIT,payroll; set phrase; rapport holds كَشْفُ دَرَجَات
+noun-vakkenvuller,vakkenvuller,noun,b2-work-organisation,مُرَتِّبُ رُفُوف,WEAK,"no set MSA job title; ""shelf arranger"""
+verb-bijsturen,bijsturen,verb,b2-work-organisation,عَدَّلَ الْمَسَار,FIT,to adjust course; definite object
+noun-offerte,offerte,noun,b2-work-organisation,عَرْضُ سِعْر,FIT,quotation; aanbieding holds عَرْضٌ خَاصّ
+adj-doelgericht,doelgericht,adj,b2-work-organisation,هَادِف,FIT,"purposeful, goal-oriented; doel holds هَدَف (another skeleton)"
+noun-takenpakket,takenpakket,noun,b2-work-organisation,مَجْمُوعَةُ مَهَامّ,FIT,set of tasks; opdracht holds مُهِمَّة
+verb-structureren,structureren,verb,b2-work-organisation,هَيْكَلَ,FIT,to structure; no structuur noun in the remaining list
+noun-shortlist,shortlist,noun,b2-work-organisation,قَائِمَةٌ مُخْتَصَرَة,FIT,shortlist
+noun-tijdslimiet,tijdslimiet,noun,b2-work-organisation,حَدٌّ زَمَنِيّ,FIT,time limit; deadline holds مَوْعِدٌ نِهَائِيّ
+adj-beroepsmatig,beroepsmatig,adj,b2-work-organisation,مِهْنِيّ,FIT,professional (by trade); beroep holds مِهْنَة (ة)
+noun-gegadigde,gegadigde,noun,b2-work-organisation,مُرَشَّح,FIT,"candidate, applicant; free (batch 4 note; filter holds فِلْتَر)"
+noun-nachtdienst,nachtdienst,noun,b2-work-organisation,مُنَاوَبَةٌ لَيْلِيَّة,FIT,night shift; avoids نَوْبَة (heart attack sense)
+adj-geschoold,geschoold,adj,b2-work-organisation,مُؤَهَّل,FIT,"trained, qualified (tr kalifiye); مُدَرَّب would twin trainer مُدَرِّب"
+noun-deeltijd,deeltijd,noun,b2-work-organisation,عَمَلٌ بِدَوَامٍ جُزْئِيّ,FIT,"part-time work; three words, the usual term"
+noun-zakenvrouw,zakenvrouw,noun,b2-work-organisation,سَيِّدَةُ أَعْمَال,FIT,businesswoman; pairs with zakenman رَجُلُ أَعْمَال
+verb-archiveren,archiveren,verb,b2-work-organisation,أَرْشَفَ,FIT,to archive
+adj-inefficiënt,inefficiënt,adj,b2-work-organisation,غَيْرُ فَعَّال,FIT,mirror of efficiënt فَعَّال; rule 4
+noun-klankbord,klankbord,noun,b2-work-organisation,مُحَاوِرٌ مُؤْتَمَن,WEAK,"no MSA idiom for a sounding board; ""trusted conversation partner"" (tr fikir danışılan kişi)"
+adj-onzorgvuldig,onzorgvuldig,adj,b2-work-organisation,غَيْرُ حَرِيص,FIT,mirror of zorgvuldig حَرِيص (owner answer 2026-12-19); slordig holds مُهْمِل
+adj-werkbaar,werkbaar,adj,b2-work-organisation,قَابِلٌ لِلتَّطْبِيق,FIT,workable; adjective phrase as haalbaar قَابِلٌ لِلتَّحْقِيق
+noun-zakenwereld,zakenwereld,noun,b2-work-organisation,عَالَمُ الْأَعْمَال,FIT,business world; set phrase
+noun-verzuim,verzuim,noun,b2-work-organisation,تَغَيُّبٌ عَنِ الْعَمَل,FIT,rule 15: afwezigheid holds غِيَاب; absence from work
+noun-vervolgstap,vervolgstap,noun,b2-work-organisation,خُطْوَةٌ تَالِيَة,FIT,rule 15: stap holds خُطْوَة
+adj-ambachtelijk,ambachtelijk,adj,b2-work-organisation,حِرَفِيّ,FIT,artisanal; tr el yapımı; confusable with vakmanschap حِرَفِيَّة
+verb-detacheren,detacheren,verb,b2-work-organisation,اِنْتَدَبَ,WEAK,"to second staff (tr geçici görevlendirmek); also reads ""to delegate"""
+adj-hiërarchisch,hiërarchisch,adj,b2-work-organisation,هَرَمِيّ,FIT,hierarchical
+noun-kantoortuin,kantoortuin,noun,b2-work-organisation,مَكْتَبٌ مَفْتُوح,FIT,open-plan office; rule 15: kantoor holds مَكْتَب
+verb-leidinggeven,leidinggeven,verb,b2-work-organisation,قَادَ الْفَرِيق,FIT,to lead a team; rijden holds قَادَ سَيَّارَة; definite object
+adj-voortvarend,voortvarend,adj,b2-work-organisation,مِقْدَام,WEAK,"quick to act, enterprising (tr atak); مِقْدَام leans to ""bold"""
+adj-doelmatig,doelmatig,adj,b2-work-organisation,مُلَائِمٌ لِلْغَرَض,FIT,fit for purpose (tr amaca uygun); passend holds مُلَائِم; efficiënt holds فَعَّال
+noun-consulent,consulent,noun,b2-work-organisation,مُسْتَشَارٌ مُخْتَصّ,WEAK,kept apart from raadgever مُسْتَشَار; the Dutch word is an adviser at an agency (tr danışman (kurum))
+noun-uurloon,uurloon,noun,b2-work-organisation,أَجْرٌ بِالسَّاعَة,FIT,hourly wage
+verb-aankaarten,aankaarten,verb,b2-work-organisation,طَرَحَ لِلنِّقَاش,FIT,"to raise an issue (put it up for discussion); no object, no tanwin question"
+noun-zakenreis,zakenreis,noun,b2-work-organisation,رِحْلَةُ عَمَل,FIT,rule 15: reis holds رِحْلَة
+noun-overwerk,overwerk,noun,b2-work-organisation,سَاعَاتٌ إِضَافِيَّة,FIT,overtime (extra hours); kept apart from bijbaan
+verb-zwoegen,zwoegen,verb,b2-work-organisation,كَدَحَ,FIT,to toil
+adj-planmatig,planmatig,adj,b2-work-organisation,مُمَنْهَج,FIT,"systematic, planned"
+noun-dagdeel,dagdeel,noun,b2-work-organisation,فَتْرَةٌ مِنَ الْيَوْم,FIT,rule 15: periode holds فَتْرَة; part of the day
+noun-vakkennis,vakkennis,noun,b2-work-organisation,مَعْرِفَةٌ تَخَصُّصِيَّة,FIT,specialist know-how; kept apart from expertise خِبْرَةٌ مُتَخَصِّصَة and werkervaring
+noun-droombaan,droombaan,noun,b2-work-organisation,وَظِيفَةُ الْأَحْلَام,FIT,rule 15: baan holds وَظِيفَة; set phrase
+verb-initiëren,initiëren,verb,b2-work-organisation,بَادَرَ بِ,FIT,"to initiate, with its governed preposition (rule 8, as حَلَمَ بِ)"
+noun-inkoper,inkoper,noun,b2-work-organisation,مَسْؤُولُ مُشْتَرَيَات,FIT,purchaser; manager holds مَسْؤُول
+verb-aanwerven,aanwerven,verb,b2-work-organisation,وَظَّفَ,FIT,"to take on staff; inhuren holds وَظَّفَ مُؤَقَّتًا, plain free"
+noun-segment,segment,noun,b2-money-economy,شَرِيحَةٌ مِنَ السُّوق,FIT,market segment (tr pazar dilimi); boterham holds شَرِيحَةُ خُبْز
+noun-marge,marge,noun,b2-money-economy,هَامِشُ رِبْح,FIT,"profit margin (tr marj, uk маржа); later foutmarge can take هَامِشُ خَطَأ"
+noun-kapitaal,kapitaal,noun,b2-money-economy,رَأْسُ مَال,FIT,capital (money)
+verb-reduceren,reduceren,verb,b2-money-economy,قَلَّلَ,FIT,to reduce; free; bezuinigen holds خَفَّضَ النَّفَقَات
+adj-kostbaar,kostbaar,adj,b2-money-economy,ثَمِين,FIT,precious (tr kıymetli); free (batch 7 note)
+noun-stilstand,stilstand,noun,b2-money-economy,تَوَقُّفٌ تَامّ,WEAK,rule 10: plain تَوَقُّف is a vowel-only twin of stoppen تَوَقَّفَ; recessie holds رُكُود
+verb-sponsoren,sponsoren,verb,b2-money-economy,رَعَى مَالِيًّا,FIT,rule 16 (final adverb keeps tanwin); sponsor holds رَاعٍ رَسْمِيّ
+noun-minimum,minimum,noun,b2-money-economy,أَقَلُّ مِقْدَار,WEAK,"follows tr ""en az miktar""; حَدٌّ أَدْنَى goes to ondergrens and a later bovengrens can take حَدٌّ أَعْلَى"
+noun-limiet,limiet,noun,b2-money-economy,حَدّ,FIT,limit; free (grens holds حُدُود)
+verb-uitkeren,uitkeren,verb,b2-money-economy,صَرَفَ إِعَانَة,FIT,"to pay out a benefit; uitbetalen holds صَرَفَ الْمُسْتَحَقَّات, uitkering إِعَانَةٌ مَالِيَّة; rule 5 pause form"
+noun-overschot,overschot,noun,b2-money-economy,فَائِض,FIT,surplus
+noun-baat,baat,noun,b2-money-economy,مَنْفَعَة,FIT,"benefit, gain (tr yarar)"
+noun-aanschaf,aanschaf,noun,b2-money-economy,اِقْتِنَاء,FIT,acquisition; rule 15: aankoop holds شِرَاء
+verb-omrekenen,omrekenen,verb,b2-money-economy,حَوَّلَ إِلَى وَحْدَةٍ أُخْرَى,WEAK,"follows tr ""(başka birime) çevirmek""; four words; overmaken holds حَوَّلَ مَال"
+noun-schenking,schenking,noun,b2-money-economy,هِبَة,FIT,"gift, donation (tr hibe); donatie holds تَبَرُّع"
+noun-vennootschap,vennootschap,noun,b2-money-economy,شَرِكَةٌ تِجَارِيَّة,WEAK,"rule 15: bedrijf holds شَرِكَة; the legal sense (company as an entity) is wider than ""trading company"""
+noun-obligatie,obligatie,noun,b2-money-economy,سَنَدٌ مَالِيّ,FIT,bond; the qualifier keeps plain سَنَد (support) out
+noun-dekking,dekking,noun,b2-money-economy,تَغْطِيَةٌ تَأْمِينِيَّة,FIT,insurance cover
+verb-veilen,veilen,verb,b2-money-economy,بَاعَ بِالْمَزَاد,FIT,to auction; veiling holds مَزَادٌ عَلَنِيّ
+noun-basisinkomen,basisinkomen,noun,b2-money-economy,دَخْلٌ أَسَاسِيّ,FIT,rule 15: inkomen holds دَخْل
+noun-afzetmarkt,afzetmarkt,noun,b2-money-economy,سُوقُ تَصْرِيف,FIT,sales market; rule 15: markt holds سُوق
+noun-sanering,sanering,noun,b2-money-economy,إِعَادَةُ هَيْكَلَة,FIT,restructuring (tr yeniden yapılandırma)
+noun-profijt,profijt,noun,b2-money-economy,مَكْسَب,FIT,gain (tr kazanç)
+noun-wisselkoers,wisselkoers,noun,b2-money-economy,سِعْرُ صَرْف,FIT,exchange rate
+noun-besteding,besteding,noun,b2-money-economy,إِنْفَاق,FIT,spending; uitgeven holds أَنْفَقَ (another skeleton)
+noun-teruggave,teruggave,noun,b2-money-economy,اِسْتِرْدَادٌ ضَرِيبِيّ,FIT,"tax refund, as en and tr"
+verb-begroten,begroten,verb,b2-money-economy,وَضَعَ الْمِيزَانِيَّة,FIT,rule 14: begroting holds مِيزَانِيَّة; definite object
+verb-spenderen,spenderen,verb,b2-money-economy,أَنْفَقَ الْمَال,FIT,rule 15: uitgeven holds أَنْفَقَ; definite object
+noun-herverdeling,herverdeling,noun,b2-money-economy,إِعَادَةُ تَوْزِيع,FIT,redistribution
+verb-verrekenen,verrekenen,verb,b2-money-economy,سَوَّى الْحِسَابَات,WEAK,to settle or offset (tr mahsup etmek); near afrekenen دَفَعَ الْحِسَاب
+verb-aflossen,aflossen,verb,b2-money-economy,سَدَّدَ الْقَرْض,FIT,to pay off a loan; lening holds قَرْض; definite object
+noun-groothandel,groothandel,noun,b2-money-economy,تِجَارَةُ الْجُمْلَة,FIT,wholesale; set phrase
+noun-munteenheid,munteenheid,noun,b2-money-economy,وَحْدَةٌ نَقْدِيَّة,FIT,currency unit; the usual term (valuta holds عُمْلَةٌ أَجْنَبِيَّة)
+noun-staatslening,staatslening,noun,b2-money-economy,سَنَدٌ حُكُومِيّ,FIT,government bond; pairs with obligatie
+noun-wachtgeld,wachtgeld,noun,b2-money-economy,تَعْوِيضُ إِنْهَاءِ الْخِدْمَة,WEAK,end-of-service pay; three words; vergoeding holds تَعْوِيض
+noun-marktwaarde,marktwaarde,noun,b2-money-economy,قِيمَةٌ سُوقِيَّة,FIT,market value; built like marktaandeel حِصَّةٌ سُوقِيَّة
+noun-armoedegrens,armoedegrens,noun,b2-money-economy,خَطُّ الْفَقْر,FIT,poverty line; set phrase
+noun-jaarrekening,jaarrekening,noun,b2-money-economy,حِسَابَاتٌ سَنَوِيَّة,FIT,annual accounts
+noun-vakantiegeld,vakantiegeld,noun,b2-money-economy,عِلَاوَةُ إِجَازَة,FIT,holiday allowance; rule 15: toeslag holds عِلَاوَة
+noun-onderpand,onderpand,noun,b2-money-economy,رَهْن,FIT,"collateral, pledge (tr rehin); hypotheek holds رَهْنٌ عَقَارِيّ"
+verb-verzilveren,verzilveren,verb,b2-money-economy,حَوَّلَ إِلَى نَقْد,FIT,to cash in (tr nakde çevirmek)
+verb-afdragen,afdragen,verb,b2-money-economy,وَرَّدَ الْمُسْتَحَقَّات,WEAK,"to remit dues (tax, premium; tr yatırmak); وَرَّدَ first reads ""to supply goods"""
+verb-declareren,declareren,verb,b2-money-economy,طَالَبَ بِاسْتِرْدَادِ النَّفَقَات,WEAK,"to claim expenses; three words, no one-word MSA verb"
+verb-inkrimpen,inkrimpen,verb,b2-money-economy,قَلَّصَ,FIT,"to cut back, shrink; kept apart from reduceren قَلَّلَ"
+noun-niche,niche,noun,b2-money-economy,سُوقٌ مُتَخَصِّصَة,WEAK,market niche; rule 15: markt holds سُوق; the Dutch word is also a non-market niche
+noun-schuldenlast,schuldenlast,noun,b2-money-economy,عِبْءُ الدُّيُون,FIT,"debt burden; plural دُيُون, not the bare دَيْن (godsdienst دِين)"
+adj-competitief,competitief,adj,b2-money-economy,تَنَافُسِيّ,FIT,competitive
+verb-indexeren,indexeren,verb,b2-money-economy,رَبَطَ بِمُؤَشِّرِ الْأَسْعَار,FIT,to index to prices; three words
+verb-meebetalen,meebetalen,verb,b2-money-economy,سَاهَمَ فِي الدَّفْع,FIT,to contribute to paying
+verb-halveren,halveren,verb,b2-money-economy,خَفَّضَ إِلَى النِّصْف,FIT,to halve; half holds نِصْف
+noun-ondergrens,ondergrens,noun,b2-money-economy,حَدٌّ أَدْنَى,FIT,lower limit; minimumloon holds الْحَدُّ الْأَدْنَى لِلْأُجُور; a later bovengrens can take حَدٌّ أَعْلَى
+noun-franchise,franchise,noun,b2-money-economy,اِمْتِيَازٌ تِجَارِيّ,FIT,commercial franchise
+verb-aanprijzen,aanprijzen,verb,b2-money-economy,أَشَادَ بِ,FIT,"to praise, recommend (tr methetmek); promoten holds رَوَّجَ لِ"
+noun-jaaromzet,jaaromzet,noun,b2-money-economy,إِيرَادَاتٌ سَنَوِيَّة,WEAK,"annual revenue; ""turnover"" (sales) is close but not the same accounting term"
+noun-draagkracht,draagkracht,noun,b2-money-economy,قُدْرَةٌ عَلَى الدَّفْع,FIT,ability to pay; koopkracht holds قُدْرَةٌ شِرَائِيَّة
+adj-spaarzaam,spaarzaam,adj,b2-money-economy,مُوَفِّر,WEAK,"rule 15: zuinig holds مُقْتَصِد; مُوَفِّر ""economical, saving"" also describes things (energy-saving)"
+noun-zorgpremie,zorgpremie,noun,b2-money-economy,قِسْطُ تَأْمِينٍ صِحِّيّ,FIT,premie holds قِسْطُ تَأْمِين; three words
