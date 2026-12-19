@@ -104,3 +104,91 @@ No import, no `reviewed` or `review_source` change, no earlier `ar` row changed;
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`); scratch folders `/tmp/ar-b1-5/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. `validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows; verbs and adjectives left `article_guess` empty); fit check valid (169 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 155 FIT, 14 WEAK (terugsturen, gehuwd, plagen, oprecht, stoer, eenzaamheid, puber, terugbrengen, verzenden, houdbaar, diner, zwager, pannenkoek, alleenstaand), 0 WRONG; only the 14 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 5, 2026-12-19)
+
+**Inputs** (committed in 478ad37 before any comparison; validated by the PM step, see above): `review/ar-b1-5-blind-pivot-out.csv`
+(sonnet), `review/ar-b1-5-blind-nl-out.csv` (sonnet, with `article_guess`; empty for verbs and adjectives), `review/ar-b1-5-fit-out.csv`
+(second editor, strongest model, writer marks blanked: 155 FIT, 14 WEAK, 0 WRONG), writer marks `review/ar-b1-5-writer-fit.csv` (145 FIT,
+24 WEAK). Compare editor: a new agent that wrote neither the batch nor the fit check.
+**Outputs:** result sheet `review/ar-b1-5-result.csv`, `review/ar-b1-5.findings.csv` (one row per word, `verdict` OK / WEAK /
+WRONG / UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet `review/ar-b1-5-owner.csv`, spot check
+`review/ar-b1-5-spot-check.csv`.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 168 match, 1 close, 0 mismatch. Close: stoer ("bold" against en
+  tough, tr havalı "cool"). A sense that follows tr counts as match (fanatiek "very enthusiastic" = tr hevesli, settled rule 18;
+  exclusief, inbegrepen, opsturen, verzenden, smeren, mixen, knoop, deksel follow the tr qualifier).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 105 match, 63 close, 1 mismatch. Match includes case endings, `ال`,
+  hamza and vowel variants (postzegel, rauw, vijandig) and a missing governed preposition (pesten, verwelkomen, uitlachen). Close: 26
+  rows where the blind text is taken by another row (exact text of vriezen, teruggeven, breedte, knop, sturen x2, bibliotheek, rij,
+  mengen, heet, vriend, kleinkind, opa, getrouwd, storen, tiener, vrijgezel, bezoeken, nieuwsgierig, sterk, dom; vowel-only twins of
+  reserveren, vet, haten, wond, schrikken), the rest bare heads of our qualified text or synonyms. Mismatch: exclusief (the blind
+  writer took the other sense, `حَصْرِيّ` "exclusive"; ours follows en excluding and tr hariç (fiyat)).
+- **Article check** (96 nouns): 0 disagreements.
+- **Close/close rows** (1): stoer, to the owner.
+- **Verdicts (findings sheet):** 154 OK, 12 WEAK (terugbrengen, verzenden, houdbaar, diner, pannenkoek, zwager, alleenstaand, gehuwd,
+  plagen, puber, oprecht, eenzaamheid), 0 WRONG, 3 UNSURE (terugsturen, stoer: suggested texts; exclusief: blind Dutch mismatch).
+  Result sheet: 166 `OK`, 3 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b1-5-result.csv --findings
+  review/ar-b1-5.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**,
+  3 held (class: exclusief, terugsturen, stoer). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json`: none
+No row met the fix rule (two independent readers agree on the defect and on the same better text, and the text keeps every settled
+rule). Considered and **not applied**:
+- diner `عَشَاء` (second editor and blind Dutch wrote the same free text): en "dinner (formal meal)" and tr "akşam yemeği (davet)"
+  both name the formal meal, the Dutch sense of diner; the fix would leave the en/tr sense (rule 11).
+- gehuwd `مُتَزَوِّج` (second editor, blind Dutch; writer WEAK too): exact text of getrouwd (A2), rule 15.
+- puber `مُرَاهِق` (second editor, blind Dutch; writer WEAK too): exact text of tiener (A2), rule 15.
+- verzenden `أَرْسَلَ` (second editor, blind Dutch): exact text of sturen (A1); the editor's other text `شَحَنَ` is opladen. Rule 15.
+- oprecht: the second editor's `صَادِق` is eerlijk (A2, rule 15); the blind Dutch writer wrote our `مُخْلِص` itself.
+- terugsturen (second editor `أَرْجَعَ بِالْبَرِيد`, blind Dutch `أَرْجَعَ`) and stoer (second editor `قَوِيُّ الْمَظْهَر`, blind Dutch
+  `قَوِيّ`, the exact text of sterk): the readers share a head word, not a text. Both are owner rows with the editor's free text
+  as the suggestion.
+- plagen (writer and second editor WEAK; the editor's `أَغَاظَ` "to vex"): tr takılmak (şakayla) names the playful sense (rule 18);
+  the blind Dutch `أَزْعَجَ` is storen; the pivot read "to tease".
+- zwager, alleenstaand, pannenkoek (writer and second editor WEAK on one defect): no common text (see the findings sheet);
+  pannenkoek's ours reads "thin pancake", as tr krep.
+- eenzaamheid, terugbrengen (second editor only): one reader; the blind writer wrote our `وَحْدَة` for eenzaamheid, and the blind
+  `أَعَادَ` for terugbrengen is teruggeven.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 139, both WEAK 8, writer only 16, second editor only 6.
+- Both WEAK (8): stoer to the owner; houdbaar, pannenkoek, zwager, alleenstaand, gehuwd, plagen, puber kept as WEAK (a settled rule
+  blocks the readers' text, or no common text).
+- Second editor only (6): terugsturen to the owner; terugbrengen, verzenden, diner, oprecht, eenzaamheid kept as WEAK.
+- Writer only (16): all OK (vastlopen, googelen, shirt, voordelig, balie, bouwmarkt, trakteren, borrel, smeren, bevriend, daten,
+  schoonvader, peuter, benieuwd, stom, fanatiek); the second editor and the pivot read them as meant.
+- Sensitive words: borrel `جَلْسَةُ شَرَاب` follows tr içkili buluşma ("drinks"); flirten, daten, samenwonen, tatoeage are neutral.
+  None is offensive; no owner row.
+
+## Owner rows (`review/ar-b1-5-owner.csv`, 3 lines; tier in the question)
+- **Tier 1, must read (2):** terugsturen (recommended: change to `أَرْجَعَ بِالْبَرِيد` "to send back by post"; ours may read
+  "to resend"), stoer (recommended: change to `قَوِيُّ الْمَظْهَر` "tough-looking"; ours reads "bold").
+- **Tier 2, accept unless he objects (1):** exclusief (keep "not included in the price").
+- **Tier 3, skip:** not listed: the 12 WEAK rows (optional suggestions in the findings sheet) and the rule rows listed under "Rows on
+  rules 13 to 18 and rule 10"; settled rules answer them.
+- No priority guide here: it is written once per owner-sheet group (G2 = batches 3 to 5) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b1-5-result.csv`: pool 166 (`OK` rows),
+  0 released, the tally does not force 50.
+- **Sheet** `review/ar-b1-5-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind
+  Dutch Arabic; DeepL not read. Initial 20: proeven, veiling, mengsel, lidmaatschap, vastlopen, tatoeage, toiletpapier, mouw, afhalen,
+  peperduur, gewoonte, mand, naïef, gevuld, ontvangst, kwetsen, eiwit, ruilen, langskomen, voordelig.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches
+- Free and named here: `أَرْجَعَ`, `أَرْجَعَ بِالْبَرِيد`, `قَوِيُّ الْمَظْهَر`, `عَشَاء`, `صِهْر`, `شُعُورٌ بِالْوَحْدَة`; a later word
+  that takes one waits for the owner's terugsturen and stoer answers. ongehuwd and schoonzus (in the word list, no ar text yet) sit next
+  to gehuwd and zwager.
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; `ar.json` unchanged in this step;
+`manifest.json`, `release/**`, `scripts/**` and the other translation files untouched; `ar` stays excluded.
+
+## How long the owner needs
+3 lines (2 to read, 1 to accept): about 2 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it
+needs someone who reads Arabic.
