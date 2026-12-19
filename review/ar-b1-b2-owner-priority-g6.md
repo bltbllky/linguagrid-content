@@ -52,7 +52,7 @@ None. The other WEAK rows of batches 14 to 17 (2E marks: 14 in batch 14, 8 in ba
 | all | 1 | 1 | 0 | 0 | 2 |
 
 ## B2 complete: what is still open
-B2 is fully written: 1572 of 1572 translated, 0 reviewed (`npm run validate`: `ar B2: 1572 translated, 0 reviewed`; `ar B1: 1164 translated, 0 reviewed`). Nothing is imported and `ar` stays excluded. Groups G4, G5 and G6 are not yet answered. The B2 words below have a text that depends on an owner row that is still open (list: `review/ar-b2-10.findings.md`). Each row carries the recommendation stated in its owner sheet; I decide nothing for you.
+B2 is fully written: 1572 of 1572 translated, 0 reviewed (`npm run validate`: `ar B2: 1572 translated, 0 reviewed`; `ar B1: 1164 translated, 0 reviewed`). Nothing is imported and `ar` stays excluded. Groups G2 to G6 are not yet answered. The B2 words below have a text that depends on an owner row that is still open (list: `review/ar-b2-10.findings.md`). Each row carries the recommendation stated in its owner sheet; I decide nothing for you.
 
 Owner rows with a text question (16):
 
