@@ -9,6 +9,7 @@ After batch 2: `ar B1: 319 translated, 0 reviewed (0 by round trip) / 1164 words
 After batch 3: `ar B1: 488 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 0 translated` (batch 3 findings sheet).
 After batch 4: `ar B1: 657 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 0 translated` (batch 4 findings sheet).
 After batch 5: `ar B1: 826 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 0 translated` (batch 5 findings sheet).
+After batch 6: `ar B1: 995 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 0 translated` (batch 6 findings sheet).
 (from `npm run validate`). DeepL: not read while `DEEPL_API_KEY` is unset; then `three-readers` releases nothing and every finding
 row goes to the owner (ADR-012, ADR-019).
 
@@ -21,7 +22,7 @@ Batch 1 is the pilot (B1 words 1 to 150, PR #193); its numbers are in `review/ar
 | 3 | B1 | 169 (123 nouns, 32 verbs, 14 adj) | noun-wijkagent .. noun-koopkracht | 162 / 7 / 0 | 156 / 13 / 0 | 122 / 47 / 0 | 0 of 123 nouns | 0 | 0 / 2 / 5 | 162 | 2 | 13 | #211 |
 | 4 | B1 | 169 (122 nouns, 43 verbs, 4 adj) | adj-winstgevend .. noun-oplader | 156 / 13 / 0 | 160 / 9 / 0 | 114 / 55 / 0 | 1 of 122 nouns (stikstof: guess het, list says de, kept) | 2 (noun-neerslag, verb-aanmaken) | 0 / 4 / 10 | 155 | 4 | 23 | #212 |
 | 5 | B1 | 169 (96 nouns, 38 verbs, 35 adj) | noun-printer .. adj-verward | 155 / 14 / 0 | 168 / 1 / 0 | 105 / 63 / 1 (exclusief) | 0 of 96 nouns | 0 | 0 / 3 / 12 | 166 | 3 | 19 | #213 |
-| 6 | B1 | | | | | | | | | | | | |
+| 6 | B1 | 169 (94 nouns, 36 verbs, 39 adj) | noun-mentaliteit .. noun-speeltuin | 158 / 11 / 0 | 163 / 6 / 0 | 108 / 59 / 2 (doordeweeks, entree) | 0 of 94 nouns | 1 (verb-afraden) | 0 / 5 / 8 | 164 | 5 | 19 | #215 |
 | 7 | B1 | | | | | | | | | | | | |
 | 8 | B2 | | | | | | | | | | | | |
 | 9 | B2 | | | | | | | | | | | | |
@@ -40,8 +41,8 @@ Column meanings: "fixes applied" = only where two independent readers agree (A2 
 `ar-<level>-<k>-owner.csv`; "rows on provisional rules" = rows that apply rule 13 to 18 (counted again in "owner rows" if they are listed there).
 
 Released by `three-readers` (ADR-019): none in batch 2 (0 released, 6 held; DeepL not read), none in batch 3 (0 released, 2 held;
-DeepL not read), none in batch 4 (0 released, 4 held; DeepL not read), none in batch 5 (0 released, 3 held; DeepL not read). Spot checks: one 20 + 30 sheet per batch (`review/ar-<level>-<k>-spot-check.csv`); tally forced 50 in: none in
-batch 2 (pool 163, 0 released), none in batch 3 (pool 167, 0 released), none in batch 4 (pool 165, 0 released), none in batch 5 (pool 166, 0 released). Batches 6
+DeepL not read), none in batch 4 (0 released, 4 held; DeepL not read), none in batch 5 (0 released, 3 held; DeepL not read), none in batch 6 (0 released, 5 held; DeepL not read). Spot checks: one 20 + 30 sheet per batch (`review/ar-<level>-<k>-spot-check.csv`); tally forced 50 in: none in
+batch 2 (pool 163, 0 released), none in batch 3 (pool 167, 0 released), none in batch 4 (pool 165, 0 released), none in batch 5 (pool 166, 0 released), none in batch 6 (pool 164, 0 released). Batches 7
 onwards: not yet run.
 Batch 3 extra counts (`review/ar-b1-3.findings.md`): writer marks 151 FIT / 18 WEAK; findings 162 OK, 5 WEAK, 0 WRONG, 2 UNSURE;
 owner sheet 2 rows (soap tier 1, opvang tier 2); `ar.json` fixes 0.
@@ -51,6 +52,9 @@ rows on rules 13 to 18: 23 (rule 14: 4, rule 15: 14, rule 16: 3, rule 18: 3; afk
 Batch 5 extra counts (`review/ar-b1-5.findings.md`): writer marks 145 FIT / 24 WEAK; findings 154 OK, 12 WEAK, 0 WRONG, 3 UNSURE;
 owner sheet 3 rows (terugsturen, stoer tier 1; exclusief tier 2); `ar.json` fixes none; rows on rules 13 to 18: 19 (rule 14: 1,
 rule 15: 16, rule 16: 1, rule 18: 1).
+Batch 6 extra counts (`review/ar-b1-6.findings.md`): writer marks 153 FIT / 16 WEAK; findings 156 OK, 8 WEAK, 0 WRONG, 5 UNSURE;
+owner sheet 5 rows (nuchter tier 1; afraden fix, schema, doordeweeks, entree tier 2); `ar.json` fixes 1 inside the batch (afraden
+`ثَنَى عَنْ` -> `نَصَحَ بِعَدَم`); rows on rules 13 to 18: 19 (rule 14: 3, rule 15: 16).
 
 ## Pause 1 answered 2026-12-19 (group G1 closed)
 Owner (relayed by the coordinator, "Onerin gib"): "Kurallar 1-6: evet. Tier 1: hepsi evet. Tier 2: hepsi kabul."
@@ -61,7 +65,7 @@ Owner (relayed by the coordinator, "Onerin gib"): "Kurallar 1-6: evet. Tier 1: h
 - nauwkeurig (needs `دَقِيق`, free now) is not yet written.
 
 ## Owner sheets (fill when sheets exist)
-`review/ar-<level>-<k>-owner.csv`: pilot (batch 1): 11, batch 2: 6. Total: 17 (group G1, closed with batch 2). Group G2: batch 3: 2, batch 4: 4, batch 5: 3. Total: 9 (group G2, batches 3 to 5, closes with batch 5). The owner reads English, never Arabic (ADR-032).
+`review/ar-<level>-<k>-owner.csv`: pilot (batch 1): 11, batch 2: 6. Total: 17 (group G1, closed with batch 2). Group G2: batch 3: 2, batch 4: 4, batch 5: 3. Total: 9 (group G2, batches 3 to 5, closes with batch 5). Group G3: batch 6: 5. The owner reads English, never Arabic (ADR-032).
 Owner priority guide for G1: `review/ar-b1-b2-owner-priority-g1.md` (tier 1: 5, tier 2: 6, tier 3: 0, global rules: 6).
 
 ## Rules in force
