@@ -124,3 +124,6 @@ without tatweel or bidirectional controls. DeepL: not read (`DEEPL_API_KEY` not 
 ## Not done here
 No import, no `reviewed` or `review_source` change, no earlier `ar` row changed; `manifest.json`, `release/**`, `scripts/**`,
 `data/words*.json` and the other translation files untouched; `ar` stays excluded.
+
+## Agent instructions used and validation of the three outputs (PM)
+Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`); scratch folders `/tmp/ar-b1-7/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. `validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows); fit check valid (169 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 153 FIT, 16 WEAK (puzzel, fris, strikt, privé, intens, gaaf, heftig, krap, alledaags, splitsen, neerleggen, uitvallen, omkeren, omvallen, inpakken, losmaken), 0 WRONG; only the 16 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
