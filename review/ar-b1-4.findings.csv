@@ -1,0 +1,170 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+adj-winstgevend,winstgevend,arabic,مُرْبِح,,,,OK
+noun-boekhouding,boekhouding,arabic,مُحَاسَبَة,,,,OK
+noun-helling,helling,arabic,مُنْحَدَر,,,,OK
+noun-uitstoot,uitstoot,arabic,اِنْبِعَاثَات,,,,OK
+noun-oever,oever,arabic,ضِفَّة,,,,OK
+noun-rots,rots,arabic,صَخْرَة,,,,OK
+noun-beek,beek,arabic,جَدْوَلُ مَاء,,"Writer WEAK (qualifier keeps it apart from tabel جَدْوَل, rule 10); second editor FIT; pivot ""stream"" (match)",,OK
+noun-container,container,arabic,حَاوِيَة,,,,OK
+noun-streek,streek,arabic,مِنْطَقَة,إِقْلِيم,"Second editor only: مِنْطَقَة is any area or zone (gebied); suggests إِقْلِيم. The pivot read ""region"" (= en) and the blind Dutch writer wrote مِنْطَقَة. Optional",style,WEAK
+noun-natuurgebied,natuurgebied,arabic,مَحْمِيَّةٌ طَبِيعِيَّة,,,,OK
+noun-roos,roos,arabic,وَرْدَة,,,,OK
+noun-warmte,warmte,arabic,حَرَارَة,,"Writer WEAK (sense follows tr ısı, settled rule 18); second editor FIT; pivot ""heat"" = tr",,OK
+noun-platteland,platteland,arabic,رِيف,,,,OK
+noun-beer,beer,arabic,دُبّ,,,,OK
+noun-windmolen,windmolen,arabic,طَاحُونَةُ هَوَاء,,,,OK
+verb-bloeien,bloeien,arabic,أَزْهَرَ,,,,OK
+noun-vijver,vijver,arabic,بِرْكَة,,,,OK
+noun-vorst,vorst,arabic,صَقِيع,,,,OK
+noun-kikker,kikker,arabic,ضِفْدَع,,,,OK
+noun-zonnepaneel,zonnepaneel,arabic,لَوْحٌ شَمْسِيّ,,,,OK
+noun-teek,teek,arabic,قُرَادَة,,,,OK
+noun-overstroming,overstroming,arabic,فَيَضَان,,,,OK
+verb-zaaien,zaaien,arabic,بَذَرَ,,,,OK
+noun-neerslag,neerslag,arabic,هُطُول,هُطُول,"Applied in this PR, was هُطُولُ الْأَمْطَار (""rainfall"", narrower than precipitation, which covers snow and hail; pivot ""rainfall"", close). The second editor (WEAK, هُطُول) and the blind Dutch writer (هُطُول) independently wrote the same text; tr yağış is precipitation; no other ar row or title shares its letters",unsure,UNSURE
+noun-stikstof,stikstof,article,de,,"Article disagreement: stored de (owner-reviewed), blind guess het. nl.wiktionary: ""de stikstof v / m""; the het form is common in speech only. Recommend keep de; no data change",unsure,UNSURE
+verb-oogsten,oogsten,arabic,حَصَدَ,,,,OK
+noun-struik,struik,arabic,شُجَيْرَة,,,,OK
+verb-verbruiken,verbruiken,arabic,اِسْتَهْلَكَ,,,,OK
+noun-aardbeving,aardbeving,arabic,زِلْزَال,,,,OK
+noun-woestijn,woestijn,arabic,صَحْرَاء,,,,OK
+noun-weiland,weiland,arabic,مَرْعَى,,,,OK
+verb-bevriezen,bevriezen,arabic,تَحَوَّلَ إِلَى جَلِيد,,"Second editor (unneeded phrase) and the blind Dutch writer both wrote تَجَمَّدَ: the exact text of vriezen (A2), blocked by rule 10/15. Kept",style,WEAK
+verb-smelten,smelten,arabic,ذَابَ,,,,OK
+noun-vlinder,vlinder,arabic,فَرَاشَة,,,,OK
+noun-droogte,droogte,arabic,جَفَاف,,,,OK
+noun-schildpad,schildpad,arabic,سُلَحْفَاة,,,,OK
+noun-vulkaan,vulkaan,arabic,بُرْكَان,,,,OK
+noun-zeespiegel,zeespiegel,arabic,مُسْتَوَى سَطْحِ الْبَحْر,,,,OK
+verb-vervuilen,vervuilen,arabic,لَوَّثَ,,,,OK
+noun-orkaan,orkaan,arabic,إِعْصَار,,,,OK
+noun-duurzaamheid,duurzaamheid,arabic,اِسْتِدَامَة,,,,OK
+noun-opwarming,opwarming,arabic,اِحْتِرَارٌ عَالَمِيّ,اِحْتِرَار,"Second editor only: global warming is narrower than opwarming; suggests اِحْتِرَار. Ours follows tr ısınma (küresel) by settled rule 18, and the blind Dutch writer also wrote the global sense (احْتِبَاس حَرَارِيّ). Kept",style,WEAK
+noun-duif,duif,arabic,حَمَامَة,,,,OK
+verb-hergebruiken,hergebruiken,arabic,أَعَادَ اِسْتِخْدَام,,,,OK
+noun-voorspelling,voorspelling,arabic,تَنَبُّؤ,,,,OK
+noun-drinkwater,drinkwater,arabic,مَاءُ الشُّرْب,,,,OK
+noun-modder,modder,arabic,وَحْل,,,,OK
+noun-kerncentrale,kerncentrale,arabic,مَحَطَّةٌ نَوَوِيَّة,,,,OK
+noun-geur,geur,arabic,رَائِحَة,,,,OK
+noun-hittegolf,hittegolf,arabic,مَوْجَةُ حَرّ,,,,OK
+noun-vervuiling,vervuiling,arabic,تَلَوُّث,,,,OK
+noun-waterval,waterval,arabic,شَلَّال,,,,OK
+noun-mier,mier,arabic,نَمْلَة,,,,OK
+noun-tijger,tijger,arabic,نَمِر,,,,OK
+verb-inzamelen,inzamelen,arabic,جَمَعَ النُّفَايَات,,"Writer and second editor both WEAK on one defect: waste only, en and tr name waste or money. No common better text (writer جَمَعَ التَّبَرُّعَات, editor a slash form or keep); plain جَمَعَ (blind Dutch) is the exact text of verzamelen (rule 10/15). The category (environment) picks waste. Kept",style,WEAK
+noun-geit,geit,arabic,عَنْزَة,,,,OK
+verb-afkoelen,afkoelen,arabic,بَرَدَ تَدْرِيجِيًّا,,"Writer and second editor both WEAK (the adverb only keeps it apart). The second editor and the blind Dutch writer both wrote بَرَدَ: a vowel-only twin of kou بَرْد, blocked by rules 10 and 14 (بَرُدَ too). Settled rules 14 and 16 answer it",style,WEAK
+verb-verspillen,verspillen,arabic,أَهْدَرَ,,,,OK
+noun-bewolking,bewolking,arabic,غَطَاءٌ سَحَابِيّ,,,,OK
+noun-wesp,wesp,arabic,دَبُّور,,,,OK
+noun-regenbui,regenbui,arabic,مَطَرٌ عَابِر,,"Writer WEAK (bui holds زَخَّةُ مَطَر, rule 15); second editor FIT; pivot ""rain shower"" (match)",,OK
+verb-recyclen,recyclen,arabic,أَعَادَ تَدْوِير,,,,OK
+adj-bewolkt,bewolkt,arabic,غَائِم,,,,OK
+noun-zadel,zadel,arabic,سَرْجُ دَرَّاجَة,,,,OK
+noun-wiel,wiel,arabic,عَجَلَة,,,,OK
+noun-spoorweg,spoorweg,arabic,سِكَّةُ حَدِيد,,,,OK
+noun-kruising,kruising,arabic,مُفْتَرَقُ طُرُق,,,,OK
+verb-tanken,tanken,arabic,تَزَوَّدَ بِالْوَقُود,,,,OK
+noun-helikopter,helikopter,arabic,مِرْوَحِيَّة,,,,OK
+noun-botsing,botsing,arabic,اِصْطِدَام,,,,OK
+verb-botsen,botsen,arabic,تَصَادَمَ,,,,OK
+noun-motorfiets,motorfiets,arabic,دَرَّاجَةٌ نَارِيَّة,,,,OK
+noun-zitplaats,zitplaats,arabic,مَقْعَد,,,,OK
+noun-voorrang,voorrang,arabic,أَوْلَوِيَّةُ الْمُرُور,,,,OK
+verb-remmen,remmen,arabic,كَبَحَ,,,,OK
+noun-landing,landing,arabic,هُبُوط,,,,OK
+noun-diesel,diesel,arabic,دِيزِل,,,,OK
+noun-verblijf,verblijf,arabic,إِقَامَة,,,,OK
+noun-drukte,drukte,arabic,اِزْدِحَام,,,,OK
+noun-helm,helm,arabic,خُوذَة,,,,OK
+verb-inhalen,inhalen,arabic,تَجَاوَزَ,,,,OK
+noun-fietspad,fietspad,arabic,مَسَارُ دَرَّاجَات,,,,OK
+noun-rijstrook,rijstrook,arabic,حَارَةُ سَيْر,,"Writer WEAK (regional term); second editor FIT; pivot ""traffic lane"" (match)",,OK
+noun-luchtvaart,luchtvaart,arabic,طَيَرَان,,,,OK
+noun-mobiliteit,mobiliteit,arabic,تَنَقُّل,,,,OK
+noun-truck,truck,arabic,شَاحِنَةُ نَقْلٍ ثَقِيل,,"Writer and second editor both WEAK (the qualifier only keeps it apart). Second editor and blind Dutch both wrote شَاحِنَة: the exact text of vrachtwagen (A2), blocked by rule 15. Kept",style,WEAK
+noun-voetganger,voetganger,arabic,مَاشٍ,مُشَاة,"Writer and second editor both WEAK on one defect: مَاشٍ also reads ""walking""; the blind Dutch writer wrote the plural مُشَاة, which writer and editor name as the usual term. Not applied: a plural for a singular count noun breaks rule 3 (the plural precedents uitstoot, onrust are mass nouns); the editor's singular مُتَرَجِّل has one reader only. Pivot read ours ""pedestrian"" (match)",style,WEAK
+verb-oversteken,oversteken,arabic,عَبَرَ الشَّارِع,,,,OK
+noun-kenteken,kenteken,arabic,لَوْحَةُ أَرْقَام,,,,OK
+noun-stadscentrum,stadscentrum,arabic,وَسَطُ الْمَدِينَة,,,,OK
+noun-scooter,scooter,arabic,سِكُوتَر,,"Writer WEAK (loanword); second editor FIT; pivot ""scooter"" (match)",,OK
+noun-metrostation,metrostation,arabic,مَحَطَّةُ مِتْرُو,,,,OK
+noun-rotonde,rotonde,arabic,دَوَّار,,,,OK
+noun-afrit,afrit,arabic,مَخْرَجُ الطَّرِيقِ السَّرِيع,,,,OK
+noun-plattegrond,plattegrond,arabic,خَرِيطَةُ الْمَدِينَة,,,,OK
+noun-accommodatie,accommodatie,arabic,سَكَنٌ مُؤَقَّت,,"Close/close kept: writer WEAK, second editor FIT; pivot ""temporary accommodation"" reads the travel sense; the blind مَكَانُ إِقَامَة is one ال from woonplaats مَكَانُ الْإِقَامَة",,OK
+noun-caravan,caravan,arabic,مَقْطُورَةٌ سَكَنِيَّة,,,,OK
+verb-afslaan,afslaan,arabic,اِنْعَطَفَ,,,,OK
+verb-overnachten,overnachten,arabic,قَضَى اللَّيْلَة,,,,OK
+noun-laadpaal,laadpaal,arabic,مَحَطَّةُ شَحْن,,,,OK
+noun-camper,camper,arabic,سَيَّارَةُ تَخْيِيم,,,,OK
+verb-opstijgen,opstijgen,arabic,أَقْلَعَ,,,,OK
+noun-terugweg,terugweg,arabic,طَرِيقُ الْعَوْدَة,,,,OK
+noun-visum,visum,arabic,تَأْشِيرَة,,,,OK
+noun-gordel,gordel,arabic,حِزَامُ أَمَان,,,,OK
+verb-verdwalen,verdwalen,arabic,تَاهَ,,,,OK
+noun-tankstation,tankstation,arabic,مَحَطَّةُ وَقُود,,,,OK
+noun-veerboot,veerboot,arabic,عَبَّارَة,,,,OK
+noun-rugzak,rugzak,arabic,حَقِيبَةُ ظَهْر,,,,OK
+noun-omweg,omweg,arabic,طَرِيقٌ اِلْتِفَافِيّ,,,,OK
+noun-bumper,bumper,arabic,مِصَدّ,,,,OK
+verb-leasen,leasen,arabic,اِسْتَأْجَرَ لِمُدَّةٍ طَوِيلَة,,,,OK
+noun-navigatie,navigatie,arabic,مِلَاحَة,,,,OK
+noun-verkeersbord,verkeersbord,arabic,لَافِتَةُ مُرُور,,,,OK
+noun-brommer,brommer,arabic,دَرَّاجَةٌ نَارِيَّةٌ خَفِيفَة,دَرَّاجَةٌ بُخَارِيَّة,"Second editor only: too close to motorfiets دَرَّاجَةٌ نَارِيَّة (one adjective apart, same category). The blind Dutch writer wrote دَرَّاجَةٌ بُخَارِيَّة (free; the writer names it as ""also moped""). Pivot read ""moped"" (= en). Optional",style,WEAK
+verb-instappen,instappen,arabic,رَكِبَ السَّيَّارَة,,"Writer and second editor both WEAK on one defect (the car only; instappen is any vehicle). Second editor and blind Dutch both wrote رَكِبَ: a vowel-only twin of monteren رَكَّبَ, blocked by rule 14. The editor's other text صَعِدَ إِلَى وَسِيلَةِ نَقْل has one reader only. Kept",style,WEAK
+noun-terugreis,terugreis,arabic,رِحْلَةُ الْعَوْدَة,,,,OK
+noun-apparatuur,apparatuur,arabic,مُعَدَّات,,,,OK
+noun-account,account,arabic,حِسَابُ مُسْتَخْدِم,,,,OK
+verb-opstarten,opstarten,arabic,شَغَّلَ الْحَاسُوب,,,,OK
+verb-downloaden,downloaden,arabic,نَزَّلَ مِنَ الْإِنْتَرْنِت,,,,OK
+verb-laden,laden,category,b1-technology-internet,حَمَّلَ الصَّفْحَة,"Writer and second editor both WEAK: ours حَمَّلَ الْبَضَائِع is the cargo sense (""to load goods"") but the word is in technology-internet. Plain حَمَّلَ (blind Dutch) is a vowel-only twin of dragen حَمَلَ (rule 14) and in Arabic also reads ""to download"". Owner question: keep the text (and the category is a Dutch-list question), or change to the computer sense حَمَّلَ الصَّفْحَة (""to load the page""). Not changed here (category question, PM order)",unsure,UNSURE
+noun-ontwikkelaar,ontwikkelaar,arabic,مُطَوِّر,,,,OK
+noun-kabel,kabel,arabic,كَابِل,,,,OK
+noun-volger,volger,arabic,مُتَابِع,,,,OK
+verb-gamen,gamen,arabic,لَعِبَ أَلْعَابَ الْفِيدْيُو,,,,OK
+verb-klikken,klikken,arabic,نَقَرَ,,,,OK
+noun-chip,chip,arabic,رُقَاقَةٌ إِلِكْتْرُونِيَّة,,,,OK
+noun-accu,accu,arabic,بَطَّارِيَّةٌ قَابِلَةٌ لِلشَّحْن,,,,OK
+verb-activeren,activeren,arabic,نَشَّطَ,,"Writer and second editor both WEAK (نَشَّطَ leans to ""stimulate""). Second editor and blind Dutch both wrote فَعَّلَ: a vowel-only twin of doen فَعَلَ, blocked by rule 10. Pivot read ""to activate"" (match). Kept",style,WEAK
+noun-beveiliging,beveiliging,arabic,حِمَايَة,,"Writer WEAK (""protection""); second editor FIT; the blind Dutch writer independently wrote حِمَايَة; أَمْن would twin beveiligen أَمَّنَ (rule 10)",,OK
+verb-beveiligen,beveiligen,arabic,أَمَّنَ,,,,OK
+verb-crashen,crashen,arabic,تَعَطَّلَ فَجْأَةً,,,,OK
+noun-uitvinding,uitvinding,arabic,اِخْتِرَاع,,,,OK
+verb-opladen,opladen,arabic,شَحَنَ,,,,OK
+noun-tablet,tablet,arabic,حَاسُوبٌ لَوْحِيّ,,,,OK
+verb-kopiëren,kopiëren,arabic,نَسَخَ,,,,OK
+noun-storing,storing,arabic,عُطْلٌ فَنِّيّ,,,,OK
+noun-microfoon,microfoon,arabic,مِيكْرُوفُون,,,,OK
+verb-uitvinden,uitvinden,arabic,اِخْتَرَعَ,,,,OK
+noun-database,database,arabic,قَاعِدَةُ بَيَانَات,,,,OK
+noun-toetsenbord,toetsenbord,arabic,لَوْحَةُ مَفَاتِيح,,,,OK
+noun-wachtwoord,wachtwoord,arabic,كَلِمَةُ مُرُور,,,,OK
+verb-aanmaken,aanmaken,arabic,أَنْشَأَ,أَنْشَأَ,"Applied in this PR, was أَنْشَأَ حِسَاب (""to create an account""). The second editor (WEAK: over-narrow, aanmaken also covers a file or profile; suggests أَنْشَأَ) and the blind Dutch writer (أَنْشَأَ) independently wrote the same text; no other ar row or title shares its letters. The editor's accusative remark is not taken (rule 5 pause form). The pivot read the old text as en",unsure,UNSURE
+adj-draadloos,draadloos,arabic,لَاسِلْكِيّ,,,,OK
+noun-hacker,hacker,arabic,قُرْصَانٌ إِلِكْتْرُونِيّ,,,,OK
+adj-virtueel,virtueel,arabic,اِفْتِرَاضِيّ,,,,OK
+noun-browser,browser,arabic,مُتَصَفِّح,,,,OK
+verb-herstarten,herstarten,arabic,أَعَادَ تَشْغِيل,,,,OK
+noun-filter,filter,arabic,فِلْتَر,,,,OK
+noun-stekker,stekker,arabic,قَابِس,,,,OK
+verb-afdrukken,afdrukken,arabic,طَبَعَ عَلَى الْوَرَق,,"Close/close kept: writer WEAK, second editor FIT; blind طَبَعَ is printen (A2, rule 15)",,OK
+verb-programmeren,programmeren,arabic,بَرْمَجَ,,,,OK
+noun-beeldscherm,beeldscherm,arabic,شَاشَةُ حَاسُوب,,"Close/close kept: second editor FIT; blind شَاشَة is scherm (A2, rule 15)",,OK
+noun-elektronica,elektronica,arabic,إِلِكْتْرُونِيَّات,,,,OK
+noun-provider,provider,arabic,مُزَوِّدُ إِنْتَرْنِت,,,,OK
+verb-doorsturen,doorsturen,arabic,أَعَادَ تَوْجِيه,,,,OK
+verb-inloggen,inloggen,arabic,سَجَّلَ الدُّخُول,,,,OK
+noun-wifi,wifi,arabic,وَايْ فَاي,,,,OK
+noun-handleiding,handleiding,arabic,دَلِيلُ الْمُسْتَخْدِم,,,,OK
+verb-scannen,scannen,arabic,مَسَحَ ضَوْئِيًّا,,,,OK
+noun-computerspel,computerspel,arabic,لُعْبَةُ حَاسُوب,,,,OK
+noun-cookie,cookie,arabic,مِلَفُّ تَعْرِيفِ الِارْتِبَاط,,"Writer WEAK (three-word technical term); second editor FIT; pivot ""cookie (tracking file)"" (match)",,OK
+noun-zoekmachine,zoekmachine,arabic,مُحَرِّكُ بَحْث,,,,OK
+verb-uploaden,uploaden,arabic,رَفَعَ إِلَى الْإِنْتَرْنِت,,,,OK
+noun-koptelefoon,koptelefoon,arabic,سَمَّاعَةُ رَأْس,,,,OK
+verb-liken,liken,arabic,ضَغَطَ زِرَّ الْإِعْجَاب,,,,OK
+noun-router,router,arabic,رَاوْتَر,,"Writer WEAK (loanword; tr modem); second editor FIT; pivot ""router"" (match)",,OK
+noun-oplader,oplader,arabic,شَاحِن,,,,OK
