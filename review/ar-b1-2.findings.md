@@ -174,3 +174,6 @@ No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_sourc
 6 lines (2 to read, 4 to accept): about 5 minutes at the A2 pace, inside the plan's 5 to 10. With the pilot sheet (11 lines) at
 Pause 1: about 13 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it needs someone who reads
 Arabic.
+
+## Owner answer 2026-12-19
+Owner answer 2026-12-19 (relayed by the coordinator): "Kurallar 1-6: evet. Tier 1: hepsi evet. Tier 2: hepsi kabul." Changed in `data/translations/ar.json`: stadsdeel `قِسْمٌ مِنَ الْمَدِينَة`. Kept: moordenaar (phrase), hygiëne (fix stays), bevallen, plicht, ademen. Nothing imported; `reviewed` stays false.

@@ -2,7 +2,7 @@
 
 Same role as `review/ar-a2-summary.md`. **Template only: every cell below is empty on purpose.** Nothing here is a result, and no
 count is invented. The PM fills one row after each batch PR merges (run plan section 2.6); the last row of each owner-sheet group
-updates the totals. Rules 13 to 18 are PROVISIONAL (`review/ar-b1-b2-rules.md`).
+updates the totals. Rules 13 to 18 are settled (2026-12-19, `review/ar-b1-b2-rules.md`).
 
 State line (fill after each batch): `ar B1: <n> translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: <n> translated, 0 reviewed (0 by round trip) / 1572 words`
 After batch 2: `ar B1: 319 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 0 translated` (batch 2 findings sheet, checked by `npm run validate`).
@@ -39,12 +39,20 @@ Column meanings: "fixes applied" = only where two independent readers agree (A2 
 Released by `three-readers` (ADR-019): none in batch 2 (0 released, 6 held; DeepL not read). Spot checks: one 20 + 30 sheet per batch
 (`review/ar-<level>-<k>-spot-check.csv`); tally forced 50 in: none in batch 2 (pool 163, 0 released). Batches 3 onwards: not yet run.
 
+## Pause 1 answered 2026-12-19 (group G1 closed)
+Owner (relayed by the coordinator, "Onerin gib"): "Kurallar 1-6: evet. Tier 1: hepsi evet. Tier 2: hepsi kabul."
+- Rules 13 to 18 settled (all yes); `decision` filled in `review/ar-b1-1-owner.csv` and `review/ar-b1-2-owner.csv`.
+- 6 texts changed in `data/translations/ar.json`: doelstelling `هَدَفٌ مُحَدَّد`, zorgvuldig `حَرِيص`, werkvloer `مَوْقِعُ الْعَمَل`, stadsdeel `قِسْمٌ مِنَ الْمَدِينَة`, motivatie `دَافِعِيَّة`, vergaderen `اِجْتَمَعَ`.
+- Kept: moordenaar (phrase), hygiëne (fix stays), bevallen, plicht, ademen.
+- Nothing imported, `reviewed` stays false for all `ar` B1 rows, `ar` stays excluded. The import of the two owner sheets (ADR-012) and the native-read spot checks are still to come.
+- nauwkeurig (needs `دَقِيق`, free now) is not yet written.
+
 ## Owner sheets (fill when sheets exist)
 `review/ar-<level>-<k>-owner.csv`: pilot (batch 1): 11, batch 2: 6. Total: 17 (group G1, closed with batch 2). The owner reads English, never Arabic (ADR-032).
 Owner priority guide for G1: `review/ar-b1-b2-owner-priority-g1.md` (tier 1: 5, tier 2: 6, tier 3: 0, global rules: 6).
 
 ## Rules in force
-Rules 1 to 12 settled (`review/ar-a2-summary.md`). Rules 13 to 18 PROVISIONAL until the owner answers (`review/ar-b1-b2-rules.md`).
+Rules 1 to 12 settled (`review/ar-a2-summary.md`). Rules 13 to 18 settled 2026-12-19 (`review/ar-b1-b2-rules.md`): owner "Kurallar 1-6: evet"; rule 18 reads schilder = artist, werkvloer decided by row 1.3.
 
 ## Open questions across batches
 - <sense conflict, rule conflict or earlier-owner-decision clash found in a batch; one line each, with the batch and id>
