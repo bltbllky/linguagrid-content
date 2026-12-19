@@ -5,6 +5,7 @@ count is invented. The PM fills one row after each batch PR merges (run plan sec
 updates the totals. Rules 13 to 18 are PROVISIONAL (`review/ar-b1-b2-rules.md`).
 
 State line (fill after each batch): `ar B1: <n> translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: <n> translated, 0 reviewed (0 by round trip) / 1572 words`
+After batch 2: `ar B1: 319 translated, 0 reviewed (0 by round trip) / 1164 words; ar B2: 0 translated` (batch 2 findings sheet, checked by `npm run validate`).
 (from `npm run validate`). DeepL: not read while `DEEPL_API_KEY` is unset; then `three-readers` releases nothing and every finding
 row goes to the owner (ADR-012, ADR-019).
 
@@ -13,7 +14,7 @@ Batch 1 is the pilot (B1 words 1 to 150, PR #193); its numbers are in `review/ar
 
 | batch | level | words | ids (first .. last) | fit FIT/WEAK/WRONG | pivot match/close/mismatch | blind Dutch match/close/mismatch | article disagreements | fixes applied | findings wrong/unsure/style | OK | owner rows | rows on provisional rules | PR |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2 | B1 | | | | | | | | | | | | |
+| 2 | B1 | 169 (128 nouns, 18 verbs, 23 adj) | noun-wachtlijst .. noun-voorziening | 161 / 8 / 0 | 157 / 12 / 0 | 124 / 45 / 0 | 0 of 128 nouns | 1 (noun-hygiëne) | 0 / 6 / 2 | 161 | 6 | 15 | #207 |
 | 3 | B1 | | | | | | | | | | | | |
 | 4 | B1 | | | | | | | | | | | | |
 | 5 | B1 | | | | | | | | | | | | |
@@ -35,11 +36,12 @@ Column meanings: "fixes applied" = only where two independent readers agree (A2 
 "findings" = rows of `ar-<level>-<k>.findings.csv` by severity; "OK" = result rows with verdict OK; "owner rows" = lines of
 `ar-<level>-<k>-owner.csv`; "rows on provisional rules" = rows that apply rule 13 to 18 (counted again in "owner rows" if they are listed there).
 
-Released by `three-readers` (ADR-019): <ids or "none in any batch">. Spot checks: one 20 + 30 sheet per batch
-(`review/ar-<level>-<k>-spot-check.csv`); tally forced 50 in: <batches or "none">.
+Released by `three-readers` (ADR-019): none in batch 2 (0 released, 6 held; DeepL not read). Spot checks: one 20 + 30 sheet per batch
+(`review/ar-<level>-<k>-spot-check.csv`); tally forced 50 in: none in batch 2 (pool 163, 0 released). Batches 3 onwards: not yet run.
 
 ## Owner sheets (fill when sheets exist)
-`review/ar-<level>-<k>-owner.csv`: <batch>: <rows>, ... Total: <rows>. The owner reads English, never Arabic (ADR-032).
+`review/ar-<level>-<k>-owner.csv`: pilot (batch 1): 11, batch 2: 6. Total: 17 (group G1, closed with batch 2). The owner reads English, never Arabic (ADR-032).
+Owner priority guide for G1: `review/ar-b1-b2-owner-priority-g1.md` (tier 1: 5, tier 2: 6, tier 3: 0, global rules: 6).
 
 ## Rules in force
 Rules 1 to 12 settled (`review/ar-a2-summary.md`). Rules 13 to 18 PROVISIONAL until the owner answers (`review/ar-b1-b2-rules.md`).
