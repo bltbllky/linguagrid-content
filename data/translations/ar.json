@@ -17133,6 +17133,791 @@
       "word_id": "noun-semester",
       "text": "فَصْلٌ دِرَاسِيّ",
       "reviewed": false
+    },
+    {
+      "word_id": "noun-intonatie",
+      "text": "تَنْغِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-meertalig",
+      "text": "مُتَعَدِّدُ اللُّغَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bijzin",
+      "text": "جُمْلَةٌ فَرْعِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-brugklas",
+      "text": "أَوَّلُ صَفٍّ ثَانَوِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-afleren",
+      "text": "تَخَلَّى عَنِ الْعَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-idioom",
+      "text": "تَعْبِيرٌ اِصْطِلَاحِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tolken",
+      "text": "تَرْجَمَ شَفَهِيًّا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-leesteken",
+      "text": "عَلَامَةُ تَرْقِيم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-deelwoord",
+      "text": "اِسْمُ مَفْعُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dyslexie",
+      "text": "عُسْرُ الْقِرَاءَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-practicum",
+      "text": "دَرْسٌ عَمَلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-nomineren",
+      "text": "رَشَّحَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-erfgoed",
+      "text": "تُرَاث",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ritueel",
+      "text": "شَعِيرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-regie",
+      "text": "إِخْرَاج",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-visueel",
+      "text": "بَصَرِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-mythe",
+      "text": "أُسْطُورَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-creatie",
+      "text": "عَمَلٌ إِبْدَاعِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nominatie",
+      "text": "تَرْشِيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inzending",
+      "text": "عَمَلٌ مُشَارِك",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-improviseren",
+      "text": "اِرْتَجَلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-folklore",
+      "text": "فُولْكْلُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-monoloog",
+      "text": "مُونُولُوج",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vertolken",
+      "text": "أَدَّى الدَّوْر",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vermakelijk",
+      "text": "مُسَلٍّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-songtekst",
+      "text": "كَلِمَاتُ أُغْنِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-anekdote",
+      "text": "حِكَايَةٌ طَرِيفَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-plechtig",
+      "text": "مَهِيب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-plot",
+      "text": "حَبْكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-komisch",
+      "text": "هَزْلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-expressief",
+      "text": "مُعَبِّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-poppodium",
+      "text": "قَاعَةُ مُوسِيقَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woordspeling",
+      "text": "تَلَاعُبٌ بِالْأَلْفَاظ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-cliché",
+      "text": "كَلِيشِيه",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-recensent",
+      "text": "نَاقِد",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-animatiefilm",
+      "text": "فِيلْمُ رُسُومٍ مُتَحَرِّكَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-theatraal",
+      "text": "مَسْرَحِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-spiritueel",
+      "text": "رُوحَانِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-harmonisch",
+      "text": "مُتَنَاغِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kunsthandel",
+      "text": "تِجَارَةُ الْأَعْمَالِ الْفَنِّيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-vormgeven",
+      "text": "صَمَّمَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-esthetisch",
+      "text": "جَمَالِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bijgeloof",
+      "text": "خُرَافَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-decoratief",
+      "text": "تَزْيِينِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-iconisch",
+      "text": "أَيْقُونِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-befaamd",
+      "text": "ذَائِعُ الصِّيت",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ceremonieel",
+      "text": "اِحْتِفَالِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tijdverdrijf",
+      "text": "تَسْلِيَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-filmhuis",
+      "text": "سِينَمَا فَنِّيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kassucces",
+      "text": "نَجَاحٌ جَمَاهِيرِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-talentvol",
+      "text": "مَوْهُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ligging",
+      "text": "مَوْقِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bebouwing",
+      "text": "عُمْرَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bewoning",
+      "text": "سُكْنَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-perceel",
+      "text": "قِطْعَةُ أَرْض",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verval",
+      "text": "تَدَهْوُر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afbraak",
+      "text": "هَدْم",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-naburig",
+      "text": "مُجَاوِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-leefbaar",
+      "text": "صَالِحٌ لِلْعَيْش",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-lekkage",
+      "text": "تَسَرُّبُ مِيَاه",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-omheining",
+      "text": "سُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-waterleiding",
+      "text": "شَبَكَةُ الْمِيَاه",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bouwkundig",
+      "text": "إِنْشَائِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-inboedel",
+      "text": "مُحْتَوَيَاتُ الْمَنْزِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vraagprijs",
+      "text": "سِعْرٌ مَطْلُوب",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-verfraaien",
+      "text": "جَمَّلَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ongedierte",
+      "text": "آفَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-loodgieter",
+      "text": "سَبَّاك",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoogbouw",
+      "text": "مَبَانٍ شَاهِقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huishouding",
+      "text": "تَدْبِيرٌ مَنْزِلِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bouwplaats",
+      "text": "مَوْقِعُ بِنَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-onbewoonbaar",
+      "text": "غَيْرُ صَالِحٍ لِلسَّكَن",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-riant",
+      "text": "فَسِيح",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-sfeervol",
+      "text": "جَمِيلُ الْأَجْوَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-thermostaat",
+      "text": "مُنَظِّمُ الْحَرَارَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stedeling",
+      "text": "سَاكِنُ الْمَدِينَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-tuinieren",
+      "text": "اِعْتَنَى بِالْحَدِيقَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-nachtleven",
+      "text": "حَيَاةٌ لَيْلِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-sanitair",
+      "text": "أَدَوَاتٌ صِحِّيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stadswijk",
+      "text": "حَيٌّ حَضَرِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-taxatie",
+      "text": "تَثْمِين",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-corporatie",
+      "text": "جَمْعِيَّةُ إِسْكَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huisbaas",
+      "text": "مُؤَجِّر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-ontruiming",
+      "text": "إِخْلَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-bouwvallig",
+      "text": "مُتَهَالِك",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-autovrij",
+      "text": "خَالٍ مِنَ السَّيَّارَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dakkapel",
+      "text": "نَافِذَةُ سَقْف",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-huurcontract",
+      "text": "عَقْدُ إِيجَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-vrijstaand",
+      "text": "قَائِمٌ بِذَاتِهِ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woningbrand",
+      "text": "حَرِيقُ مَنْزِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-grachtenpand",
+      "text": "مَنْزِلٌ عَلَى قَنَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-dichtbevolkt",
+      "text": "كَثِيفُ السُّكَّان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verloedering",
+      "text": "تَدَهْوُرُ الْحَيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woonboot",
+      "text": "بَيْتٌ عَائِم",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bouwput",
+      "text": "حُفْرَةُ بِنَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-erfpacht",
+      "text": "إِيجَارُ أَرْضٍ طَوِيلُ الْأَمَد",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-leegstaand",
+      "text": "شَاغِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-kraakpand",
+      "text": "مَبْنًى مُحْتَلّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-dakterras",
+      "text": "شُرْفَةٌ عَلَى السَّطْح",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-loopafstand",
+      "text": "مَسَافَةُ مَشْي",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-overbevolkt",
+      "text": "مُكْتَظٌّ بِالسُّكَّان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wijkbewoner",
+      "text": "سَاكِنُ الْحَيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-bezichtiging",
+      "text": "مُعَايَنَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-elektricien",
+      "text": "فَنِّيُّ كَهْرَبَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-volkstuin",
+      "text": "حَدِيقَةٌ مُسْتَأْجَرَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-knus",
+      "text": "صَغِيرٌ وَدَافِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-krot",
+      "text": "مَسْكَنٌ بَائِس",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-borgsom",
+      "text": "تَأْمِينُ الْإِيجَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-autoluw",
+      "text": "قَلِيلُ السَّيَّارَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-woonerf",
+      "text": "شَارِعٌ بِأَوْلَوِيَّةٍ لِلْمُشَاة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stadsrand",
+      "text": "أَطْرَافُ الْمَدِينَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-knooppunt",
+      "text": "عُقْدَةُ مُوَاصَلَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-pendelen",
+      "text": "تَنَقَّلَ يَوْمِيًّا",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rondweg",
+      "text": "طَرِيقٌ دَائِرِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-wegennet",
+      "text": "شَبَكَةُ الطُّرُق",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-omleiden",
+      "text": "حَوَّلَ الْمَسَار",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spoorwegnet",
+      "text": "شَبَكَةُ السِّكَكِ الْحَدِيدِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-spitsuur",
+      "text": "سَاعَةُ الذُّرْوَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-startbaan",
+      "text": "مَدْرَجُ الطَّائِرَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-vluchtstrook",
+      "text": "حَارَةُ الطَّوَارِئ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-annulering",
+      "text": "إِلْغَاء",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-omleiding",
+      "text": "مَسَارٌ بَدِيل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-busbaan",
+      "text": "حَارَةُ الْحَافِلَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-verkeersader",
+      "text": "شِرْيَانٌ مُرُورِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-begaanbaar",
+      "text": "صَالِحٌ لِلْمُرُور",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stalling",
+      "text": "مَوْقِفُ دَرَّاجَات",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-versperren",
+      "text": "سَدَّ الطَّرِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-flitser",
+      "text": "كَامِيرَا رَصْدِ السُّرْعَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-middenberm",
+      "text": "جَزِيرَةٌ وُسْطَى",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-afgelasting",
+      "text": "إِلْغَاءُ فَعَالِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-noodlanding",
+      "text": "هُبُوطٌ اِضْطِرَارِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-zeehaven",
+      "text": "مِينَاءٌ بَحْرِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-luchtverkeer",
+      "text": "حَرَكَةُ الطَّيَرَان",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-binnenvaart",
+      "text": "مِلَاحَةٌ نَهْرِيَّة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-hoogseizoen",
+      "text": "مَوْسِمُ الذُّرْوَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijschool",
+      "text": "مَدْرَسَةُ تَعْلِيمِ الْقِيَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-forens",
+      "text": "مُتَنَقِّلٌ يَوْمِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-overnachting",
+      "text": "مَبِيت",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tolweg",
+      "text": "طَرِيقٌ بِرُسُوم",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-inchecken",
+      "text": "سَجَّلَ الْوُصُول",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-oponthoud",
+      "text": "تَأَخُّرٌ فِي الطَّرِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-weggebruiker",
+      "text": "مُسْتَخْدِمُ الطَّرِيق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-gladheid",
+      "text": "جَلِيدٌ عَلَى الطُّرُق",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-tegenligger",
+      "text": "مَرْكَبَةٌ مِنَ الِاتِّجَاهِ الْمُقَابِل",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-touroperator",
+      "text": "شَرِكَةُ سِيَاحَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-opstopping",
+      "text": "اِخْتِنَاقٌ مُرُورِيّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-snorfiets",
+      "text": "دَرَّاجَةٌ نَارِيَّةٌ بَطِيئَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-avontuurlijk",
+      "text": "مُغَامِر",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rijexamen",
+      "text": "اِمْتِحَانُ الْقِيَادَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-pittoresk",
+      "text": "خَلَّاب",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-remweg",
+      "text": "مَسَافَةُ الْكَبْح",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-ongehuwd",
+      "text": "غَيْرُ مُتَزَوِّج",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-wereldvreemd",
+      "text": "بَعِيدٌ عَنِ الْوَاقِع",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-stiefvader",
+      "text": "زَوْجُ الْأُمّ",
+      "reviewed": false
+    },
+    {
+      "word_id": "adj-geestig",
+      "text": "حَاضِرُ النُّكْتَة",
+      "reviewed": false
+    },
+    {
+      "word_id": "verb-omhelzen",
+      "text": "حَضَنَ",
+      "reviewed": false
+    },
+    {
+      "word_id": "noun-rolmodel",
+      "text": "قُدْوَة",
+      "reviewed": false
     }
   ],
   "categories": [
