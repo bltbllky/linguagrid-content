@@ -202,3 +202,141 @@ PR by the business analyst, not written here); group G6 (batches 14 to 17) opene
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`), with the file prefix `ar-b2-7`; scratch folders `/tmp/ar-b2-7/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. The three agents were told to write their output once, complete; every output was validated only after its agent had handed back. The blind pivot agent wrote its file twice: the first write left six rows with an unquoted comma in `en_back`, and it rewrote the file once with Python to quote those fields; the PM checked that the first four columns equal the input row for row and that every row has 5 columns. The blind Dutch agent left `article_guess` empty for verbs and adjectives (97 empty, 43 de, 17 het). `validate-blind-pass`: blind pivot valid (157 rows); blind Dutch valid (157 rows); fit check valid (157 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 142 FIT, 14 WEAK (respectvol, stug, schoonzus, temperament, humaan, voorbeeldig, welwillend, kordaat, treiteren, nederig, ouderschap, illusie, afkeer, sentiment) and 1 WRONG (huisman: رَبُّ مَنْزِل reads as "head of the household", not "stay-at-home husband"; suggested رَجُلٌ مُتَفَرِّغٌ لِشُؤُونِ الْبَيْت); only the 15 non-FIT rows have a note. This is the first WRONG verdict since B1 batch 1. The fit reader saw no other file, so its suggested texts must be checked against ar.json in the compare step. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 14 = ar B2 batch 7, 2026-12-19)
+
+**Inputs** (committed in 12ab6d7 before any comparison; validated by the PM step, see above): `review/ar-b2-7-blind-pivot-out.csv`
+(sonnet), `review/ar-b2-7-blind-nl-out.csv` (sonnet, with `article_guess`; empty for the 97 verbs and adjectives),
+`review/ar-b2-7-fit-out.csv` (second editor, strongest model, writer marks blanked: 142 FIT, 14 WEAK, 1 WRONG), writer marks
+`review/ar-b2-7-writer-fit.csv` (129 FIT, 28 WEAK). Compare editor: a new agent that wrote neither the batch nor the fit check.
+**Outputs:** result sheet `review/ar-b2-7-result.csv`, `review/ar-b2-7.findings.csv` (one row per word, `verdict` OK / WEAK / WRONG /
+UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet `review/ar-b2-7-owner.csv`, spot check
+`review/ar-b2-7-spot-check.csv`. `precheck` in the result sheet is the second editor's fit mark.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+**Collision check:** every suggested text and every blind Dutch text was compared with all 3,659 `ar` rows and 68 titles (exact,
+vowel-only, and the stricter key that also folds hamza forms, `ى`/`ي` and `ة`/`ه`) by a scratch script outside the repository. Later words
+were searched in the word list (lemma and en) before any sense call: humeur (mood), afschuw, verafschuwen, walgen and kwellen are later
+B2 words; no later word for house husband, head of household, sister-in-law, parenthood or illusion.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 156 match, 1 close, 0 mismatch. Close: huisman ("househusband (man of
+  the house)"; the parenthesis is the head-of-household reading of the old text). A reading that equals tr counts as match: stug
+  ("sullen"), kordaat ("bold"), laconiek ("composed"), sentiment ("general mood"), all rule 18 rows; doortastend ("proactive
+  (enterprising)" = tr atılgan); onnozel, argeloos.
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 79 match, 78 close, 0 mismatch. Match includes 8 small form differences
+  (a vowel slip in heldhaftig, missing final or wasl vowels in eigenwijs, vreemdgaan, opbiechten, a dropped preposition in opofferen and
+  betreuren, an indefinite second term in onwil, a tatweel in toewensen). Close: **31 rows where the blind text is held by another row**:
+  exact text of daadkrachtig (resoluut), voortrekken (bevoordelen), brutaal (schaamteloos), droog (stug), terughoudend (afstandelijk),
+  zeuren (mopperen), aanmoedigen (bemoedigen), aardig (gemoedelijk), humanitair (humaan), teder (zorgzaam), vergoeden (goedmaken), afraden
+  (ontraden), slordig (achteloos), stoer (kordaat), actief (energiek), langzaam (sloom), cruciaal (doortastend), stilte (stilzwijgen),
+  opvliegend (driftig), streng (rigide), bescheiden (nederig), braaf (volgzaam), driftig (opvliegend), achteloos (nonchalant), waanidee
+  (illusie), hekel (afkeer), gevoel (sentiment); a vowel-only twin of meten (meedogenloos `قَاسٍ`), naïef (onnozel `سَاذِج`), kalmeren
+  (sussen `هَدَّأَ`), waarschuwen (behoedzaam `حَذِر`). 3 the other sense of the Dutch word (uitpraten "finish speaking", beschamen "to put to
+  shame", hechten "to be attached"; en and tr name ours). 2 texts kept for a later word (temperament `مِزَاج` for humeur, ongehoord
+  `غَيْرُ مَسْبُوق` for ongekend). 42 synonyms, bare heads or phrases, among them huisman (below) and overspel `زِنًا` (tr zina; ours is
+  the everyday word, check 6).
+- **Article check** (60 nouns, 60 guesses: 43 de, 17 het): every stored article was looked up in the Woordenlijst (Taalunie lexicon
+  service behind `woordenlijst.org`, one query per word): all 60 are accepted there, and **all 60 guesses equal the stored article: 0
+  disagreements**, so no article owner row. **Two accepted articles:** none; no noun of the batch is listed m/o there (condoleance and
+  lichaamstaal are m/v, de only).
+- **Close/close rows (1):** huisman, with an applied fix (owner row, below). No close/close row was decided as OK here.
+- **Fit verdicts (findings sheet):** 147 OK, 9 WEAK (respectvol, schoonzus, temperament, humaan, treiteren, nederig, ouderschap, illusie,
+  afkeer), 0 WRONG (huisman was WRONG; fixed, now UNSURE for the owner), 1 UNSURE (huisman). Result sheet: 156 `OK`, 1 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b2-7-result.csv --findings
+  review/ar-b2-7.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**, 1 held
+  (class: huisman). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json` (1 row, `reviewed` left `false`)
+| id | was | now | the two readers |
+|---|---|---|---|
+| noun-huisman | رَبُّ مَنْزِل | رَجُلٌ مُتَفَرِّغٌ لِشُؤُونِ الْبَيْت | second editor (WRONG: `رَبُّ مَنْزِل` reads "head of the household, householder"; suggests this text, "man devoted to the household") and the blind Dutch writer (wrote `رَجُلٌ يَقُومُ بِأَعْمَالِ الْبَيْت`, "a man who does the housework": the same defect, same head `رَجُلٌ`); the writer marked ours WEAK (c) for the same second reading, and the pivot's "(man of the house)" is that reading |
+
+Is the old text really wrong? Yes against both anchors: en house husband and tr ev erkeği (uk домогосподар) name a man who runs the
+home instead of working outside. `رَبَّةُ مَنْزِل` is the standard word for housewife, but its masculine `رَبُّ مَنْزِل` / `رَبُّ الْبَيْت` is
+used for the master or head of the house, so the mirror reads as another word (a WRONG verdict by two independent readers, the first since
+B1 batch 1). The two readers name the same defect with different predicates; the second editor's text was taken because it is a noun
+phrase (no verb clause, as kraakpand in batch 13) and says "full-time", the stay-at-home part. Rules: free under the exact, vowel-only and
+strict keys against all `ar` rows and titles; NFC, fully vowelled; case tanwin on the two non-final words of the noun-adjective phrase
+(rule 4), genitive on `لِشُؤُونِ`, pause form on the last word (rule 2); `شُؤُونُ الْبَيْت` is a set phrase ("household affairs"), the definite
+second term rule 3 allows (as huishouden `أَعْمَالُ الْبَيْت`, not a twin). Noun, category unchanged; huisvrouw keeps `رَبَّةُ مَنْزِل`; no later
+word in the list needs this text. `npm run validate` after the change: same 5 vowel-only warnings. It stays an owner row (tier 1): the text
+was chosen between two readers' wordings and the pivot read the old text.
+
+Considered and **not applied** although two readers agree:
+- **temperament** `طِبَاع` (second editor and blind Dutch both name `مِزَاج`, free today): `مِزَاج` is the first gloss of humeur (mood, later
+  B2), so the change clashes with a later word; bare `طَبْع` twins printen `طَبَعَ`. Pivot "temperament (disposition)" (= en). WEAK.
+- **humaan** `رَحِيم` (both name `إِنْسَانِيّ`): exact text of humanitair; uniqueness. Pivot "humane (merciful)". WEAK.
+- **nederig** `خَاشِع` (both name `مُتَوَاضِع`): exact text of bescheiden; uniqueness. Pivot "humble". WEAK.
+- **illusie** `تَوَهُّم` (both name `وَهْم`): exact text of waanidee; uniqueness. Pivot "illusion (delusion)". WEAK.
+- **afkeer** `بُغْض` (both name `نُفُور`; the pivot's "(hatred)" shows the same lean): exact text of hekel; bare `كُرْه` twins haten, `كَرَاهِيَة`
+  is haat, `اِشْمِئْزَاز` is kept for afschuw. WEAK.
+- **stug** `عَابِس` (second editor `جَافُّ الطَّبْع`, blind Dutch bare `جَافّ`, exact text of droog): one head word, two texts; and the change would
+  leave tr asık suratlı and uk похмурий, which rule 18 follows (pivot "sullen" = tr). OK.
+
+## The second editor's claims, checked
+The fit reader saw no other file; its notes were checked against `ar.json`, the word list and the anchors:
+- Suggested texts free under every key: `رَجُلٌ مُتَفَرِّغٌ لِشُؤُونِ الْبَيْت` (applied), `مُحْتَرِمٌ لِلْآخَرِين`, `جَافُّ الطَّبْع`, `مِزَاج` (but see
+  humeur), `يُحْتَذَى بِهِ`, `مُتَعَاوِن`, `خَيِّر`, `أَغَاظَ عَمْدًا`, `الْأُبُوَّةُ وَالْأُمُومَة`, `زَوْجَةُ الْأَخ`. **Blocked by uniqueness:** `إِنْسَانِيّ`
+  (humanitair), `نَمُوذَجِيّ` (typisch), `حَازِم` (daadkrachtig), `مُتَوَاضِع` (bescheiden), `وَهْم` (waanidee), `نُفُور` (hekel), `عَاطِفَة` (emotie).
+- respectvol "mostly respectable": a fair second reading (the writer said the same); the blind writer wrote ours and the pivot read
+  "respectful". `مُحْتَرِمٌ لِلْآخَرِين` would break the pair with respectloos `غَيْرُ مُحْتَرِم`. WEAK, optional.
+- schoonzus "over-narrow, also a brother's wife": true of Dutch; en sister-in-law is wide, but tr görümce, baldız and uk name the spouse's
+  sister only (rule 18), and zwager has the same mirror. WEAK, no change.
+- voorbeeldig "mostly ideal": `مِثَالِيّ` is the usual word for exemplary (a model pupil, model behaviour); the blind writer wrote ours and
+  the pivot read "exemplary"; the editor's adjective `نَمُوذَجِيّ` is typisch. OK.
+- welwillend "close to argeloos": `حَسَنُ النِّيَّة` is tr iyi niyetli word for word, the blind writer wrote it too; not a twin of `سَلِيمُ النِّيَّة`. OK.
+- kordaat "bold, not firm" and sentiment "public mood is narrow": both follow tr (rule 18), and the editor's texts are taken. OK.
+- treiteren "too close to lastigvallen": fair, but `أَغَاظَ` is irriteren (B1), so the editor's text only moves the closeness. WEAK.
+- ouderschap "rare coinage": fair; the editor's text starts with `الْ` although an indefinite form exists (rule 13). WEAK, optional
+  `أُبُوَّةٌ وَأُمُومَة` (free).
+- huisman WRONG: confirmed (above), fixed.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 124, both non-FIT 10 (respectvol, huisman, schoonzus, temperament, humaan, treiteren, nederig,
+  ouderschap, illusie, afkeer), second editor only 5 (stug, voorbeeldig, welwillend, kordaat, sentiment), writer only 18.
+- Both non-FIT (10): huisman fixed (UNSURE, owner); the other 9 WEAK (above).
+- Second editor only (5): all OK (above).
+- Writer only (18): all OK (resoluut, bevoordelen, eigenwijs, twintiger, afstandelijk, mopperen, afzijdig, lotgenoot, zorgzaam, goedmaken,
+  achteloos, attent, doortastend, betweter, belangeloos, weerloos, behoedzaam, ongehoord): the second editor marked them FIT and the pivot
+  read each as en or tr; where the blind writer wrote another text it is held by another row (9 of them), kept for a later word (ongehoord) or no second reader names it.
+- Writer's least-sure FIT rows: meeloper, roddel, voorbeeldig, stilzwijgen, steunpilaar, nonchalant, opbiechten, intimiteit, charisma,
+  ondeugend and respectloos were read as en by the pivot; the four rule 18 rows were read as tr (above); overspel read "marital infidelity
+  (adultery)". OK.
+- Confusables (check 5): huisman `رَجُلٌ مُتَفَرِّغٌ لِشُؤُونِ الْبَيْت` next to huisvrouw `رَبَّةُ مَنْزِل`, huishouden `أَعْمَالُ الْبَيْت` and
+  thuisblijven `بَقِيَ فِي الْبَيْت` (no twin); the rest as listed in the writer step. None is a twin under any key.
+- Sensitive words (check 6): as the writer step; overspel keeps the everyday `خِيَانَةٌ زَوْجِيَّة` (the blind writer's `زِنًا` is the legal-religious
+  word). Nothing new.
+
+## Owner rows (`review/ar-b2-7-owner.csv`, 1 line; tier in the question)
+- **Tier 1, must read (1):** huisman (applied fix "head of the household" -> "man devoted to the household").
+- **Tier 2:** none. **Tier 3, skip:** not listed: the 9 WEAK rows (optional suggestions in the findings sheet) and the rule rows of the
+  writer step.
+- No priority guide here: it is written once per owner-sheet group (G6 = batches 14 to 17) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b2-7-result.csv`: pool 156 (`OK` rows), 0 released,
+  the tally does not force 50. Seed form copied from batch 13 (the date; batch 14 runs on 2026-12-19, so the same seed).
+- **Sheet** `review/ar-b2-7-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind Dutch
+  Arabic; DeepL not read. Initial 20: behoedzaam, kinderwens, aansteller, impulsief, lichaamstaal, zondebok, imponeren, lastigvallen,
+  toewensen, scheldwoord, bespreekbaar, charisma, aanzoek, berusten, argeloos, levensloop, voortrekken, steunpilaar, moederschap,
+  achteloos.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches (B2)
+- Free and named here (exact, vowel-only and strict key): `مُحْتَرِمٌ لِلْآخَرِين`, `جَافُّ الطَّبْع`, `مُتَعَاوِن`, `خَيِّر`, `زَوْجَةُ الْأَخ`,
+  `أُبُوَّةٌ وَأُمُومَة`, `رَجُلٌ يَقُومُ بِأَعْمَالِ الْبَيْت`, `اِسْتَفَزَّ`, `زِنًا`, `سَخِرَ`, `خَائِن`, `رَزَانَة`, `مُقْتَضَب`, `بَاطِن`, `أَخْجَلَ`,
+  `تَعَلَّقَ`, `أَطْرَى`, `مَغْرُور`, `عَدَاء`, `رَقِيق`, `مُنْعَزِل`, `شَقِيّ`, `مُبْتَذَل`, `فَظّ`, `نَزِيه`, `مُنْدَفِع`, `مُرَاءٍ`, `رَبُّ أُسْرَة`.
+- `مِزَاج` stays free for humeur (two readers wanted it for temperament here). `رَبُّ مَنْزِل` is free again after the huisman fix; it reads
+  "head of the household", so no later word should take it for a house husband.
+- Taken or blocked (checked here): `رَجُلٌ مُتَفَرِّغٌ لِشُؤُونِ الْبَيْت` (huisman), `جَافّ` (droog), `وَدُود` (aardig), `نَشِيط` (actief), `صَارِم`
+  (streng), `مُطِيع` (braaf), `وَقِح` (brutaal), `نَمُوذَجِيّ` (typisch), `عَاطِفَة` (emotie), `شُعُور` (gevoel), `صَمْت` (stilte), `بَطِيء`
+  (langzaam), bare `قَاسٍ` (twin of meten `قَاسَ`), `سَاذِج` (twin of naïef).
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; in `ar.json` only the huisman text changed;
+`manifest.json`, `release/**`, `scripts/**`, `data/words*.json`, `data/annotations.json` and the other translation files untouched; `ar`
+stays excluded. The batch 14 row of `review/ar-b1-b2-summary.md` is left to the PM after the merge.
+
+## How long the owner needs
+1 line (tier 1): about 1 minute. The 20-word native read: about 20 minutes, 30 more only after one error; it needs someone who reads
+Arabic.
