@@ -10,7 +10,7 @@ noun-container,container,noun,b1-environment-nature,حَاوِيَة,FIT,categor
 noun-streek,streek,noun,b1-environment-nature,مِنْطَقَة,FIT,"plain مِنْطَقَة is free (wijk holds مِنْطَقَةٌ سَكَنِيَّة); en region, tr yöre"
 noun-natuurgebied,natuurgebied,noun,b1-environment-nature,مَحْمِيَّةٌ طَبِيعِيَّة,FIT,
 noun-roos,roos,noun,b1-environment-nature,وَرْدَة,FIT,
-noun-warmte,warmte,noun,b1-environment-nature,دِفْء,FIT,"en warmth; tr ısı (heat) is the physical sense, حَرَارَة; دِفْء follows en and keeps temperatuur دَرَجَةُ حَرَارَة apart"
+noun-warmte,warmte,noun,b1-environment-nature,حَرَارَة,WEAK,"rule 18: sense follows tr ısı (heat, the physical sense) where en reads 'warmth' (دِفْء); temperatuur holds دَرَجَةُ حَرَارَة and hitte حَرٌّ شَدِيد"
 noun-platteland,platteland,noun,b1-environment-nature,رِيف,FIT,
 noun-beer,beer,noun,b1-environment-nature,دُبّ,FIT,
 noun-windmolen,windmolen,noun,b1-environment-nature,طَاحُونَةُ هَوَاء,FIT,rule 15: molen holds طَاحُونَة
@@ -40,7 +40,7 @@ noun-zeespiegel,zeespiegel,noun,b1-environment-nature,مُسْتَوَى سَط�
 verb-vervuilen,vervuilen,verb,b1-environment-nature,لَوَّثَ,FIT,
 noun-orkaan,orkaan,noun,b1-environment-nature,إِعْصَار,FIT,
 noun-duurzaamheid,duurzaamheid,noun,b1-environment-nature,اِسْتِدَامَة,FIT,
-noun-opwarming,opwarming,noun,b1-environment-nature,اِحْتِرَار,FIT,
+noun-opwarming,opwarming,noun,b1-environment-nature,اِحْتِرَارٌ عَالَمِيّ,FIT,"rule 18: follows tr ısınma (küresel), narrower than en warming; rule 4 case vowel"
 noun-duif,duif,noun,b1-environment-nature,حَمَامَة,FIT,
 verb-hergebruiken,hergebruiken,verb,b1-environment-nature,أَعَادَ اِسْتِخْدَام,FIT,rule 5: verbal-noun object in the pause form; mid-phrase hamzat al-wasl carries kasra (file convention)
 noun-voorspelling,voorspelling,noun,b1-environment-nature,تَنَبُّؤ,FIT,
@@ -62,7 +62,7 @@ noun-wesp,wesp,noun,b1-environment-nature,دَبُّور,FIT,
 noun-regenbui,regenbui,noun,b1-environment-nature,مَطَرٌ عَابِر,WEAK,"rule 10: bui (A2) holds زَخَّةُ مَطَر, the plain gloss for this word; 'passing rain' follows uk 'short rain'"
 verb-recyclen,recyclen,verb,b1-environment-nature,أَعَادَ تَدْوِير,FIT,rule 5: pause form of the verbal-noun object
 adj-bewolkt,bewolkt,adj,b1-environment-nature,غَائِم,FIT,
-noun-zadel,zadel,noun,b1-traffic-travel,سَرْج,WEAK,سَرْج first reads 'horse saddle'; tr sele and the category mean the bicycle saddle; alternative مَقْعَدُ دَرَّاجَة
+noun-zadel,zadel,noun,b1-traffic-travel,سَرْجُ دَرَّاجَة,FIT,"rule 18: follows tr sele (bicycle saddle), narrower than en saddle"
 noun-wiel,wiel,noun,b1-traffic-travel,عَجَلَة,FIT,plain عَجَلَة is free (stuur holds عَجَلَةُ قِيَادَة)
 noun-spoorweg,spoorweg,noun,b1-traffic-travel,سِكَّةُ حَدِيد,FIT,
 noun-kruising,kruising,noun,b1-traffic-travel,مُفْتَرَقُ طُرُق,FIT,kruispunt holds تَقَاطُع; مُفْتَرَقُ طُرُق is the 'crossroads' term
