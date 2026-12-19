@@ -1,0 +1,158 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-bewonderaar,bewonderaar,arabic,مُعْجَب,,,,OK
+noun-overspel,overspel,arabic,خِيَانَةٌ زَوْجِيَّة,,,,OK
+adj-resoluut,resoluut,arabic,عَازِم,,,,OK
+noun-scheldwoord,scheldwoord,arabic,شَتِيمَة,,,,OK
+noun-weduwnaar,weduwnaar,arabic,أَرْمَل,,,,OK
+adj-heldhaftig,heldhaftig,arabic,بُطُولِيّ,,,,OK
+adj-ontrouw,ontrouw,arabic,غَيْرُ وَفِيّ,,,,OK
+verb-bespotten,bespotten,arabic,اِسْتَهْزَأَ بِ,,,,OK
+adj-respectvol,respectvol,arabic,مُحْتَرِم,مُحْتَرِمٌ لِلْآخَرِين,"Writer and second editor WEAK: مُحْتَرِم also reads ""respected, respectable"". Optional from the editor only: مُحْتَرِمٌ لِلْآخَرِين (""respectful of others""; free), which would break the pair with respectloos غَيْرُ مُحْتَرِم. The blind Dutch writer wrote ours exactly; pivot ""respectful"" (match). No change",style,WEAK
+adj-gepast,gepast,arabic,لَائِق,,,,OK
+verb-bevoordelen,bevoordelen,arabic,مَنَحَ أَفْضَلِيَّة,,,,OK
+noun-huisman,huisman,arabic,رَجُلٌ مُتَفَرِّغٌ لِشُؤُونِ الْبَيْت,رَجُلٌ مُتَفَرِّغٌ لِشُؤُونِ الْبَيْت,"Applied in this PR, was رَبُّ مَنْزِل (""head of the household, householder""). Second editor WRONG (suggests رَجُلٌ مُتَفَرِّغٌ لِشُؤُونِ الْبَيْت, ""man devoted to the household""); the blind Dutch writer independently wrote رَجُلٌ يَقُومُ بِأَعْمَالِ الْبَيْت (""man who does the housework""): the same defect, a man who runs the home. The writer marked it WEAK (c) for the same second reading; pivot ""househusband (man of the house)"". en house husband, tr ev erkeği, uk домогосподар. The editor's text taken (noun phrase, no verb clause); free under every key. Noun, category unchanged; huisvrouw keeps رَبَّةُ مَنْزِل. Owner row, tier 1",unsure,UNSURE
+noun-lafaard,lafaard,arabic,جَبَان,,,,OK
+noun-stiefmoeder,stiefmoeder,arabic,زَوْجَةُ الْأَب,,,,OK
+noun-eerbied,eerbied,arabic,إِجْلَال,,,,OK
+noun-misstap,misstap,arabic,زَلَّة,,,,OK
+adj-eigenwijs,eigenwijs,arabic,مُعْتَدٌّ بِرَأْيِهِ,,,,OK
+adj-bespreekbaar,bespreekbaar,arabic,قَابِلٌ لِلنِّقَاش,,,,OK
+verb-drammen,drammen,arabic,أَلَحَّ,,,,OK
+adj-schaamteloos,schaamteloos,arabic,عَدِيمُ الْحَيَاء,,,,OK
+adj-stug,stug,arabic,عَابِس,,"Second editor WEAK (frowning, not stiff; جَافُّ الطَّبْع, free); blind Dutch جَافّ (droog). Ours follows tr asık suratlı and uk похмурий (rule 18, writer note); pivot ""sullen"" (= tr). OK",,OK
+adj-koppig,koppig,arabic,عَنِيد,,,,OK
+adj-sluw,sluw,arabic,مَاكِر,,,,OK
+noun-twintiger,twintiger,arabic,شَخْصٌ فِي الْعِشْرِينَات,,,,OK
+verb-opofferen,opofferen,arabic,ضَحَّى بِ,,,,OK
+adj-kinderachtig,kinderachtig,arabic,صِبْيَانِيّ,,,,OK
+verb-voorliegen,voorliegen,arabic,كَذَبَ عَلَى,,,,OK
+noun-charisma,charisma,arabic,كَارِيزْمَا,,,,OK
+noun-gezinsleven,gezinsleven,arabic,حَيَاةٌ أُسَرِيَّة,,,,OK
+noun-halfzus,halfzus,arabic,أُخْتٌ غَيْرُ شَقِيقَة,,,,OK
+adj-afstandelijk,afstandelijk,arabic,بَارِدُ الْمُعَامَلَة,,,,OK
+adj-meedogenloos,meedogenloos,arabic,عَدِيمُ الرَّحْمَة,,,,OK
+noun-meeloper,meeloper,arabic,إِمَّعَة,,,,OK
+verb-mopperen,mopperen,arabic,تَبَرَّمَ,,,,OK
+noun-sarcasme,sarcasme,arabic,تَهَكُّم,,,,OK
+adj-onnozel,onnozel,arabic,مُغَفَّل,,,,OK
+adj-oppervlakkig,oppervlakkig,arabic,سَطْحِيّ,,,,OK
+verb-pronken,pronken,arabic,تَبَاهَى,,,,OK
+noun-schoonzus,schoonzus,arabic,أُخْتُ الزَّوْجِ أَوِ الزَّوْجَة,,"Second editor WEAK: over-narrow, Dutch schoonzus is also a brother's wife (زَوْجَةُ الْأَخ, free). en sister-in-law; tr görümce, baldız and uk name the spouse's sister only (rule 18), and zwager has the same mirror text. The blind Dutch writer wrote the husband's sister only; pivot ""sister-in-law"" (match). No change",style,WEAK
+adj-behulpzaam,behulpzaam,arabic,خَدُوم,,,,OK
+verb-bemoedigen,bemoedigen,arabic,رَفَعَ الْمَعْنَوِيَّات,,,,OK
+adj-bekrompen,bekrompen,arabic,ضَيِّقُ الْأُفُق,,,,OK
+verb-grootbrengen,grootbrengen,arabic,رَبَّى,,,,OK
+verb-rondhangen,rondhangen,arabic,تَسَكَّعَ,,,,OK
+noun-zondebok,zondebok,arabic,كَبْشُ فِدَاء,,,,OK
+noun-roddel,roddel,arabic,نَمِيمَة,,,,OK
+verb-openstaan,openstaan,arabic,اِنْفَتَحَ عَلَى,,,,OK
+noun-onwil,onwil,arabic,عَدَمُ الرَّغْبَة,,,,OK
+verb-toewensen,toewensen,arabic,تَمَنَّى لِ,,,,OK
+noun-intimiteit,intimiteit,arabic,حَمِيمِيَّة,,,,OK
+adj-roekeloos,roekeloos,arabic,مُتَهَوِّر,,,,OK
+noun-steunpilaar,steunpilaar,arabic,سَنَد,,,,OK
+adj-afzijdig,afzijdig,arabic,غَيْرُ مُنْخَرِط,,,,OK
+noun-gastvrijheid,gastvrijheid,arabic,كَرَمُ الضِّيَافَة,,,,OK
+noun-moederschap,moederschap,arabic,أُمُومَة,,,,OK
+noun-aanmoediging,aanmoediging,arabic,تَشْجِيع,,,,OK
+verb-imponeren,imponeren,arabic,أَبْهَرَ,,,,OK
+noun-temperament,temperament,arabic,طِبَاع,,"Two readers agree: second editor WEAK and blind Dutch both write مِزَاج (free today). Not applied: مِزَاج is the first gloss of humeur (mood, later B2), so the change clashes with a later word; bare طَبْع is a vowel-only twin of printen. Pivot ""temperament (disposition)"" (match). No change",style,WEAK
+verb-lastigvallen,lastigvallen,arabic,ضَايَقَ,,,,OK
+adj-gemoedelijk,gemoedelijk,arabic,طَيِّبُ الْمَعْشَر,,,,OK
+noun-levensloop,levensloop,arabic,مَسِيرَةُ الْحَيَاة,,,,OK
+adj-humaan,humaan,arabic,رَحِيم,,"Two readers agree: second editor WEAK and blind Dutch both write إِنْسَانِيّ. Blocked: exact text of humanitair (uniqueness). رَحِيم reads ""merciful""; pivot ""humane (merciful)"" (match). No change",style,WEAK
+adj-ijdel,ijdel,arabic,مُعْجَبٌ بِنَفْسِهِ,,,,OK
+adj-liefdevol,liefdevol,arabic,مُحِبّ,,,,OK
+noun-lotgenoot,lotgenoot,arabic,شَرِيكٌ فِي الْمُعَانَاة,,,,OK
+verb-sussen,sussen,arabic,هَدَّأَ الْخَوَاطِر,,,,OK
+noun-vijandigheid,vijandigheid,arabic,عَدَاوَة,,,,OK
+adj-zorgzaam,zorgzaam,arabic,مُهْتَمٌّ بِالْآخَرِين,,,,OK
+verb-goedmaken,goedmaken,arabic,أَصْلَحَ الْخَطَأ,,,,OK
+adj-voorbeeldig,voorbeeldig,arabic,مِثَالِيّ,,"Second editor WEAK (مِثَالِيّ also ""ideal""); its نَمُوذَجِيّ is typisch, يُحْتَذَى بِهِ a verb clause. The blind Dutch writer wrote ours exactly; pivot ""exemplary"" (match). OK",,OK
+adj-discreet,discreet,arabic,كَتُوم,,,,OK
+noun-egoïsme,egoïsme,arabic,أَنَانِيَّة,,,,OK
+noun-narcisme,narcisme,arabic,نَرْجِسِيَّة,,,,OK
+adj-onwaardig,onwaardig,arabic,غَيْرُ جَدِير,,,,OK
+adj-ondeugend,ondeugend,arabic,مُشَاغِب,,,,OK
+adj-ongevoelig,ongevoelig,arabic,عَدِيمُ الْإِحْسَاس,,,,OK
+noun-pleeggezin,pleeggezin,arabic,أُسْرَةٌ حَاضِنَة,,,,OK
+verb-uitpraten,uitpraten,arabic,حَلَّ بِالْحِوَار,,,,OK
+verb-veinzen,veinzen,arabic,تَظَاهَرَ,,,,OK
+noun-verkering,verkering,arabic,عَلَاقَةٌ عَاطِفِيَّة,,,,OK
+adj-welwillend,welwillend,arabic,حَسَنُ النِّيَّة,,"Second editor WEAK (close to argeloos سَلِيمُ النِّيَّة; مُتَعَاوِن or خَيِّر, both free). tr iyi niyetli is ours word for word; the blind Dutch writer wrote ours exactly; pivot ""well-meaning (benevolent)"" (match); not a twin of argeloos. OK",,OK
+adj-gierig,gierig,arabic,بَخِيل,,,,OK
+adj-ongeduldig,ongeduldig,arabic,نَافِدُ الصَّبْر,,,,OK
+verb-ontraden,ontraden,arabic,ثَنَى عَنْ,,,,OK
+adj-achteloos,achteloos,arabic,غَيْرُ مُكْتَرِث,,,,OK
+adj-evenwichtig,evenwichtig,arabic,مُتَّزِن,,,,OK
+noun-huichelaar,huichelaar,arabic,مُنَافِق,,,,OK
+adj-kordaat,kordaat,arabic,جَسُور,,"Second editor WEAK (suggests حَازِم, exact text of daadkrachtig; blocked); blind Dutch جَرِيء (stoer). Ours follows tr yürekli (rule 18); pivot ""bold (resolute)"" (= tr). OK",,OK
+noun-nuchterheid,nuchterheid,arabic,رَجَاحَةُ الْعَقْل,,,,OK
+verb-verzwijgen,verzwijgen,arabic,كَتَمَ,,,,OK
+adj-attent,attent,arabic,مُرَاعٍ لِلْآخَرِين,,,,OK
+adj-energiek,energiek,arabic,مُفْعَمٌ بِالطَّاقَة,,,,OK
+adj-onderdanig,onderdanig,arabic,خَاضِع,,,,OK
+adj-sloom,sloom,arabic,خَامِل,,,,OK
+verb-vreemdgaan,vreemdgaan,arabic,خَانَ شَرِيكَهُ,,,,OK
+adj-doortastend,doortastend,arabic,مُبَادِر,,,,OK
+noun-genegenheid,genegenheid,arabic,مَوَدَّة,,,,OK
+adj-laconiek,laconiek,arabic,رَابِطُ الْجَأْش,,,,OK
+adj-schijnheilig,schijnheilig,arabic,ذُو وَجْهَيْن,,,,OK
+noun-stilzwijgen,stilzwijgen,arabic,سُكُوت,,,,OK
+verb-valsspelen,valsspelen,arabic,غَشَّ,,,,OK
+adj-vulgair,vulgair,arabic,سُوقِيّ,,,,OK
+verb-treiteren,treiteren,arabic,ضَايَقَ عَمْدًا,,"Writer and second editor WEAK: close to lastigvallen ضَايَقَ. The editor's أَغَاظَ عَمْدًا is free but أَغَاظَ is irriteren (B1), so it moves the closeness, not removes it; the blind Dutch writer wrote another verb (اِسْتَفَزَّ, ""to provoke""). Pivot ""to tease (to deliberately harass)"" (match). No change",style,WEAK
+noun-aanzoek,aanzoek,arabic,عَرْضُ زَوَاج,,,,OK
+noun-dwarsligger,dwarsligger,arabic,مُعَرْقِل,,,,OK
+adj-onmenselijk,onmenselijk,arabic,غَيْرُ إِنْسَانِيّ,,,,OK
+adj-driftig,driftig,arabic,حَادُّ الطَّبْع,,,,OK
+adj-rigide,rigide,arabic,مُتَصَلِّب,,,,OK
+adj-nederig,nederig,arabic,خَاشِع,,"Two readers agree: second editor WEAK (خَاشِع has a devout tone) and blind Dutch both write مُتَوَاضِع. Blocked: exact text of bescheiden (uniqueness). uk смиренний carries the same tone; pivot ""humble"" (match). No change",style,WEAK
+adj-rebels,rebels,arabic,مُتَمَرِّد,,,,OK
+adj-empathisch,empathisch,arabic,مُتَعَاطِف,,,,OK
+adj-impulsief,impulsief,arabic,اِنْدِفَاعِيّ,,,,OK
+noun-karaktertrek,karaktertrek,arabic,سِمَةٌ شَخْصِيَّة,,,,OK
+noun-ouderschap,ouderschap,arabic,وَالِدِيَّة,أُبُوَّةٌ وَأُمُومَة,"Writer and second editor WEAK: وَالِدِيَّة is a rare modern word. The editor's الْأُبُوَّةُ وَالْأُمُومَة starts with الْ although an indefinite form exists (rule 13); optional indefinite أُبُوَّةٌ وَأُمُومَة (free; joins the texts of vaderschap and moederschap). The blind Dutch writer wrote ours exactly; pivot ""parenthood"" (match). No change",style,WEAK
+noun-pestkop,pestkop,arabic,مُتَنَمِّر,,,,OK
+adj-respectloos,respectloos,arabic,غَيْرُ مُحْتَرِم,,,,OK
+noun-stiefzoon,stiefzoon,arabic,رَبِيب,,,,OK
+adj-volgzaam,volgzaam,arabic,طَيِّع,,,,OK
+noun-betweter,betweter,arabic,مُتَحَذْلِق,,,,OK
+adj-opvliegend,opvliegend,arabic,سَرِيعُ الْغَضَب,,,,OK
+adj-standvastig,standvastig,arabic,ثَابِتُ الْعَزْم,,,,OK
+noun-stiefdochter,stiefdochter,arabic,رَبِيبَة,,,,OK
+adj-teder,teder,arabic,حَنُون,,,,OK
+noun-vaderschap,vaderschap,arabic,أُبُوَّة,,,,OK
+noun-zelfspot,zelfspot,arabic,سُخْرِيَةٌ مِنَ النَّفْس,,,,OK
+verb-overreden,overreden,arabic,أَقْنَعَ,,,,OK
+adj-belangeloos,belangeloos,arabic,غَيْرُ أَنَانِيّ,,,,OK
+adj-nonchalant,nonchalant,arabic,لَا مُبَالٍ,,,,OK
+verb-beschamen,beschamen,arabic,خَيَّبَ الظَّنّ,,,,OK
+noun-condoleance,condoleance,arabic,تَعْزِيَة,,,,OK
+noun-kinderwens,kinderwens,arabic,رَغْبَةٌ فِي الْإِنْجَاب,,,,OK
+noun-lichaamstaal,lichaamstaal,arabic,لُغَةُ الْجَسَد,,,,OK
+verb-opbiechten,opbiechten,arabic,اِعْتَرَفَ,,,,OK
+verb-voortrekken,voortrekken,arabic,حَابَى,,,,OK
+adj-weerloos,weerloos,arabic,أَعْزَل,,,,OK
+adj-behoedzaam,behoedzaam,arabic,شَدِيدُ الْحَذَر,,,,OK
+verb-napraten,napraten,arabic,رَدَّدَ كَالْبَبَّغَاء,,,,OK
+noun-rolverdeling,rolverdeling,arabic,تَوْزِيعُ الْأَدْوَار,,,,OK
+adj-onaardig,onaardig,arabic,غَيْرُ لَطِيف,,,,OK
+noun-tact,tact,arabic,لَبَاقَة,,,,OK
+noun-aansteller,aansteller,arabic,مُتَصَنِّع,,,,OK
+adj-argeloos,argeloos,arabic,سَلِيمُ النِّيَّة,,,,OK
+adj-hatelijk,hatelijk,arabic,لَاذِع,,,,OK
+verb-ophemelen,ophemelen,arabic,بَالَغَ فِي الْمَدْح,,,,OK
+verb-hechten,hechten,arabic,أَوْلَى أَهَمِّيَّة,,,,OK
+verb-betreuren,betreuren,arabic,أَسِفَ لِ,,,,OK
+noun-genoegen,genoegen,arabic,سُرُور,,,,OK
+noun-neiging,neiging,arabic,مَيْل,,,,OK
+noun-illusie,illusie,arabic,تَوَهُّم,,"Two readers agree: second editor WEAK and blind Dutch both write وَهْم. Blocked: exact text of waanidee (uniqueness). Pivot ""illusion (delusion)"" (match). No change",style,WEAK
+verb-berusten,berusten,arabic,تَقَبَّلَ الْوَاقِع,,,,OK
+noun-tegenslag,tegenslag,arabic,نَكْسَة,,,,OK
+noun-beleving,beleving,arabic,مُعَايَشَة,,,,OK
+noun-afkeer,afkeer,arabic,بُغْض,,"Two readers agree: second editor WEAK (بُغْض is too strong, ""hatred"") and blind Dutch both write نُفُور; the pivot's ""aversion (hatred)"" shows the same lean. Blocked: exact text of hekel (uniqueness); bare كُرْه twins haten, كَرَاهِيَة is haat, اِشْمِئْزَاز is kept for afschuw (later B2). No change",style,WEAK
+noun-innerlijk,innerlijk,arabic,عَالَمٌ دَاخِلِيّ,,,,OK
+noun-sentiment,sentiment,arabic,مِزَاجٌ عَامّ,,"Second editor WEAK (narrow; suggests عَاطِفَة, exact text of emotie; blocked); blind Dutch شُعُور (gevoel). Ours follows tr duygu durumu (kamuoyu) and uk настрої (суспільні) (rule 18); pivot ""general mood"" (= tr). OK",,OK
+adj-ongehoord,ongehoord,arabic,مُسْتَنْكَر,,,,OK
+verb-wanhopen,wanhopen,arabic,يَئِسَ,,,,OK
