@@ -1,0 +1,156 @@
+# ar B2 batch 3 (run plan batch 10, 2026-12-19): writer step
+
+**Words:** 157 B2 words, positions 315 to 471 of the B2 words in file order of `data/words-own.json`: `noun-beëdiging` ..
+`verb-toedienen`. Slice row `10,B2,157,noun-beëdiging,verb-toedienen` of `review/ar-b1-b2-batches.csv`. 0 of the 157 were already in
+`ar.json`; all 157 are `cefr` B2.
+**Sheet names:** made with `npm run ar-slice -- --level b2 --batch 3` (the tool counts B2 batches within the level; `--batch 10` would
+slice run plan batch 17), after the texts were written, so every file is `review/ar-b2-3-*`. First and last ids checked against the
+slice row: `noun-beëdiging`, `verb-toedienen`.
+**Mix:** 116 nouns, 12 verbs, 29 adjectives. **Categories:** 35 `b2-law-administration`, 120 `b2-politics-society`, 2
+`b2-science-health` (straling, toedienen). All Dutch lemmas are at most 12 letters (homohuwelijk, islamofobie, liberalisme,
+legitimiteit, persvrijheid, zakkenvuller, onveiligheid, waakzaamheid, weerbaarheid are the longest).
+**State:** 157 rows appended after `noun-afschrift`, all `reviewed: false`, no `review_source`. No earlier row and no category title
+changed (the 16 B2 titles were written in batch 8). No fit check, blind pass, compare step or DeepL yet.
+
+## Writing rule
+Rules 1 to 12 of `review/ar-a2-summary.md`, the A2 writing rule of `review/ar-a2-1.findings.md`, and rules 13 to 18 as settled on
+2026-12-19 (`review/ar-b1-b2-rules.md`). Settled owner answers: none of the six changed words (doelstelling, zorgvuldig, motivatie,
+vergaderen, werkvloer, stadsdeel) or the kept rows (moordenaar, bevallen, plicht, ademen) is in the slice; vergaderen `اِجْتَمَعَ` is a
+neighbour of bijeenroepen (below). No debt word is in the slice and no text uses `دَيْن`. None of the open sense questions (aarde,
+attractie, broodje) is in the slice or used by a text here. No text depends on a pending G2, G3 or G4 owner row. No text uses the blocked
+`أَمْن` (bare), `عِبَارَة`, `خِطَاب`, `تَجَاوُز`, plain `فَصْل`/`فَصَلَ`, `مُدَرَّب`, `مُنَظَّم`, plain `قَيِّم`, plain `حَمَى` or plain `دَخَلَ`.
+
+Notes from earlier batches applied: kansspel (B1 batch 6 note: `قِمَار` free; taken here `لُعْبَةُ حَظّ`, closer to en and tr, so `قِمَار`
+stays free); betoger `مُتَظَاهِر` against protesteren `اِحْتَجَّ` and activist `نَاشِط` (batch 3 note); immigrant and emigrant against
+emigreren and immigratie (batch 3 note: worded as those two, below); oproer against onrust `اِضْطِرَابَات` (batch 3 note); inburgering
+against integratie `اِنْدِمَاج` and inburgeren (batch 3 note); gematigd not `مُعْتَدِل` (batch 7 note, mild); kinderarbeid
+`عِمَالَةُ الْأَطْفَال` (batch 8 plan).
+
+## New rules
+None. Choices that lean on an existing precedent:
+- **Definite object instead of a pause-form tanwin object** (batch 7 to 9 practice): aantreden `تَوَلَّى الْمَنْصِب`, scanderen
+  `رَدَّدَ الشِّعَارَات`, toespreken `خَاطَبَ الْجُمْهُور`, toedienen `أَعْطَى الدَّوَاء`, polderen `سَعَى إِلَى التَّوَافُق`. Two indefinite objects
+  where the indefinite reads right: hervormen `أَجْرَى إِصْلَاحَات` ("carried out reforms", plural in `ات`, no visible tanwin), bijeenroepen
+  `دَعَا إِلَى اِجْتِمَاع` ("called a meeting"; hamzat al-wasl with kasra mid-phrase, the file's convention).
+- **Verb with its governed preposition** (rule 8): onterven `حَرَمَ مِنَ الْمِيرَاث`, wildplassen `تَبَوَّلَ فِي الشَّارِع`.
+- **Adjective written as an adjective, not a verb phrase:** oneigenlijk `خَارِجٌ عَنِ الْغَرَض`, aanhangig `مَنْظُورٌ أَمَامَ الْقَضَاء`,
+  maakbaar `قَابِلٌ لِلتَّشْكِيل`, soeverein `ذُو سِيَادَة`; adjective idafa as `فَاحِشُ الثَّرَاء`: autonoom `ذَاتِيُّ الْحُكْم`, gematigd
+  `مُعْتَدِلُ الْآرَاء`, eensgezind `مُوَحَّدُ الصَّفّ`, vrijzinnig `حُرُّ الْفِكْر`; one-word adjectives elsewhere.
+- **Mirror pairs:** geweldloos `غَيْرُ عَنِيف` / gewelddadig `عَنِيف`; rechtvaardig `عَادِل` / oneerlijk `غَيْرُ عَادِل`.
+- **Defective forms (rule 6):** strafrechter `قَاضٍ جِنَائِيّ`, wantoestand `وَضْعٌ مُزْرٍ` (tanwin kasra on the defective word, as `مُرْتَخٍ`).
+- **Set phrase with a definite second term (rule 3):** beëdiging `أَدَاءُ الْيَمِين`, onteigening `نَزْعُ الْمِلْكِيَّة`, heling
+  `إِخْفَاءُ الْمَسْرُوقَات`, wapenhandel `تِجَارَةُ الْأَسْلِحَة`, eerherstel `رَدُّ الِاعْتِبَار`, afgifte `إِصْدَارُ الْوَثَائِق`, gunning
+  `تَرْسِيَةُ الْمُنَاقَصَة`, formatie `تَشْكِيلُ الْحُكُومَة`, bewind `نِظَامُ الْحُكْم`, dodental `حَصِيلَةُ الْوَفَيَات`, persvrijheid
+  `حُرِّيَّةُ الصَّحَافَة`, kiesrecht `حَقُّ الِاقْتِرَاع`, kinderarbeid, vredesmacht `قُوَّةُ حِفْظِ السَّلَام`, vragenuur `جَلْسَةُ الْأَسْئِلَة`,
+  asielbeleid `سِيَاسَةُ اللُّجُوء`, the three phobias. No text starts with `ال` (rule 13 not used).
+- **Families worded alike** (check 4): the phobias islamofobie `رُهَابُ الْإِسْلَام`, homofobie `رُهَابُ الْمِثْلِيَّة`, xenofobie
+  `رُهَابُ الْأَجَانِب`; the election words with `اِنْتِخَابِيّ` (electoraal bare; stemgedrag, kiesdrempel, kieskring, kiesstelsel in
+  noun-adjective phrases); emigrant `مُهَاجِرٌ إِلَى الْخَارِج` (as emigreren) and immigrant `مُهَاجِرٌ وَافِد` (as immigratie), migreren bare
+  `هَاجَرَ`; bankoverval `سَطْوٌ عَلَى بَنْك` as inbraak `سَطْوٌ عَلَى مَنْزِل`; lobby `جَمَاعَةُ ضَغْط` and lobbyist `مُمَثِّلُ جَمَاعَةِ ضَغْط`.
+
+## Qualifiers (batch 9's compare step removed three qualifiers that no rule needed)
+Every qualifier in this batch is required by a rule or is the sense of the Dutch word itself:
+- Rule 15 (an older row holds the plain gloss): kennisgeving `إِشْعَارٌ رَسْمِيّ` (mededeling `إِشْعَار`), motie `اِقْتِرَاحٌ بَرْلَمَانِيّ`
+  (suggestie `اِقْتِرَاح`), mandaat `تَفْوِيضٌ نِيَابِيّ` (machtiging `تَفْوِيض`), doelwit `هَدَفٌ لِلْهُجُوم` (doel `هَدَف`), gematigd (mild),
+  redevoering `خُطْبَةٌ رَسْمِيَّة` (toespraak `خُطْبَة`), kanshebber `مُرَشَّحٌ قَوِيّ` (gegadigde `مُرَشَّح`), inburgering
+  `اِنْدِمَاجُ الْمُهَاجِرِين` (integratie `اِنْدِمَاج`). Five of these also follow tr (rule 18): resmî bildirim, hedef (saldırı), resmî
+  konuşma, güçlü aday, entegrasyon (göçmen); gematigd follows en "(in views)".
+- Rule 10: smeergeld `مَالُ الرِّشْوَة` (omkoping `رِشْوَة`, B2), segregatie `فَصْلٌ اِجْتِمَاعِيّ` (bare `فَصْل` is seizoen; tr ayrışma
+  (toplumsal)).
+- The sense of the Dutch compound itself, not a qualifier: strafrechter, staatsbezoek, noodhulp, wereldmacht, namaak (tr sahte ürün),
+  afgifte (en and tr: of a document), illegaliteit (en illegal status), stemgedrag, burgerzin.
+- Dropped while writing: beding first had `شَرْطٌ تَعَاقُدِيّ`; no rule needs the qualifier (bare `شَرْط` is free and not a twin of politie
+  `شُرْطَة` under any key), so the row is bare `شَرْط`. embargo is bare `حَظْر` for the same reason (WEAK, below).
+
+## Rows on rules 13 to 18 and rule 10 (16 distinct rows)
+- Rule 13 (definite start), rule 14 (verb complement against a noun twin), rule 16 (final adverb), rule 17 (titles): none.
+- Rule 15, 11 rows: kennisgeving, motie, autonoom `ذَاتِيُّ الْحُكْم` (zelfstandig `مُسْتَقِلّ`), mandaat, doelwit, hervormen
+  `أَجْرَى إِصْلَاحَات` (herstellen `أَصْلَحَ`), gematigd, redevoering, kanshebber, inburgering, toedienen `أَعْطَى الدَّوَاء` (geven `أَعْطَى`).
+- Rule 18 (sense follows tr where en is wider or narrower), 7 rows: kennisgeving, doelwit, redevoering, kanshebber, inburgering (all also
+  rule 15), oproer `تَمَرُّد` (tr ayaklanma, uk заколот; en riot (uprising)), leegloop `تَنَاقُصُ السُّكَّان` (tr nüfus kaybı).
+- Rule 10 only, 3 rows: smeergeld, segregatie, misstand `اِنْتِهَاك` (plain `تَجَاوُز` is a vowel-only twin of inhalen `تَجَاوَزَ`;
+  overtreding holds `مُخَالَفَة`).
+- Synonym choices where an older row holds the first gloss (writer sheet notes, not rule rows): onpartijdig `غَيْرُ مُنْحَاز` (neutraal
+  `مُحَايِد`), kiesrecht `حَقُّ الِاقْتِرَاع` (stemrecht `حَقُّ التَّصْوِيت`), terugtreden `تَنَحَّى` (aftreden `اِسْتَقَالَ`), rompslomp (routine
+  `رُوتِين`), neutraliteit `حِيَاد`, kansspel `لُعْبَةُ حَظّ` (geluk `حَظّ`, inside a phrase).
+
+## Writer marks (`review/ar-b2-3-writer-fit.csv`: 134 FIT, 23 WEAK)
+Same columns as the fit sheet (`id,dutch,pos,category,ar,fit,note`); a reason on each WEAK row and a note on every FIT row. The fit check
+gets `review/ar-b2-3-fit-in.csv` with `fit` and `note` blank and must not see the writer sheet. WEAK by part of speech: 18 nouns, 0 verbs,
+5 adjectives.
+WEAK patterns:
+- **(a) No short MSA term, a phrase or a loose rendering (10):** illegaliteit `وَضْعٌ غَيْرُ قَانُونِيّ`, pakkans `اِحْتِمَالُ الْقَبْض`,
+  oneigenlijk `خَارِجٌ عَنِ الْغَرَض`, rompslomp `تَعْقِيدَاتٌ إِدَارِيَّة`, aanhangig `مَنْظُورٌ أَمَامَ الْقَضَاء`, loverboy
+  `مُسْتَدْرِجٌ لِلدَّعَارَة`, lobbyist `مُمَثِّلُ جَمَاعَةِ ضَغْط`, informateur `وَسِيطُ الِائْتِلَاف`, leegloop `تَنَاقُصُ السُّكَّان`, brandbrief
+  `نِدَاءٌ عَاجِل`.
+- **(b) Qualifier chosen only to stay apart from an older row (2):** mandaat `تَفْوِيضٌ نِيَابِيّ`, doelwit `هَدَفٌ لِلْهُجُوم`.
+- **(c) Second reading or a shade off (11):** clandestien `سِرِّيّ` ("secret"; tr kaçak), autonoom `ذَاتِيُّ الْحُكْم` (self-governing only),
+  misstand `اِنْتِهَاك` ("violation"), inclusie `إِدْمَاج` (next to integratie), feminisme `نَسَوِيَّة` (also the feminine adjective),
+  weerbaarheid `صُمُود` ("steadfastness"), oproer `تَمَرُّد` ("rebellion", en also riot), patstelling `طَرِيقٌ مَسْدُود` (also a real
+  blocked road), orthodox `أُرْثُوذُكْسِيّ` (first reads the church), zakkenvuller `مُسْتَغِلّ` ("exploiter"), embargo `حَظْر` (alone
+  reads "ban").
+WEAK rate 14.6 per 100, between batch 9 (12.1) and batch 8 (17.2). The politics words mostly have fixed MSA terms (`تَشْكِيلُ الْحُكُومَة`,
+`عَتَبَةٌ اِنْتِخَابِيَّة`, `قُوَّةُ حِفْظِ السَّلَام`, `مَحْسُوبِيَّة`, `شَعْبَوِيّ`); the weak rows are Dutch-specific concepts (informateur,
+loverboy, brandbrief, polder-type words) and abstract nouns with a second reading.
+
+## Rows the writer is least sure of (UNVERIFIED: no Arabic reader checked any row)
+The 23 WEAK rows, most of all loverboy, brandbrief, leegloop, clandestien, misstand, zakkenvuller and weerbaarheid. Among the FIT rows:
+gerechtigd `مُسْتَحِقّ` (also "due, deserving"), alimentatie `نَفَقَة` (also "expense"), aangetekend `مُسَجَّل` (also "recorded"), behoudend
+`مُحَافِظ` (also "governor" as a noun), medeburger `مُوَاطِن` (en fellow citizen is a shade wider; tr yurttaş), consensus `إِجْمَاع` (leans
+"unanimity"), seksisme `تَمْيِيزٌ جِنْسِيّ` (also "sexual discrimination"), voorvechter `مُنَاضِل` ("struggler for a cause"), militant `كِفَاحِيّ`,
+stelsel `مَنْظُومَة`, taboe `تَابُو` (loanword), meineed `يَمِينٌ كَاذِبَة` (literal; `شَهَادَةُ الزُّور` is the other usual term).
+
+## Confusables inside the batch (check 5; none is a twin under any key)
+- burgerschap `مُوَاطَنَة` and medeburger `مُوَاطِن` (one letter and a vowel apart); feminist `نَسَوِيّ` and feminisme `نَسَوِيَّة`; diplomatiek
+  `دِبْلُومَاسِيّ` and diplomatie `دِبْلُومَاسِيَّة`: adjective or person and abstract noun, as legitiem/legitimiteit across batches.
+- emigrant `مُهَاجِرٌ إِلَى الْخَارِج`, immigrant `مُهَاجِرٌ وَافِد`, migreren `هَاجَرَ`, ontheemd `نَازِح`.
+- dissident `مُعَارِضٌ سِيَاسِيّ` and tegengeluid `صَوْتٌ مُعَارِض` share `مُعَارِض`.
+- achterban `قَاعِدَةٌ شَعْبِيَّة`, aanhang `أَنْصَار`, draagvlak `تَأْيِيدٌ شَعْبِيّ`: base, followers, support.
+- bewind `نِظَامُ الْحُكْم`, stelsel `مَنْظُومَة`, kiesstelsel `نِظَامٌ اِنْتِخَابِيّ`.
+- beëdiging `أَدَاءُ الْيَمِين` and meineed `يَمِينٌ كَاذِبَة` share `يَمِين` (rechts holds bare `يَمِين`).
+- consensus `إِجْمَاع`, eensgezind `مُوَحَّدُ الصَّفّ`, polderen `سَعَى إِلَى التَّوَافُق`.
+- bijeenroepen `دَعَا إِلَى اِجْتِمَاع` next to vergaderen `اِجْتَمَعَ` (owner answer) and uitnodigen `دَعَا`.
+- voorvechter `مُنَاضِل` and militant `كِفَاحِيّ`: two roots on purpose.
+
+## Sensitive words (check 6)
+loverboy, homohuwelijk, homofobie, islamofobie, xenofobie, seksisme, atheïst, terreurdaad, extremisme, wildplassen, dodental: neutral
+MSA terms for neutral Dutch words (`زَوَاجُ الْمِثْلِيِّين` and `رُهَابُ الْمِثْلِيَّة` use the neutral `مِثْلِيّ`, not a slur). None offensive.
+No owner row from the writer.
+
+## Notes for later batches (B2)
+- Taken here, so a later word needs another text: `وِصَايَة`, `مُسْتَحِقّ`, `نَفَقَة`, `جَنَّدَ`, `مُسَجَّل`, `تَرِكَة`, `سِرِّيّ`, `شَرْط`, `بَارِز`,
+  `مَنْظُومَة`, `قَرَار`, `تَنَازُل`, `اِمْتِيَاز`, `تَحَالُف`, `سِلْمِيّ`, `عَالَمِيّ`, `عَرِيضَة`, `أَنْصَار`, `وَفْد`, `اِسْتِيَاء`, `مُتَظَاهِر`,
+  `مُرَاقِب`, `إِجْمَاع`, `اِنْتِهَاك`, `تَابُو`, `مُلْحِد`, `سُلْطَوِيّ`, `مُوَاطَنَة`, `مُوَاطِن` (a later burger needs another text),
+  `تَمَاسُك`, `دِبْلُومَاسِيّ`, `دِبْلُومَاسِيَّة`, `شَعْبَوِيّ`, `تَطَرُّف`, `نَسَوِيّ`, `نَسَوِيَّة`, `إِدْمَاج`, `مُنَاضِل`, `بَرْلَمَانِيّ`, `شَرْعِيَّة`,
+  `حِيَاد`, `اِنْتِخَابِيّ`, `صُمُود`, `تَمَرُّد`, `مِثَالِيَّة`, `تَنَحَّى`, `كِفَاحِيّ`, `يَقَظَة`, `نُخْبَوِيّ`, `وَزِيرَة`, `مُحَافِظ`, `مَحْرُوم`,
+  `وَصْمَة`, `عَادِل`, `مَحْسُوبِيَّة`, `هَاجَرَ`, `مُسْتَغِلّ`, `حَظْر`, `إِنْسَانِيّ`, `نَازِح`, `إِشْعَاع`.
+- Free and named here (exact, vowel-only and strict key, checked after the write): `قِمَار`, `شَهَادَةُ الزُّور`, `شَغَب` (a later rel or
+  rellen), `مُحَرَّم`, `مَدِينَةٌ فَاضِلَة`, `كَرَاهِيَةُ الْأَجَانِب`, `وَزِير` (a later bewindsman or minister), bare `تَوَافُق`, `سَلَام`, `حُكُومَة`,
+  `دَوْلَة`, `سُلْطَة` (no twin of `سُلْطَوِيّ`), `اِنْتِخَابَات`, bare `مُعَارِض`, bare `مُهَاجِر`, `مُتَحَرِّر`, `سِيَادَة`.
+- Checked and blocked, for every later word: bare `تَجَاوُز` (inhalen `تَجَاوَزَ`), bare `أَصْلَحَ` (herstellen), bare `مُسْتَقِلّ` (zelfstandig),
+  bare `إِشْعَار` (mededeling), bare `تَفْوِيض` (machtiging), bare `اِقْتِرَاح` (suggestie), bare `مُخَالَفَة` (overtreding), bare `جُغْرَافِيَا`
+  (geografie), bare `تَمْيِيز` (onderscheid), bare `دَعَا` (uitnodigen), bare `أَعْطَى` (geven), bare `يَمِين` (rechts), bare `رُوتِين` (routine).
+
+## Files for the next steps (all in `review/`)
+- `ar-b2-3-fit-in.csv` (`id,dutch,pos,category,ar,fit,note`, answer columns blank): the second editor's fit check.
+- `ar-b2-3-blind-pivot-in.csv` (`id,dutch,pos,ar,en_back`) and `ar-b2-3-blind-nl-in.csv` (`id,dutch,pos,ar_blind_nl,article_guess`):
+  the blind sheets, 157 rows each, answer columns blank. Agent wording: as recorded in `review/ar-b1-2.findings.md`. 116 nouns for the
+  article check.
+- `ar-b2-3-writer-fit.csv`: the writer's marks; never copied into a scratch folder.
+
+## Checks (writer step)
+`npm run typecheck` clean; `npm test`: 564 tests, 563 pass, 0 fail, 1 skipped; `npm run validate`: content and audio valid
+(`ar B1: 1164 translated, 0 reviewed (0 by round trip) / 1164 words`, `ar B2: 471 translated, 0 reviewed (0 by round trip) / 1572
+words`, 5 `ar` vowel-only warnings, the same 5 as on `main`: bakken/brood, werken/werk, les/studeren, helpen/onderarm,
+symptoom/breedte; none new). A pre-write script outside the repository compared every new text with all 2,874 earlier `ar` words and
+68 titles and with the other new texts: 0 exact, 0 vowel-only and 0 pairs under the stricter key that also folds hamza forms, `ى`/`ي`
+and `ة`/`ه` (re-run after the beding change). Every new text is NFC, without tatweel or bidirectional controls; a second script checked
+that every letter carries a mark except long vowels, `ة`, `آ`, a sun-letter lam after the article (also after `بِ`/`لِ`) and the pausal
+last letter, and that every non-final word of a phrase ends in its case vowel or is a particle or ends in a long vowel (`فِي`, `عَنِ`,
+`مِنَ`, `إِلَى`, `ذُو`, `جُغْرَافِيَا`, `سَعَى`, `أَعْطَى`, `أَجْرَى`, `دَعَا`, `تَوَلَّى`). `validate-blind-pass` on the writer sheet against
+`fit-in.csv`: valid (157 rows). DeepL: not read (`DEEPL_API_KEY` not set; advisory only).
+
+## Not done here
+No import, no `reviewed` or `review_source` change, no earlier `ar` row or title changed; `manifest.json`, `release/**`, `scripts/**`,
+`data/words*.json`, `data/annotations.json` and the other translation files untouched; `ar` stays excluded. Bookkeeping: the batch 9 row
+(PR #219) and owner-sheet group G4 (batch 9: 6 rows, total 8) added to `review/ar-b1-b2-summary.md`.
