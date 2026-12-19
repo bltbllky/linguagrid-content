@@ -1,0 +1,158 @@
+id,dutch,field,current,suggestion,reason,severity,verdict
+noun-beëdiging,beëdiging,arabic,أَدَاءُ الْيَمِين,,,,OK
+noun-curatele,curatele,arabic,وِصَايَة,,,,OK
+adj-gerechtigd,gerechtigd,arabic,مُسْتَحِقّ,,,,OK
+noun-illegaliteit,illegaliteit,arabic,وَضْعٌ غَيْرُ قَانُونِيّ,,,,OK
+noun-alimentatie,alimentatie,arabic,نَفَقَة,,,,OK
+noun-pakkans,pakkans,arabic,اِحْتِمَالُ الْقَبْض,,,,OK
+verb-ronselen,ronselen,arabic,جَنَّدَ,,,,OK
+noun-voorkennis,voorkennis,arabic,مَعْلُومَاتٌ دَاخِلِيَّة,,,,OK
+noun-kennisgeving,kennisgeving,arabic,إِشْعَارٌ رَسْمِيّ,,,,OK
+noun-onteigening,onteigening,arabic,نَزْعُ الْمِلْكِيَّة,,,,OK
+adj-aangetekend,aangetekend,arabic,مُسَجَّل,,,,OK
+noun-bankoverval,bankoverval,arabic,سَطْوٌ عَلَى بَنْك,,,,OK
+noun-boedel,boedel,arabic,تَرِكَة,,,,OK
+noun-heling,heling,arabic,إِخْفَاءُ الْمَسْرُوقَات,,,,OK
+noun-kansspel,kansspel,arabic,لُعْبَةُ حَظّ,,,,OK
+noun-namaak,namaak,arabic,بِضَاعَةٌ مُقَلَّدَة,,,,OK
+noun-wapenhandel,wapenhandel,arabic,تِجَارَةُ الْأَسْلِحَة,,,,OK
+noun-dreigbrief,dreigbrief,arabic,رِسَالَةُ تَهْدِيد,,,,OK
+adj-oneigenlijk,oneigenlijk,arabic,خَارِجٌ عَنِ الْغَرَض,,"Blind Dutch mismatch: the blind writer took ""figurative"" (مَجَازِيّ, ""in oneigenlijke zin""). Writer and second editor WEAK (a paraphrase); ours = tr amacı dışı (""outside its purpose"") and en improper (misused); pivot ""improper (outside its purpose)"" (match). The editor's غَيْرُ سَلِيم / غَيْرُ مَشْرُوع (both free) are one reader's and read ""unsound"" / ""illegitimate"". Not applied; owner row, recommended keep",unsure,UNSURE
+adj-onpartijdig,onpartijdig,arabic,غَيْرُ مُنْحَاز,,,,OK
+noun-recidive,recidive,arabic,تَكْرَارُ الْجَرِيمَة,,,,OK
+verb-wildplassen,wildplassen,arabic,تَبَوَّلَ فِي الشَّارِع,,,,OK
+noun-eerherstel,eerherstel,arabic,رَدُّ الِاعْتِبَار,,,,OK
+verb-onterven,onterven,arabic,حَرَمَ مِنَ الْمِيرَاث,,,,OK
+adj-clandestien,clandestien,arabic,سِرِّيّ,سِرِّيٌّ غَيْرُ مَشْرُوع,"Writer and second editor WEAK, pivot ""secret"" (close): سِرِّيّ is plain ""secret""; clandestien (tr kaçak) is secret and illicit. The blind Dutch writer wrote ours. Optional from the editor only: سِرِّيٌّ غَيْرُ مَشْرُوع (free). Not applied",style,WEAK
+noun-strafrechter,strafrechter,arabic,قَاضٍ جِنَائِيّ,,,,OK
+noun-afgifte,afgifte,arabic,إِصْدَارُ الْوَثَائِق,,,,OK
+noun-meineed,meineed,arabic,يَمِينٌ كَاذِبَة,,,,OK
+noun-rompslomp,rompslomp,arabic,تَعْقِيدَاتٌ إِدَارِيَّة,,,,OK
+noun-smeergeld,smeergeld,arabic,مَالُ الرِّشْوَة,,,,OK
+adj-aanhangig,aanhangig,arabic,مَنْظُورٌ أَمَامَ الْقَضَاء,,,,OK
+noun-gunning,gunning,arabic,تَرْسِيَةُ الْمُنَاقَصَة,,,,OK
+noun-aanmaning,aanmaning,arabic,إِنْذَارٌ بِالدَّفْع,,,,OK
+noun-loverboy,loverboy,arabic,مُسْتَدْرِجٌ لِلدَّعَارَة,,,,OK
+noun-beding,beding,arabic,شَرْط,شَرْطٌ تَعَاقُدِيّ,"Second editor only: over-broad, beding is a contract clause (tr sözleşme şartı). Checked: no voorwaarde row exists and no other row holds شَرْط (politie شُرْطَة is no twin under any key), so the clash claim does not hold. The blind Dutch writer wrote ours; pivot ""condition"" (match, en clause (condition)). Optional: شَرْطٌ تَعَاقُدِيّ (free; the writer's first draft). Not applied",style,WEAK
+noun-motie,motie,arabic,اِقْتِرَاحٌ بَرْلَمَانِيّ,,,,OK
+adj-prominent,prominent,arabic,بَارِز,,,,OK
+adj-autonoom,autonoom,arabic,ذَاتِيُّ الْحُكْم,,,,OK
+noun-ideologie,ideologie,arabic,أَيْدِيُولُوجِيَا,,,,OK
+noun-bewind,bewind,arabic,نِظَامُ الْحُكْم,,,,OK
+noun-stelsel,stelsel,arabic,مَنْظُومَة,,,,OK
+noun-formatie,formatie,arabic,تَشْكِيلُ الْحُكُومَة,,,,OK
+noun-resolutie,resolutie,arabic,قَرَار,قَرَارٌ أُمَمِيّ,"Second editor only: قَرَار is plain ""decision""; resolutie is a formal (assembly or UN) resolution (tr karar (BM)). Checked: no besluit row exists; قَرَار occurs only inside intrekken سَحَبَ الْقَرَار, so the clash claim does not hold. The blind Dutch writer wrote ours; pivot ""resolution"" (match). Optional from the editor only: قَرَارٌ أُمَمِيّ (free). Not applied",style,WEAK
+noun-mandaat,mandaat,arabic,تَفْوِيضٌ نِيَابِيّ,,,,OK
+noun-achterban,achterban,arabic,قَاعِدَةٌ شَعْبِيَّة,,,,OK
+noun-concessie,concessie,arabic,تَنَازُل,,,,OK
+noun-privilege,privilege,arabic,اِمْتِيَاز,,,,OK
+verb-aantreden,aantreden,arabic,تَوَلَّى الْمَنْصِب,,,,OK
+noun-doelwit,doelwit,arabic,هَدَفٌ لِلْهُجُوم,,,,OK
+verb-hervormen,hervormen,arabic,أَجْرَى إِصْلَاحَات,,,,OK
+noun-alliantie,alliantie,arabic,تَحَالُف,,,,OK
+noun-dictatuur,dictatuur,arabic,دِيكْتَاتُورِيَّة,,,,OK
+adj-vreedzaam,vreedzaam,arabic,سِلْمِيّ,,,,OK
+adj-mondiaal,mondiaal,arabic,عَالَمِيّ,,,,OK
+noun-petitie,petitie,arabic,عَرِيضَة,,,,OK
+noun-aanhang,aanhang,arabic,أَنْصَار,,,,OK
+noun-delegatie,delegatie,arabic,وَفْد,,,,OK
+noun-onvrede,onvrede,arabic,اِسْتِيَاء,,,,OK
+noun-draagvlak,draagvlak,arabic,تَأْيِيدٌ شَعْبِيّ,,,,OK
+noun-betoger,betoger,arabic,مُتَظَاهِر,,,,OK
+noun-waarnemer,waarnemer,arabic,مُرَاقِب,,,,OK
+adj-gematigd,gematigd,arabic,مُعْتَدِلُ الْآرَاء,,,,OK
+noun-consensus,consensus,arabic,إِجْمَاع,,,,OK
+noun-dodental,dodental,arabic,حَصِيلَةُ الْوَفَيَات,,,,OK
+noun-misstand,misstand,arabic,اِنْتِهَاك,,"Writer and second editor WEAK: اِنْتِهَاك leans to ""violation"". The editor (one of two options) and the blind Dutch writer both name تَجَاوُز, a vowel-only twin of verb-inhalen تَجَاوَزَ: rule 10 blocks it. The editor's other option مُمَارَسَةٌ سَيِّئَة (free) is one reader's. Pivot ""abuse (violation)"" (match). No change",style,WEAK
+noun-taboe,taboe,arabic,تَابُو,,,,OK
+noun-wanbeleid,wanbeleid,arabic,سُوءُ الْإِدَارَة,,,,OK
+noun-kiesrecht,kiesrecht,arabic,حَقُّ الِاقْتِرَاع,,,,OK
+noun-atheïst,atheïst,arabic,مُلْحِد,,,,OK
+adj-autoritair,autoritair,arabic,سُلْطَوِيّ,,,,OK
+noun-liberalisme,liberalisme,arabic,لِيبْرَالِيَّة,,,,OK
+adj-soeverein,soeverein,arabic,ذُو سِيَادَة,,,,OK
+noun-burgerschap,burgerschap,arabic,مُوَاطَنَة,,,,OK
+noun-emigrant,emigrant,arabic,مُهَاجِرٌ إِلَى الْخَارِج,,,,OK
+noun-cohesie,cohesie,arabic,تَمَاسُك,,,,OK
+adj-diplomatiek,diplomatiek,arabic,دِبْلُومَاسِيّ,,,,OK
+adj-populistisch,populistisch,arabic,شَعْبَوِيّ,,,,OK
+noun-diplomatie,diplomatie,arabic,دِبْلُومَاسِيَّة,,,,OK
+noun-extremisme,extremisme,arabic,تَطَرُّف,,,,OK
+noun-lobby,lobby,arabic,جَمَاعَةُ ضَغْط,,,,OK
+noun-feminist,feminist,arabic,نَسَوِيّ,,,,OK
+noun-inclusie,inclusie,arabic,إِدْمَاج,,,,OK
+noun-stemgedrag,stemgedrag,arabic,سُلُوكٌ اِنْتِخَابِيّ,,,,OK
+noun-voorvechter,voorvechter,arabic,مُنَاضِل,,"Second editor only: مُنَاضِل leans to ""fighter, militant activist"". The editor (نَصِيرٌ لِقَضِيَّة / مُدَافِعٌ عَنْ قَضِيَّة) and the blind Dutch writer (مُنَاصِر) share the root ن ص ر but not a text; all free. Pivot ""champion (advocate)"" (match). No change",style,WEAK
+noun-dissident,dissident,arabic,مُعَارِضٌ سِيَاسِيّ,,,,OK
+noun-feminisme,feminisme,arabic,نَسَوِيَّة,,,,OK
+noun-persvrijheid,persvrijheid,arabic,حُرِّيَّةُ الصَّحَافَة,,,,OK
+adj-parlementair,parlementair,arabic,بَرْلَمَانِيّ,,,,OK
+noun-utopie,utopie,arabic,يُوتُوبْيَا,,,,OK
+noun-legitimiteit,legitimiteit,arabic,شَرْعِيَّة,,,,OK
+noun-neutraliteit,neutraliteit,arabic,حِيَاد,,,,OK
+noun-segregatie,segregatie,arabic,فَصْلٌ اِجْتِمَاعِيّ,,,,OK
+noun-islamofobie,islamofobie,arabic,رُهَابُ الْإِسْلَام,,,,OK
+noun-tegengeluid,tegengeluid,arabic,صَوْتٌ مُعَارِض,,,,OK
+adj-electoraal,electoraal,arabic,اِنْتِخَابِيّ,,,,OK
+noun-weerbaarheid,weerbaarheid,arabic,صُمُود,,,,OK
+noun-lobbyist,lobbyist,arabic,مُمَثِّلُ جَمَاعَةِ ضَغْط,,,,OK
+noun-intolerantie,intolerantie,arabic,عَدَمُ التَّسَامُح,,,,OK
+noun-noodhulp,noodhulp,arabic,مُسَاعَدَةٌ طَارِئَة,,,,OK
+noun-oproer,oproer,arabic,تَمَرُّد,,,,OK
+noun-idealisme,idealisme,arabic,مِثَالِيَّة,,,,OK
+verb-scanderen,scanderen,arabic,رَدَّدَ الشِّعَارَات,,,,OK
+noun-immigrant,immigrant,arabic,مُهَاجِرٌ وَافِد,,,,OK
+verb-terugtreden,terugtreden,arabic,تَنَحَّى,,,,OK
+adj-militant,militant,arabic,كِفَاحِيّ,,,,OK
+noun-homohuwelijk,homohuwelijk,arabic,زَوَاجُ الْمِثْلِيِّين,,,,OK
+noun-onveiligheid,onveiligheid,arabic,اِنْعِدَامُ الْأَمْن,,,,OK
+noun-redevoering,redevoering,arabic,خُطْبَةٌ رَسْمِيَّة,,,,OK
+noun-informateur,informateur,arabic,وَسِيطُ الِائْتِلَاف,,,,OK
+noun-kiesdrempel,kiesdrempel,arabic,عَتَبَةٌ اِنْتِخَابِيَّة,,,,OK
+noun-waakzaamheid,waakzaamheid,arabic,يَقَظَة,,,,OK
+noun-kentering,kentering,arabic,نُقْطَةُ تَحَوُّل,,,,OK
+noun-patstelling,patstelling,arabic,طَرِيقٌ مَسْدُود,,,,OK
+noun-staatsbezoek,staatsbezoek,arabic,زِيَارَةُ دَوْلَة,زِيَارَةُ دَوْلَة,"Applied in this PR, was زِيَارَةٌ رَسْمِيَّة (""official visit"", over-broad: any official visit). The second editor (WEAK, زِيَارَةُ دَوْلَة) and the blind Dutch writer (زِيَارَة دَوْلَة) independently wrote the same text; = en state visit, tr devlet ziyareti; free under every key (bezoek holds bare زِيَارَة, دَوْلَة is free). The pivot read the old text",unsure,UNSURE
+noun-kieskring,kieskring,arabic,دَائِرَةٌ اِنْتِخَابِيَّة,,,,OK
+adj-elitair,elitair,arabic,نُخْبَوِيّ,,,,OK
+noun-bewindsvrouw,bewindsvrouw,arabic,وَزِيرَة,,,,OK
+adj-orthodox,orthodox,arabic,أُرْثُوذُكْسِيّ,,,,OK
+noun-terreurdaad,terreurdaad,arabic,عَمَلٌ إِرْهَابِيّ,,,,OK
+noun-wantoestand,wantoestand,arabic,وَضْعٌ مُزْرٍ,,,,OK
+adj-behoudend,behoudend,arabic,مُحَافِظ,,,,OK
+adj-kansarm,kansarm,arabic,مَحْرُوم,,,,OK
+adj-eensgezind,eensgezind,arabic,مُوَحَّدُ الصَّفّ,,,,OK
+noun-onderklasse,onderklasse,arabic,طَبَقَةٌ دُنْيَا,,,,OK
+noun-stigma,stigma,arabic,وَصْمَة,,,,OK
+adj-geweldloos,geweldloos,arabic,غَيْرُ عَنِيف,,,,OK
+noun-stereotype,stereotype,arabic,صُورَةٌ نَمَطِيَّة,,,,OK
+adj-rechtvaardig,rechtvaardig,arabic,عَادِل,,,,OK
+noun-kanshebber,kanshebber,arabic,مُرَشَّحٌ قَوِيّ,,,,OK
+noun-kinderarbeid,kinderarbeid,arabic,عِمَالَةُ الْأَطْفَال,,,,OK
+noun-medeburger,medeburger,arabic,مُوَاطِن,,,,OK
+noun-nepotisme,nepotisme,arabic,مَحْسُوبِيَّة,,,,OK
+verb-migreren,migreren,arabic,هَاجَرَ,,,,OK
+noun-homofobie,homofobie,arabic,رُهَابُ الْمِثْلِيَّة,,,,OK
+noun-leegloop,leegloop,arabic,تَنَاقُصُ السُّكَّان,,,,OK
+noun-brandbrief,brandbrief,arabic,نِدَاءٌ عَاجِل,رِسَالَةُ تَحْذِيرٍ عَاجِلَة,"Writer and second editor WEAK: نِدَاءٌ عَاجِل (""urgent appeal"") loses the letter. The editor (رِسَالَةُ اسْتِغَاثَة / رِسَالَةُ تَحْذِيرٍ عَاجِلَة) and the blind Dutch writer (رِسَالَة عَاجِلَة) name three different texts; no common one. Optional from the editor only: رِسَالَةُ تَحْذِيرٍ عَاجِلَة (free, = tr acil uyarı mektubu). Not applied",style,WEAK
+noun-inburgering,inburgering,arabic,اِنْدِمَاجُ الْمُهَاجِرِين,,,,OK
+verb-polderen,polderen,arabic,سَعَى إِلَى التَّوَافُق,,,,OK
+noun-geopolitiek,geopolitiek,arabic,جُغْرَافِيَا سِيَاسِيَّة,,,,OK
+verb-toespreken,toespreken,arabic,خَاطَبَ الْجُمْهُور,,,,OK
+noun-seksisme,seksisme,arabic,تَمْيِيزٌ جِنْسِيّ,,,,OK
+noun-vragenuur,vragenuur,arabic,جَلْسَةُ الْأَسْئِلَة,,,,OK
+noun-vredesmacht,vredesmacht,arabic,قُوَّةُ حِفْظِ السَّلَام,,,,OK
+adj-vrijzinnig,vrijzinnig,arabic,حُرُّ الْفِكْر,,,,OK
+verb-bijeenroepen,bijeenroepen,arabic,دَعَا إِلَى اِجْتِمَاع,,,,OK
+noun-burgerzin,burgerzin,arabic,حِسٌّ مَدَنِيّ,,,,OK
+noun-kiesstelsel,kiesstelsel,arabic,نِظَامٌ اِنْتِخَابِيّ,,,,OK
+noun-zakkenvuller,zakkenvuller,arabic,مُسْتَغِلّ,,"Writer and second editor WEAK: مُسْتَغِلّ is ""exploiter"". Ours = en profiteer, tr vurguncu (pivot ""profiteer"", match). The editor (نَاهِبٌ لِلْمَالِ الْعَامّ / مُنْتَفِعٌ جَشِع) and the blind Dutch writer (مُسْتَغِلّ لِلْمَنْصِب) name different texts. No change",style,WEAK
+noun-asielbeleid,asielbeleid,arabic,سِيَاسَةُ اللُّجُوء,,,,OK
+noun-embargo,embargo,arabic,حَظْر,حَظْرٌ تِجَارِيّ,"Writer and second editor WEAK: bare حَظْر reads ""ban"". Checked: no verbod row exists and no other row holds bare حَظْر (rookverbod, rijverbod, inreisverbod use it only as the head of a phrase), so the editor's clash claim does not hold. Pivot ""embargo"" (match); the blind Dutch writer wrote ours. Optional from the editor only: حَظْرٌ تِجَارِيّ (free). Not applied",style,WEAK
+noun-wereldmacht,wereldmacht,arabic,قُوَّةٌ عَالَمِيَّة,,,,OK
+noun-xenofobie,xenofobie,arabic,رُهَابُ الْأَجَانِب,,,,OK
+adj-humanitair,humanitair,arabic,إِنْسَانِيّ,,,,OK
+adj-ontheemd,ontheemd,arabic,نَازِح,,,,OK
+adj-maakbaar,maakbaar,arabic,قَابِلٌ لِلتَّشْكِيل,,,,OK
+noun-straling,straling,arabic,إِشْعَاع,,,,OK
+verb-toedienen,toedienen,arabic,أَعْطَى الدَّوَاء,,,,OK
