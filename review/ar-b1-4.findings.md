@@ -96,3 +96,102 @@ No import, no `reviewed` or `review_source` change, no earlier `ar` row changed;
 
 ## Agent instructions used and validation of the three outputs (PM)
 Same wording and layout as batch 2 (recorded under "Agent instructions used" in `review/ar-b1-2.findings.md`); scratch folders `/tmp/ar-b1-4/{fit,blind-pivot,blind-nl}/` outside the repository, one input sheet each. `validate-blind-pass`: blind pivot valid (169 rows); blind Dutch valid (169 rows; the blind writer put "-" in `article_guess` for verbs and adjectives); fit check valid (169 rows) on a copy with the `note` column emptied (`--answers fit`). Fit check: 156 FIT, 13 WEAK (laden [sense for the category], streek, neerslag, opwarming, inzamelen, instappen, aanmaken, bevriezen, afkoelen, truck, voetganger, activeren, brommer), 0 WRONG; only the 13 WEAK rows have a note. Outputs copied unchanged into `review/` before any comparison.
+
+# Compare step (batch 4, 2026-12-19)
+
+**Inputs** (committed in 85da76f before any comparison; validated by the PM step, see above): `review/ar-b1-4-blind-pivot-out.csv`
+(sonnet), `review/ar-b1-4-blind-nl-out.csv` (sonnet, with `article_guess`; `-` for verbs and adjectives, written blank in the result
+sheet as in batch 3), `review/ar-b1-4-fit-out.csv` (second editor, strongest model, writer marks blanked: 156 FIT, 13 WEAK, 0 WRONG),
+writer marks `review/ar-b1-4-writer-fit.csv` (152 FIT, 17 WEAK). Compare editor: a new agent that wrote neither the batch nor the fit
+check.
+**Outputs:** result sheet `review/ar-b1-4-result.csv`, `review/ar-b1-4.findings.csv` (one row per word, `verdict` OK / WEAK /
+WRONG / UNSURE; `severity` `unsure` for UNSURE, `style` for WEAK, blank for OK), owner sheet `review/ar-b1-4-owner.csv`, spot check
+`review/ar-b1-4-spot-check.csv`.
+**DeepL: not run** (`DEEPL_API_KEY` not set); `deepl` / `deepl_same` are blank, so every finding row goes to the owner.
+
+## Counts
+- **Pivot pass** (our Arabic back to English, against en and tr): 160 match, 9 close, 0 mismatch. Close: 4 rows where a settled
+  rule's qualifier or complement narrows en (truck "heavy freight truck", instappen "to get into the car", afdrukken "to print on
+  paper", beeldscherm "computer screen"), and 5 sense rows (neerslag "rainfall", old text; inzamelen "to collect (waste)";
+  accommodatie "temporary accommodation"; laden "to load (goods)"; beveiliging "protection"). A sense that follows tr counts as
+  match (warmte "heat" = tr ısı, opwarming "global warming" = tr ısınma (küresel), zadel "bicycle saddle" = tr sele: settled rule 18).
+- **Blind Dutch pass** (the blind writer's Arabic against ours): 114 match, 55 close, 0 mismatch. Match includes case endings,
+  hamzat al-wasl marks, ال, number (uitstoot انْبِعاث, voetganger مُشاة, drinkwater مِياه) and tanwin or initial-sukun variants
+  (weiland, scooter). Close: 22 rows where ours carries a qualifier, object or complement and the blind writer wrote the bare word,
+  33 synonyms or near phrases (opwarming احْتِباس حَرارِيّ, geit ماعِز, remmen فَرْمَلَ, router مُوَجِّه, liken أَعْجَبَ "to please", ...).
+  18 blind texts are taken by other rows and could not be used: exact text of tabel (beek), vriezen (bevriezen), verzamelen
+  (inzamelen), bui (regenbui), kruispunt (kruising), vrachtwagen (truck), uitgang (afrit), kaart (plattegrond), riem (gordel),
+  batterij (accu), printen (afdrukken), scherm (beeldscherm); vowel-only twins of verwachten (voorspelling تَوَقُّع), kou (afkoelen),
+  monteren (instappen), uitstappen (downloaden), dragen (laden), doen (activeren).
+- **Article check** (122 nouns): 1 disagreement, stikstof: stored `de` (owner-reviewed), guess `het`. nl.wiktionary gives
+  "de stikstof v / m"; the het form is spoken usage. No data change; owner row (ADR-012 rule 5), recommended keep `de`.
+- **Close/close rows** (8): accommodatie, afdrukken, beeldscherm set `OK` (both readers read the meaning; the qualifier follows rule
+  15, or the blind text is the head of ours); inzamelen, truck, instappen kept as WEAK (below); neerslag (fixed) and laden go to the
+  owner.
+- **Verdicts (findings sheet):** 155 OK, 10 WEAK (streek, opwarming, inzamelen, afkoelen, bevriezen, truck, voetganger, brommer,
+  instappen, activeren), 0 WRONG, 4 UNSURE (neerslag, aanmaken: applied fixes; laden: category; stikstof: article). Result sheet:
+  165 `OK`, 4 `owner`.
+- **Three readers (ADR-019):** `npm run three-readers -- --lang ar --result review/ar-b1-4-result.csv --findings
+  review/ar-b1-4.findings.csv --deepl <header-only file id,lang,dutch,mt> --dry-run`: 0 with a reading, 0 eligible, **0 released**,
+  4 held (class: neerslag, aanmaken; not-text: stikstof, laden). Released ids: none.
+
+## Fixes applied to `data/translations/ar.json` (2 rows, `reviewed` left `false`)
+| id | was | now | the two readers |
+|---|---|---|---|
+| noun-neerslag | هُطُولُ الْأَمْطَار | هُطُول | second editor (WEAK: over-narrow, neerslag also covers snow and hail; suggests هُطُول) and the blind Dutch writer (wrote هُطُول); tr yağış is precipitation; the pivot read the old text "rainfall" (close) |
+| verb-aanmaken | أَنْشَأَ حِسَاب | أَنْشَأَ | second editor (WEAK: over-narrow, aanmaken also covers a file or profile; suggests أَنْشَأَ) and the blind Dutch writer (wrote أَنْشَأَ); the editor's accusative remark is not taken (rule 5) |
+
+Both texts: no other ar row or title shares their letters (exact or vowel-only), NFC, fully vowelled, part of speech and category
+unchanged; `npm run validate` after the change: same 5 vowel-only warnings. Both stay owner rows ("accept the fix"): the pivot read
+the old text, as hygiëne in batch 2.
+
+Considered and **not applied** although two readers agree:
+- bevriezen تَجَمَّدَ (second editor, blind Dutch): exact text of vriezen (A2), rules 10 and 15.
+- afkoelen بَرَدَ (second editor, blind Dutch; writer WEAK too): vowel-only twin of kou بَرْد, rules 10 and 14; بَرُدَ too.
+- truck شَاحِنَة (second editor, blind Dutch; writer WEAK too): exact text of vrachtwagen (A2), rule 15.
+- instappen رَكِبَ (second editor, blind Dutch; writer WEAK too): vowel-only twin of monteren رَكَّبَ, rule 14.
+- activeren فَعَّلَ (second editor, blind Dutch; writer WEAK too): vowel-only twin of doen فَعَلَ, rule 10.
+- voetganger مُشَاة (blind Dutch wrote it; writer and second editor name it the usual term): a plural for a singular count noun
+  breaks rule 3 (the plural rows uitstoot, apparatuur, onrust are mass nouns); the editor's singular مُتَرَجِّل has one reader.
+- inzamelen (writer and second editor agree on the defect, waste only): no common text; plain جَمَعَ is verzamelen; the category
+  (environment) picks waste.
+- laden (writer and second editor agree on the defect, cargo sense in technology-internet): category question, not a silent text
+  change; plain حَمَّلَ is a vowel-only twin of dragen and also reads "to download" in Arabic. Owner row.
+
+## How the readers were weighed
+- Writer vs second editor: both FIT 146, both WEAK 7, writer only 10, second editor only 6.
+- Both editors WEAK (7): laden to the owner; inzamelen, afkoelen, truck, voetganger, instappen, activeren kept as WEAK (a settled rule
+  blocks the readers' text, or no common text).
+- Second editor only (6): neerslag and aanmaken fixed (the blind Dutch writer wrote the same text); streek, opwarming, bevriezen,
+  brommer kept as WEAK (the other readers read them as meant; opwarming follows settled rule 18; brommer is one adjective from
+  motorfiets, optional دَرَّاجَةٌ بُخَارِيَّة from the blind writer).
+- Writer only (10): all OK (beek, warmte, regenbui, rijstrook, scooter, accommodatie, beveiliging, afdrukken, cookie, router); the
+  second editor and the pivot read them as meant; beveiliging حِمَايَة was also the blind writer's own text.
+
+## Owner rows (`review/ar-b1-4-owner.csv`, 4 lines; tier in the question)
+- **Tier 1, must read (1):** laden (recommended: change to حَمَّلَ الصَّفْحَة "to load (a page)", or keep and treat the category
+  as a word-list question).
+- **Tier 2, accept unless he objects (3):** neerslag and aanmaken (accept the applied fixes), stikstof (keep `de`).
+- **Tier 3, skip:** not listed: the 10 WEAK rows (optional suggestions in the findings sheet) and the rule rows listed under "Rows on
+  rules 13 to 18 and rule 10"; settled rules answer them.
+- No priority guide here: it is written once per owner-sheet group (G2 = batches 3 to 5) by the business analyst.
+
+## Spot check (ADR-019) and native read
+- **Draw:** `npm run spot-check -- draw --lang ar --seed 20261219 --result review/ar-b1-4-result.csv`: pool 165 (`OK` rows),
+  0 released, the tally does not force 50.
+- **Sheet** `review/ar-b1-4-spot-check.csv`: 20 initial and 30 extension rows with en, our Arabic, the pivot reading and the blind
+  Dutch Arabic; DeepL not read. Initial 20: tijger, verspillen, volger, boekhouding, waterval, chip, botsen, tankstation, warmte,
+  woestijn, wiel, helikopter, teek, wesp, vulkaan, vorst, oever, accu, brommer, voorrang.
+- **Rule:** 0 errors pass; 1 error adds the 30; 2 or more in the 20 fail. The read needs someone who reads Arabic; none is named.
+
+## Notes for later batches
+- Free now: هُطُولُ الْأَمْطَار (a later "rainfall" word), أَنْشَأَ is taken (a later creëren or oprichten needs another text,
+  e.g. خَلَقَ, أَسَّسَ); a later laden-like computer verb (B2) waits for the owner's laden answer.
+
+## Not done here
+No import (`import-roundtrip` / `import-review`), no `reviewed` or `review_source` change; `ar.json` changed in 2 rows only;
+`manifest.json`, `release/**`, `scripts/**` and the other translation files untouched; `ar` stays excluded.
+
+## How long the owner needs
+4 lines (1 to read, 3 to accept): about 3 minutes. The 20-word native read: about 20 minutes, 30 more only after one error; it
+needs someone who reads Arabic.
