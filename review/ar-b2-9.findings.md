@@ -363,7 +363,7 @@ falsely attribute to", rechtzetten, doorsnee "ordinary", oriënteren (tr): all r
 - Writer only (27: haalbaarheid, onomkeerbaar, vuistregel, cynisme, oriënteren, plausibel, realist, paradoxaal, tunnelvisie, tekenend,
   volmondig, mijmeren, wensdenken, ongefundeerd, romantiseren, wildgroei, breekpunt, poneren, zingeving, afwijkend, doorsnee,
   onherkenbaar, stijlvol, eigenaardig, hinderlijk, extravagant, stroef): all OK. The second editor marked them FIT and the pivot read
-  each as en or tr; where the blind writer wrote another text it is held by another row (12 of them) or no second reader names the defect.
+  each as en or tr; where the blind writer wrote another text it is held by another row or a twin of one (10 of them) or no second reader names the defect.
 - Confusables (check 5): as listed in the writer step; none is a twin under any key.
 - Sensitive words (check 6): as the writer step; the blind writer's `شَاذّ` for afwijkend is the slur-adjacent word the writer avoided
   (ours, `خَارِجٌ عَنِ الْمَأْلُوف`, read "unusual"). Nothing new.
