@@ -17,7 +17,9 @@ Native spot-check reads (ADR-019) are still to come before any `ar` A2, B1 or B2
 Vocabulary follows the G1 sheets (`ar-b1-1-owner.csv`, `ar-b1-2-owner.csv`): `yes: ...` for Tier 1, `accept: ...` for Tier 2 and 3,
 then `change to <text>`, `fix stays (<text>)`, `keep <text>`, `keep article de|het, text stays (<text>)`, or the swap.
 
-**Open: afvallen (A2 row 2.4) was not answered.** Its text `خَسِرَ وَزْنًا` and its empty `decision` cell are untouched. The page asks
+**Answered 2026-12-21: afvallen (A2 row 2.4) keeps tanwin.** Owner, directly in the PM session: "tamam onerılen tenvınlı bıcım ıle devam". The text is
+unchanged, only the `decision` cell is filled; so all 81 A2 rows are now decided. It is an exception to global rule b for this row only.
+State on 2026-12-20, kept for the record: afvallen was not answered. Its text `خَسِرَ وَزْنًا` and its empty `decision` cell are untouched. The page asks
 the owner to name one form: keep tanwin `خَسِرَ وَزْنًا`, or pause form `خَسِرَ وَزْن` (global rule b).
 
 ## Texts changed in `data/translations/ar.json` (23 entries)
