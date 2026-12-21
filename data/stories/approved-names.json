@@ -1,0 +1,24 @@
+{
+  "note": "T-542 pilot. Names move from proposed to approved only by the owner's sheet (review/stories-a2-owner.md). At most 20.",
+  "proposed": [
+    { "name": "Sara", "type": "first name", "stories": ["a2-01"] },
+    { "name": "Ahmed", "type": "first name", "stories": ["a2-01"] },
+    { "name": "Fatima", "type": "first name", "stories": ["a2-02"] },
+    { "name": "Mehmet", "type": "first name", "stories": ["a2-03"] },
+    { "name": "Ingrid", "type": "first name", "stories": ["a2-03"] },
+    { "name": "Olena", "type": "first name", "stories": ["a2-04"] },
+    { "name": "Tom", "type": "first name", "stories": ["a2-05"] },
+    { "name": "Anna", "type": "first name", "stories": ["a2-06"] },
+    { "name": "Daan", "type": "first name", "stories": ["a2-07"] },
+    { "name": "Lisa", "type": "first name", "stories": ["a2-08"] },
+    { "name": "Pieter", "type": "first name", "stories": ["a2-08"] },
+    { "name": "Yusuf", "type": "first name", "stories": ["a2-09"] },
+    { "name": "Emma", "type": "first name", "stories": ["a2-10"] },
+    { "name": "Noor", "type": "first name", "stories": ["a2-10"] },
+    { "name": "Nederland", "type": "place", "stories": ["a2-04"] },
+    { "name": "Utrecht", "type": "place", "stories": ["a2-01", "a2-05"] },
+    { "name": "Amsterdam", "type": "place", "stories": ["a2-05"] },
+    { "name": "Rotterdam", "type": "place", "stories": ["a2-03"] }
+  ],
+  "approved": []
+}
