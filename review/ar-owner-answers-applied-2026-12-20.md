@@ -12,7 +12,7 @@ Native spot-check reads (ADR-019) are still to come before any `ar` A2, B1 or B2
 | sheets | rows | filled | left empty |
 |---|---|---|---|
 | `ar-b1-3-owner.csv` to `ar-b1-7-owner.csv`, `ar-b2-1-owner.csv` to `ar-b2-8-owner.csv` (b2-9, b2-10 header only) | 38 | 38 | 0 |
-| `ar-a2-1-owner.csv` to `ar-a2-6-owner.csv` | 81 | 80 | 1: `verb-afvallen` (row 2.4) |
+| `ar-a2-1-owner.csv` to `ar-a2-6-owner.csv` | 81 | 81 (80 on 2026-12-20, `verb-afvallen` on 2026-12-21) | 0 |
 
 Vocabulary follows the G1 sheets (`ar-b1-1-owner.csv`, `ar-b1-2-owner.csv`): `yes: ...` for Tier 1, `accept: ...` for Tier 2 and 3,
 then `change to <text>`, `fix stays (<text>)`, `keep <text>`, `keep article de|het, text stays (<text>)`, or the swap.
@@ -52,7 +52,7 @@ Actual: 5 + 18 = 23.
 | 22 | A2 3.4 | noun-hemd | فَانِلَّة | قَمِيصٌ دَاخِلِيّ | undershirt |
 | 23 | A2 3.8 | noun-partner | شَرِيك | شَرِيكُ الْحَيَاة | life partner |
 
-Kept as they are (yes = keep or fix stays): B1/B2 nuchter, uitvallen, huisman and all 30 Tier 2 rows; A2 the other 63 answered rows (80 answered minus 16 changes and the praktisch swap).
+Kept as they are (yes = keep or fix stays): B1/B2 nuchter, uitvallen, huisman and all 30 Tier 2 rows; A2 the other 64 answered rows (81 answered minus 16 changes and the praktisch swap).
 No text was restored (no "no" answers). No article, category or non-`ar` file changed. Each new text was checked against every other
 `ar` text for an exact or vowel-only clash before the change (none); `npm run validate` shows the same 5 `ar` vowel-only warnings as before.
 
