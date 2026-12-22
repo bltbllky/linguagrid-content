@@ -37,48 +37,95 @@ const HEADER_FIELD: Record<string, keyof OwnerRow> = {
   besluit: 'decision',
 };
 
+export type Kind = 'A' | 'B' | 'C' | 'D' | 'E';
+export type KindRow = Record<string, string>;
+
+/** Per extra table kind: the header words that must all be present, the csv columns, and which sheet header fills which column. */
+export const KIND_SPEC: Record<Exclude<Kind, 'A'>, { need: string[]; columns: string[]; field: Record<string, string> }> = {
+  B: {
+    need: ['#', 'word', 'hint now', 'your answer'],
+    columns: ['no', 'word', 'rows', 'hint_now', 'finding', 'recommended', 'answer'],
+    field: { word: 'word', rows: 'rows', 'hint now': 'hint_now', finding: 'finding', why: 'finding', recommended: 'recommended', 'your answer': 'answer' },
+  },
+  C: { need: ['id', 'lang', 'current', 'proposal'], columns: ['no', 'id', 'lang', 'current', 'proposal', 'answer'], field: { id: 'id', lang: 'lang', current: 'current', proposal: 'proposal' } },
+  D: {
+    need: ['word', 'class', 'your answer'],
+    columns: ['no', 'word', 'class', 'note', 'answer'],
+    field: { word: 'word', class: 'class', 'used instead': 'note', 'your answer': 'answer' },
+  },
+  E: { need: ['row', 'id', 'dutch now', 'if x'], columns: ['no', 'row', 'id', 'dutch_now', 'if_x', 'answer'], field: { row: 'row', id: 'id', 'dutch now': 'dutch_now', 'if x': 'if_x' } },
+};
+const KINDS = ['A', 'B', 'C', 'D', 'E'] as const;
+
+/** Lower case, spaces collapsed, a trailing `(...)` dropped: `Your answer (add / skip)` is `your answer`. */
+const norm = (c: string): string => c.toLowerCase().replace(/\s+/g, ' ').replace(/\s*\(.*\)$/, '').trim();
+
+/** The table kind from its header cells (the heading letter does not decide), or undefined. */
+export function kindOf(header: string[]): Kind | undefined {
+  const names = header.map((c) => HEADER_FIELD[c.toLowerCase()]);
+  if (names.includes('id') && names.includes('decision')) return 'A';
+  const n = header.map(norm);
+  return (['B', 'C', 'D', 'E'] as const).find((k) => KIND_SPEC[k].need.every((w) => n.includes(w)));
+}
+
 export interface OwnerParse {
   rows: OwnerRow[];
-  /** Header text of every table in section A or B that was skipped (no `id` and `decision` column). */
-  skipped: string[];
-  /** Rows per section letter, for every `## A.` / `## B.` heading seen. */
+  /** Rows per table kind (A is `rows`). */
+  tables: Record<Exclude<Kind, 'A'>, KindRow[]> & { A: OwnerRow[] };
+  /** Header text of every table whose header matches no kind. */
+  unknown: string[];
+  /** Rows per section letter, for every `## A.` / `## B.` heading seen (any recognised table counts). */
   sections: Record<string, number>;
 }
 
-/** Reads the tables under `## A.` and `## B.` only (`###` sub-headings stay inside their section); reports what it skipped. */
+/** Reads every table by its header (any section; `###` sub-headings stay inside their section); reports what it could not place. */
 export function parseOwnerMarkdownReport(text: string): OwnerParse {
-  const rows: OwnerRow[] = [];
-  const skipped: string[] = [];
+  const tables: OwnerParse['tables'] = { A: [], B: [], C: [], D: [], E: [] };
+  const unknown: string[] = [];
   const sections: Record<string, number> = {};
+  const aCount: Record<string, number> = {};
   let section = '';
-  let cols: (keyof OwnerRow | undefined)[] | undefined;
+  let table: { kind: Kind; names: (string | undefined)[] } | 'unknown' | undefined;
   for (const line of text.split(/\r?\n/)) {
     const heading = /^#{1,2}\s+(?:([A-Z])\.)?/.exec(line);
     if (heading) {
       section = heading[1] && ['A', 'B'].includes(heading[1]) ? heading[1] : '';
       if (section) sections[section] ??= 0;
-      cols = undefined;
+      table = undefined;
       continue;
     }
     if (!/^\s*\|/.test(line)) {
-      cols = undefined; // a blank or text line ends the table
+      table = undefined; // a blank or text line ends the table
       continue;
     }
-    if (!section) continue;
-    if (!cols) {
-      const names = cells(line).map((c) => HEADER_FIELD[c.toLowerCase()]);
-      cols = names.includes('id') && names.includes('decision') ? names : [];
-      if (!cols.length) skipped.push(cells(line).join(' | '));
+    if (!table) {
+      const head = cells(line);
+      const kind = kindOf(head);
+      if (!kind || (kind === 'A' && !section)) {  // an A-shaped table is read under `## A.` / `## B.` only, as before (T-747a)
+        table = 'unknown';
+        unknown.push(head.join(' | '));
+      } else table = { kind, names: kind === 'A' ? head.map((c) => HEADER_FIELD[c.toLowerCase()]) : head.map((c) => KIND_SPEC[kind].field[norm(c)]) };
       continue;
     }
-    if (!cols.length || /^[\s|:-]+$/.test(line)) continue;
-    const row = emptyRow();
-    cells(line).forEach((value, i) => cols![i] && (row[cols![i]!] = value));
-    row.no = `${section}${++sections[section]!}`;
-    row.field = 'text';
-    rows.push(row);
+    if (table === 'unknown' || /^[\s|:-]+$/.test(line)) continue;
+    const { kind, names } = table;
+    if (section) sections[section]!++;
+    const no = (letter: string) => `${letter}${tables[kind].length + 1}`;
+    if (kind === 'A') {
+      const row = emptyRow();
+      cells(line).forEach((value, i) => names[i] && (row[names[i] as keyof OwnerRow] = value));
+      const letter = section || 'A';
+      row.no = `${letter}${(aCount[letter] = (aCount[letter] ?? 0) + 1)}`;
+      row.field = 'text';
+      tables.A.push(row);
+    } else {
+      const row: KindRow = Object.fromEntries(KIND_SPEC[kind].columns.map((c) => [c, '']));
+      cells(line).forEach((value, i) => names[i] && (row[names[i]!] = value));
+      row.no = no(kind);
+      tables[kind].push(row);
+    }
   }
-  return { rows, skipped, sections };
+  return { rows: tables.A, tables, unknown, sections };
 }
 
 export const parseOwnerMarkdown = (text: string): OwnerRow[] => parseOwnerMarkdownReport(text).rows;
@@ -95,6 +142,12 @@ const quote = (f: string) => (/[",\r\n]/.test(f) ? `"${f.replace(/"/g, '""')}"` 
 /** The b4 header, LF line endings, RFC 4180 quoting. */
 export const toOwnerCsv = (rows: OwnerRow[]): string =>
   [OWNER_HEADER.join(','), ...rows.map((r) => OWNER_HEADER.map((h) => quote(r[h])).join(','))].join('\n') + '\n';
+
+/** One csv per extra kind: its fixed header, LF line endings, RFC 4180 quoting. */
+export const toKindCsv = (kind: Exclude<Kind, 'A'>, rows: KindRow[]): string => {
+  const cols = KIND_SPEC[kind].columns;
+  return [cols.join(','), ...rows.map((r) => cols.map((c) => quote(r[c] ?? '')).join(','))].join('\n') + '\n';
+};
 
 /** `FLAG` (batch 1) and `owner` (batches 2 to 4) are the same class: needs the owner. */
 export function classifyResultVerdict(verdict: string): 'ok' | 'owner' | 'unknown' {
@@ -121,7 +174,7 @@ const USAGE =
   '       npm run story-sheet -- <result.csv> --check-results\n' +
   'Reads only; --out writes one new csv (never the input, never under data/).';
 
-/** The CLI body: returns what to print and the exit code (0 ok, 1 unknown verdict, 2 usage or refused path, 3 a section A or B gave 0 rows). */
+/** The CLI body: returns what to print and the exit code (0 ok, 1 unknown verdict, 2 usage or refused path, 3 a section A or B gave 0 rows, or a table has an unknown header). */
 export function runStorySheet(argv: string[], root: string): { code: number; lines: string[] } {
   const args = [...argv];
   const checkAt = args.indexOf('--check-results');
@@ -142,11 +195,16 @@ export function runStorySheet(argv: string[], root: string): { code: number; lin
   }
   const target = resolve(out!);
   const real = (p: string): string => (existsSync(p) ? realpathSync(p) : join(real(dirname(p)), basename(p)));
-  if (!relative(real(resolve(root, 'data')), real(target)).startsWith('..')) return { code: 2, lines: [`refused: --out must not be inside data/ (${out})`] };
-  if (existsSync(target) && realpathSync(target) === realpathSync(file)) return { code: 2, lines: ['refused: --out is the input file'] };
+  const kindPath = (k: string) => target.replace(/\.csv$/, '') + `.${k.toLowerCase()}.csv`;
+  // every path we may write (the A csv and the four derived ones) passes the same guard before anything is written
+  for (const t of [target, ...KINDS.slice(1).map(kindPath)]) {
+    if (!relative(real(resolve(root, 'data')), real(t)).startsWith('..')) return { code: 2, lines: [`refused: --out must not be inside data/ (${t})`] };
+    if (existsSync(t) && realpathSync(t) === realpathSync(file)) return { code: 2, lines: ['refused: --out is the input file'] };
+  }
   let rows: OwnerRow[];
   let note: string[] = [];
   let summary = '';
+  let extra_: [Exclude<Kind, 'A'>, KindRow[]][] = [];
   if (file.endsWith('.csv')) {
     try {
       rows = parseOwnerCsv(text);
@@ -156,12 +214,15 @@ export function runStorySheet(argv: string[], root: string): { code: number; lin
   } else {
     const parsed = parseOwnerMarkdownReport(text);
     rows = parsed.rows;
-    note = parsed.skipped.map((h) => `skipped table (no id/decision): ${h}`);
+    extra_ = (['B', 'C', 'D', 'E'] as const).filter((k) => parsed.tables[k].length).map((k) => [k, parsed.tables[k]]);
+    const allowed = allowAt >= 0;
+    note = parsed.unknown.map((h) => `${allowed ? 'warning: ' : ''}skipped table (unknown header): ${h}`);
     const empty = Object.keys(parsed.sections).filter((k) => !parsed.sections[k]);
-    summary = ` (${Object.entries(parsed.sections).map(([k, n]) => `${k} ${n}`).join(', ')}); not converted: 'Your answer' free text, tables without id/decision columns`;
-    if (empty.length && allowAt >= 0) note.push(...empty.map((k) => `warning: section ${k}: 0 rows (allowed)`));
-    else if (empty.length) return { code: 3, lines: [...note, ...empty.map((k) => `section ${k}: 0 rows`), 'nothing written: a section without rows means a table was not recognised (--allow-empty to accept)'] };
+    summary = ` (${KINDS.map((k) => `${k} ${parsed.tables[k].length}`).join(', ')})`;
+    if (allowed) note.push(...empty.map((k) => `warning: section ${k}: 0 rows (allowed)`));
+    else if (empty.length || parsed.unknown.length) return { code: 3, lines: [...note, ...empty.map((k) => `section ${k}: 0 rows`), 'nothing written: a section without rows or a table with an unknown header means a table was not recognised (--allow-empty to accept)'] };
   }
   writeFileSync(target, toOwnerCsv(rows));
-  return { code: 0, lines: [...note, `${rows.length} rows written to ${out}${summary}`] };
+  for (const [k, r] of extra_) writeFileSync(kindPath(k), toKindCsv(k, r));
+  return { code: 0, lines: [...note, `${rows.length} rows written to ${out}${summary}`, ...extra_.map(([k, r]) => `${r.length} ${k} rows written to ${kindPath(k)}`)] };
 }

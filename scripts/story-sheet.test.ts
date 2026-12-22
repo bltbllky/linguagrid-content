@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, symlinkSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, it } from 'node:test';
 
 import { parseCsv } from './import-review.ts';
-import { checkResults, classifyResultVerdict, OWNER_HEADER, parseOwnerMarkdown, parseOwnerMarkdownReport, runStorySheet, toOwnerCsv } from './story-sheet.ts';
+import { checkResults, classifyResultVerdict, kindOf, OWNER_HEADER, parseOwnerMarkdown, parseOwnerMarkdownReport, runStorySheet, toKindCsv, toOwnerCsv } from './story-sheet.ts';
 
 const fx = (name: string) => readFileSync(new URL(`./fixtures/story-sheet/${name}`, import.meta.url), 'utf8');
 
@@ -129,9 +130,9 @@ describe('silent drops are loud (review fixes)', () => {
   ].join('\n');
 
   it('keeps section A after a ### heading and accepts header aliases', () => {
-    const { rows, skipped, sections } = parseOwnerMarkdownReport(tricky);
+    const { rows, unknown, sections } = parseOwnerMarkdownReport(tricky);
     assert.deepEqual(rows.map((r) => [r.no, r.dutch, r.decision]), [['A1', 'Een.', 'Onay'], ['A2', 'Twee.', '']]);
-    assert.deepEqual(skipped, ['Word | Your answer']);
+    assert.deepEqual(unknown, ['Word | Your answer']);
     assert.deepEqual(sections, { A: 2, B: 0 });
   });
 
@@ -148,7 +149,7 @@ describe('silent drops are loud (review fixes)', () => {
     const out = join(root, 'o.csv');
     const r = runStorySheet([input, '--out', out], root);
     assert.equal(r.code, 3);
-    assert.ok(r.lines.some((l) => l.startsWith('skipped table (no id/decision): Word | Answer')));
+    assert.ok(r.lines.some((l) => l.startsWith('skipped table (unknown header): Word | Answer')));
     assert.ok(r.lines.some((l) => l.includes('section A: 0 rows')));
     assert.ok(!existsSync(out));
   });
@@ -157,8 +158,8 @@ describe('silent drops are loud (review fixes)', () => {
     const { root, input } = setup(tricky);
     const r = runStorySheet([input, '--out', join(root, 'o.csv'), '--allow-empty'], root);
     assert.equal(r.code, 0);
-    assert.ok(r.lines.some((l) => l.includes('A 2') && l.includes('B 0') && l.includes('not converted')));
-    assert.ok(r.lines.some((l) => l.startsWith('skipped table (no id/decision): Word | Your answer')));
+    assert.ok(r.lines.some((l) => l.includes('A 2, B 0, C 0, D 0, E 0') && !l.includes('not converted')));
+    assert.ok(r.lines.some((l) => l.includes('skipped table (unknown header): Word | Your answer')));
   });
 
   it('exits 2 with a message for a csv with another header', () => {
@@ -175,5 +176,117 @@ describe('silent drops are loud (review fixes)', () => {
     symlinkSync(join(root, 'data'), join(root, 'link'));
     assert.equal(runStorySheet([input, '--out', join(root, 'link', 'x.csv')], root).code, 2);
     assert.ok(!existsSync(join(root, 'data', 'x.csv')));
+  });
+});
+
+describe('tables B, C, D, E (T-747d)', () => {
+  const md = fx('tables-bcde.md');
+  const setup = (text = md) => {
+    const root = mkdtempSync(join(tmpdir(), 'sheet-'));
+    mkdirSync(join(root, 'data'));
+    const input = join(root, 'in.md');
+    writeFileSync(input, text);
+    return { root, input, out: join(root, 'o.csv') };
+  };
+
+  it('1: reads each kind by its header', () => {
+    const { tables } = parseOwnerMarkdownReport(md);
+    assert.deepEqual(['A', 'B', 'C', 'D', 'E'].map((k) => tables[k as 'A'].length), [1, 5, 1, 2, 2]);
+    assert.deepEqual(
+      [['#', 'Word', 'Hint now', 'Your answer'], ['id', 'lang', 'current', 'proposal'], ['Word', 'Class', 'Your answer (add / skip)'], ['row', 'id', 'Dutch now', 'if X']].map(kindOf),
+      ['B', 'C', 'D', 'E'],
+    );
+  });
+
+  it('2: the header decides, not the heading', () => {
+    const loose = md.replace('## B. Hint questions', '### no letter').replace('## C. Names', '## Names').replace('## E. Fixes', '# Fixes');
+    assert.deepEqual(parseOwnerMarkdownReport(loose).tables.B.length, 5);
+    assert.deepEqual(parseOwnerMarkdownReport(loose).tables.C.length, 1);
+    assert.deepEqual(parseOwnerMarkdownReport(loose).tables.E.length, 2);
+  });
+
+  it('3: a batch 1 B header (Why, Rows (story, sentence)) is still B', () => {
+    const b = parseOwnerMarkdownReport(md).tables.B;
+    assert.deepEqual([b[4]!.no, b[4]!.finding, b[4]!.recommended, b[4]!.rows], ['B5', 'because', 'rec5', 'x-02-01']);
+  });
+
+  it('4 and 12: Your answer is kept verbatim and round-trips through csv', () => {
+    const { B, D } = parseOwnerMarkdownReport(md).tables;
+    assert.deepEqual(B.map((r) => r.answer), ['Onay', 'keep, as is', 'say "hi", ok', '', 'a | b']);
+    assert.deepEqual(D.map((r) => r.answer), ['add', 'skip']);
+    assert.equal(D[0]!.note, 'bar');
+    const back = parseCsv(toKindCsv('B', B));
+    assert.deepEqual(back[0], ['no', 'word', 'rows', 'hint_now', 'finding', 'recommended', 'answer']);
+    assert.deepEqual(back.slice(1, 6).map((r) => r[6]), B.map((r) => r.answer));
+    assert.deepEqual(back.slice(1, 6).map((r) => r[1]), B.map((r) => r.word));
+  });
+
+  it('5: an escaped pipe becomes | and a line break in a cell is quoted', () => {
+    const { B } = parseOwnerMarkdownReport(md).tables;
+    B[0]!.answer = 'one\ntwo, "x"';
+    assert.equal(parseCsv(toKindCsv('B', B))[1]![6], 'one\ntwo, "x"');
+    assert.ok(toKindCsv('B', B).includes('"one\ntwo, ""x"""'));
+  });
+
+  it('6: an unknown header exits 3, or warns with --allow-empty', () => {
+    const { root, input, out } = setup('## C. Names\n| foo | bar |\n|---|---|\n| a | b |\n## A. x\n| id | decision |\n|---|---|\n| x-01-01 | y |\n');
+    const r = runStorySheet([input, '--out', out], root);
+    assert.equal(r.code, 3);
+    assert.ok(r.lines.includes('skipped table (unknown header): foo | bar'));
+    assert.ok(!existsSync(out));
+    const ok = runStorySheet([input, '--out', out, '--allow-empty'], root);
+    assert.equal(ok.code, 0);
+    assert.ok(ok.lines.some((l) => l.startsWith('warning:') && l.includes('skipped table (unknown header): foo | bar')));
+  });
+
+  it('7: CRLF gives the same rows as LF and no \\r in a cell', () => {
+    const crlf = parseOwnerMarkdownReport(fx('tables-bcde-crlf.md'));
+    assert.deepEqual(crlf.tables, parseOwnerMarkdownReport(md).tables);
+    assert.ok(!JSON.stringify(crlf.tables).includes('\\r'));
+  });
+
+  it('8: --out under data/ or equal to the input is refused, derived paths too', () => {
+    const { root, input } = setup();
+    assert.equal(runStorySheet([input, '--out', join(root, 'data', 'x.csv')], root).code, 2);
+    assert.equal(runStorySheet([input, '--out', input], root).code, 2);
+    assert.deepEqual(readdirSync(join(root, 'data')), []);
+    const clash = join(root, 'o.b.csv'); // the derived B path is the input
+    copyFileSync(input, clash);
+    assert.equal(runStorySheet([clash, '--out', join(root, 'o.csv')], root).code, 2);
+    assert.ok(!existsSync(join(root, 'o.csv')));
+  });
+
+  it('9: an A-only sheet gives the T-747a csv byte for byte and no kind file', () => {
+    const { root, input, out } = setup(fx('owner-with-sev.md'));
+    assert.equal(runStorySheet([input, '--out', out, '--allow-empty'], root).code, 0);
+    assert.equal(readFileSync(out, 'utf8'), fx('owner-with-sev.expected.csv'));
+    assert.deepEqual(readdirSync(root).sort(), ['data', 'in.md', 'o.csv']);
+    const full = setup();
+    runStorySheet([full.input, '--out', full.out], full.root);
+    assert.equal(readFileSync(full.out, 'utf8'), fx('tables-bcde-a.expected.csv'));
+  });
+
+  it('10: a b4 style csv is written back identical, without kind files', () => {
+    const { root } = setup();
+    const src = join(root, 'b4.csv');
+    writeFileSync(src, fx('owner-with-sev.expected.csv'));
+    const out = join(root, 'again.csv');
+    assert.equal(runStorySheet([src, '--out', out], root).code, 0);
+    assert.equal(readFileSync(out, 'utf8'), fx('owner-with-sev.expected.csv'));
+    assert.deepEqual(readdirSync(root).sort(), ['again.csv', 'b4.csv', 'data', 'in.md']);
+  });
+
+  it('11: inputs stay unchanged and no output says reviewed', () => {
+    const { root, input, out } = setup();
+    const sum = (p: string) => createHash('sha256').update(readFileSync(p)).digest('hex');
+    const before = sum(input);
+    const r = runStorySheet([input, '--out', out], root);
+    assert.equal(r.code, 0);
+    assert.equal(sum(input), before);
+    const files = readdirSync(root).filter((f) => f.startsWith('o.'));
+    assert.deepEqual(files.sort(), ['o.b.csv', 'o.c.csv', 'o.csv', 'o.d.csv', 'o.e.csv']);
+    for (const f of files) assert.ok(!readFileSync(join(root, f), 'utf8').includes('reviewed'));
+    assert.ok(r.lines.some((l) => l.includes('A 1, B 5, C 1, D 2, E 2')));
+    assert.deepEqual(parseCsv(readFileSync(join(root, 'o.e.csv'), 'utf8'))[2], ['E2', '2', 'x-01-02', '', '', '']);
   });
 });
