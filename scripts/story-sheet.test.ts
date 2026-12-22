@@ -149,7 +149,7 @@ describe('silent drops are loud (review fixes)', () => {
     const out = join(root, 'o.csv');
     const r = runStorySheet([input, '--out', out], root);
     assert.equal(r.code, 3);
-    assert.ok(r.lines.some((l) => l.startsWith('skipped table (unknown header): Word | Answer')));
+    assert.ok(r.lines.some((l) => l.startsWith('skipped table (unknown header) 1 under ') && l.endsWith(': Word | Answer')));
     assert.ok(r.lines.some((l) => l.includes('section A: 0 rows')));
     assert.ok(!existsSync(out));
   });
@@ -159,7 +159,7 @@ describe('silent drops are loud (review fixes)', () => {
     const r = runStorySheet([input, '--out', join(root, 'o.csv'), '--allow-empty'], root);
     assert.equal(r.code, 0);
     assert.ok(r.lines.some((l) => l.includes('A 2, B 0, C 0, D 0, E 0') && !l.includes('not converted')));
-    assert.ok(r.lines.some((l) => l.includes('skipped table (unknown header): Word | Your answer')));
+    assert.ok(r.lines.some((l) => l.includes('skipped table (unknown header)') && l.endsWith(': Word | Your answer')));
   });
 
   it('exits 2 with a message for a csv with another header', () => {
@@ -232,11 +232,11 @@ describe('tables B, C, D, E (T-747d)', () => {
     const { root, input, out } = setup('## C. Names\n| foo | bar |\n|---|---|\n| a | b |\n## A. x\n| id | decision |\n|---|---|\n| x-01-01 | y |\n');
     const r = runStorySheet([input, '--out', out], root);
     assert.equal(r.code, 3);
-    assert.ok(r.lines.includes('skipped table (unknown header): foo | bar'));
+    assert.ok(r.lines.includes('skipped table (unknown header) 1 under "C. Names": foo | bar'));
     assert.ok(!existsSync(out));
     const ok = runStorySheet([input, '--out', out, '--allow-empty'], root);
     assert.equal(ok.code, 0);
-    assert.ok(ok.lines.some((l) => l.startsWith('warning:') && l.includes('skipped table (unknown header): foo | bar')));
+    assert.ok(ok.lines.some((l) => l.startsWith('warning:') && l.includes('skipped table (unknown header) 1 under "C. Names": foo | bar')));
   });
 
   it('7: CRLF gives the same rows as LF and no \\r in a cell', () => {
@@ -288,5 +288,134 @@ describe('tables B, C, D, E (T-747d)', () => {
     for (const f of files) assert.ok(!readFileSync(join(root, f), 'utf8').includes('reviewed'));
     assert.ok(r.lines.some((l) => l.includes('A 1, B 5, C 1, D 2, E 2')));
     assert.deepEqual(parseCsv(readFileSync(join(root, 'o.e.csv'), 'utf8'))[2], ['E2', '2', 'x-01-02', '', '', '']);
+  });
+});
+
+describe('story tables, batch 1 C and D, named unknown line (T-747e)', () => {
+  const clean = fx('clean-with-story-tables.md');
+  const setup = (text: string) => {
+    const root = mkdtempSync(join(tmpdir(), 'sheet-'));
+    mkdirSync(join(root, 'data'));
+    const input = join(root, 'in.md');
+    writeFileSync(input, text);
+    return { root, input, out: join(root, 'o.csv') };
+  };
+  const table = (head: string) => `\n${head}\n|---|---|\n| a | b |\n`;
+
+  it('1: a clean sheet exits 0 without --allow-empty and counts the story tables', () => {
+    const { root, input, out } = setup(clean);
+    const r = runStorySheet([input, '--out', out], root);
+    assert.equal(r.code, 0);
+    assert.ok(!r.lines.some((l) => l.includes('skipped table')));
+    assert.ok(r.lines.some((l) => l.includes('story tables ignored: 2')));
+  });
+
+  it('2: a story table is S under ## A., ## B. and a heading without a letter', () => {
+    for (const h of ['## A. x', '## B. x', '## Notes']) {
+      const { tables, unknown } = parseOwnerMarkdownReport(`${h}${table('|  | tr | en |')}${table('| n | Dutch | Turkish |')}`);
+      assert.deepEqual(unknown, []);
+      assert.equal(tables.A.length, 0);
+      assert.equal(parseOwnerMarkdownReport(`${h}${table('|  | tr | en | |')}`).storyTables, 1);
+    }
+    assert.equal(kindOf(['', 'tr', 'en']), 'S');
+    assert.equal(kindOf(['n', 'Dutch', 'Turkish', 'English']), 'S');
+  });
+
+  it('3: an unknown language code or name is not S', () => {
+    assert.equal(kindOf(['', 'tr', 'xx']), undefined);
+    assert.equal(kindOf(['n', 'Dutch', 'Foo']), undefined);
+    assert.equal(kindOf(['', '']), undefined);
+  });
+
+  it('4: a truly unknown table is named by position and heading, exit 3 or a warning', () => {
+    const { root, input, out } = setup(clean + table('| foo | bar |'));
+    const line = 'skipped table (unknown header) 5 under "B. words": foo | bar';
+    const r = runStorySheet([input, '--out', out], root);
+    assert.equal(r.code, 3);
+    assert.ok(r.lines.includes(line));
+    assert.deepEqual(readdirSync(root).sort(), ['data', 'in.md']);
+    const ok = runStorySheet([input, '--out', out, '--allow-empty'], root);
+    assert.equal(ok.code, 0);
+    assert.ok(ok.lines.includes(`warning: ${line}`));
+    assert.ok(runStorySheet([setup(table('| foo | bar |')).input, '--out', out, '--allow-empty'], root).lines.some((l) => l.endsWith('under "no heading": foo | bar')));
+  });
+
+  it('5: an A-shaped table outside ## A/## B is named, under ## A. it converts', () => {
+    const a = '| id | decision |\n|---|---|\n| x-01-01 | y |\n';
+    const bad = setup(`## C. x\n\n${a}`);
+    const r = runStorySheet([bad.input, '--out', bad.out], bad.root);
+    assert.equal(r.code, 3);
+    assert.ok(r.lines.includes('skipped table (unknown header) 1 under "C. x": A-shaped table outside ## A/## B: id | decision'));
+    const good = setup(`## A. x\n\n${a}`);
+    assert.equal(runStorySheet([good.input, '--out', good.out], good.root).code, 0);
+    assert.equal(parseCsv(readFileSync(good.out, 'utf8')).length, 2);
+  });
+
+  it('6: batch 1 C and D keep Your answer verbatim', () => {
+    const { root, input, out } = setup(fx('batch1-cd.md'));
+    assert.equal(runStorySheet([input, '--out', out, '--allow-empty'], root).code, 0);
+    const c = parseCsv(readFileSync(join(root, 'o.c.csv'), 'utf8'));
+    const d = parseCsv(readFileSync(join(root, 'o.d.csv'), 'utf8'));
+    assert.deepEqual(c[0], ['no', 'name', 'type', 'story', 'recommended', 'answer']);
+    assert.deepEqual(d[0], ['no', 'words', 'wanted_for', 'recommended', 'answer']);
+    assert.deepEqual(c.slice(1, 4).map((r) => [r[0], r[5]]), [['C1', 'ok'], ['C2', 'a, "b"'], ['C3', '']]);
+    assert.deepEqual(d.slice(1, 4).map((r) => [r[0], r[1], r[4]]), [['D1', 'foo bar', 'ok'], ['D2', 'baz', 'a, "b"'], ['D3', 'qux', '']]);
+  });
+
+  it('7: a second shape of one letter goes to x.c2.csv, each with its own header', () => {
+    const { root, input, out } = setup(fx('unknown-in-b.md'));
+    assert.equal(runStorySheet([input, '--out', out], root).code, 0);
+    assert.equal(readFileSync(join(root, 'o.c.csv'), 'utf8').split('\n')[0], 'no,id,lang,current,proposal,answer');
+    assert.equal(readFileSync(join(root, 'o.c2.csv'), 'utf8').split('\n')[0], 'no,name,type,story,recommended,answer');
+    const rev = setup(`${fx('batch1-cd.md')}\n## C. again\n\n| id | lang | current | proposal |\n|---|---|---|---|\n| x-01-01 | nl | a | b |\n`);
+    runStorySheet([rev.input, '--out', rev.out], rev.root);
+    assert.equal(readFileSync(join(rev.root, 'o.c.csv'), 'utf8').split('\n')[0], 'no,name,type,story,recommended,answer');
+    assert.equal(readFileSync(join(rev.root, 'o.c2.csv'), 'utf8').split('\n')[0], 'no,id,lang,current,proposal,answer');
+  });
+
+  it('8: the T-747d fixtures give the same kind csv with LF and CRLF', () => {
+    const outs = ['tables-bcde.md', 'tables-bcde-crlf.md'].map((f) => {
+      const { root, input, out } = setup(fx(f));
+      runStorySheet([input, '--out', out], root);
+      return ['b', 'c', 'd', 'e'].map((k) => readFileSync(join(root, `o.${k}.csv`), 'utf8')).join('|');
+    });
+    assert.equal(outs[0], outs[1]);
+    assert.ok(outs[0]!.startsWith('no,word,rows,hint_now,finding,recommended,answer\nB1,foo,x-01-01,hint1,f1,rec1,Onay\n'));
+    assert.ok(outs[0]!.includes('no,id,lang,current,proposal,answer\nC1,x-01-02,nl,Naam,Andere,\n|no,word,class,note,answer\nD1,foo,noun,bar,add\nD2,baz,verb,,skip\n|'));
+  });
+
+  it('9: the A csv stays byte-identical, with story tables around it, and no sidecar', () => {
+    const { root, input, out } = setup(fx('owner-with-sev.md'));
+    runStorySheet([input, '--out', out, '--allow-empty'], root);
+    assert.equal(readFileSync(out, 'utf8'), fx('owner-with-sev.expected.csv'));
+    assert.deepEqual(readdirSync(root).sort(), ['data', 'in.md', 'o.csv']);
+    const a = setup(clean);
+    runStorySheet([a.input, '--out', a.out], a.root);
+    const aOnly = readFileSync(a.out, 'utf8');
+    assert.equal(aOnly, 'no,id,lang,field,dutch,current,suggestion,reason,severity,recommended,decision\nA1,x-01-01,tr,text,Een kat.,c1,,,,r1,Onay\n');
+  });
+
+  it('10: --out under data/ or equal to the input is refused, c2 and d2 paths too', () => {
+    const { root, input } = setup(fx('unknown-in-b.md'));
+    assert.equal(runStorySheet([input, '--out', join(root, 'data', 'x.csv')], root).code, 2);
+    assert.equal(runStorySheet([input, '--out', input], root).code, 2);
+    for (const k of ['c2', 'd2']) {
+      const clash = join(root, `o.${k}.csv`);
+      copyFileSync(input, clash);
+      assert.equal(runStorySheet([clash, '--out', join(root, 'o.csv')], root).code, 2);
+      assert.ok(!existsSync(join(root, 'o.csv')));
+    }
+    assert.deepEqual(readdirSync(join(root, 'data')), []);
+  });
+
+  it('11: inputs stay unchanged and no output says reviewed', () => {
+    const { root, input, out } = setup(fx('unknown-in-b.md') + fx('batch1-cd.md'));
+    const sum = (p: string) => createHash('sha256').update(readFileSync(p)).digest('hex');
+    const before = sum(input);
+    assert.equal(runStorySheet([input, '--out', out, '--allow-empty'], root).code, 0);
+    assert.equal(sum(input), before);
+    const files = readdirSync(root).filter((f) => f.startsWith('o.'));
+    assert.deepEqual(files.sort(), ['o.c.csv', 'o.c2.csv', 'o.csv', 'o.d.csv']);
+    for (const f of files) assert.ok(!readFileSync(join(root, f), 'utf8').includes('reviewed'));
   });
 });
