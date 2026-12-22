@@ -1,5 +1,5 @@
 import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
-import { relative, resolve } from 'node:path';
+import { basename, dirname, join, relative, resolve } from 'node:path';
 
 import { parseCsv } from './import-review.ts';
 
@@ -27,41 +27,61 @@ const HEADER_FIELD: Record<string, keyof OwnerRow> = {
   id: 'id',
   lang: 'lang',
   dutch: 'dutch',
+  'dutch sentence': 'dutch',
+  nederlands: 'dutch',
   current: 'current',
   recommended: 'recommended',
   sev: 'severity',
   decision: 'decision',
+  'decision (owner)': 'decision',
+  besluit: 'decision',
 };
 
-/** Reads the tables under `## A.` and `## B.` only; a table whose header lacks `id` and `decision` is skipped. */
-export function parseOwnerMarkdown(text: string): OwnerRow[] {
+export interface OwnerParse {
+  rows: OwnerRow[];
+  /** Header text of every table in section A or B that was skipped (no `id` and `decision` column). */
+  skipped: string[];
+  /** Rows per section letter, for every `## A.` / `## B.` heading seen. */
+  sections: Record<string, number>;
+}
+
+/** Reads the tables under `## A.` and `## B.` only (`###` sub-headings stay inside their section); reports what it skipped. */
+export function parseOwnerMarkdownReport(text: string): OwnerParse {
   const rows: OwnerRow[] = [];
+  const skipped: string[] = [];
+  const sections: Record<string, number> = {};
   let section = '';
   let cols: (keyof OwnerRow | undefined)[] | undefined;
-  let count = 0;
   for (const line of text.split(/\r?\n/)) {
-    const heading = /^##\s+([A-Z])\./.exec(line);
-    if (heading || /^#/.test(line)) {
-      section = heading ? heading[1]! : '';
+    const heading = /^#{1,2}\s+(?:([A-Z])\.)?/.exec(line);
+    if (heading) {
+      section = heading[1] && ['A', 'B'].includes(heading[1]) ? heading[1] : '';
+      if (section) sections[section] ??= 0;
       cols = undefined;
-      count = 0;
       continue;
     }
-    if (!/^\s*\|/.test(line) || !['A', 'B'].includes(section)) continue;
+    if (!/^\s*\|/.test(line)) {
+      cols = undefined; // a blank or text line ends the table
+      continue;
+    }
+    if (!section) continue;
     if (!cols) {
       const names = cells(line).map((c) => HEADER_FIELD[c.toLowerCase()]);
       cols = names.includes('id') && names.includes('decision') ? names : [];
+      if (!cols.length) skipped.push(cells(line).join(' | '));
       continue;
     }
     if (!cols.length || /^[\s|:-]+$/.test(line)) continue;
     const row = emptyRow();
     cells(line).forEach((value, i) => cols![i] && (row[cols![i]!] = value));
-    row.no = `${section}${++count}`;
+    row.no = `${section}${++sections[section]!}`;
     row.field = 'text';
     rows.push(row);
   }
-  return rows;
+  return { rows, skipped, sections };
 }
+
+export const parseOwnerMarkdown = (text: string): OwnerRow[] => parseOwnerMarkdownReport(text).rows;
 
 /** Reads a csv that already has the one shape (batch 4); the `decision` cell stays as it is. */
 export function parseOwnerCsv(text: string): OwnerRow[] {
@@ -97,17 +117,19 @@ export function checkResults(text: string): { problems: string[]; warnings: stri
 }
 
 const USAGE =
-  'Usage: npm run story-sheet -- <owner.md|owner.csv> --out <new.csv>\n' +
+  'Usage: npm run story-sheet -- <owner.md|owner.csv> --out <new.csv> [--allow-empty]\n' +
   '       npm run story-sheet -- <result.csv> --check-results\n' +
   'Reads only; --out writes one new csv (never the input, never under data/).';
 
-/** The CLI body: returns what to print and the exit code (0 ok, 1 unknown verdict, 2 usage or refused path). */
+/** The CLI body: returns what to print and the exit code (0 ok, 1 unknown verdict, 2 usage or refused path, 3 a section A or B gave 0 rows). */
 export function runStorySheet(argv: string[], root: string): { code: number; lines: string[] } {
   const args = [...argv];
   const checkAt = args.indexOf('--check-results');
   if (checkAt >= 0) args.splice(checkAt, 1);
   const outAt = args.indexOf('--out');
   const out = outAt >= 0 ? args.splice(outAt, 2)[1] : undefined;
+  const allowAt = args.indexOf('--allow-empty');
+  if (allowAt >= 0) args.splice(allowAt, 1);
   const [file, ...extra] = args;
   if (!file || extra.length || (outAt >= 0 && !out) || (checkAt >= 0) === (out !== undefined) || !existsSync(file)) return { code: 2, lines: [USAGE] };
   const text = readFileSync(file, 'utf8');
@@ -119,10 +141,27 @@ export function runStorySheet(argv: string[], root: string): { code: number; lin
     };
   }
   const target = resolve(out!);
-  const inData = !relative(resolve(root, 'data'), target).startsWith('..');
-  if (inData) return { code: 2, lines: [`refused: --out must not be inside data/ (${out})`] };
+  const real = (p: string): string => (existsSync(p) ? realpathSync(p) : join(real(dirname(p)), basename(p)));
+  if (!relative(real(resolve(root, 'data')), real(target)).startsWith('..')) return { code: 2, lines: [`refused: --out must not be inside data/ (${out})`] };
   if (existsSync(target) && realpathSync(target) === realpathSync(file)) return { code: 2, lines: ['refused: --out is the input file'] };
-  const rows = file.endsWith('.csv') ? parseOwnerCsv(text) : parseOwnerMarkdown(text);
+  let rows: OwnerRow[];
+  let note: string[] = [];
+  let summary = '';
+  if (file.endsWith('.csv')) {
+    try {
+      rows = parseOwnerCsv(text);
+    } catch (e) {
+      return { code: 2, lines: [(e as Error).message] };
+    }
+  } else {
+    const parsed = parseOwnerMarkdownReport(text);
+    rows = parsed.rows;
+    note = parsed.skipped.map((h) => `skipped table (no id/decision): ${h}`);
+    const empty = Object.keys(parsed.sections).filter((k) => !parsed.sections[k]);
+    summary = ` (${Object.entries(parsed.sections).map(([k, n]) => `${k} ${n}`).join(', ')}); not converted: 'Your answer' free text, tables without id/decision columns`;
+    if (empty.length && allowAt >= 0) note.push(...empty.map((k) => `warning: section ${k}: 0 rows (allowed)`));
+    else if (empty.length) return { code: 3, lines: [...note, ...empty.map((k) => `section ${k}: 0 rows`), 'nothing written: a section without rows means a table was not recognised (--allow-empty to accept)'] };
+  }
   writeFileSync(target, toOwnerCsv(rows));
-  return { code: 0, lines: [`${rows.length} rows written to ${out}`] };
+  return { code: 0, lines: [...note, `${rows.length} rows written to ${out}${summary}`] };
 }

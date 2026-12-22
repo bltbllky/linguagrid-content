@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, it } from 'node:test';
 
 import { parseCsv } from './import-review.ts';
-import { checkResults, classifyResultVerdict, OWNER_HEADER, parseOwnerMarkdown, runStorySheet, toOwnerCsv } from './story-sheet.ts';
+import { checkResults, classifyResultVerdict, OWNER_HEADER, parseOwnerMarkdown, parseOwnerMarkdownReport, runStorySheet, toOwnerCsv } from './story-sheet.ts';
 
 const fx = (name: string) => readFileSync(new URL(`./fixtures/story-sheet/${name}`, import.meta.url), 'utf8');
 
@@ -95,7 +95,7 @@ describe('runStorySheet', () => {
   it('writes the csv, and a csv input is a normalising copy', () => {
     const { root, input } = setup();
     const out = join(root, 'out.csv');
-    assert.equal(runStorySheet([input, '--out', out], root).code, 0);
+    assert.equal(runStorySheet([input, '--out', out, '--allow-empty'], root).code, 0);
     const again = join(root, 'again.csv');
     const crlf = join(root, 'crlf.csv');
     writeFileSync(crlf, readFileSync(out, 'utf8').replace(/\n/g, '\r\n'));
@@ -106,5 +106,74 @@ describe('runStorySheet', () => {
   it('exits 2 on a missing file or without arguments', () => {
     assert.equal(runStorySheet([], '.').code, 2);
     assert.equal(runStorySheet(['/nonexistent.md'], '.').code, 2);
+  });
+});
+
+describe('silent drops are loud (review fixes)', () => {
+  const tricky = [
+    '## A. Flagged',
+    '### Part 1',
+    '| id | lang | Dutch sentence | current | recommended | Decision (owner) |',
+    '|---|---|---|---|---|---|',
+    '| x-05-01 | tr | Een. | c1 | r1 | Onay |',
+    '### Part 2',
+    '| id | lang | Nederlands | current | recommended | Besluit |',
+    '|---|---|---|---|---|---|',
+    '| x-05-02 | en | Twee. | c2 | r2 | |',
+    '',
+    '## B. Questions',
+    '| Word | Your answer |',
+    '|---|---|',
+    '| foo | yes |',
+    '',
+  ].join('\n');
+
+  it('keeps section A after a ### heading and accepts header aliases', () => {
+    const { rows, skipped, sections } = parseOwnerMarkdownReport(tricky);
+    assert.deepEqual(rows.map((r) => [r.no, r.dutch, r.decision]), [['A1', 'Een.', 'Onay'], ['A2', 'Twee.', '']]);
+    assert.deepEqual(skipped, ['Word | Your answer']);
+    assert.deepEqual(sections, { A: 2, B: 0 });
+  });
+
+  const setup = (md: string) => {
+    const root = mkdtempSync(join(tmpdir(), 'sheet-'));
+    mkdirSync(join(root, 'data'));
+    const input = join(root, 'in.md');
+    writeFileSync(input, md);
+    return { root, input };
+  };
+
+  it('exits 3 and writes nothing when an A or B section yields 0 rows', () => {
+    const { root, input } = setup('## A. Flagged\n| Word | Answer |\n|---|---|\n| a | b |\n');
+    const out = join(root, 'o.csv');
+    const r = runStorySheet([input, '--out', out], root);
+    assert.equal(r.code, 3);
+    assert.ok(r.lines.some((l) => l.startsWith('skipped table (no id/decision): Word | Answer')));
+    assert.ok(r.lines.some((l) => l.includes('section A: 0 rows')));
+    assert.ok(!existsSync(out));
+  });
+
+  it('prints per-section counts and what is not converted', () => {
+    const { root, input } = setup(tricky);
+    const r = runStorySheet([input, '--out', join(root, 'o.csv'), '--allow-empty'], root);
+    assert.equal(r.code, 0);
+    assert.ok(r.lines.some((l) => l.includes('A 2') && l.includes('B 0') && l.includes('not converted')));
+    assert.ok(r.lines.some((l) => l.startsWith('skipped table (no id/decision): Word | Your answer')));
+  });
+
+  it('exits 2 with a message for a csv with another header', () => {
+    const { root } = setup('x');
+    const bad = join(root, 'bad.csv');
+    writeFileSync(bad, 'a,b\n1,2\n');
+    const r = runStorySheet([bad, '--out', join(root, 'o.csv')], root);
+    assert.equal(r.code, 2);
+    assert.ok(r.lines[0]!.includes('csv header must be'));
+  });
+
+  it('refuses an --out that is a symlink into data/', () => {
+    const { root, input } = setup(fx('owner-no-sev.md'));
+    symlinkSync(join(root, 'data'), join(root, 'link'));
+    assert.equal(runStorySheet([input, '--out', join(root, 'link', 'x.csv')], root).code, 2);
+    assert.ok(!existsSync(join(root, 'data', 'x.csv')));
   });
 });
