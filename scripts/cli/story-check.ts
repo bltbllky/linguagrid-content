@@ -4,6 +4,7 @@ import { dirname, join, resolve } from 'node:path';
 import { loadIrregularForms } from '../inflection.ts';
 import { loadFunctionWords } from '../sentence-check.ts';
 import { checkStory } from '../story-check.ts';
+import { SKIP_LINE, storyGuard } from '../story-check-guard.ts';
 import type { Story, StoryContext } from '../story-check.ts';
 import type { Word } from '../validate.ts';
 
@@ -11,6 +12,10 @@ const root = join(import.meta.dirname, '..', '..');
 const read = <T>(file: string): T => JSON.parse(readFileSync(file, 'utf8')) as T;
 const at = process.argv.indexOf('--file');
 const file = resolve(root, at > 0 ? (process.argv[at + 1] ?? '') : 'data/stories/stories-a2.json');
+if (storyGuard(at > 0, existsSync(file)) === 'skip') {
+  console.log(SKIP_LINE);
+  process.exit(0);
+}
 const wordlist = join(root, '.cache', 'b1', 'wordlist.txt');
 const names = join(dirname(file), 'approved-names.json');
 for (const [path, hint] of [[file, 'Usage: npm run story-check -- --file data/stories/stories-a2.json'], [wordlist, 'run "npm run b1-pool -- --fetch" first'], [names, 'approved-names.json must stand beside the story file']] as const) {
