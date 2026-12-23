@@ -1,0 +1,7 @@
+no,word,rows,hint_now,finding,recommended,answer
+B1,`brengen`,a2-41-03,"tr ""getirmek"", en ""to bring""","""brengt haar naar de luchthaven"" is ""to take""; text ""götürüyor"". Same open question as batch 4 (a2-32-06, a2-33-12).","tr ""getirmek; götürmek"" (check the prompt is free)",
+B2,`fan`,a2-45-01,"tr ""hayran""","A club fan is ""taraftar""; ""hayran"" is an admirer. Text ""taraftar"".","tr ""hayran; taraftar""",
+B3,`vriendin`,"a2-49-01, a2-49-14","tr ""kız arkadaş"", en ""friend (female)""","Two girls who text each other are friends, not girlfriends; text ""arkadaş"".","tr ""arkadaş (kadın); kız arkadaş"" (alternative: keep, the en hint is right)",
+B4,`gelijk`,a2-45-12,"en ""equal"", tr ""eşit""","""Nu is het gelijk"" = the score is level; natural Dutch, the hint is the general sense.",**keep**,
+B5,`excuus`,"a2-49-08, a2-49-10","tr ""özür"", en ""apology""","Dutch usually says ""excuses"" (plural): ""mijn excuses"", ""je excuses"". The word list holds the singular.","**keep**, native reader decides (E row 3)",
+B6,`gaan` (a flight),a2-41-02,"en ""to go""","""Haar vlucht gaat om acht uur"" = leaves at eight; ""vertrekken"" is not in the lists.","**keep** (alternative: rewrite ""Haar vlucht is om acht uur."")",

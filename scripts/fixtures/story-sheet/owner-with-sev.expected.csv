@@ -1,0 +1,4 @@
+no,id,lang,field,dutch,current,suggestion,reason,severity,recommended,decision
+A1,x-01-01,tr,text,"Een kat, twee.",cur tr one,,,wrong,rec tr one,Onay
+A2,x-01-01,en,text,(same),cur en one,,,unsure,rec en one,
+B1,x-02-01,tr,text,Een boom.,cur tr two,,,style,take suggestion,onay
