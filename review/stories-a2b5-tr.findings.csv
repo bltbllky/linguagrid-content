@@ -1,0 +1,16 @@
+id,dutch,field,current,suggestion,reason,severity
+a2-47-12,Na twaalf weken heeft hij honderd euro.,nl,Na twaalf weken heeft hij honderd euro.,Na zeven weken heeft hij honderd euro.,30 euro + 10 a week = 100 after seven weeks; twelve weeks gives 150,wrong
+a2-47-12,Na twaalf weken heeft hij honderd euro.,tr,On iki hafta sonra yüz avrosu oluyor.,Yedi hafta sonra yüz avrosu oluyor.,follows the Dutch,wrong
+a2-47-14,Nu is de telefoon goedkoop.,nl,Nu is de telefoon goedkoop.,Nu kan hij de telefoon kopen.,"the price stays 100 euros; ""goedkoop"" is not supported",wrong
+a2-47-14,Nu is de telefoon goedkoop.,tr,Şimdi telefon ucuz.,Artık telefonu alabilir.,follows the Dutch,wrong
+a2-50-09,Ze wil de wekker niet horen.,nl,Ze wil de wekker niet horen.,Ze hoort de wekker niet.,"the alarm clock is broken (50-13); ""wil niet horen"" says it rang",unsure
+a2-50-09,Ze wil de wekker niet horen.,tr,Çalar saati duymak istemiyor.,Çalar saati duymuyor.,follows the Dutch,unsure
+a2-41-15,Om tien uur is de aankomst.,nl,Om tien uur is de aankomst.,Om tien uur is ze er.,"""is de aankomst"" is stilted",unsure
+a2-41-15,Om tien uur is de aankomst.,tr,Saat onda varış var.,Saat onda orada.,follows the Dutch,unsure
+a2-45-07,Dan zijn de spelers er.,tr,Sonra oyuncular geliyor.,Sonra oyuncular sahada.,"both readers close (""sahada"", ""sahaya çıkıyor""); ""geliyor"" = arrive",unsure
+a2-44-06,Dan gaan ze naar een aap in een boom.,tr,Sonra ağaçtaki bir maymuna gidiyorlar.,Sonra ağaçtaki bir maymunun yanına gidiyorlar.,"both readers ""yanına""; ""maymuna gidiyorlar"" is not idiomatic",unsure
+a2-44-12,De jongen wil graag een konijn als huisdier.,tr,Oğlan evde bir tavşan beslemek istiyor.,Erkek çocuk evde bir tavşan beslemeyi çok istiyor.,"both readers keep ""graag"" (would love); ""Oğlan"" is dated",unsure
+a2-49-15,Lisa geeft Anna een link naar een leuke film.,tr,"Lisa, Anna'ya komik bir filmin bağlantısını veriyor.","Lisa, Anna'ya eğlenceli bir filmin bağlantısını veriyor.","""komik"" is funny, ""leuk"" is nice/fun; both readers ""güzel""",unsure
+a2-44-04,De olifant is erg groot en heeft een lange neus.,tr,Fil çok büyük ve uzun bir hortumu var.,"(hint question B7) keep ""hortum"" or write ""burnu""","text ""hortum"", hint of `neus` ""burun""",style
+a2-48-15,Fatima geeft ze een koek met honing.,tr,Fatima onlara ballı bir kurabiye veriyor.,"(none) keep ""kurabiye""","both readers ""kek"" (cake); koek = biscuit, current is right",style
+a2-41-02,Haar vlucht gaat om acht uur.,tr,Uçuşu saat sekizde.,(none) keep,"both readers add ""kalkıyor""; known question B6",style

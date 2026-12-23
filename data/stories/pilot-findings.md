@@ -651,3 +651,100 @@ interview), a2-40 s6 and s14 (`zijn` where Dutch says `zitten`). Also for the re
 Same proposals as the pilot table, plus: `linksaf`, `blij` (again), `zich` (reflexive verbs avoided), `mee` (meenemen,
 meegaan: the particle is not a function word), `terug` (teruggeven, terugkomen split forms), `iets`, `niets`, `iedereen`,
 `boek` (not in the A1 or A2 lists), `menu`, `sollicitatiegesprek`, `vanavond`.
+
+## Batch 5 (a2-41 to a2-50): writer's part, 2026-12-23 (P-575)
+Ten more stories on the batch-4 line (the T-686 branch, with content main merged in for the story-sheet converter). Written by
+Claude in the content-editor role; checked with `npm run story-check`, OpenTaal step on. Every row `reviewed: false`. The
+independent fit check, the blind passes, DeepL and the compare editor are not done (the PM runs them). `tr` and `en`
+sentence texts are written (162 rows each); no Ukrainian sentence text. The writer's FIT/WEAK mark per sentence is in
+`review/stories-a2b5-writer-fit.csv`.
+
+**Themes.** Ten situations no story of a2-01 to a2-40 has (airport, a test at university, a sports injury, the zoo, a
+football match, the hairdresser, saving for a phone, cooking for friends, a quarrel by text message, an alarm clock). Every
+A2 category is used again; `a2-time` (1 of 7 words before) and `a2-health` get new words.
+
+| Story | Theme | Title |
+|---|---|---|
+| a2-41 | a2-city-transport | Op de luchthaven |
+| a2-42 | a2-work-study | De test |
+| a2-43 | a2-health | Een blessure |
+| a2-44 | a2-nature-weather | In de dierentuin |
+| a2-45 | a2-free-time | De wedstrijd |
+| a2-46 | a2-services | Bij de kapper |
+| a2-47 | a2-shopping | Geld sparen |
+| a2-48 | a2-food | Koken voor vrienden |
+| a2-49 | a2-communication | Een grap |
+| a2-50 | a2-time | De wekker |
+
+### Coverage (output of `npm run story-check` on this branch)
+| Story | Tokens | Function | A1 | A2 | Names | Glossed extras | Unknown | Known share |
+|---|---|---|---|---|---|---|---|---|
+| a2-41 | 116 | 64 | 29 | 18 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-42 | 109 | 58 | 21 | 22 | 8 | 0 (0.0%) | 0 | 100.0% |
+| a2-43 | 111 | 63 | 31 | 12 | 5 | 0 (0.0%) | 0 | 100.0% |
+| a2-44 | 129 | 71 | 45 | 11 | 2 | 0 (0.0%) | 0 | 100.0% |
+| a2-45 | 109 | 60 | 20 | 23 | 6 | 0 (0.0%) | 0 | 100.0% |
+| a2-46 | 123 | 63 | 43 | 10 | 7 | 0 (0.0%) | 0 | 100.0% |
+| a2-47 | 102 | 59 | 31 | 9 | 3 | 0 (0.0%) | 0 | 100.0% |
+| a2-48 | 125 | 66 | 38 | 17 | 4 | 0 (0.0%) | 0 | 100.0% |
+| a2-49 | 118 | 62 | 26 | 17 | 13 | 0 (0.0%) | 0 | 100.0% |
+| a2-50 | 105 | 58 | 27 | 14 | 6 | 0 (0.0%) | 0 | 100.0% |
+
+Whole file: All: 5696 tokens (3110 function, 1510 A1, 843 A2, 232 names, 1 glossed extras), 0 unknown. Batch 5 alone: 1,147
+tokens in 162 sentences, 0 unknown, 0 glossed extras, at most 12 tokens per sentence. No new name: 14 of the 18 proposed
+names are reused (only their story lists changed in `approved-names.json`); the cap of 20 is untouched. Every class (a)
+token's id has a tr, en and uk word hint (the checker fails otherwise). The five "for a person" notes are the same as before
+(a2-02, a2-05, a2-09, a2-19, a2-33); batch 5 adds none.
+
+### A2 pool coverage (why these topics)
+Batches 1 to 4 used 301 of the 988 A2 words. Batch 5 uses 94 distinct A2 words, 83 of them in no earlier story; after batch
+5 the 50 stories use 384 of the 988 A2 words (38.9%). A2 tokens are 13.3% of the batch text (153 of 1,147): lower than
+batch 4 (19.7%) because the new topics (hairdresser, zoo, saving, airport) have few A2 words that fit the content limits.
+
+| A2 category | A2 words | used in a2-01..40 | used after batch 5 |
+|---|---|---|---|
+| a2-city-transport | 75 | 25 | 33 |
+| a2-clothes | 24 | 10 | 10 |
+| a2-communication | 76 | 17 | 30 |
+| a2-daily-verbs | 95 | 23 | 24 |
+| a2-describing | 97 | 21 | 24 |
+| a2-feelings | 55 | 20 | 21 |
+| a2-food | 52 | 26 | 34 |
+| a2-free-time | 97 | 27 | 39 |
+| a2-health | 55 | 6 | 10 |
+| a2-home | 69 | 25 | 28 |
+| a2-nature-weather | 95 | 32 | 39 |
+| a2-people | 19 | 5 | 5 |
+| a2-services | 41 | 20 | 23 |
+| a2-shopping | 42 | 12 | 18 |
+| a2-time | 7 | 1 | 6 |
+| a2-work-study | 89 | 31 | 40 |
+
+Still thin after batch 5: `a2-clothes` (no new word), `a2-people` (5 of 19), `a2-daily-verbs`, `a2-describing`, `a2-feelings`.
+Batch 6 candidates: a clothes story with `uniform`, `riem`, `horloge`, `armband`; a people story with `echtpaar`,
+`tiener`, `weduwe`, `bijnaam`; a describing story with `smal`, `breed`, `streng`, `keurig`.
+
+### Gaps resolved by hand (batch 5)
+- Homographs set by hand (the checker found two candidates; every occurrence read in its sentence): test = noun-test (not
+  testen); volgende = adj-volgend; druk = adj-druk (not drukken); reis = noun-reis and reden = noun-reden (not reizen,
+  rijden); voetbal = noun-voetbal; spelen = verb-spelen; slapen = verb-slapen; gelijk = adj-gelijk (not lijken); fiets =
+  noun-fiets; stad = noun-stad; duur = adj-duur; winkel = noun-winkel; bonen = noun-boon (not bon); appen = verb-appen;
+  bellen = verb-bellen; internet = noun-internet; haar in "haar haar" and "het haar" = noun-haar.
+- Split separable verbs, ids set by hand: a2-45 none; a2-47 s7 "geeft ... uit" = verb-uitgeven; a2-49 s7 "neemt ... op" =
+  verb-opnemen; a2-50 s4 "staat ... op" = verb-opstaan.
+- Rewritten before the check was final because the hint would mislead (every stored id was read against its English hint):
+  `dik` for a swollen foot (a2-43, now "rood"); `hard` for a loud alarm (a2-50, now "maakt veel geluid"); `lage prijs`
+  (a2-47, now "goedkoop"); `bakt` the sausage in a pan (hint "to bake", a2-48, now `kookt` the rice); `vriendin` as
+  "girlfriend" (a2-42, now only the name); `vinden` for "to think" (a2-44, a2-49); `loopt snel` for running (a2-43, now "is
+  snel"). Words missing from the lists and avoided: `balie`, `paspoort`, `koffer`, `knippen`, `afspraak`, `vertrekken`,
+  `bijna`, `eerst`, `daarna`, `groenten` (plural of an -e noun; the checker stored form needs the singular, so "met groente"),
+  `apen` (plural of `aap`; the checker does not lengthen it, so the story uses the singular), `appt`, `alles`.
+- The earlier patterns were avoided: no `weer` as "again", no `doet pijn`, no `lief`, no `draagt`, no `zit` for things in a
+  place, no `kaart`.
+
+### Writer's FIT/WEAK marks (for the independent read to judge)
+`review/stories-a2b5-writer-fit.csv`: 162 sentences, 154 FIT, 8 WEAK. WEAK means natural Dutch with a hint that may
+mislead: a2-41 s2 (`gaat` for a flight), a2-41 s3 (`brengt` = "to bring" for "to take"), a2-45 s1 (`fan` tr "hayran"), a2-45
+s12 (`gelijk` for a level score), a2-49 s1 and s14 (`vriendin` tr "kız arkadaş"), a2-49 s8 and s10 (singular `excuus`).
+Content-limit note for the owner: a2-43 is a sports injury at a hospital and the doctor says "twee weken geen voetbal"
+(a2-43 s13); it gives no medical advice beyond that line, but the owner decides whether it fits ADR-026 rule 5.

@@ -1,0 +1,9 @@
+id,dutch,field,current,suggestion,reason,severity
+a2-47-12,Na twaalf weken heeft hij honderd euro.,en,After twelve weeks he has a hundred euros.,After seven weeks he has a hundred euros.,follows the Dutch fix,wrong
+a2-47-14,Nu is de telefoon goedkoop.,en,Now the phone is cheap.,Now he can buy the phone.,follows the Dutch fix,wrong
+a2-50-09,Ze wil de wekker niet horen.,en,She does not want to hear the alarm clock.,She does not hear the alarm clock.,follows the Dutch fix,unsure
+a2-41-15,Om tien uur is de aankomst.,en,The arrival is at ten o'clock.,At ten o'clock she is there.,follows the Dutch fix,unsure
+a2-41-12,De piloot zegt: welkom in het vliegtuig.,en,The pilot says: welcome on the plane.,The pilot says: welcome aboard the plane.,"both readers ""aboard""",style
+a2-44-04,De olifant is erg groot en heeft een lange neus.,en,The elephant is very big and has a long nose.,"(none) keep ""nose""","both readers ""trunk"" (inferred); the Dutch says ""neus""; B7",style
+a2-45-13,De trainer roept naar zijn spelers.,en,The coach shouts to his players.,"(none) keep ""shouts to""","both readers ""shouts at""; Dutch ""roept naar""",style
+a2-49-08,"Dan schrijft Lisa: mijn excuus, het was maar een grap.",en,"Then Lisa writes: my apology, it was only a joke.",(none) keep until the native read,"readers ""I am sorry""; Dutch ""mijn excuus"" is the question",style
