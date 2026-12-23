@@ -1,0 +1,11 @@
+no,row,id,dutch_now,if_x,answer
+E1,1,a2-49-08,"Dan schrijft Lisa: mijn excuus, het was maar een grap.","B: Dan schrijft Lisa: mijn excuses, het was maar een grap.",
+E2,2,a2-49-10,"Ze schrijft: dat was geen goede grap, maar ik accepteer je excuus.","B: Ze schrijft: dat was geen goede grap, maar ik accepteer je excuses.",
+E3,3,a2-41-02,Haar vlucht gaat om acht uur.,B: Haar vlucht is om acht uur.,
+E4,4,a2-41-12,De piloot zegt: welkom in het vliegtuig.,B: De piloot zegt: welkom aan boord. (`aan boord` is not in the word lists; the PM decides how it is handled),
+E5,5,a2-43-11,Het bot is niet kapot.,B: Het bot is niet gebroken. (`gebroken` is not in the word lists),
+E6,6,a2-44-08,Een aap kijkt naar de kinderen.,B: De aap kijkt naar de kinderen.,
+E7,7,a2-44-10,De leeuw ligt in de zon en slaapt.,B: Een leeuw ligt in de zon en slaapt.,
+E8,8,a2-47-15,Mehmet betaalt het bedrag aan de man bij het loket.,B: Mehmet betaalt het bedrag aan de man in de winkel.,
+E9,9,a2-50-06,Wekelijks gaat ze op woensdag naar het zwembad.,B: Wekelijks gaat ze naar het zwembad. (or C),
+E10,10,a2-50-16,"Tom zegt: dat is het verleden, koop een nieuwe!","B: Tom zegt: dat is verleden tijd, koop een nieuwe!",
