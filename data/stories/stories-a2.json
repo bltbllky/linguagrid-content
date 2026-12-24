@@ -9073,12 +9073,12 @@
       },
       {
         "n": 12,
-        "nl": "Wel is de voet erg pijnlijk.",
+        "nl": "Maar de voet is erg pijnlijk.",
         "tokens": [
-          { "t": "Wel", "kind": "function" },
-          { "t": "is", "kind": "function" },
+          { "t": "Maar", "kind": "function" },
           { "t": "de", "kind": "function" },
           { "t": "voet", "kind": "word", "word_id": "noun-voet" },
+          { "t": "is", "kind": "function" },
           { "t": "erg", "kind": "function" },
           { "t": "pijnlijk", "kind": "word", "word_id": "adj-pijnlijk" }
         ]
