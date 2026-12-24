@@ -6654,11 +6654,11 @@
       },
       {
         "n": 17,
-        "nl": "De volgende week komt de postbode met een nieuw pakket.",
+        "nl": "Een week later komt de postbode met een nieuw pakket.",
         "tokens": [
-          { "t": "De", "kind": "function" },
-          { "t": "volgende", "kind": "word", "word_id": "adj-volgend" },
+          { "t": "Een", "kind": "function" },
           { "t": "week", "kind": "word", "word_id": "noun-week" },
+          { "t": "later", "kind": "word", "word_id": "adj-laat" },
           { "t": "komt", "kind": "word", "word_id": "verb-komen" },
           { "t": "de", "kind": "function" },
           { "t": "postbode", "kind": "word", "word_id": "noun-postbode" },
