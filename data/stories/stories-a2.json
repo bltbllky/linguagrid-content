@@ -5855,7 +5855,7 @@
       },
       {
         "n": 3,
-        "nl": "De brief is van zijn oom in Utrecht.",
+        "nl": "De brief is van zijn oom in een ander land.",
         "tokens": [
           { "t": "De", "kind": "function" },
           { "t": "brief", "kind": "word", "word_id": "noun-brief" },
@@ -5864,7 +5864,9 @@
           { "t": "zijn", "kind": "function" },
           { "t": "oom", "kind": "word", "word_id": "noun-oom" },
           { "t": "in", "kind": "function" },
-          { "t": "Utrecht", "kind": "name" }
+          { "t": "een", "kind": "function" },
+          { "t": "ander", "kind": "word", "word_id": "adj-ander" },
+          { "t": "land", "kind": "word", "word_id": "noun-land" }
         ]
       },
       {
