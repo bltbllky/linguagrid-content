@@ -4246,204 +4246,6 @@
     ]
   },
   {
-    "id": "a2-21",
-    "level": "A2",
-    "theme": "a1-people",
-    "title_nl": "Een nieuwe buur",
-    "reviewed": false,
-    "sentences": [
-      {
-        "n": 1,
-        "nl": "Ik heet Olena en ik woon in Rotterdam.",
-        "tokens": [
-          { "t": "Ik", "kind": "function" },
-          { "t": "heet", "kind": "word", "word_id": "verb-heten" },
-          { "t": "Olena", "kind": "name" },
-          { "t": "en", "kind": "function" },
-          { "t": "ik", "kind": "function" },
-          { "t": "woon", "kind": "word", "word_id": "verb-wonen" },
-          { "t": "in", "kind": "function" },
-          { "t": "Rotterdam", "kind": "name" }
-        ]
-      },
-      {
-        "n": 2,
-        "nl": "Mijn nieuwe buur is een man van zestig jaar.",
-        "tokens": [
-          { "t": "Mijn", "kind": "function" },
-          { "t": "nieuwe", "kind": "word", "word_id": "adj-nieuw" },
-          { "t": "buur", "kind": "word", "word_id": "noun-buur" },
-          { "t": "is", "kind": "function" },
-          { "t": "een", "kind": "function" },
-          { "t": "man", "kind": "word", "word_id": "noun-man" },
-          { "t": "van", "kind": "function" },
-          { "t": "zestig", "kind": "function" },
-          { "t": "jaar", "kind": "word", "word_id": "noun-jaar" }
-        ]
-      },
-      {
-        "n": 3,
-        "nl": "Hij heet Pieter en hij is erg aardig.",
-        "tokens": [
-          { "t": "Hij", "kind": "function" },
-          { "t": "heet", "kind": "word", "word_id": "verb-heten" },
-          { "t": "Pieter", "kind": "name" },
-          { "t": "en", "kind": "function" },
-          { "t": "hij", "kind": "function" },
-          { "t": "is", "kind": "function" },
-          { "t": "erg", "kind": "function" },
-          { "t": "aardig", "kind": "word", "word_id": "adj-aardig" }
-        ]
-      },
-      {
-        "n": 4,
-        "nl": "Pieter heeft een vrouw en een dochter.",
-        "tokens": [
-          { "t": "Pieter", "kind": "name" },
-          { "t": "heeft", "kind": "function" },
-          { "t": "een", "kind": "function" },
-          { "t": "vrouw", "kind": "word", "word_id": "noun-vrouw" },
-          { "t": "en", "kind": "function" },
-          { "t": "een", "kind": "function" },
-          { "t": "dochter", "kind": "word", "word_id": "noun-dochter" }
-        ]
-      },
-      {
-        "n": 5,
-        "nl": "Zijn dochter is een meisje van tien jaar.",
-        "tokens": [
-          { "t": "Zijn", "kind": "function" },
-          { "t": "dochter", "kind": "word", "word_id": "noun-dochter" },
-          { "t": "is", "kind": "function" },
-          { "t": "een", "kind": "function" },
-          { "t": "meisje", "kind": "word", "word_id": "noun-meisje" },
-          { "t": "van", "kind": "function" },
-          { "t": "tien", "kind": "function" },
-          { "t": "jaar", "kind": "word", "word_id": "noun-jaar" }
-        ]
-      },
-      {
-        "n": 6,
-        "nl": "Ze gaat naar school en ze speelt graag buiten.",
-        "tokens": [
-          { "t": "Ze", "kind": "function" },
-          { "t": "gaat", "kind": "word", "word_id": "verb-gaan" },
-          { "t": "naar", "kind": "function" },
-          { "t": "school", "kind": "word", "word_id": "noun-school" },
-          { "t": "en", "kind": "function" },
-          { "t": "ze", "kind": "function" },
-          { "t": "speelt", "kind": "word", "word_id": "verb-spelen" },
-          { "t": "graag", "kind": "function" },
-          { "t": "buiten", "kind": "function" }
-        ]
-      },
-      {
-        "n": 7,
-        "nl": "Op zaterdag vraagt Pieter of ik koffie wil.",
-        "tokens": [
-          { "t": "Op", "kind": "function" },
-          { "t": "zaterdag", "kind": "word", "word_id": "noun-zaterdag" },
-          { "t": "vraagt", "kind": "word", "word_id": "verb-vragen" },
-          { "t": "Pieter", "kind": "name" },
-          { "t": "of", "kind": "function" },
-          { "t": "ik", "kind": "function" },
-          { "t": "koffie", "kind": "word", "word_id": "noun-koffie" },
-          { "t": "wil", "kind": "function" }
-        ]
-      },
-      {
-        "n": 8,
-        "nl": "Ik drink koffie bij hem thuis.",
-        "tokens": [
-          { "t": "Ik", "kind": "function" },
-          { "t": "drink", "kind": "word", "word_id": "verb-drinken" },
-          { "t": "koffie", "kind": "word", "word_id": "noun-koffie" },
-          { "t": "bij", "kind": "function" },
-          { "t": "hem", "kind": "function" },
-          { "t": "thuis", "kind": "function" }
-        ]
-      },
-      {
-        "n": 9,
-        "nl": "Zijn vrouw is ook daar en ze praat veel.",
-        "tokens": [
-          { "t": "Zijn", "kind": "function" },
-          { "t": "vrouw", "kind": "word", "word_id": "noun-vrouw" },
-          { "t": "is", "kind": "function" },
-          { "t": "ook", "kind": "function" },
-          { "t": "daar", "kind": "function" },
-          { "t": "en", "kind": "function" },
-          { "t": "ze", "kind": "function" },
-          { "t": "praat", "kind": "word", "word_id": "verb-praten" },
-          { "t": "veel", "kind": "function" }
-        ]
-      },
-      {
-        "n": 10,
-        "nl": "Ze vertelt over de familie van Pieter.",
-        "tokens": [
-          { "t": "Ze", "kind": "function" },
-          { "t": "vertelt", "kind": "word", "word_id": "verb-vertellen" },
-          { "t": "over", "kind": "function" },
-          { "t": "de", "kind": "function" },
-          { "t": "familie", "kind": "word", "word_id": "noun-familie" },
-          { "t": "van", "kind": "function" },
-          { "t": "Pieter", "kind": "name" }
-        ]
-      },
-      {
-        "n": 11,
-        "nl": "Zijn vader en moeder wonen in een ander land.",
-        "tokens": [
-          { "t": "Zijn", "kind": "function" },
-          { "t": "vader", "kind": "word", "word_id": "noun-vader" },
-          { "t": "en", "kind": "function" },
-          { "t": "moeder", "kind": "word", "word_id": "noun-moeder" },
-          { "t": "wonen", "kind": "word", "word_id": "verb-wonen" },
-          { "t": "in", "kind": "function" },
-          { "t": "een", "kind": "function" },
-          { "t": "ander", "kind": "word", "word_id": "adj-ander" },
-          { "t": "land", "kind": "word", "word_id": "noun-land" }
-        ]
-      },
-      {
-        "n": 12,
-        "nl": "Pieter en zijn familie zijn heel vriendelijk.",
-        "tokens": [
-          { "t": "Pieter", "kind": "name" },
-          { "t": "en", "kind": "function" },
-          { "t": "zijn", "kind": "function" },
-          { "t": "familie", "kind": "word", "word_id": "noun-familie" },
-          { "t": "zijn", "kind": "function" },
-          { "t": "heel", "kind": "function" },
-          { "t": "vriendelijk", "kind": "word", "word_id": "adj-vriendelijk" }
-        ]
-      },
-      {
-        "n": 13,
-        "nl": "Ik ben hier nu niet meer alleen.",
-        "tokens": [
-          { "t": "Ik", "kind": "function" },
-          { "t": "ben", "kind": "function" },
-          { "t": "hier", "kind": "function" },
-          { "t": "nu", "kind": "function" },
-          { "t": "niet", "kind": "function" },
-          { "t": "meer", "kind": "function" },
-          { "t": "alleen", "kind": "word", "word_id": "adj-alleen" }
-        ]
-      },
-      {
-        "n": 14,
-        "nl": "Dat is fijn.",
-        "tokens": [
-          { "t": "Dat", "kind": "function" },
-          { "t": "is", "kind": "function" },
-          { "t": "fijn", "kind": "word", "word_id": "adj-fijn" }
-        ]
-      }
-    ]
-  },
-  {
     "id": "a2-22",
     "level": "A2",
     "theme": "a1-home",
@@ -5855,7 +5657,7 @@
       },
       {
         "n": 3,
-        "nl": "De brief is van zijn oom in Utrecht.",
+        "nl": "De brief is van zijn oom in een ander land.",
         "tokens": [
           { "t": "De", "kind": "function" },
           { "t": "brief", "kind": "word", "word_id": "noun-brief" },
@@ -5864,7 +5666,9 @@
           { "t": "zijn", "kind": "function" },
           { "t": "oom", "kind": "word", "word_id": "noun-oom" },
           { "t": "in", "kind": "function" },
-          { "t": "Utrecht", "kind": "name" }
+          { "t": "een", "kind": "function" },
+          { "t": "ander", "kind": "word", "word_id": "adj-ander" },
+          { "t": "land", "kind": "word", "word_id": "noun-land" }
         ]
       },
       {
@@ -6652,11 +6456,11 @@
       },
       {
         "n": 17,
-        "nl": "De volgende week komt de postbode met een nieuw pakket.",
+        "nl": "Een week later komt de postbode met een nieuw pakket.",
         "tokens": [
-          { "t": "De", "kind": "function" },
-          { "t": "volgende", "kind": "word", "word_id": "adj-volgend" },
+          { "t": "Een", "kind": "function" },
           { "t": "week", "kind": "word", "word_id": "noun-week" },
+          { "t": "later", "kind": "word", "word_id": "adj-laat" },
           { "t": "komt", "kind": "word", "word_id": "verb-komen" },
           { "t": "de", "kind": "function" },
           { "t": "postbode", "kind": "word", "word_id": "noun-postbode" },
@@ -9073,12 +8877,12 @@
       },
       {
         "n": 12,
-        "nl": "Wel is de voet erg pijnlijk.",
+        "nl": "Maar de voet is erg pijnlijk.",
         "tokens": [
-          { "t": "Wel", "kind": "function" },
-          { "t": "is", "kind": "function" },
+          { "t": "Maar", "kind": "function" },
           { "t": "de", "kind": "function" },
           { "t": "voet", "kind": "word", "word_id": "noun-voet" },
+          { "t": "is", "kind": "function" },
           { "t": "erg", "kind": "function" },
           { "t": "pijnlijk", "kind": "word", "word_id": "adj-pijnlijk" }
         ]
@@ -9961,10 +9765,10 @@
       },
       {
         "n": 12,
-        "nl": "Na twaalf weken heeft hij honderd euro.",
+        "nl": "Na zeven weken heeft hij honderd euro.",
         "tokens": [
           { "t": "Na", "kind": "function" },
-          { "t": "twaalf", "kind": "function" },
+          { "t": "zeven", "kind": "function" },
           { "t": "weken", "kind": "word", "word_id": "noun-week" },
           { "t": "heeft", "kind": "function" },
           { "t": "hij", "kind": "function" },

@@ -6,7 +6,7 @@ No owner review and no native Dutch read has happened yet (T-542, step 0 of the 
 ## What is here
 | File | What |
 |---|---|
-| `stories-a2.json` | 50 Dutch stories for A2 (a2-01 to a2-10 pilot, a2-11 to a2-20 batch 2, a2-21 to a2-30 batch 3, a2-31 to a2-40 batch 4, a2-41 to a2-50 batch 5), written by Claude in the content-editor role (2026-12-13, batches 3 and 4 2026-12-14, batch 5 2026-12-23). Every row `reviewed: false`. |
+| `stories-a2.json` | 49 Dutch stories for A2 (a2-21 dropped by P-626, owner decides; a2-01 to a2-10 pilot, a2-11 to a2-20 batch 2, a2-21 to a2-30 batch 3, a2-31 to a2-40 batch 4, a2-41 to a2-50 batch 5), written by Claude in the content-editor role (2026-12-13, batches 3 and 4 2026-12-14, batch 5 2026-12-23). Every row `reviewed: false`. |
 | `approved-names.json` | The names the stories use. All are `proposed`; a name moves to `approved` only by the owner's sheet. |
 | `pilot-findings.md` | Coverage per story, the gaps resolved by hand, the words the lists lack, the check runner (appendix). |
 | `translations/tr.json`, `translations/en.json` | Turkish and English sentence translations, written by Claude in the content-editor role (2026-12-13) with the earlier sentences of the story in view. Rows `{ story_id, n, text, reviewed: false }`; blind passes pending (`review/stories-a2-README-blind.md`). No Ukrainian sentence text (decision 5). |
