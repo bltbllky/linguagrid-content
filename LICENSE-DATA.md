@@ -19,6 +19,10 @@ This repository is the unrestricted copy of all licensed content distributed in 
 
 `data/words-own.json` holds all A1, A2, B1 and B2 words (B2 since content release 4); their selection is ours, made from the open sources below under the criteria in `data/core/`, `data/a1a2/`, `data/b1/selection-criteria.md` and `data/b2/selection-criteria.md`; it contains no NT2Lex data.
 
+## Pilot reading stories — `data/stories/*` (unreleased)
+
+The A2 pilot stories in `data/stories/` (T-542, `stories-a2.json` and its review files) are our own data: the Dutch text is written by Claude in the content-editor role from our own A1/A2 word lists, and the Turkish and English texts are written by Claude as well (ADR-016, ADR-022). They are staged and unreleased: no content release, `manifest.json` entry or GitHub Pages file holds them, and every row stays `reviewed: false` until a native Dutch read. Their licence is not decided yet (a new ADR will decide it, and keeps separate files per licence, ADR-009), so no licence is granted for them: the CC BY-NC-SA 4.0 notice above does not cover them.
+
 ## Open sources used for B1, B2 and the A1/A2 extras
 
 - Leipzig Corpora Collection word counts. Leipzig Corpora Collection downloads: "The text corpora offered for download are made available under the Creative Commons licence CC BY." (no version stated on the page). Read on 2026-10-21 at https://wortschatz.uni-leipzig.de/en/usage. Cited as: Goldhahn, D., Eckart, T., & Quasthoff, U. (2012). Building Large Monolingual Dictionaries at the Leipzig Corpora Collection: From 100 to 200 Languages. Proceedings of LREC 2012.

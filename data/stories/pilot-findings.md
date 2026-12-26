@@ -215,6 +215,21 @@ For the independent read to judge: `kant` ("side", here the edge of the pool), `
   `categories.json`, `translations-{tr,en,uk}.json`, `sentences.json`, `sentence-translations-{tr,en}.json`, and no story
   file or story text. `manifest.json` and `release/` are unchanged on this branch.
 
+### S-5 result (2026-12-26): staged, unreleased, licence paragraph
+- `npm ci`, `npm run validate` ("content is valid", "audio is valid") and a real `npm run release` in a fresh clone of this
+  branch: release 8 was written with `words.json`, `annotations.json`, `categories.json`, `translations-{tr,en,uk}.json`,
+  `sentences.json`, `sentence-translations-{tr,en}.json`; no story file or story text in it, and `manifest.json` and `release/`
+  hold no story. The run was reset (`git checkout -- manifest.json release`, `git clean -fd release`) before this commit:
+  `manifest.json` hash and the `release/` folders are unchanged, `git status` shows only the two files of this commit.
+- `scripts/validate.ts`, `scripts/stage.ts`, `scripts/build-release.ts` and `scripts/cli/*` do not read `data/stories/`
+  (read and `grep` of `scripts/`).
+- `LICENSE-DATA.md` has one new paragraph: the stories are our own data, unreleased, licence not decided (a new ADR decides it),
+  no licence granted yet.
+- Owner, 2026-12-26 16:3x (via the coordinator): "Artifacttaki 10 Metin gayet basarili gorunuyor" (the ten stories look quite
+  successful). No change notes: the set stays as is. This is a glance, not the native Dutch read: `reviewed` stays `false` on
+  every row, names stay `proposed`, translations untouched.
+- Next: S-6 (native Dutch read of the ten, waits for the owner's reader), then S-7 (go or stop).
+
 ## Appendix: the check runner (repeatable)
 Run on content commit `6f7cefb` (`origin/main`) plus this branch's story files, 2026-12-13. The files lived in the
 git-ignored `.cache/` of the worktree (not in `scripts/`, card rule). To repeat: `npm ci`, `npm run b1-pool -- --fetch`,
