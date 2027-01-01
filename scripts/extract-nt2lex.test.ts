@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, it } from 'node:test';
 
-import { extractCandidates, selectWords } from './extract-nt2lex.ts';
+import { assertNt2lexNotRetired, extractCandidates, selectWords } from './extract-nt2lex.ts';
 
 const TSV = readFileSync(join(import.meta.dirname, 'fixtures', 'nt2lex-sample.tsv'), 'utf8');
 
@@ -109,5 +109,19 @@ describe('selectWords', () => {
     const first = selectWords(extractCandidates(TSV), { A1: 7, A2: 0 });
     const second = selectWords(extractCandidates(TSV), { A1: 7, A2: 0 });
     assert.deepEqual(first, second);
+  });
+});
+
+describe('assertNt2lexNotRetired (T-1221)', () => {
+  it('throws when NT2Lex is retired', () => {
+    assert.throws(() => assertNt2lexNotRetired(true), /NT2Lex is retired/);
+  });
+
+  it('does not throw when not retired', () => {
+    assert.doesNotThrow(() => assertNt2lexNotRetired(false));
+  });
+
+  it('defaults to the retired flag, which is true today (ADR-022)', () => {
+    assert.throws(() => assertNt2lexNotRetired(), /NT2Lex is retired/);
   });
 });
