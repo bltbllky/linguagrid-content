@@ -20,8 +20,10 @@ describe('build-release CLI --dry-run (T-1180)', () => {
     assert.equal(run.status, 0, run.stderr);
     assert.match(run.stdout, /^Release \d+ \(min_app_version /m);
     assert.match(run.stdout, /^Languages: /m);
-    assert.match(run.stdout, /^Left out ar: /m); // the unreviewed Arabic file is left out (see the real-content case in build-release.test.ts)
     assert.ok(run.stdout.endsWith('Dry run: nothing written.\n'), run.stdout);
+    const version = /^Release (\d+) \(/m.exec(run.stdout)?.[1];
+    assert.ok(version, run.stdout);
+    assert.equal(existsSync(path.join(releaseDir, version)), false, `release/${version} must not be created`);
     assert.ok(readFileSync(path.join(root, 'manifest.json')).equals(manifestBefore));
     assert.deepEqual(listRelease(), releaseBefore);
   });
