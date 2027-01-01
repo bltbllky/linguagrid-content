@@ -2,12 +2,13 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { extractCandidates, selectWords } from '../extract-nt2lex.ts';
+import { assertNt2lexNotRetired, extractCandidates, selectWords } from '../extract-nt2lex.ts';
 
 const SOURCE_URL = 'https://cental.uclouvain.be/cefrlex/static/resources/nl/NT2Lex-CGN-v01.tsv';
 const SOURCE_SHA256 = '0acae87e65a6ceb4237dcf23c5576488338570f3431ac52e159b6fce9e1a0515';
 
 async function main() {
+  assertNt2lexNotRetired();
   const root = join(import.meta.dirname, '..', '..');
   const cache = join(root, '.cache', 'NT2Lex-CGN-v01.tsv');
   if (!existsSync(cache)) {

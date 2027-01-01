@@ -1,4 +1,10 @@
-import { MAX_WORD_LENGTH, wordId, type Pos, type Word } from './validate.ts';
+import { MAX_WORD_LENGTH, NT2LEX_RETIRED, wordId, type Pos, type Word } from './validate.ts';
+
+export function assertNt2lexNotRetired(retired = NT2LEX_RETIRED): void {
+  if (retired) {
+    throw new Error('NT2Lex is retired (US-023, ADR-022): extract would rewrite data/words.json with NT2Lex rows');
+  }
+}
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
 type Level = (typeof LEVELS)[number];
