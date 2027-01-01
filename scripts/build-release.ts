@@ -177,3 +177,50 @@ function sentenceFiles(input: SentenceStage, words: Content['words'], languages:
   if (bytes > SENTENCE_MAX_BYTES) throw new Error(`Release blocked — the sentence files exceed 1.5 MB (${bytes} bytes; ADR-027 rule 5)`);
   return files;
 }
+
+/** The `Languages:` line the CLI prints in a real run and a dry run (T-1180). */
+export function languagesLine(manifest: Manifest): string {
+  return `Languages: ${manifest.languages?.map((l) => (typeof l === 'string' ? l : `${l.code} (reader_checked: ${l.reader_checked})`)).join(', ')}`;
+}
+
+/**
+ * The numbers of a release for `npm run release -- --dry-run` (T-1180): the release line, languages, words and texts per
+ * language, sentences per level, and each file's byte length and sha256. Pure: it reads the built files and writes nothing.
+ */
+export function releaseSummary(release: Release): string[] {
+  const { manifest, files } = release;
+  const wordRows = JSON.parse(files['words.json']) as { id: string; cefr: string }[];
+  const levelOf = new Map(wordRows.map((w) => [w.id, w.cefr]));
+  const byLevel = (levels: (string | undefined)[]) => {
+    const counts = new Map<string, number>();
+    for (const level of levels) {
+      const key = level && RELEASED_LEVELS.includes(level) ? level : 'other';
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+    }
+    const shown = [...RELEASED_LEVELS, ...(counts.has('other') ? ['other'] : [])];
+    return `${shown.map((l) => `${l} ${counts.get(l) ?? 0}`).join(', ')}, total ${levels.length}`;
+  };
+  /** `<prefix><lang>.json` files as `<lang> <count>`, in manifest order. */
+  const perLanguage = (prefix: string, key: 'words' | 'rows') =>
+    Object.keys(files)
+      .filter((n) => n.startsWith(prefix))
+      .map((n) => `${n.slice(prefix.length, -'.json'.length)} ${(JSON.parse(files[n]) as Record<string, unknown[]>)[key].length}`);
+  const texts = perLanguage('translations-', 'words');
+  const sentenceRows = files['sentences.json'] ? (JSON.parse(files['sentences.json']) as { word_id: string }[]) : undefined;
+  const sentenceTexts = perLanguage('sentence-translations-', 'rows');
+  const fileLines = manifest.files.map(({ path }) => {
+    const name = path.slice(path.lastIndexOf('/') + 1);
+    const sha256 = createHash('sha256').update(files[name]).digest('hex');
+    return `  ${name} ${Buffer.byteLength(files[name])} bytes ${sha256}`;
+  });
+  return [
+    `Release ${manifest.content_version} (min_app_version ${manifest.min_app_version ? JSON.stringify(manifest.min_app_version) : 'none'})`,
+    languagesLine(manifest),
+    `Words: ${byLevel(wordRows.map((w) => w.cefr))}`,
+    `Texts: ${texts.join(', ') || 'none'}`,
+    `Sentences: ${sentenceRows ? byLevel(sentenceRows.map((r) => levelOf.get(r.word_id))) : 'none'}`,
+    `Sentence texts: ${sentenceTexts.join(', ') || 'none'}`,
+    'Files:',
+    ...fileLines,
+  ];
+}

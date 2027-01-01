@@ -3,7 +3,8 @@ import { createHash } from 'node:crypto';
 import { describe, it } from 'node:test';
 
 import { partialEnglish, validContent } from './fixtures/valid.ts';
-import { RELEASED_LEVELS, RELEASE_MINIMUMS, buildRelease } from './build-release.ts';
+import { RELEASED_LEVELS, RELEASE_MINIMUMS, buildRelease, releaseSummary } from './build-release.ts';
+import type { Release } from './build-release.ts';
 import type { SentenceFileRow, SentenceStage } from './sentence-stage.ts';
 import { loadContent, validateContent, withLegacyTurkish } from './validate.ts';
 import type { Content } from './validate.ts';
@@ -467,5 +468,95 @@ describe('the real content with the unreviewed Arabic file (T-443)', () => {
     assert.ok(!codes.includes('ar'));
     assert.equal(release.files['translations-ar.json'], undefined);
     assert.ok(release.excluded.some((e) => e.startsWith('ar:')));
+  });
+});
+
+describe('releaseSummary (T-1180)', () => {
+  /** 100 words, all released in Turkish and English; the first 50 are A1, the rest A2. */
+  function split(): Content {
+    const content = validContent();
+    const ids = Array.from({ length: 100 }, (_, i) => `noun-w${i}`);
+    content.words = ids.map((id, i) => ({ id, lemma_nl: id.slice(5), pos: 'noun', cefr: i < 50 ? 'A1' : 'A2', source: 'own' }));
+    content.annotations = ids.map((word_id) => ({ word_id, article: 'de', category_id: 'health', reviewed: true }));
+    const tr = (lang: string) => ({
+      lang,
+      words: ids.map((word_id) => ({ word_id, text: lang, reviewed: true })),
+      categories: [{ category_id: 'health', title: 'x' }],
+    });
+    content.translations = { tr: tr('tr') as never, en: tr('en') as never };
+    return content;
+  }
+  const ids = (n: number) => Array.from({ length: n }, (_, i) => `noun-w${i}`);
+  const rows = (n: number) => ({
+    rows: ids(n).map((word_id) => ({ word_id, nl: `Zin ${word_id}.`, form: 'x', distractors: ['a', 'b', 'c'], reviewed: true, review_source: 'owner' as const })),
+    translations: Object.fromEntries(
+      ['tr', 'en'].map((lang) => [lang, ids(n).map((word_id) => ({ word_id, text: `${lang} ${word_id}`, reviewed: true, review_source: 'roundtrip' as const }))]),
+    ),
+  });
+  const partial = { minimums: {}, allowPartial: true, nt2lexRetired: false };
+
+  it('starts with the release line and counts words and texts per language', () => {
+    const release = build(bilingual(both), { minimums: {}, allowPartial: true });
+    const lines = releaseSummary(release);
+    assert.ok(lines[0].startsWith(`Release ${release.manifest.content_version} (min_app_version `), lines[0]);
+    assert.deepEqual(release.manifest.languages, ['tr', 'en']);
+    assert.ok(lines.includes('Words: A1 2, A2 0, B1 0, B2 0, total 2'), lines.join('\n'));
+    assert.ok(lines.includes('Texts: tr 2, en 2'), lines.join('\n'));
+  });
+
+  it('counts a partly reviewed English file by its own rows', () => {
+    const release = build(bilingual(['noun-tandarts']), { minimums: {}, allowPartial: true });
+    assert.deepEqual(release.manifest.languages, ['tr', 'en']);
+    assert.ok(releaseSummary(release).includes('Texts: tr 2, en 1'));
+  });
+
+  it('counts sentences per level and sentence texts per language', () => {
+    const release = buildRelease(split(), { ...partial, sentences: rows(100) });
+    const lines = releaseSummary(release);
+    assert.ok(lines.includes('Sentences: A1 50, A2 50, B1 0, B2 0, total 100'), lines.join('\n'));
+    assert.ok(lines.includes('Sentence texts: tr 100, en 100'), lines.join('\n'));
+  });
+
+  it('prints Sentences: none and Sentence texts: none for a release without sentences', () => {
+    const lines = releaseSummary(buildRelease(split(), partial));
+    assert.ok(lines.includes('Sentences: none'));
+    assert.ok(lines.includes('Sentence texts: none'));
+  });
+
+  it('lists every manifest file once, with its byte length and a sha256 recomputed from the body', () => {
+    const release = build(bilingual(both), { minimums: {}, allowPartial: true });
+    const lines = releaseSummary(release);
+    const fileLines = lines.slice(lines.indexOf('Files:') + 1);
+    const expected = release.manifest.files.map(({ path }) => {
+      const name = path.split('/').pop()!;
+      const body = release.files[name];
+      return `  ${name} ${Buffer.byteLength(body)} bytes ${createHash('sha256').update(body).digest('hex')}`;
+    });
+    assert.deepEqual(fileLines, expected);
+  });
+
+  it('leaves a language out of the Languages and Texts lines when the release excludes it', () => {
+    const content = bilingual(both);
+    content.translations.uk = {
+      lang: 'uk',
+      words: both.map((word_id) => ({ word_id, text: 'x', reviewed: true })),
+      categories: [{ category_id: 'health', title: 'Здоровʼя' }],
+    };
+    const release = build(content, { minimums: {}, allowPartial: true });
+    assert.equal(release.excluded.length, 1);
+    const lines = releaseSummary(release);
+    assert.equal(lines.find((l) => l.startsWith('Languages:')), 'Languages: tr, en');
+    assert.equal(lines.find((l) => l.startsWith('Texts:')), 'Texts: tr 2, en 2');
+  });
+
+  it('prints a language added with the flag as code and reader_checked', () => {
+    const content = bilingual(both);
+    content.translations.uk = {
+      lang: 'uk',
+      words: both.map((word_id) => ({ word_id, text: 'x', reviewed: true })),
+      categories: [{ category_id: 'health', title: 'Здоровʼя' }],
+    };
+    const release: Release = build(content, { minimums: {}, allowPartial: true, addLanguages: ['uk'] });
+    assert.ok(releaseSummary(release).includes('Languages: tr, en, uk (reader_checked: false)'));
   });
 });
