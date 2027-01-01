@@ -375,6 +375,53 @@ describe('sentences (T-377)', () => {
     assert.deepEqual(r.sentenceNotes, ['Sentences: A2 left out (40%)']);
     assert.equal(parse(r, 'sentences.json').length, 50);
   });
+
+  it('blocks sentence files at exactly 1.5 MB plus one byte, and accepts exactly 1.5 MB (ADR-027 rule 5, T-1224)', () => {
+    const sentenceBytes = (files: Record<string, string>) =>
+      Object.entries(files)
+        .filter(([name]) => name === 'sentences.json' || name.startsWith('sentence-translations-'))
+        .reduce((sum, [, body]) => sum + Buffer.byteLength(body), 0);
+    const padded = (extra: number): SentenceStage => {
+      const input = sentences(ids(100));
+      input.rows[0] = { ...input.rows[0], nl: input.rows[0].nl + 'x'.repeat(extra) };
+      return input;
+    };
+    const extra = 1_500_000 - sentenceBytes(buildRelease(hundred(), { ...opts, sentences: sentences(ids(100)) }).files);
+    assert.ok(extra > 0, `extra ${extra}`);
+    assert.doesNotThrow(() => buildRelease(hundred(), { ...opts, sentences: padded(extra) }));
+    assert.throws(() => buildRelease(hundred(), { ...opts, sentences: padded(extra + 1) }), /exceed 1\.5 MB/);
+  });
+
+  it('rounds the left-out percentage down: 946 of 1000 prints 94%, not 95% (T-1224)', () => {
+    const all = ids(1000);
+    const content = validContent();
+    content.words = all.map((id) => ({ id, lemma_nl: id.slice(5), pos: 'noun', cefr: 'A1', source: 'own' }));
+    content.annotations = all.map((word_id) => ({ word_id, article: 'de', category_id: 'health', reviewed: true }));
+    const tr = (lang: string) => ({
+      lang,
+      words: all.map((word_id) => ({ word_id, text: lang, reviewed: true })),
+      categories: [{ category_id: 'health', title: 'x' }],
+    });
+    content.translations = { tr: tr('tr') as never, en: tr('en') as never };
+    const r = buildRelease(content, { ...opts, sentences: sentences(ids(946)) });
+    assert.deepEqual(r.sentenceNotes, ['Sentences: A1 left out (94%)']);
+  });
+});
+
+describe('language order (T-1224)', () => {
+  it('lists tr first and the other languages alphabetically, whatever the insertion order (MC406)', () => {
+    const content = bilingual(both);
+    const reviewed = (lang: string) => ({
+      lang,
+      words: both.map((word_id) => ({ word_id, text: lang, reviewed: true })),
+      categories: [{ category_id: 'health', title: 'x' }],
+    });
+    content.translations.fr = reviewed('fr') as never;
+    content.translations.de = reviewed('de') as never;
+    const release = build(content, { minimums: {}, allowPartial: true, addLanguages: ['fr', 'de'] });
+    const codes = release.manifest.languages?.map((l) => (typeof l === 'string' ? l : l.code));
+    assert.deepEqual(codes, ['tr', 'de', 'en', 'fr']);
+  });
 });
 
 describe('buildRelease with a Ukrainian file (T-425)', () => {
@@ -558,5 +605,15 @@ describe('releaseSummary (T-1180)', () => {
     };
     const release: Release = build(content, { minimums: {}, allowPartial: true, addLanguages: ['uk'] });
     assert.ok(releaseSummary(release).includes('Languages: tr, en, uk (reader_checked: false)'));
+  });
+
+  it('prints the min_app_version in the release line, or none when the manifest has none (T-1224)', () => {
+    const content = bilingual(both);
+    (content.manifest as { min_app_version?: unknown }).min_app_version = '1.7.0';
+    const withVersion = build(content, { minimums: {}, allowPartial: true });
+    assert.equal(releaseSummary(withVersion)[0], `Release ${withVersion.manifest.content_version} (min_app_version "1.7.0")`);
+    delete (content.manifest as { min_app_version?: unknown }).min_app_version;
+    const without = build(content, { minimums: {}, allowPartial: true });
+    assert.ok(releaseSummary(without)[0].endsWith(' (min_app_version none)'), releaseSummary(without)[0]);
   });
 });
