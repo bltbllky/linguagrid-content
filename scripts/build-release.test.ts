@@ -51,6 +51,33 @@ describe('buildRelease', () => {
     }
   });
 
+  it('never releases a reviewed translation whose text is blank or whitespace (T-1222)', () => {
+    for (const text of ['  ', '']) {
+      const content = bilingual(both);
+      const en = content.translations.en;
+      assert.ok(en);
+      en.words[0].text = text;
+      const release = build(content, { minimums: {}, allowPartial: true });
+      const shipped = JSON.parse(release.files['translations-en.json']);
+      assert.deepEqual(
+        shipped.words.map((w: { word_id: string }) => w.word_id),
+        ['verb-lopen'],
+        `text ${JSON.stringify(text)}`,
+      );
+    }
+  });
+
+  it('never releases a reviewed Turkish translation whose text is blank (T-1222)', () => {
+    const content = bilingual(both);
+    content.translations.tr.words[0] = { word_id: 'noun-tandarts', text: '   ', reviewed: true };
+    const release = build(content, { minimums: {}, allowPartial: true });
+    const tr = JSON.parse(release.files['translations-tr.json']);
+    assert.deepEqual(
+      tr.words.map((w: { word_id: string }) => w.word_id),
+      ['verb-lopen'],
+    );
+  });
+
   describe('B2 (T-359)', () => {
     it('pins the released levels and the real minimums', () => {
       assert.deepEqual(RELEASED_LEVELS, ['A1', 'A2', 'B1', 'B2']);
@@ -277,6 +304,16 @@ describe('sentences (T-377)', () => {
     const rows = parse(r, 'sentences.json');
     assert.deepEqual(rows[0].distractors, []);
     assert.equal(rows.some((x: object) => 'cloze' in x), false);
+  });
+
+  it('drops a reviewed sentence translation whose text is blank, and keeps the level at 99 of 100 (T-1222)', () => {
+    const input = sentences(ids(100));
+    input.translations.en[0] = { ...input.translations.en[0], text: ' ' };
+    const r = buildRelease(hundred(), { ...opts, sentences: input });
+    const en = parse(r, 'sentence-translations-en.json').rows.map((x: { word_id: string }) => x.word_id);
+    assert.equal(en.length, 99);
+    assert.equal(en.includes('noun-w0'), false);
+    assert.deepEqual(r.sentenceNotes, []);
   });
 
   it('leaves A1 out at 94 of 100 and says so', () => {
